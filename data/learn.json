@@ -1,15 +1,15 @@
 {
  "_about": "written by learn.py (v1.09) from data/stats.json. on = false: the bot ignores this file.",
- "updated": "2026-11-28T03:16Z",
+ "updated": "2026-11-28T19:56Z",
  "on": true,
- "videos_counted": 23,
+ "videos_counted": 24,
  "rule": "on at 8 videos public for 3 days; a value needs 3 videos",
  "mult": {
   "form": {
    "emotion": {
     "n": 4,
     "mean": 12.52,
-    "m": 1.15
+    "m": 1.16
    },
    "twist": {
     "n": 7,
@@ -17,14 +17,14 @@
     "m": 1.04
    },
    "hold": {
-    "n": 3,
+    "n": 4,
     "mean": 10.64,
     "m": 0.98
    },
    "riddle": {
     "n": 9,
     "mean": 9.81,
-    "m": 0.9
+    "m": 0.91
    }
   },
   "hook_frame": {
@@ -46,7 +46,7 @@
    "this_x": {
     "n": 3,
     "mean": 11.11,
-    "m": 1.02
+    "m": 1.03
    },
    "something_about": {
     "n": 4,
@@ -59,7 +59,7 @@
     "m": 0.98
    },
    "other": {
-    "n": 3,
+    "n": 4,
     "mean": 10.64,
     "m": 0.98
    },
@@ -76,8 +76,8 @@
   },
   "closer": {
    "either_or": {
-    "n": 16,
-    "mean": 11.27,
+    "n": 17,
+    "mean": 11.24,
     "m": 1.04
    },
    "open": {
@@ -88,8 +88,8 @@
   },
   "kind": {
    "artwork": {
-    "n": 22,
-    "mean": 11.05,
+    "n": 23,
+    "mean": 11.03,
     "m": 1.02
    }
   },
@@ -97,7 +97,7 @@
    "watcher": {
     "n": 6,
     "mean": 12.3,
-    "m": 1.13
+    "m": 1.14
    },
    " holy or feared": {
     "n": 1,
@@ -110,7 +110,7 @@
     "m": 1.0
    },
    "false calm": {
-    "n": 9,
+    "n": 10,
     "mean": 10.66,
     "m": 0.98
    },
@@ -156,7 +156,7 @@
    "over 75 s": {
     "n": 4,
     "mean": 12.52,
-    "m": 1.15
+    "m": 1.16
    },
    "60-75 s": {
     "n": 5,
@@ -164,15 +164,15 @@
     "m": 0.99
    },
    "under 60 s": {
-    "n": 14,
-    "mean": 10.41,
+    "n": 15,
+    "mean": 10.42,
     "m": 0.96
    }
   },
   "writer": {
    "claude": {
-    "n": 21,
-    "mean": 11.11,
+    "n": 22,
+    "mean": 11.08,
     "m": 1.02
    },
    "gemini": {
@@ -188,14 +188,14 @@
   },
   "title_pattern": {
    "who": {
-    "n": 7,
-    "mean": 11.31,
+    "n": 8,
+    "mean": 11.22,
     "m": 1.04
    },
    "action": {
     "n": 6,
     "mean": 11.0,
-    "m": 1.01
+    "m": 1.02
    },
    "other": {
     "n": 7,
@@ -210,13 +210,13 @@
   }
  },
  "judge_weights": {
-  "G": 1.03,
-  "D": 1.36,
-  "F": 0.78,
-  "T": 0.67,
+  "G": 1.04,
+  "D": 1.35,
+  "F": 0.8,
+  "T": 0.66,
   "Y": 1.0,
   "S": 1.0
  },
- "judge_fit": -0.14,
+ "judge_fit": -0.13,
  "mean_score": 10.84
 }

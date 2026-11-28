@@ -1,0 +1,119 @@
+{
+ "total": 48.18643990929705,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.78,
+   "beat": "hook",
+   "say": "This man stands in front of everyone,"
+  },
+  {
+   "t0": 4.0,
+   "t1": 5.23,
+   "beat": "hook",
+   "say": "and he is alone."
+  },
+  {
+   "t0": 5.88,
+   "t1": 8.28,
+   "beat": "loop",
+   "say": "He looks like a clown posing for a portrait."
+  },
+  {
+   "t0": 8.88,
+   "t1": 10.5,
+   "beat": "tour",
+   "say": "His sleeves are too long."
+  },
+  {
+   "t0": 11.1,
+   "t1": 12.82,
+   "beat": "tour",
+   "say": "His trousers are too short."
+  },
+  {
+   "t0": 13.42,
+   "t1": 14.96,
+   "beat": "tour",
+   "say": "His hands just hang."
+  },
+  {
+   "t0": 15.56,
+   "t1": 18.29,
+   "beat": "who",
+   "say": "Watteau painted him around 1718,"
+  },
+  {
+   "t0": 18.51,
+   "t1": 20.5,
+   "beat": "who",
+   "say": "his only life-size figure."
+  },
+  {
+   "t0": 21.1,
+   "t1": 23.99,
+   "beat": "stakes",
+   "say": "Below him, the other actors talk and ignore him."
+  },
+  {
+   "t0": 24.59,
+   "t1": 26.85,
+   "beat": "stakes",
+   "say": "The man in red wears a suit that fits."
+  },
+  {
+   "t0": 27.85,
+   "t1": 30.32,
+   "beat": "rehook",
+   "say": "So why is the clown the biggest thing here?"
+  },
+  {
+   "t0": 30.92,
+   "t1": 32.16,
+   "beat": "fact",
+   "say": "It may have begun"
+  },
+  {
+   "t0": 32.16,
+   "t1": 33.59,
+   "beat": "fact",
+   "say": "as a shop sign for an actor."
+  },
+  {
+   "t0": 34.19,
+   "t1": 37.42,
+   "beat": "fact",
+   "say": "Erwin Panofsky saw Watteau himself in that face."
+  },
+  {
+   "t0": 38.02,
+   "t1": 39.91,
+   "beat": "fact",
+   "say": "Others saw plain stupidity."
+  },
+  {
+   "t0": 40.51,
+   "t1": 42.47,
+   "beat": "fact",
+   "say": "A dealer once chalked a plea"
+  },
+  {
+   "t0": 42.47,
+   "t1": 43.54,
+   "beat": "fact",
+   "say": "under him to win buyers."
+  },
+  {
+   "t0": 44.34,
+   "t1": 45.55,
+   "beat": "question",
+   "say": "Is he the star,"
+  },
+  {
+   "t0": 45.77,
+   "t1": 47.84,
+   "beat": "question",
+   "say": "or the only one missing the joke?"
+  }
+ ]
+}
