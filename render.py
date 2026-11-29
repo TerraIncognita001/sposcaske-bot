@@ -269,7 +269,8 @@ class Camera:
         full = self.rect("full")
         op = self.story.get("open") if self.scene == "main" else None  # v1.12: the frame the video opens on (the reference's Fallen Angel opens on the eye, not on the picture)
         first = self.rect(op) if op in self.focus else full
-        cur, base, t_arr, push, k, active, start, rects = first, first, marks[0][0], first is full, 0, None, None, []
+        t0_ = 0.0 if not C.get("static_until_voice", True) else marks[0][0]    # v1.26: the opening frame breathes from frame 0
+        cur, base, t_arr, push, k, active, start, rects = first, first, t0_, first is full, 0, None, None, []
         for i in range(n):
             t = i / FPS
             while k < len(mv) and mv[k]["t"] <= t:
