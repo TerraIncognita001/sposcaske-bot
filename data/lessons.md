@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-11-28T21:20Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-11-29T01:12Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 24 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -29,15 +29,15 @@ Learning is **ON**: 24 videos counted (on at 8 videos public for 3 days; a value
 | 2026-11-23 02:00 | 108 | 0.472 | 62.96000000000001 | 11.17 | There's a cruel detail behind this sweet love song that most people never notice. | 4.7 s −11.6 % [hook: There's a cruel detail behind this sweet love song]; 8.2 s −7.7 % [ident: This is The Lute Player,]; 10.5 s −11.5 % [ident: painted by the Italian master Caravaggio.] |
 | 2026-11-23 15:00 | 350 | 0.479 | 157.13 | 12.55 | Every time he came home, this face was waiting above his door. | 4.4 s −31.2 % [hook: this face was waiting above his door.]; 8.9 s −3.0 % [loop: Everyone sees two old people sharing their soup.]; 48.3 s −101.2 % [question: or the guest who comes for everyone?] |
 | 2026-11-24 02:00 | 192 | 0.446 | 80.26 | 10.82 | This woman is about to win, and she has it completely wrong. | 3.9 s −63.6 % [hook: This woman is about to win,]; 48.9 s −3.1 % [flip: She isn't the hunter here.]; 54.0 s −6.0 % [question: So who is really caught, the hero,] |
-| 2026-11-24 15:00 | 361 | 0.464 | 54.76 | 10.5 | One tiny bite just turned this boy's face to pure shock. | 4.7 s −14.8 % [hook: this boy's face to pure shock.]; 6.8 s −4.2 % [loop: Everyone sees a pretty boy startled at the table.]; 7.9 s −10.7 % [loop: Everyone sees a pretty boy startled at the table.] |
+| 2026-11-24 15:00 | 361 | 0.465 | 54.76 | 10.52 | One tiny bite just turned this boy's face to pure shock. | 4.7 s −14.8 % [hook: this boy's face to pure shock.]; 6.8 s −4.2 % [loop: Everyone sees a pretty boy startled at the table.]; 7.9 s −10.7 % [loop: Everyone sees a pretty boy startled at the table.] |
 | 2026-11-25 02:00 | 198 | 0.41 | 60.309999999999995 | 9.43 | This man looks deep in prayer, but he may not be alive. | 5.2 s −42.8 % [hook: but he may not be alive.]; 10.4 s −20.0 % [ident: painted by Francisco de Zurbarán.]; 19.1 s −5.8 % [usual: The painting belongs to the Milwaukee Art Museum.] |
 | 2026-11-25 15:00 | 490 | 0.502 | 52.37 | 11.21 | Her eyes are rimmed with red, and they never stop watching. | 4.2 s −42.5 % [hook: and they never stop watching.]; 13.5 s −2.1 % [tour: Her mouth twists into a sly grin.]; 51.5 s −3.4 % [question: or still watching you with envy?] |
 | 2026-11-26 02:00 | 63 | 0.417 | 88.08 | 10.15 | This man is looking at his own son, and searching for mercy. | 3.5 s −20.0 % [hook: This man is looking at his own son,]; 6.4 s −6.7 % [ident: This is Peter the Great Interrogating the Tsarevich Alexei,]; 7.6 s −13.3 % [ident: This is Peter the Great Interrogating the Tsarevich Alexei,] |
 | 2026-11-26 15:00 | 121 | 0.424 | 51.96999999999999 | 8.91 | The severed head in this boy's hand wears the painter's face. | 4.3 s −24.0 % [hook: in this boy's hand wears the painter's face.]; 7.1 s −8.0 % [loop: Everyone sees a hero with his trophy.]; 8.0 s −8.0 % [loop: Everyone sees a hero with his trophy.] |
 | 2026-11-27 02:00 | 167 | 0.512 | 60.07 | 11.11 | What if the witch pouring this poison is secretly sorry? | — |
-| 2026-11-27 15:00 | 196 | — | — | 5.57 | The angel in this room has no face, only light. | — |
-| 2026-11-28 02:00 | 49 | — | — | 4.03 | What if these flying witches are really dressed by the church? | — |
-| 2026-11-28 15:00 | 206 | — | — | 5.85 | This lonely man is not praying, he is getting ready to fight. | — |
+| 2026-11-27 15:00 | 209 | — | — | 5.63 | The angel in this room has no face, only light. | — |
+| 2026-11-28 02:00 | 56 | — | — | 4.16 | What if these flying witches are really dressed by the church? | — |
+| 2026-11-28 15:00 | 293 | — | — | 6.27 | This lonely man is not praying, he is getting ready to fight. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
@@ -49,15 +49,15 @@ Learning is **ON**: 24 videos counted (on at 8 videos public for 3 days; a value
 
 **kind**: artwork ×1.02 (n=23, mean 11.05)
 
-**theme**: watcher ×1.14 (n=6, mean 12.33);  holy or feared ×1.0 (n=1, mean 12.19); pact ×1.0 (n=1, mean 11.98); false calm ×0.99 (n=10, mean 10.73); fallen ×1.0 (n=2, mean 10.12); innocence in danger ×1.0 (n=2, mean 9.53); holy or feared ×1.0 (n=1, mean 9.43)
+**theme**: watcher ×1.14 (n=6, mean 12.33);  holy or feared ×1.0 (n=1, mean 12.19); pact ×1.0 (n=1, mean 11.98); false calm ×0.99 (n=10, mean 10.74); fallen ×1.0 (n=2, mean 10.12); innocence in danger ×1.0 (n=2, mean 9.53); holy or feared ×1.0 (n=1, mean 9.43)
 
-**century**: 17th ×1.0 (n=2, mean 12.4); 16th ×1.04 (n=6, mean 11.28); 19th ×0.94 (n=9, mean 10.23); 18th ×1.0 (n=2, mean 9.81)
+**century**: 17th ×1.0 (n=2, mean 12.4); 16th ×1.04 (n=6, mean 11.29); 19th ×0.94 (n=9, mean 10.23); 18th ×1.0 (n=2, mean 9.81)
 
 **length**: over 75 s ×1.15 (n=4, mean 12.5); 60-75 s ×0.99 (n=5, mean 10.77); under 60 s ×0.96 (n=15, mean 10.45)
 
 **writer**: claude ×1.02 (n=22, mean 11.1); gemini ×1.0 (n=1, mean 10.03); hand ×1.0 (n=1, mean 6.31)
 
-**title_pattern**: who ×1.04 (n=8, mean 11.29); other ×1.01 (n=7, mean 11.01); action ×1.01 (n=6, mean 10.95); why ×1.0 (n=2, mean 10.56)
+**title_pattern**: who ×1.04 (n=8, mean 11.29); other ×1.01 (n=7, mean 11.01); action ×1.01 (n=6, mean 10.96); why ×1.0 (n=2, mean 10.56)
 
 ## The judge's scale on our numbers
 

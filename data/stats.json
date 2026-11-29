@@ -9288,8 +9288,8 @@
    "views": 361,
    "likes": 7,
    "comments": 1,
-   "score": 10.5,
-   "a_views": 362,
+   "score": 10.52,
+   "a_views": 361,
    "a_engagedViews": 168,
    "a_averageViewPercentage": 54.76,
    "a_averageViewDuration": 29,
@@ -9697,7 +9697,7 @@
      0.286
     ]
    ],
-   "stay": 0.464,
+   "stay": 0.465,
    "drops": [
     {
      "t": 4.7,
@@ -11633,10 +11633,10 @@
     }
    },
    "hook": "The angel in this room has no face, only light.",
-   "views": 196,
+   "views": 209,
    "likes": 6,
    "comments": 1,
-   "score": 5.57
+   "score": 5.63
   },
   "F7tQI8G0fZI": {
    "story": "witches-flight-goya",
@@ -11666,10 +11666,10 @@
     }
    },
    "hook": "What if these flying witches are really dressed by the church?",
-   "views": 49,
+   "views": 56,
    "likes": 1,
    "comments": 1,
-   "score": 4.03
+   "score": 4.16
   },
   "dYoTId7kYdQ": {
    "story": "christ-in-the-desert-kramskoi",
@@ -11699,12 +11699,12 @@
     }
    },
    "hook": "This lonely man is not praying, he is getting ready to fight.",
-   "views": 206,
-   "likes": 13,
+   "views": 293,
+   "likes": 15,
    "comments": 1,
-   "score": 5.85
+   "score": 6.27
   }
  },
- "read_at": "2026-11-28T21:20:27Z",
+ "read_at": "2026-11-29T01:12:32Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }
