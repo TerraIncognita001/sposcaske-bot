@@ -253,7 +253,7 @@
    "fade_black_s": 0.5,
    "fade_share": 0.17
   },
-  "static_until_voice": true,
+  "static_until_voice": false,
   "focus_rule": {
    "box_inside_min": 0.7,
    "box_share_of_frame_min": 0.12,
@@ -270,7 +270,10 @@
    "open_on": "mid",
    "mid_share_of_detail": 0.35,
    "_note": "v1.12, the first demo (run 43657185176): with the middle framing halfway between the face and the detail, the three scales read as two (3.6, 5.5, 6.0). The middle one is now 35 % of the way (about 4.5) and the detail may go to 7.0, as the reference's own tear does"
-  }
+  },
+  "_static_until_voice_v1.26": "v1.26: false. The reference holds its first 1.1 s still (TikTok); on YouTube our viewers leave in the hook (3-6 s: -13 to -64 %), so the opening frame breathes with the hold drift from frame 0 (Andrii, Nov 29: 'бери зміни які вважаєш за правильні')",
+  "portrait_max_s": 2.2,
+  "_portrait_max_s": "v1.26: reference v1 shows the painter 1.6 s (2-3.5 s in v2, v4, v5); ours ran 3.2 s and the line 'painted by X in YEAR' loses 10-26 % of viewers in our stats"
  },
  "overlays": {
   "starfield": {
@@ -448,7 +451,8 @@
     "humming",
     "choir"
    ],
-   "no_beat": true
+   "no_beat": true,
+   "_library_v1.26": "v1.26: assets/music holds three CC0 dark ambient tracks from FreePD (assets/music/LICENSES.md), picked by the reference's measured bed: spectral centroid 530-980 Hz, no beat (0-4 onsets a minute), 3-4.5 dB of dynamics; they replace the synthesized hum"
   },
   "accents": [
    "turn",
@@ -461,6 +465,21 @@
    "lra": 11,
    "aac_kbps": 192,
    "sample_rate": 44100
+  },
+  "beat_accents": {
+   "min_gap_s": 5.0,
+   "under_voice_db": 8,
+   "_measured": "v1.26: reference v4 has 16 low hits in 114 s, on most paragraph turns (FORMAT 11); we had two (turn, reveal). Now every change of beat after the ident gets a soft hit, at most one per 5 s"
+  },
+  "reveal_swell": {
+   "dur_s": 1.6,
+   "end_under_voice_db": 9,
+   "beats": [
+    "flip",
+    "reveal",
+    "marker"
+   ],
+   "_measured": "v1.26: reference v5 swells into its later reveals (86.5-89 s, 103.8-106.7 s); a short quiet riser now leads into the flip / reveal line"
   }
  },
  "script": {

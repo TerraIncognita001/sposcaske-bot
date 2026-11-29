@@ -444,7 +444,8 @@ def build(script):
                     go("main:" + min(wider, key=lambda n: area(focus[n])))
             if slot == "S1" and first and not cues:                   # the hook never opens on the whole picture: a crop within two seconds
                 tight = [l["name"] for l in look if area(l["box"]) < 0.4]
-                pick = next((n for n in tight if re.search(r"(face|top|upper|head)", n)), tight[0] if tight else None)
+                pick = script.get("home") if script.get("home") in tight else \
+                    next((n for n in tight if re.search(r"(face|top|upper|head)", n)), tight[0] if tight else None)    # v1.26: the script's own home first (Jerome opened on the Virgin, not on John's stare)
                 if pick:
                     cues.append({"to": pick, "how": "cut"})
                     cur = ("main", pick)
@@ -457,7 +458,7 @@ def build(script):
             if cues:
                 ln["cam"] = cues[0] if len(cues) == 1 else cues
             lines.append(ln)
-    opening = {"open": script["home"]} if script.get("home") in focus and script.get("form") in ("scene", "hold") else {}    # v1.19: the hold form opens on the face too    # v1.12: a scene opens on the first figure's face
+    opening = {"open": script["home"]} if script.get("home") in focus and script.get("form") in ("scene", "hold", "twist", "riddle") else {}    # v1.26: every form opens on its detail (v1.22: 'the detail on frame 0')    # v1.19: the hold form opens on the face too    # v1.12: a scene opens on the first figure's face
     return finish(script, images, focus, names, lines, **opening)
 
 
