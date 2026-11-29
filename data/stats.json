@@ -54,7 +54,7 @@
     }
    },
    "hook": "What if the most beautiful angel ever painted is looking at you with pure hatred?",
-   "views": 47,
+   "views": 48,
    "likes": 1,
    "comments": 1,
    "score": 7.93,
@@ -510,7 +510,7 @@
     }
    },
    "hook": "There's a terrifying detail on this violin, and it explains why the painter stopped to listen.",
-   "views": 128,
+   "views": 130,
    "likes": 10,
    "comments": 1,
    "score": 11.44,
@@ -2358,7 +2358,7 @@
     }
    },
    "hook": "There's something colder than anger about the way this old man looks back at you.",
-   "views": 711,
+   "views": 712,
    "likes": 34,
    "comments": 4,
    "score": 13.3,
@@ -6053,7 +6053,7 @@
     }
    },
    "hook": "There's a reason this young painter dared to look like Christ.",
-   "views": 272,
+   "views": 273,
    "likes": 8,
    "comments": 1,
    "score": 12.19,
@@ -10207,7 +10207,7 @@
     }
    },
    "hook": "Her eyes are rimmed with red, and they never stop watching.",
-   "views": 490,
+   "views": 492,
    "likes": 16,
    "comments": 1,
    "score": 11.21,
@@ -11593,7 +11593,7 @@
     }
    },
    "hook": "What if the witch pouring this poison is secretly sorry?",
-   "views": 167,
+   "views": 183,
    "likes": 5,
    "comments": 1,
    "score": 11.11,
@@ -11633,10 +11633,10 @@
     }
    },
    "hook": "The angel in this room has no face, only light.",
-   "views": 209,
+   "views": 219,
    "likes": 6,
    "comments": 1,
-   "score": 5.63
+   "score": 5.68
   },
   "F7tQI8G0fZI": {
    "story": "witches-flight-goya",
@@ -11666,10 +11666,10 @@
     }
    },
    "hook": "What if these flying witches are really dressed by the church?",
-   "views": 56,
-   "likes": 1,
+   "views": 73,
+   "likes": 2,
    "comments": 1,
-   "score": 4.16
+   "score": 4.45
   },
   "dYoTId7kYdQ": {
    "story": "christ-in-the-desert-kramskoi",
@@ -11699,12 +11699,45 @@
     }
    },
    "hook": "This lonely man is not praying, he is getting ready to fight.",
-   "views": 293,
-   "likes": 15,
+   "views": 327,
+   "likes": 19,
    "comments": 1,
-   "score": 6.27
+   "score": 6.45
+  },
+  "wyhrnZLvJq4": {
+   "story": "love-and-pain-munch",
+   "slot": "E2026-11-29#2",
+   "title": "Munch said his vampire was only a kiss",
+   "publish_at": "2026-11-29T02:00:00Z",
+   "seconds": 54.7,
+   "f": {
+    "kind": "artwork",
+    "form": "twist",
+    "hook_frame": "what_if",
+    "punch": "KISS",
+    "closer": "either_or",
+    "title_pattern": "other",
+    "theme": "false calm",
+    "century": "19th",
+    "length": "under 60 s",
+    "writer": "claude",
+    "judge": 7,
+    "judge_scores": {
+     "G": 0,
+     "D": 2,
+     "F": 1,
+     "T": 2,
+     "Y": 1,
+     "S": 1
+    }
+   },
+   "hook": "What if this famous vampire is really just a kiss?",
+   "views": 156,
+   "likes": 4,
+   "comments": 2,
+   "score": 5.36
   }
  },
- "read_at": "2026-11-29T01:12:32Z",
+ "read_at": "2026-11-29T14:22:54Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }

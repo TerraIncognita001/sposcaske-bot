@@ -1953,6 +1953,104 @@
    "disqualified": null
   },
   {
+   "id": "der-erlknig-goethe",
+   "kind": "story",
+   "wikipedia": "Erlkönig",
+   "person": "Johann Wolfgang von Goethe",
+   "why": "The legend of a father riding through the night with a dying child who claims a supernatural figure is whispering promises to him.",
+   "wikidata": "Q684469",
+   "picture": "Moritz_von_Schwind_-_Der_Erlkönig_-_615_-_Österreichische_Galerie_Belvedere.jpg",
+   "picture_px": 3508,
+   "score": 6,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 2,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "No single figure locks eyes with the viewer; the subjects are preoccupied with their own motion and terror.",
+    "D": "The composition is crowded with multiple figures (father, horse, Erlking, spirits) and a landscape background, making it hard to read quickly on a phone.",
+    "F": "The father frantically rides to save his child, unaware that the 'supernatural' threat is already manifest as real, physical spirits pulling at the boy.",
+    "T": "The tension is palpable as the child is being stolen from the father's arms without showing the actual moment of death.",
+    "Y": "The dichotomy between what the father 'sees' as natural and what the child experiences creates an easy invitation for the viewer.",
+    "S": "The Erlkönig poem by Goethe is a famous, rich legend with a clear narrative payoff."
+   },
+   "character": {
+    "figure": "A child, father, and spirits",
+    "threat": "The abduction of a soul",
+    "feeling": "Dread and desperation",
+    "theme": "innocence in danger"
+   },
+   "angle": {
+    "first_impression": "A frantic father racing to save his sick, dying child.",
+    "detail": "The reaching hands of the spirit daughters",
+    "readings": [
+     "the father protecting his child from a nightmare",
+     "the moment the child is physically pulled into the afterlife"
+    ],
+    "question": "So, is the father running from nature, or is he already too late?",
+    "punch": [
+     "STOLEN",
+     "UNSEEN",
+     "TAKEN"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "franz-von-stuck-stuck",
+   "kind": "artwork",
+   "wikipedia": "Franz von Stuck",
+   "person": "Franz von Stuck",
+   "why": "In 'The Sin', the woman is draped in a giant snake; her cold, vacant stare makes the viewer the target of her serpentine seduction.",
+   "wikidata": "Q45006",
+   "picture": "Franz_von_Stuck,_by_Franz_von_Stuck.jpg",
+   "picture_px": 1958,
+   "score": 6,
+   "scores": {
+    "G": 2,
+    "D": 2,
+    "F": 1,
+    "T": 1,
+    "Y": 0,
+    "S": 0
+   },
+   "reasons": {
+    "G": "The subject stares directly at the viewer with an intense, unblinking gaze.",
+    "D": "A single portrait figure emerges clearly from a dark, non-distracting background.",
+    "F": "The flip is subtle: his eyes are slightly mismatched in size or intensity, hinting at a hidden unease behind the formality.",
+    "T": "The portrait captures an unnerving, stern personality, suggesting a hidden authoritarian tension.",
+    "Y": "The provided facts describe a career biography, lacking a specific, engaging 'you' narrative hook.",
+    "S": "The facts list career achievements, not a specific, legendary, or dark story centered on this painting."
+   },
+   "character": {
+    "figure": "Franz von Stuck",
+    "threat": "A hidden, cold judgment",
+    "feeling": "Unsettled",
+    "theme": "watcher"
+   },
+   "angle": {
+    "first_impression": "A formal portrait of a stern, distinguished German artist.",
+    "detail": "the slightly uneven, piercing eyes",
+    "readings": [
+     "A master painter confident in his legacy",
+     "A man hiding an obsessive, cold nature"
+    ],
+    "question": "So, is he truly looking at the canvas, or are his eyes judging you?",
+    "punch": [
+     "UNBLINK",
+     "GAZE",
+     "STARE"
+    ],
+    "form": "emotion"
+   },
+   "disqualified": null
+  },
+  {
    "id": "the-face-of-christ-kramskoi",
    "kind": "artwork",
    "wikipedia": "Fyodor Dostoevsky",
@@ -2835,6 +2933,111 @@
    },
    "angle": null,
    "disqualified": "This picture shows graphic gore (a severed, bleeding head), which is explicitly excluded based on the instructions."
+  },
+  {
+   "id": "odilon-redon-redon",
+   "kind": "artwork",
+   "wikipedia": "Odilon Redon",
+   "person": "Odilon Redon",
+   "why": "In 'The Cyclops', the giant watches a sleeping nymph; is he a guardian of the forest or an approaching, unstoppable nightmare?",
+   "wikidata": "Q154349",
+   "picture": "Odilon_Redon_vers_1880.jpg",
+   "picture_px": 2613,
+   "score": 0,
+   "scores": {
+    "G": 1,
+    "D": 2,
+    "F": 0,
+    "T": 0,
+    "Y": 0,
+    "S": 0
+   },
+   "reasons": {
+    "G": "The man's gaze is directed off to the side rather than engaging the viewer directly.",
+    "D": "A single figure centered in a head-and-shoulders crop, instantly readable on a phone screen.",
+    "F": "It is a conventional historical studio photograph with no visual contradiction or hidden visual detail.",
+    "T": "Standard artist portrait with no element of threat, danger, or uncanny tension.",
+    "Y": "The visual composition is a passive portrait photograph that keeps the viewer outside.",
+    "S": "The facts consist entirely of standard biographical art history without a dramatic narrative payoff or legend."
+   },
+   "character": {
+    "figure": "Odilon Redon",
+    "threat": "none present in portrait",
+    "feeling": "indifference",
+    "theme": "other"
+   },
+   "angle": null,
+   "disqualified": "The picture is a photograph of a person rather than a work of art with narrative visual depth."
+  },
+  {
+   "id": "the-flaying-of-marsyas-titian",
+   "kind": "artwork",
+   "wikipedia": "Flaying of Marsyas (Titian)",
+   "person": "Titian",
+   "why": "The satyr watches his own skin being removed with an expression that is less of agony and more of horrifying, detached acceptance.",
+   "wikidata": "Q3925598",
+   "picture": "Titian_-_The_Flaying_of_Marsyas.jpg",
+   "picture_px": 1842,
+   "score": 0,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 1,
+    "T": 0,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Multiple figures are present but none engage in direct eye contact with the viewer.",
+    "D": "The composition is a complex, multi-figure scene, making it difficult to parse quickly on a small phone screen.",
+    "F": "The detail is the detached calm of the executioner and spectators, but it requires explanation to contrast with the gore.",
+    "T": "The painting shows explicit, gruesome violence (flaying), which according to the criteria disqualifies it for the platform.",
+    "Y": "The busy composition does not lend itself to a simple, direct 'you' question that anchors the viewer.",
+    "S": "The story of Marsyas and the contest with Apollo is a well-documented mythological event."
+   },
+   "character": {
+    "figure": "Apollo and flayed satyr",
+    "threat": "divine punishment",
+    "feeling": "horror",
+    "theme": "other"
+   },
+   "angle": null,
+   "disqualified": "The painting shows explicit, gruesome violence (the flaying of a satyr), which the platform would restrict."
+  },
+  {
+   "id": "gustave-dor-dor",
+   "kind": "artwork",
+   "wikipedia": "Gustave Doré",
+   "person": "Gustave Doré",
+   "why": "In his 'Dante's Inferno' illustrations, the figures look out from the abyss, making the viewer feel like they are next in line for punishment.",
+   "wikidata": "Q6682",
+   "picture": "Photograph_of_Gustave_Doré_by_Nadar,_between_1856_and_1858.jpg",
+   "picture_px": 2385,
+   "score": 0,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 0,
+    "T": 0,
+    "Y": 0,
+    "S": 0
+   },
+   "reasons": {
+    "G": "The subject is looking away from the camera.",
+    "D": "It is a portrait photograph of a real person, not an artistic dark scene.",
+    "F": "There is no hidden visual contradiction.",
+    "T": "It is a standard portrait with no stakes.",
+    "Y": "The subject matter does not allow for a direct connection to the viewer.",
+    "S": "The facts are biographical and historical rather than a narrative riddle."
+   },
+   "character": {
+    "figure": "Gustave Doré",
+    "threat": "none",
+    "feeling": "biographical",
+    "theme": "other"
+   },
+   "angle": null,
+   "disqualified": "The image is a photograph of a living person (at the time), and the facts lack a specific, non-biographical narrative hook to sustain a dark art-history video."
   }
  ]
 }
