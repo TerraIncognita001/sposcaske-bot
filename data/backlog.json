@@ -1709,6 +1709,55 @@
    "disqualified": null
   },
   {
+   "id": "the-vision-of-saint-jerome-parmigianino",
+   "kind": "artwork",
+   "wikipedia": "Vision of Saint Jerome",
+   "person": "Parmigianino",
+   "why": "John the Baptist points into the void at nothing visible, while the saint ignores him, creating a disconnect between the two figures.",
+   "wikidata": "Q3275305",
+   "picture": "Parmigianino_-_The_Madonna_and_Child_with_Saints_(The_Vision_of_St_Jerome).jpg",
+   "picture_px": 1920,
+   "score": 7,
+   "scores": {
+    "G": 2,
+    "D": 1,
+    "F": 1,
+    "T": 1,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "St. John the Baptist crouches in the foreground and locks his eyes directly onto the viewer.",
+    "D": "Four figures are stacked vertically against a dark background of foliage and storm clouds.",
+    "F": "The painting depicts the Vision of Saint Jerome, yet Jerome himself is fast asleep at the bottom while John points you toward it.",
+    "T": "John's intense, almost manic gaze creates an uncanny tension, though no explicit violence occurs.",
+    "Y": "John looks straight out at you and points upward, forcing the viewer directly into the interaction.",
+    "S": "Vasari recorded that enemy soldiers invading during the Sack of Rome stopped in awe and spared the painter when seeing this work."
+   },
+   "character": {
+    "figure": "St. John the Baptist and sleeping St. Jerome",
+    "threat": "an uncanny gaze breaking sacred peace",
+    "feeling": "unsettled awe",
+    "theme": "watcher"
+   },
+   "angle": {
+    "first_impression": "A classic Renaissance vision of the Virgin Mary bathed in heavenly light",
+    "detail": "the wild gaze of John the Baptist",
+    "readings": [
+     "a prophet summoning you to witness a divine miracle",
+     "a manic watcher demanding your attention while the sleeping saint misses it"
+    ],
+    "question": "So why is the saint fast asleep during the vision painted specifically for him?",
+    "punch": [
+     "STARE",
+     "VISION",
+     "AWAKE"
+    ],
+    "form": "emotion"
+   },
+   "disqualified": null
+  },
+  {
    "id": "the-raising-of-lazarus-rembrandt",
    "kind": "artwork",
    "wikipedia": "The Raising of Lazarus (Rembrandt)",
@@ -2051,6 +2100,55 @@
    "disqualified": null
   },
   {
+   "id": "self-portrait-rembrandt",
+   "kind": "artwork",
+   "wikipedia": "Self-Portrait with Two Circles",
+   "person": "Rembrandt",
+   "why": "The artist looks directly at the viewer with a strange, weary smile that suggests he is judging the viewer's mortality rather than his own.",
+   "wikidata": "Q2872725",
+   "picture": "Rembrandt_Self-portrait_(Kenwood).jpg",
+   "picture_px": 3807,
+   "score": 5,
+   "scores": {
+    "G": 2,
+    "D": 2,
+    "F": 1,
+    "T": 0,
+    "Y": 0,
+    "S": 0
+   },
+   "reasons": {
+    "G": "Rembrandt looks straight out of the canvas directly at the viewer.",
+    "D": "A single central figure against a simple, dark-toned background, immediately readable on a phone.",
+    "F": "The mysterious arced circles etched behind him contradict the realistic studio setting, but their meaning requires explanation.",
+    "T": "No uncanny threat, mortality, or danger is present; it is a solemn and defiant artistic self-portrait.",
+    "Y": "The composition keeps the viewer as an outside observer of an artist at work.",
+    "S": "The theories behind the background circles and unfinished passages belong to art history speculation rather than a narrative legend."
+   },
+   "character": {
+    "figure": "an aging Rembrandt in his studio",
+    "threat": "fading fame and unexplained artistic riddles",
+    "feeling": "defiant mystery",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "an old master painter standing proudly with his brushes and palette",
+    "detail": "the faint arced circles drawn on the background wall",
+    "readings": [
+     "a painter demonstrating absolute geometric mastery without tools",
+     "an unfinished riddle left intentionally to baffle future generations"
+    ],
+    "question": "So did Rembrandt paint these circles to prove his genius or mock us?",
+    "punch": [
+     "CIRCLES",
+     "RIDDLE",
+     "GENIUS"
+    ],
+    "form": "riddle"
+   },
+   "disqualified": null
+  },
+  {
    "id": "death-of-marat-david",
    "kind": "artwork",
    "wikipedia": "The Death of Marat",
@@ -2260,6 +2358,41 @@
    "disqualified": null
   },
   {
+   "id": "the-lamentation-over-the-dead-christ-mantegna",
+   "kind": "artwork",
+   "wikipedia": "Lamentation of Christ (Mantegna)",
+   "person": "Andrea Mantegna",
+   "why": "The extreme foreshortening makes Christ look like he is rising toward the viewer, turning a scene of grief into one of inescapable confrontation.",
+   "wikidata": "Q546297",
+   "picture": "The_dead_Christ_and_three_mourners,_by_Andrea_Mantegna.jpg",
+   "picture_px": 2500,
+   "score": 4,
+   "scores": {
+    "G": 0,
+    "D": 1,
+    "F": 1,
+    "T": 0,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Christ's eyes are closed in death, and the three mourners look down at the corpse without meeting the viewer's gaze.",
+    "D": "Four figures are present—Christ lying on the slab and three wept faces crowded into the upper left margin.",
+    "F": "The feet are unnaturally shrunk so they do not block the torso, a mathematical trick that must be explained to be noticed.",
+    "T": "The picture directly shows a corpse with visible crucifixion wounds, which caps Threat at 0.",
+    "Y": "The radical perspective places the viewer directly at the foot of the slab as if standing right inside the morgue.",
+    "S": "Rooted in scripture detailing the Lamentation of Christ with named biblical figures."
+   },
+   "character": {
+    "figure": "dead Christ on slab",
+    "threat": "grief after crucifixion",
+    "feeling": "unease",
+    "theme": "last moment"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
    "id": "the-execution-of-marshal-ney-grme",
    "kind": "artwork",
    "wikipedia": "The Execution of Marshal Ney",
@@ -2290,6 +2423,41 @@
     "threat": "execution for treason after shifting allegiances",
     "feeling": "grim emptiness",
     "theme": "last moment"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
+   "id": "portrait-of-a-lady-weyden",
+   "kind": "artwork",
+   "wikipedia": "Portrait of a Lady (van der Weyden)",
+   "person": "Rogier van der Weyden",
+   "why": "The subject's eyes are cast downward, but her hands are clenched so tightly they reveal a hidden, high-strung anxiety beneath the calm.",
+   "wikidata": "Q2439462",
+   "picture": "Rogier_van_der_Weyden_-_Portrait_of_a_Lady_-_Google_Art_Project.jpg",
+   "picture_px": 4181,
+   "score": 3,
+   "scores": {
+    "G": 1,
+    "D": 2,
+    "F": 0,
+    "T": 0,
+    "Y": 0,
+    "S": 0
+   },
+   "reasons": {
+    "G": "Her eyes are downturned in modesty, carrying mood without looking directly at the viewer.",
+    "D": "A single portrait sharply isolated against a flat dark background, easily readable at phone size.",
+    "F": "There is no hidden visual detail or stark contradiction to disrupt the calm impression of Gothic elegance.",
+    "T": "The scene is entirely serene and polite, with nothing forbidden, dangerous, or uncanny at stake.",
+    "Y": "The reserved demeanor and lowered eyes keep the viewer strictly outside the scene.",
+    "S": "The sitter is completely anonymous and the facts provide only formal art historical commentary."
+   },
+   "character": {
+    "figure": "an anonymous medieval noblewoman",
+    "threat": "no threat present",
+    "feeling": "serene composure",
+    "theme": "other"
    },
    "angle": null,
    "disqualified": null
