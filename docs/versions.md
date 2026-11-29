@@ -5,6 +5,16 @@ The system is taken from the warehouse `ww2-bot` (Andrii, 2026-11-13: 'візь�
 Andrii, date ('his words'): what changed, the numbers, why`. Search here before changing a behaviour: it may have been
 tried and rolled back.
 
+- v1.26 = TOPICS OF 6 AND MORE, CANDIDATES FROM THE MASTERS' LISTS OF WORKS, Andrii, Nov 29 2026 (Р29: 'так, роби
+  (в)'). Why: on Nov 29 no topic of 7+ was left and no ready script; two scouts that day (40 Gemini candidates)
+  gave one topic of 7+. (a) `writer.MAKE` = 6 (was 7): six judged topics of 6 came at once (Rembrandt's Man with the
+  Golden Helmet and Raising of Lazarus, Repin's They Did Not Expect Him, El Greco's Nino de Guevara, Stuck's
+  self-portrait, Der Erlkonig). (b) `topics.py --scout N`: half the candidates from Gemini as before, half from the
+  links of 26 Wikipedia lists of works of the great masters (Caravaggio, Rembrandt, Goya, Bosch, Durer, Repin,
+  Ribera, Zurbaran, Velazquez, El Greco, Waterhouse, Bouguereau, Gerome, Bocklin, Rubens, Titian, Friedrich,
+  Bruegel, de La Tour, Moreau, Vrubel, Dore, Blake, Courbet, Gericault, Delacroix) not yet on the backlog; the judge
+  scores them with the picture as before. The judge's scale is unchanged.
+
 - v1.25 = A MANUAL SCOUT SAVES ITS TOPICS TO MAIN, Andrii, Nov 29 2026 ('1. Так, запускай 2. Так'): the step
   'save state' of `.github/workflows/video.yml` now runs for MODE=scout too, so `data/backlog.json` from a manual
   scout is committed to `main`. Before, only the scheduled Sunday scout saved it; a manual one went only to the

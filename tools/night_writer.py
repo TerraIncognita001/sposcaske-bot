@@ -30,7 +30,7 @@ def stock(want):
     scored, topics, used = writer.queue()
     ready = [t for t in scored if writer.ready_script(t["id"])]
     todo = [t for t in scored if not writer.ready_script(t["id"])][:max(0, want - len(ready))]
-    print(f"queue: {len(scored)} topics of 7 and more are not made yet; ready scripts of the night writer: {len(ready)} (wanted {want})")
+    print(f"queue: {len(scored)} topics of {writer.MAKE} and more are not made yet; ready scripts of the night writer: {len(ready)} (wanted {want})")
     for t in ready:
         print(f"  READY  {t['score']:>2}  {t['id']}")
     for t in todo:

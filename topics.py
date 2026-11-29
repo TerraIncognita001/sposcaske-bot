@@ -20,9 +20,49 @@ import sources
 from writer import gemini
 
 BACKLOG, USED = ROOT / "data/backlog.json", ROOT / "data/used.json"
-MAKE, KEEP, MIN_WIDTH = 7, 5, 1800
+MAKE, KEEP, MIN_WIDTH = 6, 5, 1800    # v1.26 (Andrii, Nov 29: Р29 «так, роби (в)»): the bot makes topics of 6 and more (was 7): no topic of 7+ was left
 KEYS = ("G", "D", "F", "T", "Y", "S")
 LIMIT = {"G": 2, "D": 2, "F": 2, "T": 2, "Y": 1, "S": 1}
+
+
+# v1.26 (Р29, «так, роби (в)»): the scout also takes candidates from the lists of works of the great masters on
+# Wikipedia, not only from Gemini's memory of the dark genre (40 of Gemini's candidates gave one topic of 7+ on Nov 29).
+MASTER_LISTS = {
+    "List of works by Caravaggio": "Caravaggio", "List of paintings by Rembrandt": "Rembrandt",
+    "List of works by Francisco Goya": "Francisco Goya", "List of paintings by Hieronymus Bosch": "Hieronymus Bosch",
+    "List of works by Albrecht Dürer": "Albrecht Dürer", "List of paintings by Ilya Repin": "Ilya Repin",
+    "List of works by Jusepe de Ribera": "Jusepe de Ribera", "List of works by Francisco de Zurbarán": "Francisco de Zurbarán",
+    "List of works by Diego Velázquez": "Diego Velázquez", "List of works by El Greco": "El Greco",
+    "List of paintings by John William Waterhouse": "John William Waterhouse", "List of works by William-Adolphe Bouguereau": "William-Adolphe Bouguereau",
+    "List of works by Jean-Léon Gérôme": "Jean-Léon Gérôme", "List of works by Arnold Böcklin": "Arnold Böcklin",
+    "List of paintings by Peter Paul Rubens": "Peter Paul Rubens", "List of works by Titian": "Titian",
+    "List of works by Caspar David Friedrich": "Caspar David Friedrich", "List of paintings by Pieter Bruegel the Elder": "Pieter Bruegel the Elder",
+    "List of works by Georges de La Tour": "Georges de La Tour", "List of works by Gustave Moreau": "Gustave Moreau",
+    "List of works by Mikhail Vrubel": "Mikhail Vrubel", "List of works by Gustave Doré": "Gustave Doré",
+    "List of works by William Blake": "William Blake", "List of paintings by Gustave Courbet": "Gustave Courbet",
+    "List of works by Théodore Géricault": "Théodore Géricault", "List of works by Eugène Delacroix": "Eugène Delacroix",
+}
+SKIP_LINK = re.compile(r"^(List of|Index of|Category:|Catalogue|Museum|Galler|National |Royal |Musée|Museo|Kunst|Rijks|Prado|Louvre|Hermitage|Uffizi|Metropolitan|Art Institute|[A-Z][a-z]+ (University|Church|Cathedral)\b)")
+
+
+def list_candidates(n, have, seed):
+    """n candidates from the masters' lists of works: links of the list pages that are not on the backlog yet."""
+    import random
+    rnd, pool = random.Random(seed), []
+    pages = list(MASTER_LISTS)
+    rnd.shuffle(pages)
+    for page in pages:
+        if len(pool) >= 4 * n:
+            break
+        d = sources.api("en.wikipedia.org", action="query", titles=page, redirects=1, prop="links", plnamespace=0, pllimit="max")
+        links = [l["title"] for p in ((d or {}).get("query", {}).get("pages", {}) or {}).values() for l in p.get("links", [])]
+        person = MASTER_LISTS[page]
+        for t in links:
+            if t.lower() in have or SKIP_LINK.match(t) or person.split()[-1] == t.split()[-1] or len(t) < 4:
+                continue
+            pool.append({"wikipedia": t, "kind": "artwork", "person": person, "why": f"from {page}"})
+    rnd.shuffle(pool)
+    return pool[:n]
 
 
 def slug(title, person):
@@ -95,8 +135,11 @@ if __name__ == "__main__":
     if a.scout:
         have = {t["wikipedia"].lower() for t in b["topics"]}
         prompt = (ROOT / "prompts/scout.txt").read_text(encoding="utf-8").replace("{N}", str(a.scout)).replace("{AVOID}", "; ".join(sorted(t["wikipedia"] for t in b["topics"])))
-        c = gemini(prompt, lambda d: isinstance(d.get("candidates"), list) and len(d["candidates"]) >= 3, purpose="scout")
-        for cand in c["candidates"][:a.scout]:
+        n_gem = (a.scout + 1) // 2                                     # v1.26: half from Gemini, half from the masters' lists of works
+        c = gemini(prompt.replace(f"Give {a.scout} candidates", f"Give {n_gem} candidates"), lambda d: isinstance(d.get("candidates"), list) and len(d["candidates"]) >= 3, purpose="scout")
+        cands = c["candidates"][:n_gem] + list_candidates(a.scout - n_gem, have, len(b["topics"]))
+        print(f"scout: {min(len(c['candidates']), n_gem)} candidates from Gemini, {len(cands) - min(len(c['candidates']), n_gem)} from the masters' lists of works")
+        for cand in cands:
             if not cand.get("wikipedia") or cand["wikipedia"].lower() in have:
                 continue
             t = {"id": slug(cand["wikipedia"], cand.get("person")), "kind": cand.get("kind", "artwork"), "wikipedia": cand["wikipedia"], "person": cand.get("person"), "why": cand.get("why")}

@@ -21,7 +21,7 @@ This file is the routine's rules. The routine's prompt only says: read this file
 `python tools/night_writer.py stock` prints the ready scripts and the topics to write (`WRITE` lines, best first).
 After this run **4 ready scripts** must lie in `scripts/` (two days of videos: 15:00 and 02:00 London). In a steady
 state that is 2 scripts a night. Write the `WRITE` topics in the printed order; never a topic that is not printed
-(used, on hold, under 7, or already written).
+(used, on hold, under 6 (v1.26; was 7), or already written).
 Read every `FAILED EARLIER` line: it says which check refused an earlier script of yours. Do not repeat that fault.
 
 ## 2. One script, step by step

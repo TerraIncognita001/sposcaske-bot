@@ -77,7 +77,7 @@ def queue(skip=()):
     topics = json.loads((ROOT / "data/backlog.json").read_text(encoding="utf-8"))["topics"]
     used = set(json.loads((ROOT / "data/used.json").read_text(encoding="utf-8"))["used"]) | set(skip)
     L = learn.load()
-    return sorted((t for t in topics if t["id"] not in used and (t.get("score") or 0) >= 7 and not t.get("hold")), key=lambda t: -learn.priority(t, L)), topics, used
+    return sorted((t for t in topics if t["id"] not in used and (t.get("score") or 0) >= MAKE and not t.get("hold")), key=lambda t: -learn.priority(t, L)), topics, used
 
 
 def next_topic(wanted=None, skip=()):
@@ -117,6 +117,7 @@ def brief(topic, title, facts, look=None):
             + "\n\nAVOID\n" + ("\n".join("- " + r for r in recent()) or "- nothing yet") + learn.notes())
 
 
+MAKE = 6                                                               # v1.26: the lowest judge's score the bot makes (was 7; Andrii, Nov 29, Р29)
 FORMS = ("riddle", "emotion", "scene", "legend", "investigation", "twist", "hold")    # v1.19: "hold" = the retention form
 ORIGINAL = ("riddle", "emotion", "scene")    # v1.16 (Andrii, Nov 17: 'друге дно мені сподобалось найбільше, чергуй його з оригінальним форматом раз через раз')
 
