@@ -12590,10 +12590,10 @@
     }
    },
    "hook": "What if this famous vampire is really just a kiss?",
-   "views": 209,
-   "likes": 5,
+   "views": 225,
+   "likes": 6,
    "comments": 3,
-   "score": 5.76
+   "score": 5.87
   },
   "Ta2sacqSQII": {
    "story": "pierrot-watteau",
@@ -12623,12 +12623,12 @@
     }
    },
    "hook": "This man stands in front of everyone, and he is alone.",
-   "views": 297,
+   "views": 326,
    "likes": 7,
    "comments": 1,
-   "score": 6.01
+   "score": 6.08
   }
  },
- "read_at": "2026-11-29T20:26:40Z",
+ "read_at": "2026-11-29T21:20:17Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }

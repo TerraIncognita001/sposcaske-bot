@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-11-29T20:26Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-11-29T21:20Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 26 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -38,8 +38,8 @@ Learning is **ON**: 26 videos counted (on at 8 videos public for 3 days; a value
 | 2026-11-27 15:00 | 223 | 0.413 | 53.25 | 9.12 | The angel in this room has no face, only light. | 3.2 s −44.0 % [hook: The angel in this room has no face,]; 7.4 s −8.0 % [loop: Everyone sees a gentle holy scene.]; 13.0 s −6.0 % [tour: Her hands are clenched together.] |
 | 2026-11-28 02:00 | 83 | 0.257 | 63.82 | 6.15 | What if these flying witches are really dressed by the church? | — |
 | 2026-11-28 15:00 | 347 | — | — | 6.47 | This lonely man is not praying, he is getting ready to fight. | — |
-| 2026-11-29 02:00 | 209 | — | — | 5.76 | What if this famous vampire is really just a kiss? | — |
-| 2026-11-29 15:00 | 297 | — | — | 6.01 | This man stands in front of everyone, and he is alone. | — |
+| 2026-11-29 02:00 | 225 | — | — | 5.87 | What if this famous vampire is really just a kiss? | — |
+| 2026-11-29 15:00 | 326 | — | — | 6.08 | This man stands in front of everyone, and he is alone. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
