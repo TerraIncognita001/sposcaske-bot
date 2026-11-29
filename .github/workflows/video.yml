@@ -147,8 +147,8 @@ jobs:
         if: ${{ !cancelled() && (env.MODE == 'stats' || (github.ref == 'refs/heads/main' && env.MODE != 'idle' && (github.event_name == 'schedule' || env.UPLOAD == 'private' || env.UPLOAD == 'slot'))) }}
         run: |
           (python stats_now.py && python learn.py) 2>&1 | tee -a run.log || true
-      - name: save state                   # used topics, the slots, written scripts, the judged list, the statistics -> main
-        if: ${{ !cancelled() && github.ref == 'refs/heads/main' && env.MODE != 'idle' && (github.event_name == 'schedule' || env.MODE == 'stats' || env.UPLOAD == 'private' || env.UPLOAD == 'slot') }}
+      - name: save state                   # used topics, the slots, written scripts, the judged list, the statistics -> main; v1.25: a manual scout too (Andrii, Nov 29: 'Так')
+        if: ${{ !cancelled() && github.ref == 'refs/heads/main' && env.MODE != 'idle' && (github.event_name == 'schedule' || env.MODE == 'stats' || env.MODE == 'scout' || env.UPLOAD == 'private' || env.UPLOAD == 'slot') }}
         run: |
           git config user.name bot && git config user.email bot@users.noreply.github.com
           git add data scripts 2>/dev/null || true

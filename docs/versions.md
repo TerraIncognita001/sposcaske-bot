@@ -5,6 +5,10 @@ The system is taken from the warehouse `ww2-bot` (Andrii, 2026-11-13: 'візь�
 Andrii, date ('his words'): what changed, the numbers, why`. Search here before changing a behaviour: it may have been
 tried and rolled back.
 
+- v1.25 = A MANUAL SCOUT SAVES ITS TOPICS TO MAIN, Andrii, Nov 29 2026 ('1. Так, запускай 2. Так'): the step
+  'save state' of `.github/workflows/video.yml` now runs for MODE=scout too, so `data/backlog.json` from a manual
+  scout is committed to `main`. Before, only the scheduled Sunday scout saved it; a manual one went only to the
+  `preview` branch, and the next dry run overwrote it there (Nov 19, Nov 24: the list was copied by hand).
 - v1.24 = HOLD FROM 30 S, THE TITLE IN THE IDENT, A FREE PORTRAIT, Andrii, Nov 27 2026 ('1. Так 2. Так 5. Роби'):
   (1) `bot.py` length check takes the form's own minimum when lower: `format.json` length.forms.hold = 70-115 words,
   30-50 s (v1.22 set the hold at 30-45 s, but the check stayed 45 s for every form: Tanner failed at 42.8 s). Other
