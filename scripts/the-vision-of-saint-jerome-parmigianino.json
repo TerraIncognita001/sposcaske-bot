@@ -1,0 +1,372 @@
+{
+ "id": "the-vision-of-saint-jerome-parmigianino",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "Something about ___",
+ "closer": "either_or",
+ "detail": "john_face",
+ "home": "john_face",
+ "subject": {
+  "title": "Vision of Saint Jerome",
+  "creator": "Parmigianino",
+  "year": 1527,
+  "wikidata": "Q3275305"
+ },
+ "lead": {
+  "commons": "Parmigianino_-_The_Madonna_and_Child_with_Saints_(The_Vision_of_St_Jerome).jpg",
+  "width_px": 3840,
+  "aspect": 0.4259,
+  "px": 1920,
+  "license": "Public domain",
+  "credit": "Parmigianino - The Madonna and Child with Saints (The Vision of St Jerome) — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Parmigianino",
+  "credit": "Portrait of Parmigianino — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "painting",
+    "picture"
+   ]
+  },
+  {
+   "name": "virgin",
+   "box": [
+    0.15,
+    0.03,
+    0.96,
+    0.55
+   ],
+   "words": [
+    "virgin",
+    "light",
+    "vision"
+   ]
+  },
+  {
+   "name": "virgin_face",
+   "box": [
+    0.44,
+    0.055,
+    0.58,
+    0.125
+   ],
+   "words": [
+    "mother"
+   ]
+  },
+  {
+   "name": "child",
+   "box": [
+    0.43,
+    0.18,
+    0.66,
+    0.49
+   ],
+   "words": [
+    "child"
+   ]
+  },
+  {
+   "name": "child_foot",
+   "box": [
+    0.52,
+    0.44,
+    0.65,
+    0.51
+   ],
+   "words": [
+    "foot"
+   ]
+  },
+  {
+   "name": "john",
+   "box": [
+    0.0,
+    0.545,
+    0.78,
+    0.98
+   ],
+   "words": [
+    "baptist",
+    "man"
+   ]
+  },
+  {
+   "name": "john_face",
+   "box": [
+    0.38,
+    0.575,
+    0.54,
+    0.64
+   ],
+   "words": [
+    "eyes",
+    "stare"
+   ]
+  },
+  {
+   "name": "finger",
+   "box": [
+    0.66,
+    0.49,
+    0.8,
+    0.565
+   ],
+   "words": [
+    "finger"
+   ]
+  },
+  {
+   "name": "jerome",
+   "box": [
+    0.55,
+    0.68,
+    1.0,
+    0.87
+   ],
+   "words": [
+    "jerome",
+    "asleep"
+   ]
+  },
+  {
+   "name": "jerome_face",
+   "box": [
+    0.78,
+    0.665,
+    0.97,
+    0.735
+   ],
+   "words": [
+    "sleeping"
+   ]
+  },
+  {
+   "name": "skull",
+   "box": [
+    0.88,
+    0.81,
+    1.0,
+    0.87
+   ],
+   "words": [
+    "skull"
+   ]
+  }
+ ],
+ "punch": "STARE",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "Something about this painting feels wrong, and it's his stare.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "painting",
+     "to": "main_action"
+    },
+    {
+     "on": "stare",
+     "to": "john_face"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is The Vision of Saint Jerome, painted by Parmigianino around 1527.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see a classic vision of the Virgin in heavenly light.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "virgin",
+     "to": "virgin"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "She sits in a burst of light against dark storm clouds.",
+   "kind": "FACT",
+   "source": 23,
+   "show": [
+    {
+     "on": "light",
+     "to": "virgin"
+    }
+   ]
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "The Child leans on her lap and kicks his foot out of the painting.",
+   "kind": "FACT",
+   "source": 29,
+   "show": [
+    {
+     "on": "child",
+     "to": "child"
+    },
+    {
+     "on": "foot",
+     "to": "child_foot"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at the man in front.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "man",
+     "to": "john"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "His eyes are not on her at all.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "eyes",
+     "to": "john_face"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to art historians, John the Baptist stares straight at us while his long finger points back at the vision.",
+   "kind": "FACT",
+   "source": 23,
+   "show": [
+    {
+     "on": "finger",
+     "to": "finger"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "And Jerome, the saint in the title, lies asleep in the corner.",
+   "kind": "FACT",
+   "source": 16,
+   "show": [
+    {
+     "on": "jerome",
+     "to": "jerome"
+    },
+    {
+     "on": "asleep",
+     "to": "jerome_face"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "It isn't a vision for the saint.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T8",
+   "text": "It's a vision for you, and John makes sure you're awake.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "awake",
+     "to": "john_face"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So who is the vision really for, the sleeping saint, or you?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "sleeping",
+     "to": "jerome_face"
+    },
+    {
+     "on": "you",
+     "to": "john_face"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Parmigianino": "par-mee-jah-nee-no",
+  "Vasari": "va-zah-ree"
+ },
+ "meta": {
+  "title": "The saint in this vision is fast asleep",
+  "description": "The Vision of Saint Jerome, painted by Parmigianino around 1527, National Gallery, London. The Virgin appears in a burst of light, Saint Jerome sleeps through it, and John the Baptist stares straight at you. #history #art",
+  "tags": [
+   "Parmigianino",
+   "Vision of Saint Jerome",
+   "Mannerism",
+   "National Gallery",
+   "John the Baptist",
+   "art history",
+   "renaissance"
+  ],
+  "question": "The sleeping saint, or you?"
+ },
+ "sources": [
+  {
+   "claim": "The Vision of Saint Jerome of The Madonna and Child with Saints is a painting by the Italian Mannerist artist Parmigianino, executed in 1526–1527.",
+   "url": "https://en.wikipedia.org/wiki/Vision_of_Saint_Jerome",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "While staring intently at the viewer his exaggeratedly long finger points backwards and upwards to the Virgin and Child, who are seated in a burst of light against dark grey storm clouds.",
+   "url": "https://en.wikipedia.org/wiki/Vision_of_Saint_Jerome",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "He is looking at the viewer while mischievously kicking his foot out of the painting.",
+   "url": "https://en.wikipedia.org/wiki/Vision_of_Saint_Jerome",
+   "note": "sentence T4"
+  },
+  {
+   "claim": "While staring intently at the viewer his exaggeratedly long finger points backwards and upwards to the Virgin and Child, who are seated in a burst of light against dark grey storm clouds.",
+   "url": "https://en.wikipedia.org/wiki/Vision_of_Saint_Jerome",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "On the lower right of the painting, an old man is sleeping near a crucifix.",
+   "url": "https://en.wikipedia.org/wiki/Vision_of_Saint_Jerome",
+   "note": "sentence T7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-11-29"
+}

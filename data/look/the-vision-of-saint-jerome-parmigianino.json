@@ -1,0 +1,143 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "painting",
+    "picture"
+   ]
+  },
+  {
+   "name": "virgin",
+   "box": [
+    0.15,
+    0.03,
+    0.96,
+    0.55
+   ],
+   "words": [
+    "virgin",
+    "light",
+    "vision"
+   ]
+  },
+  {
+   "name": "virgin_face",
+   "box": [
+    0.44,
+    0.055,
+    0.58,
+    0.125
+   ],
+   "words": [
+    "mother"
+   ]
+  },
+  {
+   "name": "child",
+   "box": [
+    0.43,
+    0.18,
+    0.66,
+    0.49
+   ],
+   "words": [
+    "child"
+   ]
+  },
+  {
+   "name": "child_foot",
+   "box": [
+    0.52,
+    0.44,
+    0.65,
+    0.51
+   ],
+   "words": [
+    "foot"
+   ]
+  },
+  {
+   "name": "john",
+   "box": [
+    0.0,
+    0.545,
+    0.78,
+    0.98
+   ],
+   "words": [
+    "baptist",
+    "man"
+   ]
+  },
+  {
+   "name": "john_face",
+   "box": [
+    0.38,
+    0.575,
+    0.54,
+    0.64
+   ],
+   "words": [
+    "eyes",
+    "stare"
+   ]
+  },
+  {
+   "name": "finger",
+   "box": [
+    0.66,
+    0.49,
+    0.8,
+    0.565
+   ],
+   "words": [
+    "finger"
+   ]
+  },
+  {
+   "name": "jerome",
+   "box": [
+    0.55,
+    0.68,
+    1.0,
+    0.87
+   ],
+   "words": [
+    "jerome",
+    "asleep"
+   ]
+  },
+  {
+   "name": "jerome_face",
+   "box": [
+    0.78,
+    0.665,
+    0.97,
+    0.735
+   ],
+   "words": [
+    "sleeping"
+   ]
+  },
+  {
+   "name": "skull",
+   "box": [
+    0.88,
+    0.81,
+    1.0,
+    0.87
+   ],
+   "words": [
+    "skull"
+   ]
+  }
+ ],
+ "summary": "A tall arched panel. Above, the Virgin in pink and green sits in a burst of light among storm clouds, the naked Child standing against her lap and stepping out with one foot. Below, John the Baptist in a leopard skin kneels, stares straight at the viewer and points up with a long finger; at right an old man in red, Saint Jerome, sleeps on his back beside a skull and a red hat."
+}
