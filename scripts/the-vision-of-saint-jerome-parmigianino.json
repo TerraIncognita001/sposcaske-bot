@@ -36,17 +36,16 @@
     1.0
    ],
    "words": [
-    "painting",
-    "picture"
+    "panel"
    ]
   },
   {
    "name": "virgin",
    "box": [
-    0.15,
-    0.03,
-    0.96,
-    0.55
+    0.1,
+    0.02,
+    0.98,
+    0.34
    ],
    "words": [
     "virgin",
@@ -174,10 +173,6 @@
    "kind": "HOOK",
    "source": null,
    "show": [
-    {
-     "on": "painting",
-     "to": "main_action"
-    },
     {
      "on": "stare",
      "to": "john_face"
