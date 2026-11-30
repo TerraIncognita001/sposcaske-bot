@@ -1,0 +1,308 @@
+{
+ "id": "franz-von-stuck-stuck",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "He ___",
+ "closer": "either_or",
+ "detail": "eyes",
+ "home": "eyes",
+ "subject": {
+  "title": "Franz von Stuck",
+  "creator": "Franz von Stuck",
+  "year": null,
+  "wikidata": "Q45006"
+ },
+ "lead": {
+  "commons": "Franz_von_Stuck,_by_Franz_von_Stuck.jpg",
+  "width_px": 3840,
+  "aspect": 0.6115,
+  "px": 1958,
+  "license": "Public domain",
+  "credit": "Franz von Stuck, by Franz von Stuck — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Franz von Stuck",
+  "credit": "Portrait of Franz von Stuck — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "portrait"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.17,
+    0.18,
+    0.84,
+    0.55
+   ],
+   "words": [
+    "face",
+    "professor"
+   ]
+  },
+  {
+   "name": "eyes",
+   "box": [
+    0.18,
+    0.28,
+    0.64,
+    0.37
+   ],
+   "words": [
+    "eyes"
+   ]
+  },
+  {
+   "name": "collar",
+   "box": [
+    0.22,
+    0.56,
+    0.84,
+    0.68
+   ],
+   "words": [
+    "collar"
+   ]
+  },
+  {
+   "name": "moustache",
+   "box": [
+    0.19,
+    0.41,
+    0.42,
+    0.48
+   ],
+   "words": [
+    "moustache",
+    "mouth"
+   ]
+  },
+  {
+   "name": "coat",
+   "box": [
+    0.0,
+    0.62,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "coat"
+   ]
+  },
+  {
+   "name": "signature",
+   "box": [
+    0.86,
+    0.52,
+    1.0,
+    0.61
+   ],
+   "words": [
+    "signature"
+   ]
+  }
+ ],
+ "punch": "FORGOTTEN",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "He was the prince of art in Munich, and then he was forgotten.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "he",
+     "to": "eyes"
+    },
+    {
+     "on": "forgotten",
+     "to": "eyes"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is Franz von Stuck, painted by Franz von Stuck himself.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see a stern professor in a stiff white collar.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "collar",
+     "to": "collar"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "He taught painting at the Munich Academy for decades.",
+   "kind": "FACT",
+   "source": 12
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "His students included Paul Klee and Wassily Kandinsky.",
+   "kind": "FACT",
+   "source": 17
+  },
+  {
+   "slot": "T5",
+   "text": "But look at his eyes.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "eyes",
+     "to": "eyes"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "They slide sideways, straight at you.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "sideways",
+     "to": "eyes"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to Robert Waite's book, Stuck was Hitler's favourite painter from childhood.",
+   "kind": "FACT",
+   "source": 30,
+   "show": [
+    {
+     "on": "painter",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "Carl Jung wrote about his snake pictures, with titles like Vice, Sin and Lust.",
+   "kind": "FACT",
+   "source": 32
+  },
+  {
+   "slot": "T7",
+   "text": "By his death, his art seemed old-fashioned and almost forgotten.",
+   "kind": "FACT",
+   "source": 27,
+   "show": [
+    {
+     "on": "forgotten",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "It isn't a quiet professor.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T8",
+   "text": "It's a man whose dark pictures outlived his name.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "man",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So is he a teacher of genius, or the painter history chose to forget?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "forget",
+     "to": "eyes"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Stuck": "shtook",
+  "Kandinsky": "kan-din-skee",
+  "Waite": "wayt"
+ },
+ "meta": {
+  "title": "The forgotten prince of art who stares at you",
+  "description": "A self-portrait of Franz von Stuck, the Munich painter of The Sin, teacher of Klee and Kandinsky, almost forgotten by the time he died in 1928. #history #art",
+  "tags": [
+   "Franz von Stuck",
+   "self-portrait",
+   "Munich Secession",
+   "symbolism",
+   "Kandinsky",
+   "art history",
+   "Villa Stuck"
+  ],
+  "question": "A teacher of genius, or a painter history chose to forget?"
+ },
+ "sources": [
+  {
+   "claim": "Franz Ritter von Stuck (February 23, 1863 – August 30, 1928), born Franz Stuck, was a German painter, sculptor, printmaker, and architect.",
+   "url": "https://en.wikipedia.org/wiki/Franz_von_Stuck",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "In 1895, he began teaching painting at the Munich Academy.",
+   "url": "https://en.wikipedia.org/wiki/Franz_von_Stuck",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "His students over the years included Paul Klee, Hans Purrmann, Wassily Kandinsky, Alf Bayrle and Josef Albers.",
+   "url": "https://en.wikipedia.org/wiki/Franz_von_Stuck",
+   "note": "sentence T4"
+  },
+  {
+   "claim": "In Robert Waite's 1977 book The Psychopathic God: Adolf Hitler and numerous other sources it is noted that Franz Stuck was Hitler's favorite painter from childhood on.",
+   "url": "https://en.wikipedia.org/wiki/Franz_von_Stuck",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "Franz Stuck, whose snake-pictures bear significant titles like Vice, Sin, or Lust (see plate x).",
+   "url": "https://en.wikipedia.org/wiki/Franz_von_Stuck",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "Legacy By the time of his death, Stuck's importance as an artist in his own right had almost been forgotten: his art seemed old-fashioned and irrelevant to a generation that had endured World War I.",
+   "url": "https://en.wikipedia.org/wiki/Franz_von_Stuck",
+   "note": "sentence T7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-11-30"
+}

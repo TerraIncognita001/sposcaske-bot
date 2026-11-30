@@ -1,0 +1,91 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "portrait"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.17,
+    0.18,
+    0.84,
+    0.55
+   ],
+   "words": [
+    "face",
+    "professor"
+   ]
+  },
+  {
+   "name": "eyes",
+   "box": [
+    0.18,
+    0.28,
+    0.64,
+    0.37
+   ],
+   "words": [
+    "eyes"
+   ]
+  },
+  {
+   "name": "collar",
+   "box": [
+    0.22,
+    0.56,
+    0.84,
+    0.68
+   ],
+   "words": [
+    "collar"
+   ]
+  },
+  {
+   "name": "moustache",
+   "box": [
+    0.19,
+    0.41,
+    0.42,
+    0.48
+   ],
+   "words": [
+    "moustache",
+    "mouth"
+   ]
+  },
+  {
+   "name": "coat",
+   "box": [
+    0.0,
+    0.62,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "coat"
+   ]
+  },
+  {
+   "name": "signature",
+   "box": [
+    0.86,
+    0.52,
+    1.0,
+    0.61
+   ],
+   "words": [
+    "signature"
+   ]
+  }
+ ],
+ "summary": "Head-and-shoulders self-portrait of a balding middle-aged man with a grey moustache, a high white collar and a dark coat, turned to the left, his dark eyes slid sideways to look straight at the viewer; dark green background, signature at right."
+}
