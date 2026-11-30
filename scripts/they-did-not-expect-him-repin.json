@@ -1,0 +1,369 @@
+{
+ "id": "they-did-not-expect-him-repin",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "They ___",
+ "closer": "either_or",
+ "detail": "exile_face",
+ "home": "exile_face",
+ "subject": {
+  "title": "They Did Not Expect Him",
+  "creator": "Ilya Repin",
+  "year": 1884,
+  "wikidata": "Q11791202"
+ },
+ "lead": {
+  "commons": "Ilya_Repin_Unexpected_visitors.jpg",
+  "width_px": 3840,
+  "aspect": 1.0418,
+  "px": 2740,
+  "license": "Public domain",
+  "credit": "Ilya Repin Unexpected visitors — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Ilya Repin",
+  "credit": "Portrait of Ilya Repin — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "room",
+    "family",
+    "home"
+   ]
+  },
+  {
+   "name": "exile_top",
+   "box": [
+    0.15,
+    0.22,
+    0.35,
+    0.5
+   ],
+   "words": [
+    "exile",
+    "coat"
+   ]
+  },
+  {
+   "name": "exile_face",
+   "box": [
+    0.185,
+    0.25,
+    0.26,
+    0.33
+   ],
+   "words": [
+    "face",
+    "eyes",
+    "ghost"
+   ]
+  },
+  {
+   "name": "maid",
+   "box": [
+    0.31,
+    0.29,
+    0.43,
+    0.55
+   ],
+   "words": [
+    "maid"
+   ]
+  },
+  {
+   "name": "mother_top",
+   "box": [
+    0.5,
+    0.27,
+    0.78,
+    0.58
+   ],
+   "words": [
+    "mother"
+   ]
+  },
+  {
+   "name": "wife",
+   "box": [
+    0.45,
+    0.37,
+    0.58,
+    0.56
+   ],
+   "words": [
+    "wife",
+    "piano"
+   ]
+  },
+  {
+   "name": "girl",
+   "box": [
+    0.8,
+    0.46,
+    0.91,
+    0.54
+   ],
+   "words": [
+    "girl"
+   ]
+  },
+  {
+   "name": "boy",
+   "box": [
+    0.9,
+    0.39,
+    0.995,
+    0.5
+   ],
+   "words": [
+    "boy"
+   ]
+  },
+  {
+   "name": "children",
+   "box": [
+    0.78,
+    0.4,
+    1.0,
+    0.57
+   ],
+   "words": [
+    "children"
+   ]
+  },
+  {
+   "name": "portraits",
+   "box": [
+    0.52,
+    0.18,
+    0.76,
+    0.34
+   ],
+   "words": [
+    "portraits",
+    "wall"
+   ]
+  }
+ ],
+ "punch": "EXILE",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "They were not expecting him, because he came back from exile.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "him",
+     "to": "exile_face"
+    },
+    {
+     "on": "exile",
+     "to": "exile_face"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is They Did Not Expect Him, painted by Ilya Repin in 1884.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see a family welcoming a man home.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "family",
+     "to": "main_action"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "Everyone in the room is surprised to see him.",
+   "kind": "FACT",
+   "source": 57,
+   "show": [
+    {
+     "on": "room",
+     "to": "main_action"
+    }
+   ]
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "His wife shows a hesitant joy, and the boy at the table smiles.",
+   "kind": "FACT",
+   "source": 59,
+   "show": [
+    {
+     "on": "wife",
+     "to": "wife"
+    },
+    {
+     "on": "boy",
+     "to": "boy"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at his face.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "face",
+     "to": "exile_face"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "His eyes ask if he is still welcome.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "eyes",
+     "to": "exile_face"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to art historians, Repin kept repainting that face for three more years, after the painting was sold.",
+   "kind": "FACT",
+   "source": 53,
+   "show": [
+    {
+     "on": "face",
+     "to": "exile_face"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "He even turned down another buyer, because he wanted to fix the man.",
+   "kind": "FACT",
+   "source": 50,
+   "show": [
+    {
+     "on": "man",
+     "to": "exile_top"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "The man is an exile, most likely a revolutionary, back from a remote region of Russia.",
+   "kind": "FACT",
+   "source": 56,
+   "show": [
+    {
+     "on": "exile",
+     "to": "exile_top"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "It isn't a happy homecoming.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T8",
+   "text": "It's a stranger asking to be let back in.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "stranger",
+     "to": "exile_face"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So is he coming home, or is he a ghost in his own house?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "ghost",
+     "to": "exile_face"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Repin": "ryeh-peen"
+ },
+ "meta": {
+  "title": "Repin could not stop repainting this face",
+  "description": "They Did Not Expect Him, painted by Ilya Repin from 1884 to 1888, Tretyakov Gallery. An exile walks back into his family's room, and Repin reworked his face for years after the canvas was sold. #history #art",
+  "tags": [
+   "Repin",
+   "They Did Not Expect Him",
+   "Russian realism",
+   "Tretyakov Gallery",
+   "exile",
+   "art history",
+   "Peredvizhniki"
+  ],
+  "question": "Coming home, or a ghost in his own house?"
+ },
+ "sources": [
+  {
+   "claim": "They Did Not Expect Him (Russian: Не ждали, lit. 'Didn't expect') is a painting by realist artist Ilya Repin made between 1884 and 1888.",
+   "url": "https://en.wikipedia.org/wiki/They_Did_Not_Expect_Him",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "Those in the room, who appear to be his family, were surprised to see him.",
+   "url": "https://en.wikipedia.org/wiki/They_Did_Not_Expect_Him",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "There is the hesitant joy of the woman seated at the piano, the exiled man's wife, and that of the boy seated at the table, the young girl who looks to the side, probably unaware of who the man is, th",
+   "url": "https://en.wikipedia.org/wiki/They_Did_Not_Expect_Him",
+   "note": "sentence T4"
+  },
+  {
+   "claim": "The changes he made were mostly to the expression on the exiled man's face.",
+   "url": "https://en.wikipedia.org/wiki/They_Did_Not_Expect_Him",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "Repin had also received another offer from Fyodor Tereshchenko, but turned it down because he wanted to retouch the male character.",
+   "url": "https://en.wikipedia.org/wiki/They_Did_Not_Expect_Him",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "He is an exile, most likely a member of the Narodnaya Volya, a Russian revolutionary political organisation founded in the nineteenth century, who has returned from a remote region of Russia.",
+   "url": "https://en.wikipedia.org/wiki/They_Did_Not_Expect_Him",
+   "note": "sentence T7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-11-30"
+}

@@ -1,0 +1,132 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "room",
+    "family",
+    "home"
+   ]
+  },
+  {
+   "name": "exile_top",
+   "box": [
+    0.15,
+    0.22,
+    0.35,
+    0.5
+   ],
+   "words": [
+    "exile",
+    "coat"
+   ]
+  },
+  {
+   "name": "exile_face",
+   "box": [
+    0.185,
+    0.25,
+    0.26,
+    0.33
+   ],
+   "words": [
+    "face",
+    "eyes",
+    "ghost"
+   ]
+  },
+  {
+   "name": "maid",
+   "box": [
+    0.31,
+    0.29,
+    0.43,
+    0.55
+   ],
+   "words": [
+    "maid"
+   ]
+  },
+  {
+   "name": "mother_top",
+   "box": [
+    0.5,
+    0.27,
+    0.78,
+    0.58
+   ],
+   "words": [
+    "mother"
+   ]
+  },
+  {
+   "name": "wife",
+   "box": [
+    0.45,
+    0.37,
+    0.58,
+    0.56
+   ],
+   "words": [
+    "wife",
+    "piano"
+   ]
+  },
+  {
+   "name": "girl",
+   "box": [
+    0.8,
+    0.46,
+    0.91,
+    0.54
+   ],
+   "words": [
+    "girl"
+   ]
+  },
+  {
+   "name": "boy",
+   "box": [
+    0.9,
+    0.39,
+    0.995,
+    0.5
+   ],
+   "words": [
+    "boy"
+   ]
+  },
+  {
+   "name": "children",
+   "box": [
+    0.78,
+    0.4,
+    1.0,
+    0.57
+   ],
+   "words": [
+    "children"
+   ]
+  },
+  {
+   "name": "portraits",
+   "box": [
+    0.52,
+    0.18,
+    0.76,
+    0.34
+   ],
+   "words": [
+    "portraits",
+    "wall"
+   ]
+  }
+ ],
+ "summary": "A bright room with blue wallpaper. At left a gaunt bearded man in a long brown coat walks in from the door; a maid and a girl watch from the doorway. An old woman in black rises from her chair, her back to us; a woman sits by the piano; two children at the table turn round, the boy smiling, the girl wary. Framed portraits hang on the wall."
+}
