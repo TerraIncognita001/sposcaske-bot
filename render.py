@@ -615,13 +615,13 @@ def fire_frame(st, u, seed=0):
     rng = np.random.default_rng(seed)
     yy = np.linspace(1, 0, h, dtype=np.float32)[:, None]               # 1 at the bottom
     xx = np.abs(np.linspace(-1, 1, w, dtype=np.float32))[None, :]
-    def noise(cell, shift):
-        g = np.random.default_rng(seed + cell).random((h // cell + 3, w // cell + 2)).astype(np.float32)
+    def noise(cell, shift):                                            # tall cells: tongues of flame, not blotches
+        g = np.random.default_rng(seed // 3 + cell).random((h // (3 * cell) + 3, w // cell + 2)).astype(np.float32)
         g = np.roll(g, -int(shift), axis=0)                             # the texture runs upward over time
         return cv2.resize(g, (w, h), interpolation=cv2.INTER_CUBIC)[:h, :w]
     k = math.sin(math.pi * min(1.0, u * 1.15)) ** 0.8                   # grows fast, burns away slower
-    turb = 0.6 * noise(40, u * 30) + 0.4 * noise(14, u * 70)
-    heat = np.clip(k * (1.25 * yy + 0.55 * xx) + 0.55 * k * turb - 0.35, 0, 1.2)
+    turb = 0.55 * noise(36, u * 6) + 0.45 * noise(12, u * 14)
+    heat = np.clip(k * (1.7 * yy ** 1.4 + 0.45 * xx ** 2) + 0.9 * k * (turb - 0.5) + 0.25 * k - 0.2, 0, 1.2)
     pal = np.array([[0, 0, 0], [20, 30, 160], [20, 110, 255], [80, 210, 255], [230, 250, 255]], np.float32)    # BGR: black, deep red, orange, yellow, white
     idx = np.clip(heat, 0, 1) * (len(pal) - 1)
     i0 = np.floor(idx).astype(int).clip(0, len(pal) - 2)
