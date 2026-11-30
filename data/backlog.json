@@ -1758,6 +1758,153 @@
    "disqualified": null
   },
   {
+   "id": "demon-downcast-vrubel",
+   "kind": "artwork",
+   "wikipedia": "The Demon Downcast",
+   "person": "Mikhail Vrubel",
+   "why": "A fallen angel with broken wings stares directly at the viewer with eyes split between tragic grief and cold hatred.",
+   "wikidata": "Q16642752",
+   "picture": "Vrubel_Fallen_Demon.jpg",
+   "picture_px": 3122,
+   "score": 7,
+   "scores": {
+    "G": 2,
+    "D": 1,
+    "F": 1,
+    "T": 1,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The fallen demon's wide, feverish eye locks directly onto the viewer from the center of the frame.",
+    "D": "Features a single central figure, but the extremely wide format and crystalline background texture clutter the small screen.",
+    "F": "The frantic, unyielding stare inside a completely broken body becomes clear only when zoomed in close on his face.",
+    "T": "Shows the aftermath of a catastrophic fall and tragic ruin rather than active bloodshed.",
+    "Y": "The unblinking, desperate eye contact forces the viewer into a direct, uncomfortable encounter.",
+    "S": "Documented history records Vrubel compulsively repainting the demon's face every day at the exhibition as he descended into madness."
+   },
+   "character": {
+    "figure": "the fallen demon",
+    "threat": "a tragic entity refusing to submit",
+    "feeling": "haunting unrest",
+    "theme": "fallen"
+   },
+   "angle": {
+    "first_impression": "A broken winged figure lying crushed among shattered mountains",
+    "detail": "the wide, wild eye in his contorted face",
+    "readings": [
+     "a fallen spirit defeated and crushed by fate",
+     "the gaze of a creator losing his mind to his work"
+    ],
+    "question": "So would you have looked away from the gaze that drove its artist mad?",
+    "punch": [
+     "FALLEN",
+     "MADNESS",
+     "GAZE"
+    ],
+    "form": "emotion"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "the-temptation-of-st-anthony-schongauer",
+   "kind": "artwork",
+   "wikipedia": "The Temptation of Saint Anthony (Schongauer)",
+   "person": "Martin Schongauer",
+   "why": "A calm saint floats in pitch darkness gazing toward the viewer while grotesque demons tear at him without breaking his serenity.",
+   "wikidata": "Q5968221",
+   "picture": "Schongauer_Anthony.jpg",
+   "picture_px": 2684,
+   "score": 7,
+   "scores": {
+    "G": 2,
+    "D": 1,
+    "F": 2,
+    "T": 0,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Saint Anthony looks directly out at the viewer from the center of the swarm.",
+    "D": "A central cluster of monsters and one main monk isolated against a light, empty sky.",
+    "F": "Saint Anthony's face remains totally serene and unbothered while monsters claw and beat him.",
+    "T": "Monsters are shown in full view actively hitting and pulling at the monk.",
+    "Y": "His direct gaze prompts the viewer to ask how one remains unperturbed under attack.",
+    "S": "Based on Saint Anthony's recorded torment from Athanasius's Life of Saint Anthony."
+   },
+   "character": {
+    "figure": "Saint Anthony and swarming demons",
+    "threat": "being torn down by grotesque beasts",
+    "feeling": "unshakable calm",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "A monk being violently dragged and beaten by terrifying monsters",
+    "detail": "his calm face staring straight out",
+    "readings": [
+     "a soul being torn apart by evil",
+     "absolute peace in the middle of a nightmare"
+    ],
+    "question": "So when your world turns into chaos, could you stay this calm?",
+    "punch": [
+     "CALM",
+     "PEACE",
+     "STILL"
+    ],
+    "form": "emotion"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "saint-francis-receiving-the-stigmata-greco",
+   "kind": "artwork",
+   "wikipedia": "Saint Francis Receiving the Stigmata (Giotto)",
+   "person": "El Greco",
+   "why": "from List of works by El Greco",
+   "wikidata": "Q23904",
+   "picture": "Saint_François_d'Assise_recevant_les_stigmates_-_Giotto_-_Musée_du_Louvre_Peintures_INV_309_;_MR_253_-_detoure_fond_blanc.jpg",
+   "picture_px": 5869,
+   "score": 7,
+   "scores": {
+    "G": 2,
+    "D": 1,
+    "F": 2,
+    "T": 1,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The six-winged seraph gazes down intently at Francis while connecting with him through fine rays.",
+    "D": "Two primary figures dominate the upper panel against a gold sky, though landscape elements and a lower predella add complexity.",
+    "F": "What appears to be a heavenly angel imparting a peaceful blessing is actually a crucified seraph shooting thin beam lines to physically pierce Francis' flesh.",
+    "T": "The uncanny moment of supernatural infliction occurs silently without graphic gore or violence.",
+    "Y": "The viewer observes the sacred miraculous moment from the outside.",
+    "S": "The event is recorded in Franciscan tradition detailing Saint Francis of Assisi receiving the stigmata on Mount Alverno."
+   },
+   "character": {
+    "figure": "Saint Francis of Assisi",
+    "threat": "divine piercing of the body",
+    "feeling": "uncanny awe",
+    "theme": "holy or feared"
+   },
+   "angle": {
+    "first_impression": "A praying monk receives a peaceful blessing from a flying angel",
+    "detail": "the laser-like rays piercing his hands and feet",
+    "readings": [
+     "a divine miracle of ultimate grace",
+     "a terrifying physical infliction of holy agony"
+    ],
+    "question": "So would you accept a divine vision if it left you wounded?",
+    "punch": [
+     "PIERCED",
+     "STIGMATA",
+     "BLEEDING"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
    "id": "the-raising-of-lazarus-rembrandt",
    "kind": "artwork",
    "wikipedia": "The Raising of Lazarus (Rembrandt)",
