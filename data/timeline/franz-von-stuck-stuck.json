@@ -1,0 +1,143 @@
+{
+ "total": 57.601950113378685,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.64,
+   "beat": "hook",
+   "say": "He was the prince of art in Munich,"
+  },
+  {
+   "t0": 3.86,
+   "t1": 5.36,
+   "beat": "hook",
+   "say": "and then he was forgotten."
+  },
+  {
+   "t0": 6.01,
+   "t1": 7.73,
+   "beat": "ident",
+   "say": "This is Franz von Stuck,"
+  },
+  {
+   "t0": 7.95,
+   "t1": 10.22,
+   "beat": "ident",
+   "say": "painted by Franz von Stuck himself."
+  },
+  {
+   "t0": 10.82,
+   "t1": 12.43,
+   "beat": "usual",
+   "say": "Most people see a stern professor"
+  },
+  {
+   "t0": 12.43,
+   "t1": 14.1,
+   "beat": "usual",
+   "say": "in a stiff white collar."
+  },
+  {
+   "t0": 14.7,
+   "t1": 17.74,
+   "beat": "usual",
+   "say": "He taught painting at the Munich Academy for decades."
+  },
+  {
+   "t0": 18.34,
+   "t1": 20.09,
+   "beat": "seems",
+   "say": "And the picture seems to agree."
+  },
+  {
+   "t0": 20.69,
+   "t1": 24.21,
+   "beat": "seems",
+   "say": "His students included Paul Klee and Wassily Kandinsky."
+  },
+  {
+   "t0": 24.81,
+   "t1": 26.1,
+   "beat": "turn",
+   "say": "But look at his eyes."
+  },
+  {
+   "t0": 26.7,
+   "t1": 28.15,
+   "beat": "detail",
+   "say": "They slide sideways,"
+  },
+  {
+   "t0": 28.37,
+   "t1": 29.45,
+   "beat": "detail",
+   "say": "straight at you."
+  },
+  {
+   "t0": 30.05,
+   "t1": 31.88,
+   "beat": "fact",
+   "say": "According to Robert Waite's book,"
+  },
+  {
+   "t0": 32.1,
+   "t1": 35.01,
+   "beat": "fact",
+   "say": "Stuck was Hitler's favourite painter from childhood."
+  },
+  {
+   "t0": 35.61,
+   "t1": 38.1,
+   "beat": "fact",
+   "say": "Carl Jung wrote about his snake pictures,"
+  },
+  {
+   "t0": 38.32,
+   "t1": 39.87,
+   "beat": "fact",
+   "say": "with titles like Vice,"
+  },
+  {
+   "t0": 40.09,
+   "t1": 41.31,
+   "beat": "fact",
+   "say": "Sin and Lust."
+  },
+  {
+   "t0": 41.91,
+   "t1": 42.85,
+   "beat": "fact",
+   "say": "By his death,"
+  },
+  {
+   "t0": 43.07,
+   "t1": 46.19,
+   "beat": "fact",
+   "say": "his art seemed old-fashioned and almost forgotten."
+  },
+  {
+   "t0": 46.79,
+   "t1": 48.6,
+   "beat": "flip",
+   "say": "It isn't a quiet professor."
+  },
+  {
+   "t0": 49.2,
+   "t1": 52.16,
+   "beat": "flip",
+   "say": "It's a man whose dark pictures outlived his name."
+  },
+  {
+   "t0": 52.96,
+   "t1": 54.89,
+   "beat": "question",
+   "say": "So is he a teacher of genius,"
+  },
+  {
+   "t0": 55.11,
+   "t1": 57.25,
+   "beat": "question",
+   "say": "or the painter history chose to forget?"
+  }
+ ]
+}
