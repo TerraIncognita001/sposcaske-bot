@@ -1,0 +1,309 @@
+{
+ "id": "portrait-of-cardinal-fernando-nio-de-guevara-gre",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "The detail ___",
+ "closer": "either_or",
+ "detail": "glasses",
+ "home": "face",
+ "subject": {
+  "title": "Portrait of Fernando Niño de Guevara",
+  "creator": "El Greco",
+  "year": 1600,
+  "wikidata": "Q3784753"
+ },
+ "lead": {
+  "commons": "Cardinal_Fernando_Niño_de_Guevara_(1541–1609)_MET_DT854.jpg",
+  "width_px": 3840,
+  "aspect": 0.6389,
+  "px": 2378,
+  "license": "Public domain",
+  "credit": "Cardinal Fernando Niño de Guevara (1541–1609) MET DT854 — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "El Greco",
+  "credit": "Portrait of El Greco — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "portrait",
+    "room"
+   ]
+  },
+  {
+   "name": "upper",
+   "box": [
+    0.08,
+    0.05,
+    0.92,
+    0.5
+   ],
+   "words": [
+    "cardinal",
+    "silk",
+    "robes"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.41,
+    0.11,
+    0.58,
+    0.25
+   ],
+   "words": [
+    "face",
+    "beard"
+   ]
+  },
+  {
+   "name": "glasses",
+   "box": [
+    0.43,
+    0.145,
+    0.58,
+    0.195
+   ],
+   "words": [
+    "glasses",
+    "eyes",
+    "spectacles"
+   ]
+  },
+  {
+   "name": "hand",
+   "box": [
+    0.09,
+    0.4,
+    0.25,
+    0.52
+   ],
+   "words": [
+    "fingers",
+    "rings",
+    "hand"
+   ]
+  },
+  {
+   "name": "paper",
+   "box": [
+    0.26,
+    0.91,
+    0.4,
+    0.97
+   ],
+   "words": [
+    "paper",
+    "note"
+   ]
+  }
+ ],
+ "punch": "JUDGE",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "The detail most people miss is that this man is your judge.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "man",
+     "to": "face"
+    },
+    {
+     "on": "judge",
+     "to": "glasses"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "It looks like a calm cardinal in red silk.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "cardinal",
+     "to": "upper"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "Rings on his fingers.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "fingers",
+     "to": "hand"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "Round black glasses.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "glasses",
+     "to": "glasses"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "And his eyes slide to the side.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "eyes",
+     "to": "glasses"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "El Greco painted him in 1600.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "H5",
+   "text": "A year before, he had been made Inquisitor General of Spain.",
+   "kind": "FACT",
+   "source": 9,
+   "show": [
+    {
+     "on": "inquisitor",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H6",
+   "text": "So who is he really watching?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "watching",
+     "to": "glasses"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "He probably sat for it while visiting Toledo for a few weeks.",
+   "kind": "FACT",
+   "source": 7
+  },
+  {
+   "slot": "H7",
+   "text": "One film even imagines him putting El Greco on trial.",
+   "kind": "FACT",
+   "source": 15,
+   "show": [
+    {
+     "on": "trial",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "Later painters used his portrait as a disturbing presence.",
+   "kind": "FACT",
+   "source": 16,
+   "show": [
+    {
+     "on": "portrait",
+     "to": "upper"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "He is not posing for us, he is examining us.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "examining",
+     "to": "glasses"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So is this a holy man, or a judge who is watching you?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "judge",
+     "to": "glasses"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Greco": "greh-ko",
+  "Toledo": "to-leh-do"
+ },
+ "meta": {
+  "title": "The calm cardinal who ran the Inquisition",
+  "description": "Portrait of Fernando Niño de Guevara, painted by El Greco in 1600, Metropolitan Museum of Art. A year earlier the cardinal had become Inquisitor General of Spain. #history #art",
+  "tags": [
+   "El Greco",
+   "Nino de Guevara",
+   "Inquisition",
+   "Metropolitan Museum",
+   "cardinal",
+   "art history",
+   "portrait"
+  ],
+  "question": "A holy man, or a judge watching you?"
+ },
+ "sources": [
+  {
+   "claim": "Portrait of Fernando Niño de Guevara is a 1600 painting of cardinal Fernando Niño de Guevara by El Greco, now in the Metropolitan Museum of Art in New York.",
+   "url": "https://en.wikipedia.org/wiki/Portrait_of_Fernando_Niño_de_Guevara",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "In 1599, the Cardinal then received a nomination and subsequent promotion to Inquisitor General of Spain, and made a trip to Toledo.",
+   "url": "https://en.wikipedia.org/wiki/Portrait_of_Fernando_Niño_de_Guevara",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "The commission of this painting likely occurred in the spring of 1600, when the Cardinal visiting Toledo for several weeks.",
+   "url": "https://en.wikipedia.org/wiki/Portrait_of_Fernando_Niño_de_Guevara",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "The 2007 film El Greco (directed by Yannis Smaragdis) includes a fictional incident of the cardinal (played by Juan Diego Botto)  trying El Greco before the Inquisition.",
+   "url": "https://en.wikipedia.org/wiki/Portrait_of_Fernando_Niño_de_Guevara",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "Appropriations The Portrait of Fernando Niño de Guevara appears in several paintings by the painter Herman Braun-Vega as a disturbing presence.",
+   "url": "https://en.wikipedia.org/wiki/Portrait_of_Fernando_Niño_de_Guevara",
+   "note": "sentence H7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-11-30"
+}

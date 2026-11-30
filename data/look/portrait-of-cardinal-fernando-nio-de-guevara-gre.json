@@ -1,0 +1,86 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "portrait",
+    "room"
+   ]
+  },
+  {
+   "name": "upper",
+   "box": [
+    0.08,
+    0.05,
+    0.92,
+    0.5
+   ],
+   "words": [
+    "cardinal",
+    "silk",
+    "robes"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.41,
+    0.11,
+    0.58,
+    0.25
+   ],
+   "words": [
+    "face",
+    "beard"
+   ]
+  },
+  {
+   "name": "glasses",
+   "box": [
+    0.43,
+    0.145,
+    0.58,
+    0.195
+   ],
+   "words": [
+    "glasses",
+    "eyes",
+    "spectacles"
+   ]
+  },
+  {
+   "name": "hand",
+   "box": [
+    0.09,
+    0.4,
+    0.25,
+    0.52
+   ],
+   "words": [
+    "fingers",
+    "rings",
+    "hand"
+   ]
+  },
+  {
+   "name": "paper",
+   "box": [
+    0.26,
+    0.91,
+    0.4,
+    0.97
+   ],
+   "words": [
+    "paper",
+    "note"
+   ]
+  }
+ ],
+ "summary": "Full-length seated portrait of a bearded cardinal in shimmering crimson silk and a white lace rochet, a red biretta on his head and round black-rimmed glasses, his eyes turned to the side; ringed hands on the arms of a red chair before a gold brocade wall and a wooden door; a small paper lies on the tiled floor."
+}
