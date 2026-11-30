@@ -1,0 +1,97 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "portrait",
+    "canvas"
+   ]
+  },
+  {
+   "name": "man",
+   "box": [
+    0.1,
+    0.05,
+    0.9,
+    0.75
+   ],
+   "words": [
+    "soldier",
+    "man"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.335,
+    0.38,
+    0.6,
+    0.59
+   ],
+   "words": [
+    "face",
+    "shadow"
+   ]
+  },
+  {
+   "name": "eyes",
+   "box": [
+    0.37,
+    0.41,
+    0.6,
+    0.47
+   ],
+   "words": [
+    "eyes"
+   ]
+  },
+  {
+   "name": "helmet",
+   "box": [
+    0.22,
+    0.09,
+    0.69,
+    0.415
+   ],
+   "words": [
+    "helmet",
+    "gold",
+    "metal",
+    "glory"
+   ]
+  },
+  {
+   "name": "plume",
+   "box": [
+    0.15,
+    0.0,
+    0.55,
+    0.17
+   ],
+   "words": [
+    "feathers",
+    "plume"
+   ]
+  },
+  {
+   "name": "collar",
+   "box": [
+    0.27,
+    0.58,
+    0.67,
+    0.69
+   ],
+   "words": [
+    "armour",
+    "collar"
+   ]
+  }
+ ],
+ "summary": "Half-length portrait of an old man against a dark background, in a richly embossed gold helmet with a plume of red and white feathers; light falls from the upper left on the helmet and half his face; his eyes are cast down; dark armour and a coat below."
+}

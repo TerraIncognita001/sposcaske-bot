@@ -1,0 +1,333 @@
+{
+ "id": "the-man-with-the-golden-helmet-rembrandt",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "This painting may hide ___",
+ "closer": "either_or",
+ "detail": "eyes",
+ "home": "face",
+ "subject": {
+  "title": "The Man with the Golden Helmet",
+  "creator": "Rembrandt",
+  "year": 1985,
+  "wikidata": "Q1195610"
+ },
+ "lead": {
+  "commons": "Rembrandt_(circle)_-_The_Man_with_the_Golden_Helmet_-_Google_Art_Project.jpg",
+  "width_px": 3840,
+  "aspect": 0.7462,
+  "px": 4000,
+  "license": "Public domain",
+  "credit": "Rembrandt (circle) - The Man with the Golden Helmet - Google Art Project — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Rembrandt",
+  "credit": "Portrait of Rembrandt — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "portrait",
+    "canvas"
+   ]
+  },
+  {
+   "name": "man",
+   "box": [
+    0.1,
+    0.05,
+    0.9,
+    0.75
+   ],
+   "words": [
+    "soldier",
+    "man"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.335,
+    0.38,
+    0.6,
+    0.59
+   ],
+   "words": [
+    "face",
+    "shadow"
+   ]
+  },
+  {
+   "name": "eyes",
+   "box": [
+    0.37,
+    0.41,
+    0.6,
+    0.47
+   ],
+   "words": [
+    "eyes"
+   ]
+  },
+  {
+   "name": "helmet",
+   "box": [
+    0.22,
+    0.09,
+    0.69,
+    0.415
+   ],
+   "words": [
+    "helmet",
+    "gold",
+    "metal",
+    "glory"
+   ]
+  },
+  {
+   "name": "plume",
+   "box": [
+    0.15,
+    0.0,
+    0.55,
+    0.17
+   ],
+   "words": [
+    "feathers",
+    "plume"
+   ]
+  },
+  {
+   "name": "collar",
+   "box": [
+    0.27,
+    0.58,
+    0.67,
+    0.69
+   ],
+   "words": [
+    "armour",
+    "collar"
+   ]
+  }
+ ],
+ "punch": "GLORY",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "This painting may hide a tired old man under all that glory.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "man",
+     "to": "face"
+    },
+    {
+     "on": "glory",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "It looks like a proud soldier in gold.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "soldier",
+     "to": "man"
+    },
+    {
+     "on": "gold",
+     "to": "helmet"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "Feathers on top.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "feathers",
+     "to": "plume"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "Light pours over the metal.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "metal",
+     "to": "helmet"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "And his eyes look down.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "eyes",
+     "to": "eyes"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "For many years it was famous as a Rembrandt.",
+   "kind": "FACT",
+   "source": 5
+  },
+  {
+   "slot": "H5",
+   "text": "The helmet takes the light, and the face stays half in shadow.",
+   "kind": "FACT",
+   "source": 4,
+   "show": [
+    {
+     "on": "helmet",
+     "to": "helmet"
+    },
+    {
+     "on": "shadow",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H6",
+   "text": "So who painted this face?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "face",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "In 1985, a Berlin expert gave it to one of Rembrandt's students.",
+   "kind": "FACT",
+   "source": 7,
+   "show": [
+    {
+     "on": "students",
+     "to": "man"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "It was not a fake, he said.",
+   "kind": "FACT",
+   "source": 8
+  },
+  {
+   "slot": "H7",
+   "text": "The old man was once named as Rembrandt's brother, a poor shoemaker.",
+   "kind": "FACT",
+   "source": 16,
+   "show": [
+    {
+     "on": "shoemaker",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "The gold is famous, and the man has no name.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "gold",
+     "to": "helmet"
+    },
+    {
+     "on": "man",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So is this a hero's glory, or a tired man hiding in it?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "glory",
+     "to": "helmet"
+    },
+    {
+     "on": "man",
+     "to": "face"
+    }
+   ]
+  }
+ ],
+ "pronounce": {},
+ "meta": {
+  "title": "The golden helmet that was never a Rembrandt",
+  "description": "The Man with the Golden Helmet, around 1650, Gemäldegalerie Berlin. Famous for decades as a Rembrandt, it is now given to someone in his circle. #history #art",
+  "tags": [
+   "Rembrandt",
+   "The Man with the Golden Helmet",
+   "Dutch Golden Age",
+   "Gemäldegalerie",
+   "attribution",
+   "art history",
+   "baroque"
+  ],
+  "question": "Hero's glory, or a tired man hiding in it?"
+ },
+ "sources": [
+  {
+   "claim": "Attribution Categorized as a work by Rembrandt for many years, doubts were expressed as to its provenance in 1984 by a Dutch curators' commission specifically created to investigate Rembrandt's works ",
+   "url": "https://en.wikipedia.org/wiki/The_Man_with_the_Golden_Helmet",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "The helmet is the dominant subject of the picture thanks to its color and light and the impasto application, against which the half-illuminated face and the dark background become less important.",
+   "url": "https://en.wikipedia.org/wiki/The_Man_with_the_Golden_Helmet",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "In November 1985, Berlin-based art expert Jan Kelch announced that important details in the painting's style did not match the style of Rembrandt's known works, and that the painting was probably pain",
+   "url": "https://en.wikipedia.org/wiki/The_Man_with_the_Golden_Helmet",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "\"It is not a fake,\" Kelch averred.",
+   "url": "https://en.wikipedia.org/wiki/The_Man_with_the_Golden_Helmet",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "But as Adriaen was a poor shoemaker in Leyden while Rembrandt lived in Amsterdam, and as moreover Adriaen van Rijn died in 1652 while this model occurs in pictures of the year 1654, the identification",
+   "url": "https://en.wikipedia.org/wiki/The_Man_with_the_Golden_Helmet",
+   "note": "sentence H7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-11-30"
+}
