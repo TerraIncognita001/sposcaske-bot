@@ -1,0 +1,125 @@
+{
+ "total": 46.73689342403628,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 2.75,
+   "beat": "hook",
+   "say": "This painting may hide"
+  },
+  {
+   "t0": 2.75,
+   "t1": 5.35,
+   "beat": "hook",
+   "say": "a tired old man under all that glory."
+  },
+  {
+   "t0": 6.0,
+   "t1": 8.32,
+   "beat": "loop",
+   "say": "It looks like a proud soldier in gold."
+  },
+  {
+   "t0": 8.92,
+   "t1": 10.16,
+   "beat": "tour",
+   "say": "Feathers on top."
+  },
+  {
+   "t0": 10.76,
+   "t1": 12.33,
+   "beat": "tour",
+   "say": "Light pours over the metal."
+  },
+  {
+   "t0": 12.93,
+   "t1": 14.56,
+   "beat": "tour",
+   "say": "And his eyes look down."
+  },
+  {
+   "t0": 15.16,
+   "t1": 17.74,
+   "beat": "who",
+   "say": "For many years it was famous as a Rembrandt."
+  },
+  {
+   "t0": 18.34,
+   "t1": 19.79,
+   "beat": "stakes",
+   "say": "The helmet takes the light,"
+  },
+  {
+   "t0": 20.01,
+   "t1": 22.01,
+   "beat": "stakes",
+   "say": "and the face stays half in shadow."
+  },
+  {
+   "t0": 23.01,
+   "t1": 24.64,
+   "beat": "rehook",
+   "say": "So who painted this face?"
+  },
+  {
+   "t0": 25.24,
+   "t1": 26.92,
+   "beat": "fact",
+   "say": "In 1985,"
+  },
+  {
+   "t0": 27.14,
+   "t1": 28.66,
+   "beat": "fact",
+   "say": "a Berlin expert gave"
+  },
+  {
+   "t0": 28.66,
+   "t1": 30.26,
+   "beat": "fact",
+   "say": "it to one of Rembrandt's students."
+  },
+  {
+   "t0": 30.86,
+   "t1": 32.54,
+   "beat": "fact",
+   "say": "It was not a fake, he said."
+  },
+  {
+   "t0": 33.14,
+   "t1": 36.12,
+   "beat": "fact",
+   "say": "The old man was once named as Rembrandt's brother,"
+  },
+  {
+   "t0": 36.34,
+   "t1": 37.64,
+   "beat": "fact",
+   "say": "a poor shoemaker."
+  },
+  {
+   "t0": 38.24,
+   "t1": 39.74,
+   "beat": "flip",
+   "say": "The gold is famous,"
+  },
+  {
+   "t0": 39.96,
+   "t1": 41.58,
+   "beat": "flip",
+   "say": "and the man has no name."
+  },
+  {
+   "t0": 42.38,
+   "t1": 44.29,
+   "beat": "question",
+   "say": "So is this a hero's glory,"
+  },
+  {
+   "t0": 44.51,
+   "t1": 46.39,
+   "beat": "question",
+   "say": "or a tired man hiding in it?"
+  }
+ ]
+}

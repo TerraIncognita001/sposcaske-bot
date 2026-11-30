@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-11-30T02:38Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-11-30T11:19Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 27 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -30,17 +30,17 @@ Learning is **ON**: 27 videos counted (on at 8 videos public for 3 days; a value
 | 2026-11-23 15:00 | 353 | 0.479 | 157.13 | 12.55 | Every time he came home, this face was waiting above his door. | 4.4 s −31.2 % [hook: this face was waiting above his door.]; 8.9 s −3.0 % [loop: Everyone sees two old people sharing their soup.]; 48.3 s −101.2 % [question: or the guest who comes for everyone?] |
 | 2026-11-24 02:00 | 194 | 0.448 | 80.26 | 10.85 | This woman is about to win, and she has it completely wrong. | 3.9 s −63.6 % [hook: This woman is about to win,]; 48.9 s −3.1 % [flip: She isn't the hunter here.]; 54.0 s −6.0 % [question: So who is really caught, the hero,] |
 | 2026-11-24 15:00 | 363 | 0.465 | 54.76 | 10.52 | One tiny bite just turned this boy's face to pure shock. | 4.7 s −14.8 % [hook: this boy's face to pure shock.]; 6.8 s −4.2 % [loop: Everyone sees a pretty boy startled at the table.]; 7.9 s −10.7 % [loop: Everyone sees a pretty boy startled at the table.] |
-| 2026-11-25 02:00 | 200 | 0.411 | 59.72 | 9.44 | This man looks deep in prayer, but he may not be alive. | 5.2 s −44.4 % [hook: but he may not be alive.]; 10.4 s −19.5 % [ident: painted by Francisco de Zurbarán.]; 19.1 s −5.6 % [usual: The painting belongs to the Milwaukee Art Museum.] |
+| 2026-11-25 02:00 | 201 | 0.411 | 59.72 | 9.44 | This man looks deep in prayer, but he may not be alive. | 5.2 s −44.4 % [hook: but he may not be alive.]; 10.4 s −19.5 % [ident: painted by Francisco de Zurbarán.]; 19.1 s −5.6 % [usual: The painting belongs to the Milwaukee Art Museum.] |
 | 2026-11-25 15:00 | 494 | 0.504 | 52.07999999999999 | 11.25 | Her eyes are rimmed with red, and they never stop watching. | 4.2 s −30.8 % [hook: and they never stop watching.]; 8.8 s −8.9 % [loop: Everyone sees a harmless old woman in a bonnet.]; 51.5 s −3.2 % [question: or still watching you with envy?] |
 | 2026-11-26 02:00 | 65 | 0.444 | 87.85 | 10.72 | This man is looking at his own son, and searching for mercy. | 3.5 s −13.0 % [hook: This man is looking at his own son,]; 6.4 s −8.7 % [ident: This is Peter the Great Interrogating the Tsarevich Alexei,]; 7.6 s −8.7 % [ident: This is Peter the Great Interrogating the Tsarevich Alexei,] |
 | 2026-11-26 15:00 | 122 | 0.382 | 338.12 | 13.62 | The severed head in this boy's hand wears the painter's face. | 3.8 s −33.4 % [hook: in this boy's hand wears the painter's face.]; 8.0 s −10.2 % [loop: Everyone sees a hero with his trophy.]; 22.7 s −5.2 % [stakes: and fled a death sentence.] |
 | 2026-11-27 02:00 | 184 | 0.517 | 49.22 | 11.99 | What if the witch pouring this poison is secretly sorry? | 5.1 s −20.0 % [hook: this poison is secretly sorry?]; 8.4 s −20.0 % [ident: painted by John William Waterhouse in 1892.]; 12.9 s −7.5 % [usual: Everyone knows Circe from Ovid] |
-| 2026-11-27 15:00 | 226 | 0.413 | 53.25 | 9.12 | The angel in this room has no face, only light. | 3.2 s −44.0 % [hook: The angel in this room has no face,]; 7.4 s −8.0 % [loop: Everyone sees a gentle holy scene.]; 13.0 s −6.0 % [tour: Her hands are clenched together.] |
+| 2026-11-27 15:00 | 227 | 0.413 | 53.25 | 9.12 | The angel in this room has no face, only light. | 3.2 s −44.0 % [hook: The angel in this room has no face,]; 7.4 s −8.0 % [loop: Everyone sees a gentle holy scene.]; 13.0 s −6.0 % [tour: Her hands are clenched together.] |
 | 2026-11-28 02:00 | 88 | 0.257 | 63.82 | 6.15 | What if these flying witches are really dressed by the church? | — |
-| 2026-11-28 15:00 | 360 | — | — | 6.51 | This lonely man is not praying, he is getting ready to fight. | — |
-| 2026-11-29 02:00 | 230 | — | — | 5.89 | What if this famous vampire is really just a kiss? | — |
-| 2026-11-29 15:00 | 464 | — | — | 6.39 | This man stands in front of everyone, and he is alone. | — |
-| 2026-11-30 02:00 | 2 | — | — | 1.1 | Why does this clown's party end in blood? | — |
+| 2026-11-28 15:00 | 368 | — | — | 6.55 | This lonely man is not praying, he is getting ready to fight. | — |
+| 2026-11-29 02:00 | 254 | — | — | 5.99 | What if this famous vampire is really just a kiss? | — |
+| 2026-11-29 15:00 | 511 | — | — | 6.48 | This man stands in front of everyone, and he is alone. | — |
+| 2026-11-30 02:00 | 28 | — | — | 3.6 | Why does this clown's party end in blood? | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
