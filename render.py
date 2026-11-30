@@ -256,6 +256,40 @@ class FX:
         return out
 
 
+def title_hit():
+    """v1.30 (Andrii, Nov 30: 'коли появляється червоний напис добав якийсь звук'): a deep boom with a metallic ring
+    and a short crack: the red word lands."""
+    n = int(1.4 * SR)
+    t = np.arange(n) / SR
+    rng = np.random.default_rng(21)
+    f = 32 + 40 * np.exp(-t * 9)                                        # the boom falls from 72 to 32 Hz
+    boom = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / 0.45)
+    ring = sum(a * np.sin(2 * np.pi * fr * t + p) * np.exp(-t / d) for a, fr, p, d in ((0.35, 331, 0.2, 0.5), (0.25, 517, 1.1, 0.35), (0.18, 763, 2.0, 0.25), (0.1, 1187, 0.7, 0.18)))
+    crack = rng.standard_normal(n) * np.exp(-t / 0.018)
+    y = 1.4 * boom + 0.55 * ring + 0.8 * crack
+    return (y / np.abs(y).max()).astype(np.float32)
+
+
+def fire_burst():
+    """v1.30 (Andrii, Nov 30: '... та звуковий ефект під час нього'): the whoosh of a flame catching, crackle, a low boom."""
+    n = int(1.3 * SR)
+    t = np.arange(n) / SR
+    rng = np.random.default_rng(31)
+    x, y, roar = rng.standard_normal(n).astype(np.float32), 0.0, np.zeros(n, np.float32)
+    for i in range(0, n):
+        a = 0.05 + 0.25 * math.exp(-((t[i] - 0.25) / 0.2) ** 2)         # the band opens as the flame catches
+        y += a * (x[i] - y)
+        roar[i] = y
+    roar *= np.minimum(1, t / 0.15) * np.exp(-np.maximum(0, t - 0.3) / 0.35)
+    crackle = np.zeros(n, np.float32)
+    for c in rng.integers(int(0.1 * SR), int(1.1 * SR), 70):           # crackles of the fire
+        L = int(rng.integers(30, 200))
+        crackle[c:c + L] += (rng.standard_normal(L) * np.exp(-np.arange(L) / (L / 4)) * rng.uniform(0.3, 1.0))[:n - c]
+    boom = np.sin(2 * np.pi * np.cumsum(40 + 25 * np.exp(-t * 12)) / SR) * np.exp(-t / 0.3)
+    y = 1.2 * roar / (np.abs(roar).max() + 1e-6) + 0.45 * crackle / (np.abs(crackle).max() + 1e-6) + 0.8 * boom
+    return (y / np.abs(y).max()).astype(np.float32)
+
+
 def whoosh():
     """A short air sweep for the glitch (noise through a closing low-pass)."""
     n = int(0.42 * SR)
@@ -556,7 +590,49 @@ def title_sprite(word, sw, sh):
         a = cv2.remap(a, xx + field(), yy + field(), cv2.INTER_LINEAR)
     al = np.clip((cv2.GaussianBlur(a, (0, 0), 1.0) - 110) / 40, 0, 1)[..., None]
     col = tuple(int(W["color"][i:i + 2], 16) for i in (5, 3, 1))       # BGR
-    return np.full(a.shape + (3,), col, np.float32), al.astype(np.float32)
+    rgb = np.full(a.shape + (3,), col, np.float32)
+    G = W.get("worn")
+    if G:                                                              # v1.30 (Andrii, Nov 30: 'на сам напис теж наклади якийсь ефект потертості'): a rubbed, stamped look
+        h, w = a.shape
+        def noise(cell):
+            g = rng.random((h // cell + 2, w // cell + 2)).astype(np.float32)
+            return cv2.resize(g, (w, h), interpolation=cv2.INTER_CUBIC)[:h, :w]
+        n = 0.55 * noise(6) + 0.3 * noise(18) + 0.15 * noise(60)
+        wear = np.clip((n - G["holes"]) / 0.08, 0, 1)                   # worn-off specks and patches
+        for _ in range(G["scratches"]):                                # a few scratches across the letters
+            x0, y0 = int(rng.integers(0, w)), int(rng.integers(0, h))
+            ang, ln_ = rng.uniform(-0.5, 0.5), int(rng.integers(h // 4, h))
+            cv2.line(wear, (x0, y0), (int(x0 + ln_ * math.sin(ang)), int(y0 + ln_ * math.cos(ang))), 0.0, int(rng.integers(1, 4)))
+        al = al * (G["min_alpha"] + (1 - G["min_alpha"]) * wear[..., None])
+        rgb = rgb * (G["dark"] + (1 - G["dark"]) * np.clip(noise(10) * 1.6, 0, 1))[..., None]    # uneven ink: darker red patches
+    return rgb, al.astype(np.float32)
+
+
+def fire_frame(st, u, seed=0):
+    """v1.30 (Andrii, Nov 30: 'покращ ефект цього спалаху вогню'): a burst of fire through the picture: flames rise
+    from the bottom and the sides, a white-hot core at the peak, sparks fly up, then it burns away (u = 0..1)."""
+    h, w = st.shape[:2]
+    rng = np.random.default_rng(seed)
+    yy = np.linspace(1, 0, h, dtype=np.float32)[:, None]               # 1 at the bottom
+    xx = np.abs(np.linspace(-1, 1, w, dtype=np.float32))[None, :]
+    def noise(cell, shift):
+        g = np.random.default_rng(seed + cell).random((h // cell + 3, w // cell + 2)).astype(np.float32)
+        g = np.roll(g, -int(shift), axis=0)                             # the texture runs upward over time
+        return cv2.resize(g, (w, h), interpolation=cv2.INTER_CUBIC)[:h, :w]
+    k = math.sin(math.pi * min(1.0, u * 1.15)) ** 0.8                   # grows fast, burns away slower
+    turb = 0.6 * noise(40, u * 30) + 0.4 * noise(14, u * 70)
+    heat = np.clip(k * (1.25 * yy + 0.55 * xx) + 0.55 * k * turb - 0.35, 0, 1.2)
+    pal = np.array([[0, 0, 0], [20, 30, 160], [20, 110, 255], [80, 210, 255], [230, 250, 255]], np.float32)    # BGR: black, deep red, orange, yellow, white
+    idx = np.clip(heat, 0, 1) * (len(pal) - 1)
+    i0 = np.floor(idx).astype(int).clip(0, len(pal) - 2)
+    f = (idx - i0)[..., None]
+    fire = pal[i0] * (1 - f) + pal[i0 + 1] * f
+    out = 255 - (255 - st.astype(np.float32)) * (1 - fire / 255.0 * np.clip(heat, 0, 1)[..., None])    # screen blend
+    for _ in range(int(60 * k)):                                       # sparks
+        x, y = int(rng.integers(0, w)), int(h - (rng.random() * 0.9 + u * 0.4) * h) % h
+        r = int(rng.integers(1, 4))
+        cv2.circle(out, (x, y), r, (120, 220, 255), -1)
+    return out.clip(0, 255).astype(np.uint8)
 
 
 def burn_frame(st, u):
@@ -739,6 +815,11 @@ def build_audio(story, clips, marks, total, ev, work):
             i0 = max(0, int((t0 - RS["dur_s"] - 0.05) * SR))
             fx[i0:i0 + len(sw)] += (sw * vr / rms(sw[-int(0.25 * SR):]) * 10 ** (-RS["end_under_voice_db"] / 20))[:n - i0]
         prev = b_
+    X = F.get("fx") or {}
+    if X.get("enabled"):                                               # v1.30: the red word lands with a hit; the fire burst has its own sound
+        place(title_hit(), ev["title_on"] - 0.02, X.get("title_hit_over_voice_db", 6))
+        if F["overlays"]["transitions"]["burn"].get("fire"):
+            place(fire_burst(), ev["burn"] - 0.08, X.get("fire_over_voice_db", 3))
     for te, kind in ev.get("fx", []):                                  # v1.30: a whoosh under each glitch
         if kind == "glitch":
             place(whoosh(), te - 0.18, -(F.get("fx") or {}).get("whoosh_under_voice_db", 5))
@@ -892,7 +973,7 @@ def render(story_path, out_path):
                 break
         u = (t - ev["burn"]) / TR["burn"]["dur_s"]
         if 0 <= u <= 1:
-            st = burn_frame(st, u)
+            st = fire_frame(st, u, seed=i) if TR["burn"].get("fire") else burn_frame(st, u)    # v1.30: the fire burst
         for tw_ in ev["white"]:
             d = t - tw_
             if 0 <= d < TR["white_flash"]["decay_s"]:
