@@ -45,24 +45,39 @@ MASTER_LISTS = {
 SKIP_LINK = re.compile(r"^(List of|Index of|Category:|Catalogue|Museum|Galler|National |Royal |Musée|Museo|Kunst|Rijks|Prado|Louvre|Hermitage|Uffizi|Metropolitan|Art Institute|[A-Z][a-z]+ (University|Church|Cathedral)\b)")
 
 
-def list_candidates(n, have, seed):
-    """n candidates from the masters' lists of works: links of the list pages that are not on the backlog yet."""
+def list_candidates(n, have, seed, per_page=2):
+    """n candidates from the masters' lists of works: links of the list pages that are not on the backlog yet.
+    v1.27 (Andrii, Nov 30: 'Так'): the run of Nov 30 took all ten from one list (El Greco) and the judge refused all
+    ten (seven stubs, a film, a city, a small picture). Now at most `per_page` a list, and each link is checked on
+    Wikipedia BEFORE the judge (no Gemini request): an article of 6000+ bytes, in a category of paintings, prints,
+    drawings or sculptures, with a lead picture of MIN_WIDTH px or more."""
     import random
-    rnd, pool = random.Random(seed), []
+    rnd, out = random.Random(seed), []
     pages = list(MASTER_LISTS)
     rnd.shuffle(pages)
     for page in pages:
-        if len(pool) >= 4 * n:
+        if len(out) >= n:
             break
         d = sources.api("en.wikipedia.org", action="query", titles=page, redirects=1, prop="links", plnamespace=0, pllimit="max")
         links = [l["title"] for p in ((d or {}).get("query", {}).get("pages", {}) or {}).values() for l in p.get("links", [])]
         person = MASTER_LISTS[page]
-        for t in links:
-            if t.lower() in have or SKIP_LINK.match(t) or person.split()[-1] == t.split()[-1] or len(t) < 4:
-                continue
-            pool.append({"wikipedia": t, "kind": "artwork", "person": person, "why": f"from {page}"})
-    rnd.shuffle(pool)
-    return pool[:n]
+        links = [t for t in links if t.lower() not in have and not SKIP_LINK.match(t) and person.split()[-1] != t.split()[-1] and len(t) >= 4
+                 and not re.search(r"\((film|novel|opera|album|song|TV|book)\b", t)]
+        rnd.shuffle(links)
+        took = 0
+        for i in range(0, min(len(links), 40), 10):                    # 10 titles a request: the categories fit in one answer
+            if took >= per_page or len(out) >= n:
+                break
+            q = sources.api("en.wikipedia.org", action="query", titles="|".join(links[i:i + 10]), redirects=1, prop="info|pageimages|categories",
+                            piprop="original", cllimit="max", clshow="!hidden")
+            for p in ((q or {}).get("query", {}).get("pages", {}) or {}).values():
+                cats = " ".join(c["title"] for c in p.get("categories", [])).lower()
+                ok = (p.get("length", 0) >= 6000 and (p.get("original") or {}).get("width", 0) >= MIN_WIDTH
+                      and re.search(r"paintings|prints|drawings|sculptures|engravings|etchings|frescos|altarpieces", cats))
+                if ok and took < per_page and len(out) < n and p["title"].lower() not in have:
+                    out.append({"wikipedia": p["title"], "kind": "artwork", "person": person, "why": f"from {page}"})
+                    took += 1
+    return out
 
 
 def slug(title, person):

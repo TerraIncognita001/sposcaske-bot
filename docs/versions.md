@@ -5,6 +5,14 @@ The system is taken from the warehouse `ww2-bot` (Andrii, 2026-11-13: 'візь�
 Andrii, date ('his words'): what changed, the numbers, why`. Search here before changing a behaviour: it may have been
 tried and rolled back.
 
+- v1.27 = THE MASTERS' LISTS, CHECKED BEFORE THE JUDGE, Andrii, Nov 30 2026 ('Так'). Why: the first scout of v1.26
+  (run 46383755653) took all 10 list candidates from one list (El Greco) and all 10 were refused before judging:
+  seven stubs (4-7 fact sentences), a film ('El Greco (1966 film)'), a city ('Barcelona'), a small picture. Now
+  `topics.list_candidates` takes at most 2 a list (so 5+ masters a scout) and checks each link on Wikipedia first, with
+  no Gemini request: article 6000+ bytes, a category of paintings / prints / drawings / sculptures, a lead picture of
+  1800+ px; '(film)', '(novel)' and the like are skipped. Tested on a mocked Wikipedia (the film, the city and the
+  stubs fall out). The Gemini half gave three topics of 7 that day.
+
 - v1.26 = TOPICS OF 6 AND MORE, CANDIDATES FROM THE MASTERS' LISTS OF WORKS, Andrii, Nov 29 2026 (Р29: 'так, роби
   (в)'). Why: on Nov 29 no topic of 7+ was left and no ready script; two scouts that day (40 Gemini candidates)
   gave one topic of 7+. (a) `writer.MAKE` = 6 (was 7): six judged topics of 6 came at once (Rembrandt's Man with the
