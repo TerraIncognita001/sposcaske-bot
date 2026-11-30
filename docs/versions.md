@@ -5,6 +5,13 @@ The system is taken from the warehouse `ww2-bot` (Andrii, 2026-11-13: 'візь�
 Andrii, date ('his words'): what changed, the numbers, why`. Search here before changing a behaviour: it may have been
 tried and rolled back.
 
+- v1.28 = ONLY THE MASTERS OF THE DARK, Andrii, Nov 30 2026 ('Так'). Why: the v1.27 test (run 46408402092) judged
+  real paintings from the lists at last, but calm ones: Monet's Water Lilies 1, Truth, Time and History 3, Bruegel's
+  Conversion of Paul 4. `topics.MASTER_LISTS` keeps 13 painters of the dark (Caravaggio, Ribera, Goya, Bosch, Repin,
+  Vrubel, Bocklin, von Stuck, Gerome, Delacroix, Gericault, Dore, Blake); Rembrandt, Rubens, Titian, Velazquez, El
+  Greco, Friedrich, Bruegel, Courbet and the rest are out. An article linked from two lists is taken once (the same
+  Dutch still-life article came twice).
+
 - v1.27 = THE MASTERS' LISTS, CHECKED BEFORE THE JUDGE, Andrii, Nov 30 2026 ('Так'). Why: the first scout of v1.26
   (run 46383755653) took all 10 list candidates from one list (El Greco) and all 10 were refused before judging:
   seven stubs (4-7 fact sentences), a film ('El Greco (1966 film)'), a city ('Barcelona'), a small picture. Now

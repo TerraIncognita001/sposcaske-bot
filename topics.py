@@ -27,20 +27,14 @@ LIMIT = {"G": 2, "D": 2, "F": 2, "T": 2, "Y": 1, "S": 1}
 
 # v1.26 (Р29, «так, роби (в)»): the scout also takes candidates from the lists of works of the great masters on
 # Wikipedia, not only from Gemini's memory of the dark genre (40 of Gemini's candidates gave one topic of 7+ on Nov 29).
-MASTER_LISTS = {
-    "List of works by Caravaggio": "Caravaggio", "List of paintings by Rembrandt": "Rembrandt",
+MASTER_LISTS = {                                                       # v1.28 (Andrii, Nov 30: 'Так'): only the masters of the dark (the v1.27 test judged Monet 1, Bruegel 4)
+    "List of works by Caravaggio": "Caravaggio", "List of works by Jusepe de Ribera": "Jusepe de Ribera",
     "List of works by Francisco Goya": "Francisco Goya", "List of paintings by Hieronymus Bosch": "Hieronymus Bosch",
-    "List of works by Albrecht Dürer": "Albrecht Dürer", "List of paintings by Ilya Repin": "Ilya Repin",
-    "List of works by Jusepe de Ribera": "Jusepe de Ribera", "List of works by Francisco de Zurbarán": "Francisco de Zurbarán",
-    "List of works by Diego Velázquez": "Diego Velázquez", "List of works by El Greco": "El Greco",
-    "List of paintings by John William Waterhouse": "John William Waterhouse", "List of works by William-Adolphe Bouguereau": "William-Adolphe Bouguereau",
-    "List of works by Jean-Léon Gérôme": "Jean-Léon Gérôme", "List of works by Arnold Böcklin": "Arnold Böcklin",
-    "List of paintings by Peter Paul Rubens": "Peter Paul Rubens", "List of works by Titian": "Titian",
-    "List of works by Caspar David Friedrich": "Caspar David Friedrich", "List of paintings by Pieter Bruegel the Elder": "Pieter Bruegel the Elder",
-    "List of works by Georges de La Tour": "Georges de La Tour", "List of works by Gustave Moreau": "Gustave Moreau",
-    "List of works by Mikhail Vrubel": "Mikhail Vrubel", "List of works by Gustave Doré": "Gustave Doré",
-    "List of works by William Blake": "William Blake", "List of paintings by Gustave Courbet": "Gustave Courbet",
-    "List of works by Théodore Géricault": "Théodore Géricault", "List of works by Eugène Delacroix": "Eugène Delacroix",
+    "List of paintings by Ilya Repin": "Ilya Repin", "List of works by Mikhail Vrubel": "Mikhail Vrubel",
+    "List of works by Arnold Böcklin": "Arnold Böcklin", "List of works by Franz von Stuck": "Franz von Stuck",
+    "List of works by Jean-Léon Gérôme": "Jean-Léon Gérôme", "List of works by Eugène Delacroix": "Eugène Delacroix",
+    "List of works by Théodore Géricault": "Théodore Géricault", "List of works by Gustave Doré": "Gustave Doré",
+    "List of works by William Blake": "William Blake",
 }
 SKIP_LINK = re.compile(r"^(List of|Index of|Category:|Catalogue|Museum|Galler|National |Royal |Musée|Museo|Kunst|Rijks|Prado|Louvre|Hermitage|Uffizi|Metropolitan|Art Institute|[A-Z][a-z]+ (University|Church|Cathedral)\b)")
 
@@ -76,6 +70,7 @@ def list_candidates(n, have, seed, per_page=2):
                       and re.search(r"paintings|prints|drawings|sculptures|engravings|etchings|frescos|altarpieces", cats))
                 if ok and took < per_page and len(out) < n and p["title"].lower() not in have:
                     out.append({"wikipedia": p["title"], "kind": "artwork", "person": person, "why": f"from {page}"})
+                    have.add(p["title"].lower())                       # v1.28: one article linked from two lists is taken once
                     took += 1
     return out
 
@@ -152,7 +147,7 @@ if __name__ == "__main__":
         prompt = (ROOT / "prompts/scout.txt").read_text(encoding="utf-8").replace("{N}", str(a.scout)).replace("{AVOID}", "; ".join(sorted(t["wikipedia"] for t in b["topics"])))
         n_gem = (a.scout + 1) // 2                                     # v1.26: half from Gemini, half from the masters' lists of works
         c = gemini(prompt.replace(f"Give {a.scout} candidates", f"Give {n_gem} candidates"), lambda d: isinstance(d.get("candidates"), list) and len(d["candidates"]) >= 3, purpose="scout")
-        cands = c["candidates"][:n_gem] + list_candidates(a.scout - n_gem, have, len(b["topics"]))
+        cands = c["candidates"][:n_gem] + list_candidates(a.scout - n_gem, set(have), len(b["topics"]))
         print(f"scout: {min(len(c['candidates']), n_gem)} candidates from Gemini, {len(cands) - min(len(c['candidates']), n_gem)} from the masters' lists of works")
         for cand in cands:
             if not cand.get("wikipedia") or cand["wikipedia"].lower() in have:
