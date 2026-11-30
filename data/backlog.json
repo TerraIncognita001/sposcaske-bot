@@ -584,6 +584,55 @@
    "disqualified": null
   },
   {
+   "id": "portrait-of-beatrice-cenci-reni",
+   "kind": "artwork",
+   "wikipedia": "Portrait of Beatrice Cenci",
+   "person": "Guido Reni",
+   "why": "A gentle girl looking over her shoulder out of dark space appears purely innocent, moments before being led to the scaffold for murdering her father.",
+   "wikidata": "Q28113316",
+   "picture": "01_Portret_Beatrice_Cenci.jpg",
+   "picture_px": 2539,
+   "score": 9,
+   "scores": {
+    "G": 2,
+    "D": 2,
+    "F": 1,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "She turns over her shoulder and looks straight out at the viewer.",
+    "D": "A single portrait figure in white set against a pitch-dark background.",
+    "F": "Her pure white headwrap and innocent face hide the fact that she is a condemned prisoner, though it requires context to realize.",
+    "T": "The silent shadow of impending execution hangs over a calm, peaceful portrait.",
+    "Y": "The viewer is placed in the position of the spectator or executioner she looks back at.",
+    "S": "The legendary story of Beatrice Cenci, executed by order of the Pope and rumored to be painted before death."
+   },
+   "character": {
+    "figure": "a young woman in white robes",
+    "threat": "impending execution for patricide",
+    "feeling": "haunting sorrow",
+    "theme": "last moment"
+   },
+   "angle": {
+    "first_impression": "a serene innocent girl looking back with quiet sadness",
+    "detail": "her backward over-the-shoulder gaze",
+    "readings": [
+     "an innocent girl mourning her upcoming death",
+     "a murderer looking back at her executioner"
+    ],
+    "question": "So when her eyes meet yours, do you see an innocent victim or a killer?",
+    "punch": [
+     "DOOMED",
+     "GUILTY",
+     "SILENT"
+    ],
+    "form": "emotion"
+   },
+   "disqualified": null
+  },
+  {
    "id": "lady-jane-grey-delaroche",
    "kind": "artwork",
    "wikipedia": "The Execution of Lady Jane Grey",
@@ -2638,6 +2687,41 @@
    "disqualified": null
   },
   {
+   "id": "conversion-of-paul-elder",
+   "kind": "artwork",
+   "wikipedia": "Conversion of Paul (Bruegel)",
+   "person": "Pieter Bruegel the Elder",
+   "why": "from List of paintings by Pieter Bruegel the Elder",
+   "wikidata": "Q665337",
+   "picture": "Pieter_Bruegel_d._Ä._019.jpg",
+   "picture_px": 3000,
+   "score": 4,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 1,
+    "T": 1,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "No figure looks out at the viewer; all face away or into the crowded mountain pass.",
+    "D": "It is a vast, dense landscape crowded with dozens of tiny figures, unreadable at phone scale in one second.",
+    "F": "The main subject (Saul falling from his horse) is hidden deep in the middle distance and must be pointed out.",
+    "T": "The implicit threat of an invading army and divine strike exists, but no graphic violence or blood is shown.",
+    "Y": "A prompt asking the viewer to find the hidden saint draws them directly into scanning the image.",
+    "S": "Grounded in Acts 9 (the conversion of Saul/Paul) and historical accounts of the Duke of Alba's 1567 march."
+   },
+   "character": {
+    "figure": "Saul amidst a marching army",
+    "threat": "divine judgment amidst a military march",
+    "feeling": "overlooked mystery",
+    "theme": "false calm"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
    "id": "the-execution-of-marshal-ney-grme",
    "kind": "artwork",
    "wikipedia": "The Execution of Marshal Ney",
@@ -2708,6 +2792,41 @@
    "disqualified": null
   },
   {
+   "id": "truth-time-and-history-goya",
+   "kind": "artwork",
+   "wikipedia": "Truth, Time and History",
+   "person": "Francisco Goya",
+   "why": "from List of works by Francisco Goya",
+   "wikidata": "Q2837807",
+   "picture": "Truth,_Time_and_History_(Francisco_Goya_Y_Lucientes)_-_Nationalmuseum_-_22643.tif",
+   "picture_px": 2883,
+   "score": 3,
+   "scores": {
+    "G": 2,
+    "D": 1,
+    "F": 0,
+    "T": 0,
+    "Y": 0,
+    "S": 0
+   },
+   "reasons": {
+    "G": "The standing woman in white (Truth/Spain) looks straight out at the viewer.",
+    "D": "Three figures are present in the frame against a split light and dark background.",
+    "F": "No single visual detail in a close crop flips the first impression; the mystery is purely academic symbolic debate.",
+    "T": "The scene is a serene classical allegory with Father Time holding an hourglass, lacking any threat, danger, or uncanny tension.",
+    "Y": "The viewer remains an external observer watching personifications of abstract ideas.",
+    "S": "The facts consist entirely of art history scholarship and competing academic interpretations."
+   },
+   "character": {
+    "figure": "Time, History, and Truth",
+    "threat": "none, purely allegorical debate",
+    "feeling": "detached",
+    "theme": "other"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
    "id": "the-entombment-of-christ-caravaggio",
    "kind": "artwork",
    "wikipedia": "The Entombment of Christ (Caravaggio)",
@@ -2772,6 +2891,41 @@
     "figure": "Saint Jerome reading",
     "threat": "none, it is a peaceful study",
     "feeling": "scholarly, quiet",
+    "theme": "other"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
+   "id": "water-lilies-caravaggio",
+   "kind": "artwork",
+   "wikipedia": "Water Lilies (Monet series)",
+   "person": "Caravaggio",
+   "why": "from List of works by Caravaggio",
+   "wikidata": "Q1189907",
+   "picture": "Reflections_of_Clouds_on_the_Water-Lily_Pond.jpg",
+   "picture_px": 3463,
+   "score": 1,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 1,
+    "T": 0,
+    "Y": 0,
+    "S": 0
+   },
+   "reasons": {
+    "G": "The painting is a landscape; there is no person to gaze at or be gazed by.",
+    "D": "It is a vast, horizontal landscape without a focal figure, making it unreadable on a phone screen.",
+    "F": "The flip is that these serene flowers were painted by a man who was going blind.",
+    "T": "There is no threat, uncanny element, or narrative tension in the scene itself.",
+    "Y": "The subject matter does not easily allow for a direct, personal address to the viewer.",
+    "S": "The facts are about art history, sales, and biography, not a specific, dramatic legend or story."
+   },
+   "character": {
+    "figure": "no human figures",
+    "threat": "none",
+    "feeling": "serenity",
     "theme": "other"
    },
    "angle": null,
