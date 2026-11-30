@@ -201,7 +201,71 @@ def beat_times(story, marks):
                 a_ = cue_time(c, ln["say"], t0, t1) - 0.08
                 ev["image_shots"].append((a_, min(nxt - 0.03, a_ + F["camera"].get("portrait_max_s", 99)), c["image"]))    # v1.26: the painter at most 2.2 s ('painted by X' lost 10-26 % of viewers)
     ev["white"] = [s[1] for s in ev["image_shots"]]
+    X, ev["fx"], prev, last = F.get("fx") or {}, [], None, -99.0          # v1.30: the moments of the effects (Andrii, Nov 30: 'більше спецефектів')
+    if X.get("enabled"):
+        ev["fx"].append((ev["title_on"], "punch"))
+        last = ev["title_on"]
+        for ln, (t0, _) in zip(lines, marks):
+            b_ = ln.get("beat")
+            if b_ != prev and b_ in X["beats"] and t0 > ev["title_off"] and t0 - last >= X["min_gap_s"]:
+                ev["fx"].append((t0, "glitch"))
+                last = t0
+            elif ln.get("accent") and t0 - last >= 1.0:
+                ev["fx"].append((t0, "flash"))
+            prev = b_
     return ev
+
+
+class FX:
+    """v1.30: punch-in zooms, a shake under the red word, an RGB-split glitch with a whoosh on each turn of the story,
+    a light pulse on the accents, and old-film scratches (Andrii, Nov 30: 'більше спецефектів на відео!')."""
+
+    def __init__(self, ev, sw, sh, seed=5):
+        self.X, self.ev, self.sw, self.sh, self.rng = F.get("fx") or {}, ev, sw, sh, np.random.default_rng(seed)
+
+    def apply(self, st, t):
+        X = self.X
+        if not X.get("enabled"):
+            return st
+        out = st
+        for te, kind in self.ev["fx"]:
+            d = t - te
+            if d < 0 or d > 0.6:
+                continue
+            if kind in ("punch", "glitch") and d < X["punch_s"]:
+                k = 1 + X["punch_scale"] * (1 - d / X["punch_s"]) ** 2
+                big = cv2.resize(out, None, fx=k, fy=k, interpolation=cv2.INTER_LINEAR)
+                y0, x0 = (big.shape[0] - self.sh) // 2, (big.shape[1] - self.sw) // 2
+                out = big[y0:y0 + self.sh, x0:x0 + self.sw]
+            if kind == "glitch" and d < X["glitch_s"]:
+                g, p = out.copy(), int(X["glitch_px"] * (1 - d / X["glitch_s"])) + 2
+                g[..., 2] = np.roll(out[..., 2], p, axis=1)
+                g[..., 0] = np.roll(out[..., 0], -p, axis=1)
+                out = g
+            if kind == "flash" and d < X["flash_s"]:
+                out = np.clip(out.astype(np.float32) * (1 + X["flash"] * (1 - d / X["flash_s"]) ** 2), 0, 255).astype(np.uint8)
+        d = t - self.ev["title_on"]
+        if 0 <= d < X["shake_s"]:
+            a = X["shake_px"] * (1 - d / X["shake_s"])
+            out = np.roll(out, (int(self.rng.normal() * a), int(self.rng.normal() * a)), axis=(0, 1))
+        if self.rng.random() < X["scratch_p"]:                          # old film: a thin light scratch for one frame
+            out = out.copy() if out is st else out
+            x = int(self.rng.integers(0, self.sw))
+            w = int(self.rng.integers(1, 3))
+            out[:, x:x + w] = (out[:, x:x + w] * (1 - X["scratch_alpha"]) + 230 * X["scratch_alpha"]).astype(np.uint8)
+        return out
+
+
+def whoosh():
+    """A short air sweep for the glitch (noise through a closing low-pass)."""
+    n = int(0.42 * SR)
+    x, y, out = np.random.default_rng(3).standard_normal(n).astype(np.float32), 0.0, np.zeros(n, np.float32)
+    for i in range(n):
+        a = 0.35 * (1 - i / n) + 0.02
+        y += a * (x[i] - y)
+        out[i] = y
+    env = np.minimum(1, np.arange(n) / (0.12 * SR)) * np.exp(-np.maximum(0, np.arange(n) - 0.12 * SR) / (0.1 * SR))
+    return (out * env).astype(np.float32)
 
 
 # ---------------------------------------------------------------- camera
@@ -675,6 +739,9 @@ def build_audio(story, clips, marks, total, ev, work):
             i0 = max(0, int((t0 - RS["dur_s"] - 0.05) * SR))
             fx[i0:i0 + len(sw)] += (sw * vr / rms(sw[-int(0.25 * SR):]) * 10 ** (-RS["end_under_voice_db"] / 20))[:n - i0]
         prev = b_
+    for te, kind in ev.get("fx", []):                                  # v1.30: a whoosh under each glitch
+        if kind == "glitch":
+            place(whoosh(), te - 0.18, -(F.get("fx") or {}).get("whoosh_under_voice_db", 5))
 
     t_music = ev["ident_start"] + A["music"]["start_after_ident_start_s"]
     lib = sorted((ROOT / "assets/music").glob("*.mp3"))
@@ -768,6 +835,7 @@ def render(story_path, out_path):
         print(f"audit only: {total:.1f} s, {sum(a_['ok'] for a_ in audit)}/{len(audit)} named things in frame, scenes {[(round(t_, 1), k_) for t_, k_ in track]}")
         return
     stars, parts, finish = starfield(sw, sh), Particles(sw, sh), Finish(sw, sh)
+    fxr = FX(ev, sw, sh)                                               # v1.30
     caps, delay = [], T["caption_delay_s"]
     for i, (ln, (t0, t1)) in enumerate(zip(story["lines"], marks)):
         nxt = marks[i + 1][0] if i + 1 < len(marks) else total + 1
@@ -812,6 +880,7 @@ def render(story_path, out_path):
             c = F["overlays"]["title_word"]["center"]
             x, y = int(c[0] * sw - tw / 2), int(c[1] * sh - th / 2)
             st[y:y + th, x:x + tw] = (st[y:y + th, x:x + tw] * (1 - al) + rgb * al).astype(np.uint8)
+        st = fxr.apply(st, t)                                          # v1.30: punch, shake, glitch, flash, scratches
         if i >= n - T["end_black_frames"]:
             st[:] = 0                                                  # the last frames: black, the caption stays
         under = F["captions"]["boxed"].get("place") == "under_stage"   # v1.22 (Andrii, Nov 24: 'постав зразу під фото'): the caption sits on the black below the picture

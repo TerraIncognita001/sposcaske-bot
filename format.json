@@ -538,5 +538,31 @@
   "maxrate": "6M",
   "bufsize": "12M",
   "_why": "v1.01: grain makes crf 18 heavy (36 MB a minute); a 110 s video must stay under the 100 MB file limit of the preview branch"
+ },
+ "fx": {
+  "_about": "v1.30 demo (Andrii, Nov 30: 'більше спецефектів на відео!'): effects on the turns of the story, ours (not measured on the reference)",
+  "enabled": true,
+  "beats": [
+   "turn",
+   "rehook",
+   "flip",
+   "reveal",
+   "marker",
+   "question",
+   "moment",
+   "fact"
+  ],
+  "min_gap_s": 3.0,
+  "punch_scale": 0.07,
+  "punch_s": 0.35,
+  "shake_px": 8,
+  "shake_s": 0.5,
+  "glitch_s": 0.12,
+  "glitch_px": 12,
+  "flash": 0.25,
+  "flash_s": 0.3,
+  "scratch_p": 0.14,
+  "scratch_alpha": 0.22,
+  "whoosh_under_voice_db": 5
  }
 }
