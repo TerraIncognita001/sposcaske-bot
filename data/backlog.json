@@ -1369,6 +1369,55 @@
    "disqualified": null
   },
   {
+   "id": "the-seven-deadly-sins-and-the-four-last-things-b",
+   "kind": "artwork",
+   "wikipedia": "The Seven Deadly Sins and the Four Last Things",
+   "person": "Hieronymus Bosch",
+   "why": "from List of paintings by Hieronymus Bosch",
+   "wikidata": "Q2304870",
+   "picture": "Hieronymus_Bosch-_The_Seven_Deadly_Sins_and_the_Four_Last_Things.JPG",
+   "picture_px": 2863,
+   "score": 8,
+   "scores": {
+    "G": 2,
+    "D": 0,
+    "F": 2,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The central figure of Christ stares directly at the viewer from the center of the pupil.",
+    "D": "It is a complex, crowded composition that fails the 'one-second' readability test on a mobile screen.",
+    "F": "The realization that the decorative design is actually an unblinking, all-seeing eye is a powerful pivot.",
+    "T": "The painting creates a sense of constant, inescapable surveillance without showing physical violence against the viewer.",
+    "Y": "The 'Beware, the Lord sees' inscription directly implicates the viewer in the scene.",
+    "S": "The intense history of King Philip II keeping this painting in his bedroom creates a haunting narrative."
+   },
+   "character": {
+    "figure": "Christ in the center",
+    "threat": "Inescapable divine surveillance",
+    "feeling": "Watched",
+    "theme": "watcher"
+   },
+   "angle": {
+    "first_impression": "An ornate, circular diagram of sins and religious scenes.",
+    "detail": "the giant iris of the central eye",
+    "readings": [
+     "an artistic diagram of human morality",
+     "a divine lens tracking your every move"
+    ],
+    "question": "So, when you look at this, are you the observer or the observed?",
+    "punch": [
+     "Watch",
+     "Seeing",
+     "Caught"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
    "id": "stanczyk-matejko",
    "kind": "artwork",
    "wikipedia": "Stańczyk (painting)",
@@ -2927,6 +2976,41 @@
     "threat": "none",
     "feeling": "serenity",
     "theme": "other"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
+   "id": "basket-of-fruit-caravaggio",
+   "kind": "artwork",
+   "wikipedia": "Basket of Fruit (Caravaggio)",
+   "person": "Caravaggio",
+   "why": "from List of works by Caravaggio",
+   "wikidata": "Q2270291",
+   "picture": "Canestra_di_frutta_(Caravaggio).jpg",
+   "picture_px": 2532,
+   "score": 1,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 1,
+    "T": 0,
+    "Y": 0,
+    "S": 0
+   },
+   "reasons": {
+    "G": "No human or animal eyes exist in this still life to meet the viewer's gaze.",
+    "D": "It is a fruit arrangement set against a light, plain background with no central solitary figure.",
+    "F": "At a close look, wormholes, insect damage, and decaying leaves contradict the initial look of fresh fruit.",
+    "T": "Represents subtle decay and impermanence, but contains no threat, uncanny tension, or danger.",
+    "Y": "The viewer remains entirely outside as an observer of an inanimate still life.",
+    "S": "Lacks a dramatic narrative or legend, offering mostly technical art history and provenance."
+   },
+   "character": {
+    "figure": "basket of decaying fruit",
+    "threat": "natural decay and passage of time",
+    "feeling": "indifference",
+    "theme": "false calm"
    },
    "angle": null,
    "disqualified": null
