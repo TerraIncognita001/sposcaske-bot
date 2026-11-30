@@ -15,6 +15,19 @@ tried and rolled back.
   Bruegel, de La Tour, Moreau, Vrubel, Dore, Blake, Courbet, Gericault, Delacroix) not yet on the backlog; the judge
   scores them with the picture as before. The judge's scale is unchanged.
 
+- v1.26 = THE AUDIT AGAINST THE REFERENCE: A REAL MUSIC BED, BEAT ACCENTS, A REVEAL SWELL, THE DETAIL ON FRAME 0, A
+  SHORTER PORTRAIT, Andrii, Nov 29-30 2026 ('Роби звірку і бери зміни які вважаєш за правильні'; after the test
+  render: 'Так, викочуй v1.26 в main'): (1) `assets/music` = three CC0 dark ambient tracks from FreePD (archive.org
+  mirror; `assets/music/LICENSES.md`), picked by the reference's measured bed (centroid 551 / 969 / 904 Hz against
+  530-980, no beat, 3-4.5 dB dynamics); they replace the synthesized hum. (2) `render.build_audio`: a soft low hit on
+  every change of beat after the ident (at most one per 5 s, 8 dB under the voice; reference v4: 16 hits in 114 s),
+  and a 1.6 s riser into the flip / reveal line (reference v5). (3) `format.json` camera.static_until_voice = false
+  and `render.Camera.path` starts the drift at 0 s: the opening frame moves under the opening sound (motion over
+  0-1.5 s 0.81 -> 5.42). (4) `director.py`: every form with a `home` opens on it, and the hook's first crop is the
+  home (Jerome opened on the Virgin while the hook spoke of John's stare). (5) camera.portrait_max_s = 2.2: the
+  painter's card 3.2 -> 2.2 s ('painted by X in YEAR' loses 10-26 % of viewers in data/stats.json). Test (branch
+  test-v1.26, run 46322780413): Jerome 12/12, 55.2 s, -16.0 LUFS, 23/23 named things in frame. Not changed on
+  purpose: captions (v1.22), the voice, the letterbox, and nothing of the channel's wording or sounds.
 - v1.25 = A MANUAL SCOUT SAVES ITS TOPICS TO MAIN, Andrii, Nov 29 2026 ('1. Так, запускай 2. Так'): the step
   'save state' of `.github/workflows/video.yml` now runs for MODE=scout too, so `data/backlog.json` from a manual
   scout is committed to `main`. Before, only the scheduled Sunday scout saved it; a manual one went only to the

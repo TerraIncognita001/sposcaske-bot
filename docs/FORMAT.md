@@ -407,3 +407,11 @@ captioned one beat at a time.
 The director now computes what a framing really shows with the renderer's own arithmetic, so "the camera is already
 on it" means the audit would accept it. Before, a named word could pass the director and fail the audit (Nov 14:
 'Jane' with the camera on her hand; 'throne'). A script carries the picture's aspect (`lead.aspect`) for this.
+
+## 20. The audit of Nov 29 (v1.26): what changed against the measurements above
+- Bed: three CC0 tracks (`assets/music/LICENSES.md`) instead of the synthesized hum; the level stays 14 dB under the voice.
+- Accents: a soft low hit on every change of beat after the ident (`audio.beat_accents`), plus a 1.6 s swell into the
+  flip / reveal (`audio.reveal_swell`); the reference's v4 and v5 measured that density.
+- Opening: the camera drifts from frame 0 (`camera.static_until_voice` false) on the script's `home` detail in every form.
+- The painter's card: at most 2.2 s (`camera.portrait_max_s`).
+

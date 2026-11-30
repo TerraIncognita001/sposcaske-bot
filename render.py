@@ -198,7 +198,8 @@ def beat_times(story, marks):
         for c in cues(ln):
             if "image" in c:
                 nxt = marks[i + 1][0] if i + 1 < len(marks) else t1 + 0.3
-                ev["image_shots"].append((cue_time(c, ln["say"], t0, t1) - 0.08, nxt - 0.03, c["image"]))
+                a_ = cue_time(c, ln["say"], t0, t1) - 0.08
+                ev["image_shots"].append((a_, min(nxt - 0.03, a_ + F["camera"].get("portrait_max_s", 99)), c["image"]))    # v1.26: the painter at most 2.2 s ('painted by X' lost 10-26 % of viewers)
     ev["white"] = [s[1] for s in ev["image_shots"]]
     return ev
 
@@ -268,7 +269,8 @@ class Camera:
         full = self.rect("full")
         op = self.story.get("open") if self.scene == "main" else None  # v1.12: the frame the video opens on (the reference's Fallen Angel opens on the eye, not on the picture)
         first = self.rect(op) if op in self.focus else full
-        cur, base, t_arr, push, k, active, start, rects = first, first, marks[0][0], first is full, 0, None, None, []
+        t0_ = 0.0 if not C.get("static_until_voice", True) else marks[0][0]    # v1.26: the opening frame breathes from frame 0
+        cur, base, t_arr, push, k, active, start, rects = first, first, t0_, first is full, 0, None, None, []
         for i in range(n):
             t = i / FPS
             while k < len(mv) and mv[k]["t"] <= t:
@@ -660,6 +662,19 @@ def build_audio(story, clips, marks, total, ev, work):
     for ln, (t0, _) in zip(story["lines"], marks):
         if ln.get("accent"):
             place(low_hit(), t0 - 0.05, -A["accent_under_voice_db"])
+    BA, RS, last, prev = A.get("beat_accents"), A.get("reveal_swell"), -99.0, None    # v1.26: a soft hit on every turn of beat, a swell into the flip (reference v4, v5)
+    hits = [t0 for ln, (t0, _) in zip(story["lines"], marks) if ln.get("accent")]
+    for ln, (t0, _) in zip(story["lines"], marks):
+        b_ = ln.get("beat")
+        if BA and b_ != prev and b_ not in ("hook", "ident") and t0 > ev["ident_start"] + 2 and t0 - last >= BA["min_gap_s"] \
+                and all(abs(t0 - h) >= BA["min_gap_s"] for h in hits):
+            place(low_hit(), t0 - 0.05, -BA["under_voice_db"])
+            last = t0
+        if RS and b_ != prev and b_ in RS["beats"] and t0 > ev["ident_start"] + 2:
+            sw = riser(RS["dur_s"])
+            i0 = max(0, int((t0 - RS["dur_s"] - 0.05) * SR))
+            fx[i0:i0 + len(sw)] += (sw * vr / rms(sw[-int(0.25 * SR):]) * 10 ** (-RS["end_under_voice_db"] / 20))[:n - i0]
+        prev = b_
 
     t_music = ev["ident_start"] + A["music"]["start_after_ident_start_s"]
     lib = sorted((ROOT / "assets/music").glob("*.mp3"))
