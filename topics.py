@@ -11,7 +11,7 @@ watched videos) -> Wikipedia and Commons (the article exists, it has facts, its 
 threat without violence, "you", a story with a name; total 1-10, and the ANGLE the video should take).
 writer.py makes only topics of 7 and more, the highest first, and builds the script on the judge's angle.
 """
-import argparse, base64, json, re, sys
+import argparse, base64, json, re, sys, time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -143,8 +143,9 @@ if __name__ == "__main__":
                 save(b)
         b, used = load()
     if a.scout:
-        have = {t["wikipedia"].lower() for t in b["topics"]}
-        prompt = (ROOT / "prompts/scout.txt").read_text(encoding="utf-8").replace("{N}", str(a.scout)).replace("{AVOID}", "; ".join(sorted(t["wikipedia"] for t in b["topics"])))
+        rejected = b.setdefault("rejected", [])                          # v1.29 (Andrii, Nov 30: 'так, роби запам'ятовування відхилених тем'): refused before judging, kept so
+        have = {t["wikipedia"].lower() for t in b["topics"]} | {r["wikipedia"].lower() for r in rejected}    # neither Gemini nor the lists bring them again
+        prompt = (ROOT / "prompts/scout.txt").read_text(encoding="utf-8").replace("{N}", str(a.scout)).replace("{AVOID}", "; ".join(sorted({t["wikipedia"] for t in b["topics"]} | {r["wikipedia"] for r in rejected})))
         n_gem = (a.scout + 1) // 2                                     # v1.26: half from Gemini, half from the masters' lists of works
         c = gemini(prompt.replace(f"Give {a.scout} candidates", f"Give {n_gem} candidates"), lambda d: isinstance(d.get("candidates"), list) and len(d["candidates"]) >= 3, purpose="scout")
         cands = c["candidates"][:n_gem] + list_candidates(a.scout - n_gem, set(have), len(b["topics"]))
@@ -156,6 +157,10 @@ if __name__ == "__main__":
             j, why = judge(t, work)
             if j is None:
                 print(f"rejected {cand['wikipedia']}: {why}")
+                if not re.search(r"Gemini unavailable|timed out|download|licence unknown|Wikipedia: 0 fact", str(why)):    # v1.29: a refusal of the topic itself, not a passing failure
+                    rejected.append({"wikipedia": cand["wikipedia"], "why": str(why)[:160], "on": time.strftime("%Y-%m-%d")})
+                    have.add(cand["wikipedia"].lower())
+                    save(b)
                 continue
             if j["wikipedia"].lower() in have:
                 continue

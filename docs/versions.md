@@ -5,6 +5,13 @@ The system is taken from the warehouse `ww2-bot` (Andrii, 2026-11-13: 'візь�
 Andrii, date ('his words'): what changed, the numbers, why`. Search here before changing a behaviour: it may have been
 tried and rolled back.
 
+- v1.29 = THE SCOUT REMEMBERS WHAT IT REFUSED, Andrii, Nov 30 2026 ('так, роби запам'ятовування відхилених тем').
+  Why: Gemini kept proposing topics refused before judging (Isabella and the Pot of Basil, 432 px, came in three
+  scouts running; What Is Truth? twice), each taking a place of the 10-20 candidates. Now a refusal of the topic itself
+  (a small or unfree picture, a stub) goes to `data/backlog.json` "rejected" with its reason and date; those titles
+  join the scout prompt's AVOID list and are skipped from the masters' lists too. A passing failure (Gemini busy, a
+  download, an unknown licence, a Wikipedia answer with no facts) is not remembered. Tested on a copy of the backlog.
+
 - v1.28 = ONLY THE MASTERS OF THE DARK, Andrii, Nov 30 2026 ('Так'). Why: the v1.27 test (run 46408402092) judged
   real paintings from the lists at last, but calm ones: Monet's Water Lilies 1, Truth, Time and History 3, Bruegel's
   Conversion of Paul 4. `topics.MASTER_LISTS` keeps 13 painters of the dark (Caravaggio, Ribera, Goya, Bosch, Repin,
