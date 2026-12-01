@@ -1,0 +1,137 @@
+{
+ "total": 47.35104308390024,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.19,
+   "beat": "hook",
+   "say": "She is looking back at you,"
+  },
+  {
+   "t0": 3.41,
+   "t1": 5.08,
+   "beat": "hook",
+   "say": "and Rome called her guilty."
+  },
+  {
+   "t0": 5.73,
+   "t1": 7.17,
+   "beat": "loop",
+   "say": "It looks like a quiet girl"
+  },
+  {
+   "t0": 7.17,
+   "t1": 8.24,
+   "beat": "loop",
+   "say": "in a white turban."
+  },
+  {
+   "t0": 8.84,
+   "t1": 10.21,
+   "beat": "tour",
+   "say": "Soft white robes."
+  },
+  {
+   "t0": 10.81,
+   "t1": 11.81,
+   "beat": "tour",
+   "say": "Parted lips."
+  },
+  {
+   "t0": 12.41,
+   "t1": 14.81,
+   "beat": "tour",
+   "say": "And eyes that turn back over her shoulder."
+  },
+  {
+   "t0": 15.41,
+   "t1": 17.65,
+   "beat": "who",
+   "say": "It was long credited to Guido Reni."
+  },
+  {
+   "t0": 18.25,
+   "t1": 20.57,
+   "beat": "stakes",
+   "say": "Her name was Beatrice Cenci,"
+  },
+  {
+   "t0": 20.79,
+   "t1": 23.07,
+   "beat": "stakes",
+   "say": "and the Pope's court had her executed."
+  },
+  {
+   "t0": 24.07,
+   "t1": 25.85,
+   "beat": "rehook",
+   "say": "So why paint her like a saint?"
+  },
+  {
+   "t0": 26.45,
+   "t1": 27.51,
+   "beat": "fact",
+   "say": "She wears white,"
+  },
+  {
+   "t0": 27.73,
+   "t1": 29.1,
+   "beat": "fact",
+   "say": "like a Roman sibyl,"
+  },
+  {
+   "t0": 29.32,
+   "t1": 30.72,
+   "beat": "fact",
+   "say": "to win our sympathy."
+  },
+  {
+   "t0": 31.32,
+   "t1": 32.71,
+   "beat": "fact",
+   "say": "A legend with no proof says"
+  },
+  {
+   "t0": 32.71,
+   "t1": 35.1,
+   "beat": "fact",
+   "say": "the painter saw her the day before."
+  },
+  {
+   "t0": 35.7,
+   "t1": 37.62,
+   "beat": "fact",
+   "say": "Dickens wrote that her history"
+  },
+  {
+   "t0": 37.62,
+   "t1": 38.99,
+   "beat": "fact",
+   "say": "is written in her dying face."
+  },
+  {
+   "t0": 39.59,
+   "t1": 41.0,
+   "beat": "flip",
+   "say": "She does not plead,"
+  },
+  {
+   "t0": 41.22,
+   "t1": 42.48,
+   "beat": "flip",
+   "say": "she just looks back."
+  },
+  {
+   "t0": 43.28,
+   "t1": 44.66,
+   "beat": "question",
+   "say": "So is she guilty,"
+  },
+  {
+   "t0": 44.88,
+   "t1": 47.0,
+   "beat": "question",
+   "say": "or the girl Rome needed to blame?"
+  }
+ ]
+}
