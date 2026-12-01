@@ -1,0 +1,377 @@
+{
+ "id": "the-seven-deadly-sins-and-the-four-last-things-b",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "What if ___?",
+ "closer": "either_or",
+ "detail": "pupil",
+ "home": "eye",
+ "subject": {
+  "title": "The Seven Deadly Sins and the Four Last Things",
+  "creator": "Hieronymus Bosch",
+  "year": 1500,
+  "wikidata": "Q2304870"
+ },
+ "lead": {
+  "commons": "Hieronymus_Bosch-_The_Seven_Deadly_Sins_and_the_Four_Last_Things.JPG",
+  "width_px": 3840,
+  "aspect": 1.1729,
+  "px": 2863,
+  "license": "Public domain",
+  "credit": "Hieronymus Bosch- The Seven Deadly Sins and the Four Last Things — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Hieronymus Bosch",
+  "credit": "Portrait of Hieronymus Bosch — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "table",
+    "panel"
+   ]
+  },
+  {
+   "name": "circle",
+   "box": [
+    0.19,
+    0.15,
+    0.81,
+    0.83
+   ],
+   "words": [
+    "chart",
+    "circle"
+   ]
+  },
+  {
+   "name": "eye",
+   "box": [
+    0.35,
+    0.33,
+    0.57,
+    0.63
+   ],
+   "words": [
+    "centre",
+    "rays",
+    "eye"
+   ]
+  },
+  {
+   "name": "pupil",
+   "box": [
+    0.45,
+    0.44,
+    0.525,
+    0.535
+   ],
+   "words": [
+    "pupil",
+    "christ"
+   ]
+  },
+  {
+   "name": "motto",
+   "box": [
+    0.43,
+    0.525,
+    0.545,
+    0.59
+   ],
+   "words": [
+    "latin",
+    "beware"
+   ]
+  },
+  {
+   "name": "wrath",
+   "box": [
+    0.35,
+    0.67,
+    0.6,
+    0.86
+   ],
+   "words": [
+    "woman",
+    "fighting",
+    "bottom"
+   ]
+  },
+  {
+   "name": "pride",
+   "box": [
+    0.58,
+    0.5,
+    0.78,
+    0.69
+   ],
+   "words": [
+    "mirror"
+   ]
+  },
+  {
+   "name": "death",
+   "box": [
+    0.045,
+    0.05,
+    0.26,
+    0.29
+   ],
+   "words": [
+    "death",
+    "deathbed"
+   ]
+  },
+  {
+   "name": "hell",
+   "box": [
+    0.045,
+    0.7,
+    0.26,
+    0.95
+   ],
+   "words": [
+    "hell"
+   ]
+  },
+  {
+   "name": "judgment",
+   "box": [
+    0.74,
+    0.05,
+    0.955,
+    0.3
+   ],
+   "words": [
+    "judgment"
+   ]
+  },
+  {
+   "name": "heaven",
+   "box": [
+    0.74,
+    0.7,
+    0.955,
+    0.95
+   ],
+   "words": [
+    "heaven"
+   ]
+  }
+ ],
+ "punch": "WATCHING",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "What if this whole painting is one giant eye, and it's watching?",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "eye",
+     "to": "eye"
+    },
+    {
+     "on": "watching",
+     "to": "pupil"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is The Seven Deadly Sins and the Four Last Things, painted by Hieronymus Bosch or a follower around 1500.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see a round chart of sins, like a lesson for children.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "chart",
+     "to": "circle"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "Seven sins fill the big circle, with Death, Judgment, Heaven and Hell in the corners.",
+   "kind": "FACT",
+   "source": 5,
+   "show": [
+    {
+     "on": "death",
+     "to": "death"
+    },
+    {
+     "on": "hell",
+     "to": "hell"
+    }
+   ]
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "At the bottom, a woman tries to stop two drunk men fighting.",
+   "kind": "FACT",
+   "source": 33,
+   "show": [
+    {
+     "on": "fighting",
+     "to": "wrath"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at the centre.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "centre",
+     "to": "eye"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "Golden rays, and a dark pupil.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "pupil",
+     "to": "pupil"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to art historians, the centre is the eye of God, with Christ rising in its pupil.",
+   "kind": "FACT",
+   "source": 6,
+   "show": [
+    {
+     "on": "christ",
+     "to": "pupil"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "Under it, the Latin says: beware, beware, the Lord sees.",
+   "kind": "FACT",
+   "source": 7,
+   "show": [
+    {
+     "on": "beware",
+     "to": "motto"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "King Philip the Second hung it in his own bedroom.",
+   "kind": "FACT",
+   "source": 15
+  },
+  {
+   "slot": "T8",
+   "text": "It isn't a chart you read.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T8",
+   "text": "It's an eye that reads you.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "eye",
+     "to": "pupil"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So are you looking at the painting, or is it looking at you?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "you",
+     "to": "pupil"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Hieronymus": "hee-ro-nee-mus"
+ },
+ "meta": {
+  "title": "A king slept under this eye of God",
+  "description": "The Seven Deadly Sins and the Four Last Things, attributed to Hieronymus Bosch or a follower, around 1500, Museo del Prado. The centre is the eye of God: 'Beware, beware, the Lord sees'. Philip II kept it in his bedroom. #history #art",
+  "tags": [
+   "Bosch",
+   "Seven Deadly Sins",
+   "Four Last Things",
+   "Prado",
+   "eye of God",
+   "art history",
+   "Early Netherlandish"
+  ],
+  "question": "Are you looking at it, or is it looking at you?"
+ },
+ "sources": [
+  {
+   "claim": "The Seven Deadly Sins and the Four Last Things is a painting attributed to the Early Netherlandish artist Hieronymus Bosch or to a follower of his, completed around 1500 or later.",
+   "url": "https://en.wikipedia.org/wiki/The_Seven_Deadly_Sins_and_the_Four_Last_Things",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "Four small circles, detailing the four last things—Death, Judgment, Heaven, and Hell—surround a larger circle in which the seven deadly sins are depicted: wrath at the bottom, then (proceeding clockwi",
+   "url": "https://en.wikipedia.org/wiki/The_Seven_Deadly_Sins_and_the_Four_Last_Things",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "Wrath (ira): A woman attempts to break up a fight between two drunken peasants.",
+   "url": "https://en.wikipedia.org/wiki/The_Seven_Deadly_Sins_and_the_Four_Last_Things",
+   "note": "sentence T4"
+  },
+  {
+   "claim": "At the centre of the large circle, which is said to represent the eye of God, is a \"pupil\" in which Christ can be seen emerging from his tomb.",
+   "url": "https://en.wikipedia.org/wiki/The_Seven_Deadly_Sins_and_the_Four_Last_Things",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "Below this image is the Latin inscription Cave cave d[omi]n[u]s videt (\"Beware, Beware, The Lord Sees\").",
+   "url": "https://en.wikipedia.org/wiki/The_Seven_Deadly_Sins_and_the_Four_Last_Things",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "It was his favourite Bosch painting and it hung in his own bedroom in El Escorial.",
+   "url": "https://en.wikipedia.org/wiki/The_Seven_Deadly_Sins_and_the_Four_Last_Things",
+   "note": "sentence T7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-01"
+}
