@@ -1,0 +1,318 @@
+{
+ "id": "portrait-of-beatrice-cenci-reni",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "She ___",
+ "closer": "either_or",
+ "detail": "eyes",
+ "home": "face",
+ "subject": {
+  "title": "Portrait of Beatrice Cenci",
+  "creator": "Guido Reni",
+  "year": null,
+  "wikidata": "Q28113316"
+ },
+ "lead": {
+  "commons": "01_Portret_Beatrice_Cenci.jpg",
+  "width_px": 3840,
+  "aspect": 0.7518,
+  "px": 2539,
+  "license": "Public domain",
+  "credit": "01 Portret Beatrice Cenci — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Guido Reni",
+  "credit": "Portrait of Guido Reni — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "portrait"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.36,
+    0.27,
+    0.64,
+    0.53
+   ],
+   "words": [
+    "face",
+    "girl"
+   ]
+  },
+  {
+   "name": "eyes",
+   "box": [
+    0.38,
+    0.3,
+    0.6,
+    0.39
+   ],
+   "words": [
+    "eyes"
+   ]
+  },
+  {
+   "name": "mouth",
+   "box": [
+    0.39,
+    0.43,
+    0.5,
+    0.48
+   ],
+   "words": [
+    "mouth",
+    "lips"
+   ]
+  },
+  {
+   "name": "turban",
+   "box": [
+    0.35,
+    0.11,
+    0.84,
+    0.42
+   ],
+   "words": [
+    "turban"
+   ]
+  },
+  {
+   "name": "robe",
+   "box": [
+    0.09,
+    0.53,
+    0.93,
+    1.0
+   ],
+   "words": [
+    "robes",
+    "shoulder"
+   ]
+  }
+ ],
+ "punch": "GUILTY",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "She is looking back at you, and Rome called her guilty.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "looking",
+     "to": "face"
+    },
+    {
+     "on": "guilty",
+     "to": "eyes"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "It looks like a quiet girl in a white turban.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "girl",
+     "to": "face"
+    },
+    {
+     "on": "turban",
+     "to": "turban"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "Soft white robes.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "robes",
+     "to": "robe"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "Parted lips.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "lips",
+     "to": "mouth"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "And eyes that turn back over her shoulder.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "eyes",
+     "to": "eyes"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "It was long credited to Guido Reni.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "H5",
+   "text": "Her name was Beatrice Cenci, and the Pope's court had her executed.",
+   "kind": "FACT",
+   "source": 3,
+   "show": [
+    {
+     "on": "name",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H6",
+   "text": "So why paint her like a saint?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "saint",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "She wears white, like a Roman sibyl, to win our sympathy.",
+   "kind": "FACT",
+   "source": 5,
+   "show": [
+    {
+     "on": "white",
+     "to": "robe"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "A legend with no proof says the painter saw her the day before.",
+   "kind": "FACT",
+   "source": 10,
+   "show": [
+    {
+     "on": "painter",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "Dickens wrote that her history is written in her dying face.",
+   "kind": "FACT",
+   "source": 16,
+   "show": [
+    {
+     "on": "face",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "She does not plead, she just looks back.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "looks",
+     "to": "eyes"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So is she guilty, or the girl Rome needed to blame?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "guilty",
+     "to": "eyes"
+    },
+    {
+     "on": "girl",
+     "to": "face"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Cenci": "chen-chee",
+  "Reni": "reh-nee",
+  "Beatrice": "beh-ah-tree-cheh"
+ },
+ "meta": {
+  "title": "Rome executed her, and she still looks back",
+  "description": "Portrait of Beatrice Cenci, long credited to Guido Reni and now to Ginevra Cantofoli, Palazzo Barberini, Rome. Beatrice was executed by the papal authorities; Dickens saw her history written in her face. #history #art",
+  "tags": [
+   "Beatrice Cenci",
+   "Guido Reni",
+   "Ginevra Cantofoli",
+   "Palazzo Barberini",
+   "Rome",
+   "art history",
+   "baroque"
+  ],
+  "question": "Guilty, or the girl Rome needed to blame?"
+ },
+ "sources": [
+  {
+   "claim": "The Portrait of Beatrice Cenci is a painting once attributed to the Italian Baroque painter Guido Reni but now to Ginevra Cantofoli.",
+   "url": "https://en.wikipedia.org/wiki/Portrait_of_Beatrice_Cenci",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "The painting dealt with a controversial topic of Beatrice Cenci, a woman who was executed by Papal authorities, specifically Pope Clement VIII Aldobrandini.",
+   "url": "https://en.wikipedia.org/wiki/Portrait_of_Beatrice_Cenci",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "She is depicted in the white robes of a Roman Sybil or perhaps a vestal virgin, evoking sympathy.",
+   "url": "https://en.wikipedia.org/wiki/Portrait_of_Beatrice_Cenci",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "Traditions with no factual documentation claim Reni entered her cell the day prior to the execution, or saw her on the way to the scaffold.",
+   "url": "https://en.wikipedia.org/wiki/Portrait_of_Beatrice_Cenci",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "\"The History is written in the Painting,\" Charles Dickens had responded to it in his Pictures from Italy, \"written, in the dying girl's face, by Nature's own hand.\"\" References",
+   "url": "https://en.wikipedia.org/wiki/Portrait_of_Beatrice_Cenci",
+   "note": "sentence H7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-01"
+}

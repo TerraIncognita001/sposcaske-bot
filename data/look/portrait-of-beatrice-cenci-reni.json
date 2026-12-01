@@ -1,0 +1,80 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "portrait"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.36,
+    0.27,
+    0.64,
+    0.53
+   ],
+   "words": [
+    "face",
+    "girl"
+   ]
+  },
+  {
+   "name": "eyes",
+   "box": [
+    0.38,
+    0.3,
+    0.6,
+    0.39
+   ],
+   "words": [
+    "eyes"
+   ]
+  },
+  {
+   "name": "mouth",
+   "box": [
+    0.39,
+    0.43,
+    0.5,
+    0.48
+   ],
+   "words": [
+    "mouth",
+    "lips"
+   ]
+  },
+  {
+   "name": "turban",
+   "box": [
+    0.35,
+    0.11,
+    0.84,
+    0.42
+   ],
+   "words": [
+    "turban"
+   ]
+  },
+  {
+   "name": "robe",
+   "box": [
+    0.09,
+    0.53,
+    0.93,
+    1.0
+   ],
+   "words": [
+    "robes",
+    "shoulder"
+   ]
+  }
+ ],
+ "summary": "A young woman in a white turban and loose white robes turns her head back over her shoulder toward the viewer, brown hair falling at her neck, against a dark background; her eyes are wide and sad, her lips slightly parted."
+}
