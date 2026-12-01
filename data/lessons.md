@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-11-30T21:21Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-01T01:49Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 28 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -34,26 +34,26 @@ Learning is **ON**: 28 videos counted (on at 8 videos public for 3 days; a value
 | 2026-11-25 15:00 | 494 | 0.504 | 51.95000000000001 | 11.25 | Her eyes are rimmed with red, and they never stop watching. | 4.2 s −30.7 % [hook: and they never stop watching.]; 8.8 s −8.9 % [loop: Everyone sees a harmless old woman in a bonnet.]; 51.5 s −3.2 % [question: or still watching you with envy?] |
 | 2026-11-26 02:00 | 65 | 0.444 | 87.85 | 10.72 | This man is looking at his own son, and searching for mercy. | 3.5 s −13.0 % [hook: This man is looking at his own son,]; 6.4 s −8.7 % [ident: This is Peter the Great Interrogating the Tsarevich Alexei,]; 7.6 s −8.7 % [ident: This is Peter the Great Interrogating the Tsarevich Alexei,] |
 | 2026-11-26 15:00 | 122 | 0.388 | 293.7 | 13.01 | The severed head in this boy's hand wears the painter's face. | 3.8 s −29.8 % [hook: in this boy's hand wears the painter's face.]; 8.0 s −10.6 % [loop: Everyone sees a hero with his trophy.]; 16.6 s −4.3 % [who: Caravaggio painted his own face on Goliath.] |
-| 2026-11-27 02:00 | 184 | 0.5 | 43.96 | 11.42 | What if the witch pouring this poison is secretly sorry? | 5.1 s −27.1 % [hook: this poison is secretly sorry?]; 8.4 s −27.2 % [ident: painted by John William Waterhouse in 1892.]; 43.9 s −7.2 % [fact: who cannot help what she is doing.] |
+| 2026-11-27 02:00 | 184 | 0.503 | 43.96 | 11.46 | What if the witch pouring this poison is secretly sorry? | 5.1 s −27.1 % [hook: this poison is secretly sorry?]; 8.4 s −27.2 % [ident: painted by John William Waterhouse in 1892.]; 43.9 s −7.2 % [fact: who cannot help what she is doing.] |
 | 2026-11-27 15:00 | 227 | 0.375 | 49.5 | 8.71 | The angel in this room has no face, only light. | 3.2 s −39.5 % [hook: The angel in this room has no face,]; 7.4 s −16.1 % [loop: Everyone sees a gentle holy scene.]; 12.1 s −9.9 % [tour: Her hands are clenched together.] |
 | 2026-11-28 02:00 | 88 | 0.271 | 51.739999999999995 | 6.49 | What if these flying witches are really dressed by the church? | 5.7 s −20.0 % [ident: This is Witches' Flight,]; 9.7 s −10.0 % [ident: painted by Francisco Goya in 1798.]; 38.1 s −20.0 % [fact: Goya turned the religious tribunals' accusations back on themselves.] |
-| 2026-11-28 15:00 | 379 | 0.474 | 59.599999999999994 | 11.21 | This lonely man is not praying, he is getting ready to fight. | 3.4 s −2.0 % [hook: This lonely man is not praying,]; 4.5 s −50.3 % [hook: he is getting ready to fight.]; 28.3 s −2.6 % [stakes: Why would a collector pay] |
-| 2026-11-29 02:00 | 266 | 0.519 | 45.92 | 10.28 | What if this famous vampire is really just a kiss? | — |
-| 2026-11-29 15:00 | 544 | — | — | 6.53 | This man stands in front of everyone, and he is alone. | — |
-| 2026-11-30 02:00 | 44 | — | — | 4.04 | Why does this clown's party end in blood? | — |
-| 2026-11-30 15:00 | 42 | — | — | 3.83 | He is watching a trick, and his purse is being stolen. | — |
+| 2026-11-28 15:00 | 380 | 0.474 | 59.599999999999994 | 11.21 | This lonely man is not praying, he is getting ready to fight. | 3.4 s −2.0 % [hook: This lonely man is not praying,]; 4.5 s −50.3 % [hook: he is getting ready to fight.]; 28.3 s −2.6 % [stakes: Why would a collector pay] |
+| 2026-11-29 02:00 | 269 | 0.519 | 45.92 | 10.28 | What if this famous vampire is really just a kiss? | — |
+| 2026-11-29 15:00 | 565 | — | — | 6.56 | This man stands in front of everyone, and he is alone. | — |
+| 2026-11-30 02:00 | 67 | — | — | 4.49 | Why does this clown's party end in blood? | — |
+| 2026-11-30 15:00 | 94 | — | — | 4.74 | He is watching a trick, and his purse is being stolen. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
-**form**: emotion ×1.15 (n=4, mean 12.5); twist ×1.03 (n=9, mean 11.18); hold ×1.0 (n=6, mean 10.85); riddle ×0.91 (n=9, mean 9.88)
+**form**: emotion ×1.15 (n=4, mean 12.5); twist ×1.03 (n=9, mean 11.19); hold ×1.0 (n=6, mean 10.85); riddle ×0.91 (n=9, mean 9.88)
 
-**hook_frame**: reason ×1.0 (n=1, mean 12.16); may_hide ×1.09 (n=3, mean 11.91); detail_most_miss ×1.0 (n=2, mean 11.32); something_about ×1.01 (n=4, mean 11.02); what_if ×1.0 (n=5, mean 10.92); this_x ×1.0 (n=4, mean 10.91); other ×1.0 (n=6, mean 10.85); why ×1.0 (n=1, mean 9.6); about_to ×1.0 (n=2, mean 8.58)
+**hook_frame**: reason ×1.0 (n=1, mean 12.16); may_hide ×1.09 (n=3, mean 11.91); detail_most_miss ×1.0 (n=2, mean 11.32); something_about ×1.01 (n=4, mean 11.02); what_if ×1.0 (n=5, mean 10.93); this_x ×1.0 (n=4, mean 10.91); other ×1.0 (n=6, mean 10.85); why ×1.0 (n=1, mean 9.6); about_to ×1.0 (n=2, mean 8.58)
 
 **closer**: either_or ×1.02 (n=20, mean 11.15); open ×0.99 (n=7, mean 10.78)
 
 **kind**: artwork ×1.02 (n=27, mean 11.05)
 
-**theme**: watcher ×1.13 (n=6, mean 12.3);  holy or feared ×1.0 (n=1, mean 12.16); pact ×1.0 (n=1, mean 12.0); fallen ×1.04 (n=3, mean 11.3); false calm ×0.99 (n=10, mean 10.73); last moment ×1.0 (n=1, mean 10.72); holy or feared ×0.9 (n=3, mean 9.85); innocence in danger ×1.0 (n=2, mean 9.52)
+**theme**: watcher ×1.13 (n=6, mean 12.3);  holy or feared ×1.0 (n=1, mean 12.16); pact ×1.0 (n=1, mean 12.0); fallen ×1.04 (n=3, mean 11.3); false calm ×0.99 (n=10, mean 10.73); last moment ×1.0 (n=1, mean 10.72); holy or feared ×0.91 (n=3, mean 9.86); innocence in danger ×1.0 (n=2, mean 9.52)
 
 **century**: 17th ×1.16 (n=3, mean 12.61); 16th ×1.04 (n=6, mean 11.28); 19th ×0.95 (n=12, mean 10.31); 18th ×1.0 (n=2, mean 9.62)
 
