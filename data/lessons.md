@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-01T21:20Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-01T21:24Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 30 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -9,7 +9,7 @@ Learning is **ON**: 30 videos counted (on at 8 videos public for 3 days; a value
 | public (UTC) | views | stayed | avg % viewed | score | hook | where viewers left |
 |---|---|---|---|---|---|---|
 | 2026-11-14 02:00 | 277 | — | 84.48 | 6.33 | This man is about to be eaten alive, and somehow he is completely calm. | — |
-| 2026-11-14 15:00 | 54 | 0.431 | 26.280000000000005 | 8.51 | What if the most beautiful angel ever painted is looking at you with pure hatred? | 4.0 s −35.7 %; 10.7 s −21.4 %; 12.7 s −7.2 % |
+| 2026-11-14 15:00 | 56 | 0.431 | 26.280000000000005 | 8.51 | What if the most beautiful angel ever painted is looking at you with pure hatred? | 4.0 s −35.7 %; 10.7 s −21.4 %; 12.7 s −7.2 % |
 | 2026-11-15 02:00 | 137 | 0.553 | 65.45 | 11.62 | There's a terrifying detail on this violin, and it explains why the painter stopped to lis | 5.5 s −25.0 % [hook: and it explains why the painter stopped to listen.]; 11.5 s −25.0 % [ident: painted by Arnold Böcklin in 1872.]; 53.4 s −8.4 % [reveal: As if the song ends when that string breaks.] |
 | 2026-11-15 15:00 | 65 | 0.429 | 80.27 | 9.53 | Something about this peaceful sleeping woman feels completely wrong, filled with hidden dr | 6.0 s −18.1 % [hook: Something about this peaceful sleeping woman feels completely wrong,]; 9.7 s −13.6 % [ident: This is The Nightmare,]; 11.5 s −13.6 % [ident: painted by Henry Fuseli in 1781.] |
 | 2026-11-16 02:00 | 1251 | 0.558 | 50.6 | 12.86 | This painting may hide something that sits in total darkness, completely awake. | 4.2 s −35.5 % [hook: that sits in total darkness,]; 9.0 s −3.0 % [ident: This is Lucifer,]; 10.3 s −7.3 % [ident: painted by Franz Stuck in 1890.] |
@@ -40,10 +40,10 @@ Learning is **ON**: 30 videos counted (on at 8 videos public for 3 days; a value
 | 2026-11-28 15:00 | 381 | 0.482 | 58.440000000000005 | 11.32 | This lonely man is not praying, he is getting ready to fight. | 4.5 s −40.7 % [hook: he is getting ready to fight.]; 28.3 s −2.3 % [stakes: Why would a collector pay]; 55.5 s −2.3 % [question: or gathering the strength to stand?] |
 | 2026-11-29 02:00 | 274 | 0.451 | 42.65 | 9.89 | What if this famous vampire is really just a kiss? | 4.4 s −55.8 % [hook: is really just a kiss?]; 13.1 s −3.4 % [usual: Everyone knows it by another name, Vampire.]; 23.5 s −4.7 % [seems: Her red hair pours over him,] |
 | 2026-11-29 15:00 | 594 | 0.449 | 60.96 | 10.71 | This man stands in front of everyone, and he is alone. | 4.3 s −9.5 % [hook: This man stands in front of everyone,]; 5.8 s −9.1 % [hook: and he is alone.]; 7.2 s −19.0 % [loop: He looks like a clown posing for a portrait.] |
-| 2026-11-30 02:00 | 176 | — | 36.98 | 5.64 | Why does this clown's party end in blood? | — |
-| 2026-11-30 15:00 | 443 | — | — | 6.47 | He is watching a trick, and his purse is being stolen. | — |
+| 2026-11-30 02:00 | 178 | — | 36.98 | 5.65 | Why does this clown's party end in blood? | — |
+| 2026-11-30 15:00 | 446 | — | — | 6.47 | He is watching a trick, and his purse is being stolen. | — |
 | 2026-12-01 02:00 | 363 | — | — | 6.3 | Something about this painting feels wrong, and it's his stare. | — |
-| 2026-12-01 15:00 | 160 | — | — | 5.48 | This painting may hide a tired old man under all that glory. | — |
+| 2026-12-01 15:00 | 162 | — | — | 5.49 | This painting may hide a tired old man under all that glory. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
