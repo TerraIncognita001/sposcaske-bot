@@ -1,0 +1,356 @@
+{
+ "id": "the-temptation-of-st-anthony-schongauer",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "Why ___?",
+ "closer": "either_or",
+ "detail": "face",
+ "home": "face",
+ "subject": {
+  "title": "The Temptation of Saint Anthony",
+  "creator": "Martin Schongauer",
+  "year": 1470,
+  "wikidata": "Q5968221"
+ },
+ "lead": {
+  "commons": "Schongauer_Anthony.jpg",
+  "width_px": 3840,
+  "aspect": 0.7535,
+  "px": 2684,
+  "license": "Public domain",
+  "credit": "Schongauer Anthony — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Martin Schongauer",
+  "credit": "Portrait of Martin Schongauer — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "print",
+    "demons",
+    "monsters",
+    "storm"
+   ]
+  },
+  {
+   "name": "anthony",
+   "box": [
+    0.28,
+    0.24,
+    0.66,
+    0.6
+   ],
+   "words": [
+    "monk",
+    "saint"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.43,
+    0.25,
+    0.53,
+    0.35
+   ],
+   "words": [
+    "face",
+    "eyes",
+    "mouth"
+   ]
+  },
+  {
+   "name": "club",
+   "box": [
+    0.18,
+    0.11,
+    0.48,
+    0.28
+   ],
+   "words": [
+    "club",
+    "stick"
+   ]
+  },
+  {
+   "name": "hairpull",
+   "box": [
+    0.42,
+    0.05,
+    0.8,
+    0.28
+   ],
+   "words": [
+    "hair",
+    "wings"
+   ]
+  },
+  {
+   "name": "fish",
+   "box": [
+    0.05,
+    0.22,
+    0.3,
+    0.48
+   ],
+   "words": [
+    "spikes",
+    "fish"
+   ]
+  },
+  {
+   "name": "scaly",
+   "box": [
+    0.57,
+    0.36,
+    0.73,
+    0.6
+   ],
+   "words": [
+    "scales",
+    "claws"
+   ]
+  },
+  {
+   "name": "book",
+   "box": [
+    0.47,
+    0.45,
+    0.53,
+    0.51
+   ],
+   "words": [
+    "book"
+   ]
+  },
+  {
+   "name": "rock",
+   "box": [
+    0.76,
+    0.72,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "rock",
+    "crag"
+   ]
+  }
+ ],
+ "punch": "CALM",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "Why does only one face in this swarm of demons stay calm?",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "face",
+     "to": "face"
+    },
+    {
+     "on": "calm",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is The Temptation of Saint Anthony, engraved by Martin Schongauer around 1470.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see a monk being torn apart by demons.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "monk",
+     "to": "anthony"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "Grotesque demons swarm around him, pulling and striking.",
+   "kind": "FACT",
+   "source": 2,
+   "show": [
+    {
+     "on": "demons",
+     "to": "main_action"
+    }
+   ]
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "Each devil is built from different animals, with scales, fur and spikes.",
+   "kind": "FACT",
+   "source": 11,
+   "show": [
+    {
+     "on": "scales",
+     "to": "scaly"
+    },
+    {
+     "on": "spikes",
+     "to": "fish"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at his face.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "face",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "His eyes are steady, and his mouth is shut.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "eyes",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to the British Museum, his hard life in the desert let him rise into the air, where the demons attacked.",
+   "kind": "FACT",
+   "source": 21,
+   "show": [
+    {
+     "on": "demons",
+     "to": "main_action"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "Vasari wrote that a young Michelangelo painted a copy of this print.",
+   "kind": "FACT",
+   "source": 31
+  },
+  {
+   "slot": "T7",
+   "text": "Schongauer was the first artist to sign all his prints with a monogram.",
+   "kind": "FACT",
+   "source": 24
+  },
+  {
+   "slot": "T8",
+   "text": "It isn't a man losing a fight.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "man",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "It's a man who has already won it.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "won",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So is he being torn apart, or is he the only one in control?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "control",
+     "to": "face"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Schongauer": "shon-gow-er",
+  "Vasari": "va-zah-ree"
+ },
+ "meta": {
+  "title": "Michelangelo copied this calm face as a boy",
+  "description": "The Temptation of Saint Anthony, engraved by Martin Schongauer around 1470-1475. Demons built from scales, fur and spikes tear at the saint, and his face stays still. Vasari says the young Michelangelo painted a copy. #history #art",
+  "tags": [
+   "Schongauer",
+   "Saint Anthony",
+   "engraving",
+   "Michelangelo",
+   "demons",
+   "art history",
+   "Northern Renaissance"
+  ],
+  "question": "Torn apart, or the only one in control?"
+ },
+ "sources": [
+  {
+   "claim": "The Temptation of Saint Anthony is an engraving by Martin Schongauer, probably created c. 1470–1475, depicting a popular scene in 15th-century art.",
+   "url": "https://en.wikipedia.org/wiki/The_Temptation_of_Saint_Anthony_(Schongauer)",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "In it, grotesque demons swarm around Saint Anthony the Great, bursting with movement and energy as the saint calmly resists their temptations or blows.",
+   "url": "https://en.wikipedia.org/wiki/The_Temptation_of_Saint_Anthony_(Schongauer)",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "The grotesque devils are illustrated with a mixture of body parts from different animals.",
+   "url": "https://en.wikipedia.org/wiki/The_Temptation_of_Saint_Anthony_(Schongauer)",
+   "note": "sentence T4"
+  },
+  {
+   "claim": "The British Museum, which owns a copy of the print, describes the hermit's ascent: \"the rigorous asceticism practised by St Anthony in the Egyptian desert allowed him to levitate in the air, where he ",
+   "url": "https://en.wikipedia.org/wiki/The_Temptation_of_Saint_Anthony_(Schongauer)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "Legacy This etching inspired many artists after Schongauer including Michelangelo, who as a boy painted a copy of the engraving, according to Giorgio Vasari.",
+   "url": "https://en.wikipedia.org/wiki/The_Temptation_of_Saint_Anthony_(Schongauer)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "Schongauer's monogram Schongauer was the first artist to sign all his prints with a monogram.",
+   "url": "https://en.wikipedia.org/wiki/The_Temptation_of_Saint_Anthony_(Schongauer)",
+   "note": "sentence T7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-02"
+}

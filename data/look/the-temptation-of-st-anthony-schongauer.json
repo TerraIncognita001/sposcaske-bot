@@ -1,0 +1,124 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "print",
+    "demons",
+    "monsters",
+    "storm"
+   ]
+  },
+  {
+   "name": "anthony",
+   "box": [
+    0.28,
+    0.24,
+    0.66,
+    0.6
+   ],
+   "words": [
+    "monk",
+    "saint"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.43,
+    0.25,
+    0.53,
+    0.35
+   ],
+   "words": [
+    "face",
+    "eyes",
+    "mouth"
+   ]
+  },
+  {
+   "name": "club",
+   "box": [
+    0.18,
+    0.11,
+    0.48,
+    0.28
+   ],
+   "words": [
+    "club",
+    "stick"
+   ]
+  },
+  {
+   "name": "hairpull",
+   "box": [
+    0.42,
+    0.05,
+    0.8,
+    0.28
+   ],
+   "words": [
+    "hair",
+    "wings"
+   ]
+  },
+  {
+   "name": "fish",
+   "box": [
+    0.05,
+    0.22,
+    0.3,
+    0.48
+   ],
+   "words": [
+    "spikes",
+    "fish"
+   ]
+  },
+  {
+   "name": "scaly",
+   "box": [
+    0.57,
+    0.36,
+    0.73,
+    0.6
+   ],
+   "words": [
+    "scales",
+    "claws"
+   ]
+  },
+  {
+   "name": "book",
+   "box": [
+    0.47,
+    0.45,
+    0.53,
+    0.51
+   ],
+   "words": [
+    "book"
+   ]
+  },
+  {
+   "name": "rock",
+   "box": [
+    0.76,
+    0.72,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "rock",
+    "crag"
+   ]
+  }
+ ],
+ "summary": "An engraving: an old bearded monk floats in the air, his face calm, while a swarm of hybrid demons with wings, scales, spikes, horns and claws pull his hair, grab his robe, and beat him with a club; a book hangs at his belt; a crag at lower right and a monogram M S at the bottom."
+}
