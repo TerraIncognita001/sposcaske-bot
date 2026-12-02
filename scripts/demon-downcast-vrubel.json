@@ -1,0 +1,327 @@
+{
+ "id": "demon-downcast-vrubel",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "Just look ___",
+ "closer": "either_or",
+ "detail": "face",
+ "home": "face",
+ "subject": {
+  "title": "The Demon Downcast",
+  "creator": "Mikhail Vrubel",
+  "year": 1901,
+  "wikidata": "Q16642752"
+ },
+ "lead": {
+  "commons": "Vrubel_Fallen_Demon.jpg",
+  "width_px": 3840,
+  "aspect": 2.8872,
+  "px": 3122,
+  "license": "CC0",
+  "credit": "Vrubel Fallen Demon — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Mikhail Vrubel",
+  "credit": "Portrait of Mikhail Vrubel — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "body",
+   "box": [
+    0.35,
+    0.3,
+    0.83,
+    0.85
+   ],
+   "words": [
+    "body",
+    "angel",
+    "demon"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.385,
+    0.4,
+    0.48,
+    0.7
+   ],
+   "words": [
+    "face",
+    "eye"
+   ]
+  },
+  {
+   "name": "crown",
+   "box": [
+    0.37,
+    0.32,
+    0.46,
+    0.5
+   ],
+   "words": [
+    "crown",
+    "stones"
+   ]
+  },
+  {
+   "name": "arms",
+   "box": [
+    0.32,
+    0.21,
+    0.5,
+    0.5
+   ],
+   "words": [
+    "arms"
+   ]
+  },
+  {
+   "name": "wings",
+   "box": [
+    0.03,
+    0.09,
+    0.48,
+    0.5
+   ],
+   "words": [
+    "wings"
+   ]
+  },
+  {
+   "name": "feathers",
+   "box": [
+    0.25,
+    0.62,
+    0.6,
+    1.0
+   ],
+   "words": [
+    "feathers",
+    "peacock"
+   ]
+  },
+  {
+   "name": "mountains",
+   "box": [
+    0.35,
+    0.0,
+    0.75,
+    0.3
+   ],
+   "words": [
+    "mountains",
+    "sunset"
+   ]
+  }
+ ],
+ "punch": "MADNESS",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "Just look at that eye, made by a man sliding into madness.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "eye",
+     "to": "face"
+    },
+    {
+     "on": "madness",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "It looks like a fallen angel crushed among the mountains.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "angel",
+     "to": "body"
+    },
+    {
+     "on": "mountains",
+     "to": "mountains"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "Broken wings.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "wings",
+     "to": "wings"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "A crown of red stones.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "crown",
+     "to": "crown"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "And peacock feathers everywhere.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "feathers",
+     "to": "feathers"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "Mikhail Vrubel painted it around 1901.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "H5",
+   "text": "On show, he still came every morning to repaint the demon.",
+   "kind": "FACT",
+   "source": 24,
+   "show": [
+    {
+     "on": "demon",
+     "to": "body"
+    }
+   ]
+  },
+  {
+   "slot": "H6",
+   "text": "So why couldn't he leave this face alone?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "face",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "His wife wrote that some days the demon looked dreadful, then sad and beautiful again.",
+   "kind": "FACT",
+   "source": 39,
+   "show": [
+    {
+     "on": "demon",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "People around him saw signs of a growing mental disorder.",
+   "kind": "FACT",
+   "source": 34
+  },
+  {
+   "slot": "H7",
+   "text": "Soon he was taken into care with a mania.",
+   "kind": "FACT",
+   "source": 40
+  },
+  {
+   "slot": "H8",
+   "text": "The demon fell, and the painter fell with him.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "demon",
+     "to": "body"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So is this a demon losing his war, or a painter losing his mind?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "demon",
+     "to": "face"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Vrubel": "vroo-bel"
+ },
+ "meta": {
+  "title": "He repainted this demon until he broke",
+  "description": "The Demon Downcast, painted by Mikhail Vrubel around 1901-1902, Tretyakov Gallery. Even on display he came every morning to repaint the demon's face; soon after, he was taken into care. #history #art",
+  "tags": [
+   "Vrubel",
+   "The Demon Downcast",
+   "Russian symbolism",
+   "Tretyakov Gallery",
+   "demon",
+   "art history",
+   "madness"
+  ],
+  "question": "A demon losing his war, or a painter losing his mind?"
+ },
+ "sources": [
+  {
+   "claim": "The Demon Downcast (Russian: Демон поверженный) is a piece by the Russian painter Mikhail Vrubel, created around 1901–1902.",
+   "url": "https://en.wikipedia.org/wiki/The_Demon_Downcast",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "While the exposition was held, Vrubel came to this painting every morning, and until the noon, while there were few visitors, he redrew the demon, wiped away and imposed dyes, changed the figure's pos",
+   "url": "https://en.wikipedia.org/wiki/The_Demon_Downcast",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "There were days when Demon was very dreadful, and later deep sadness and new beauty appeared in the expression of Demon’s face again… In general, despite the disorder, artistic ability did not leave V",
+   "url": "https://en.wikipedia.org/wiki/The_Demon_Downcast",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "In early 1902, people around Vrubel began to notice symptoms of a developing mental disorder in him.",
+   "url": "https://en.wikipedia.org/wiki/The_Demon_Downcast",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "Finally, they had to institutionalize Vrubel with a mania.",
+   "url": "https://en.wikipedia.org/wiki/The_Demon_Downcast",
+   "note": "sentence H7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-02"
+}

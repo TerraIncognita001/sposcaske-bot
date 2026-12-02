@@ -1,0 +1,107 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "body",
+   "box": [
+    0.35,
+    0.3,
+    0.83,
+    0.85
+   ],
+   "words": [
+    "body",
+    "angel",
+    "demon"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.385,
+    0.4,
+    0.48,
+    0.7
+   ],
+   "words": [
+    "face",
+    "eye"
+   ]
+  },
+  {
+   "name": "crown",
+   "box": [
+    0.37,
+    0.32,
+    0.46,
+    0.5
+   ],
+   "words": [
+    "crown",
+    "stones"
+   ]
+  },
+  {
+   "name": "arms",
+   "box": [
+    0.32,
+    0.21,
+    0.5,
+    0.5
+   ],
+   "words": [
+    "arms"
+   ]
+  },
+  {
+   "name": "wings",
+   "box": [
+    0.03,
+    0.09,
+    0.48,
+    0.5
+   ],
+   "words": [
+    "wings"
+   ]
+  },
+  {
+   "name": "feathers",
+   "box": [
+    0.25,
+    0.62,
+    0.6,
+    1.0
+   ],
+   "words": [
+    "feathers",
+    "peacock"
+   ]
+  },
+  {
+   "name": "mountains",
+   "box": [
+    0.35,
+    0.0,
+    0.75,
+    0.3
+   ],
+   "words": [
+    "mountains",
+    "sunset"
+   ]
+  }
+ ],
+ "summary": "A very wide canvas: a pale grey demon lies stretched across a heap of broken golden peacock feathers among mountains under a purple sky, his arms twisted above his head, a crown of red stones on his dark hair, one wide eye staring; huge golden wings spread behind him at left."
+}
