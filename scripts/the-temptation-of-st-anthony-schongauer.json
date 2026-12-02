@@ -36,8 +36,20 @@
     1.0
    ],
    "words": [
-    "print",
+    "print"
+   ]
+  },
+  {
+   "name": "swarm",
+   "box": [
+    0.05,
+    0.1,
+    0.9,
+    0.6
+   ],
+   "words": [
     "demons",
+    "swarm",
     "monsters",
     "storm"
    ]
@@ -191,7 +203,7 @@
    "show": [
     {
      "on": "demons",
-     "to": "main_action"
+     "to": "swarm"
     }
    ]
   },
@@ -249,7 +261,7 @@
    "show": [
     {
      "on": "demons",
-     "to": "main_action"
+     "to": "swarm"
     }
    ]
   },

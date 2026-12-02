@@ -9,8 +9,20 @@
     1
    ],
    "words": [
-    "print",
+    "print"
+   ]
+  },
+  {
+   "name": "swarm",
+   "box": [
+    0.05,
+    0.1,
+    0.9,
+    0.6
+   ],
+   "words": [
     "demons",
+    "swarm",
     "monsters",
     "storm"
    ]
