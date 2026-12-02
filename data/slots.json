@@ -290,8 +290,7 @@
    "story": "franz-von-stuck-stuck",
    "title": "The forgotten prince of art who stares at you",
    "publish_at": "2026-12-02T02:00:00Z",
-   "seconds": 57.6,
-   "comment_pending": "A teacher of genius, or a painter history chose to forget? 👇"
+   "seconds": 57.6
   },
   "E2026-12-02#1": {
    "tries": 1,
@@ -310,6 +309,15 @@
    "publish_at": "2026-12-03T02:00:00Z",
    "seconds": 59.9,
    "comment_pending": "Are you looking at it, or is it looking at you? 👇"
+  },
+  "E2026-12-03#1": {
+   "tries": 1,
+   "video": "QeRXRyh40As",
+   "story": "demon-downcast-vrubel",
+   "title": "He repainted this demon until he broke",
+   "publish_at": "2026-12-03T15:00:00Z",
+   "seconds": 49.8,
+   "comment_pending": "A demon losing his war, or a painter losing his mind? 👇"
   }
  }
 }

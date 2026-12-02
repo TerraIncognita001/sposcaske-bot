@@ -1,0 +1,131 @@
+{
+ "total": 49.823582766439905,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.07,
+   "beat": "hook",
+   "say": "Just look at that eye,"
+  },
+  {
+   "t0": 3.29,
+   "t1": 5.65,
+   "beat": "hook",
+   "say": "made by a man sliding into madness."
+  },
+  {
+   "t0": 6.3,
+   "t1": 6.8,
+   "beat": "loop",
+   "say": "It looks like"
+  },
+  {
+   "t0": 6.8,
+   "t1": 9.51,
+   "beat": "loop",
+   "say": "a fallen angel crushed among the mountains."
+  },
+  {
+   "t0": 10.11,
+   "t1": 11.27,
+   "beat": "tour",
+   "say": "Broken wings."
+  },
+  {
+   "t0": 11.87,
+   "t1": 13.62,
+   "beat": "tour",
+   "say": "A crown of red stones."
+  },
+  {
+   "t0": 14.22,
+   "t1": 16.15,
+   "beat": "tour",
+   "say": "And peacock feathers everywhere."
+  },
+  {
+   "t0": 16.75,
+   "t1": 19.75,
+   "beat": "who",
+   "say": "Mikhail Vrubel painted it around 1901."
+  },
+  {
+   "t0": 20.35,
+   "t1": 21.07,
+   "beat": "stakes",
+   "say": "On show,"
+  },
+  {
+   "t0": 21.29,
+   "t1": 24.01,
+   "beat": "stakes",
+   "say": "he still came every morning to repaint the demon."
+  },
+  {
+   "t0": 25.01,
+   "t1": 27.3,
+   "beat": "rehook",
+   "say": "So why couldn't he leave this face alone?"
+  },
+  {
+   "t0": 27.9,
+   "t1": 28.77,
+   "beat": "fact",
+   "say": "His wife wrote"
+  },
+  {
+   "t0": 28.77,
+   "t1": 30.97,
+   "beat": "fact",
+   "say": "that some days the demon looked dreadful,"
+  },
+  {
+   "t0": 31.19,
+   "t1": 33.17,
+   "beat": "fact",
+   "say": "then sad and beautiful again."
+  },
+  {
+   "t0": 33.77,
+   "t1": 35.72,
+   "beat": "fact",
+   "say": "People around him saw signs"
+  },
+  {
+   "t0": 35.72,
+   "t1": 37.36,
+   "beat": "fact",
+   "say": "of a growing mental disorder."
+  },
+  {
+   "t0": 37.96,
+   "t1": 40.43,
+   "beat": "fact",
+   "say": "Soon he was taken into care with a mania."
+  },
+  {
+   "t0": 41.03,
+   "t1": 42.16,
+   "beat": "flip",
+   "say": "The demon fell,"
+  },
+  {
+   "t0": 42.38,
+   "t1": 44.09,
+   "beat": "flip",
+   "say": "and the painter fell with him."
+  },
+  {
+   "t0": 44.89,
+   "t1": 47.23,
+   "beat": "question",
+   "say": "So is this a demon losing his war,"
+  },
+  {
+   "t0": 47.45,
+   "t1": 49.47,
+   "beat": "question",
+   "say": "or a painter losing his mind?"
+  }
+ ]
+}

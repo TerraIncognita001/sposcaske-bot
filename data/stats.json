@@ -15,7 +15,7 @@
     "writer": "hand"
    },
    "hook": "This man is about to be eaten alive, and somehow he is completely calm.",
-   "views": 277,
+   "views": 278,
    "likes": 16,
    "comments": 2,
    "score": 6.33,
@@ -54,7 +54,7 @@
     }
    },
    "hook": "What if the most beautiful angel ever painted is looking at you with pure hatred?",
-   "views": 56,
+   "views": 57,
    "likes": 1,
    "comments": 1,
    "score": 8.51,
@@ -972,7 +972,7 @@
     }
    },
    "hook": "Something about this peaceful sleeping woman feels completely wrong, filled with hidden dread.",
-   "views": 65,
+   "views": 66,
    "likes": 0,
    "comments": 1,
    "score": 9.53,
@@ -3282,7 +3282,7 @@
     }
    },
    "hook": "What if this is not a monster's scream at all, but the purest terror you have ever seen?",
-   "views": 196,
+   "views": 199,
    "likes": 11,
    "comments": 2,
    "score": 13.8,
@@ -4205,7 +4205,7 @@
     }
    },
    "hook": "This woman is famous for cruelty, and the Bible may say the exact opposite.",
-   "views": 378,
+   "views": 379,
    "likes": 9,
    "comments": 2,
    "score": 12.0,
@@ -4667,7 +4667,7 @@
     }
    },
    "hook": "This painting may hide the loneliest feeling ever given to a creature built like a god.",
-   "views": 215,
+   "views": 216,
    "likes": 10,
    "comments": 1,
    "score": 12.32,
@@ -5591,7 +5591,7 @@
     }
    },
    "hook": "Something about this girl sleeping on the dark water feels completely wrong.",
-   "views": 263,
+   "views": 264,
    "likes": 3,
    "comments": 1,
    "score": 9.78,
@@ -6515,7 +6515,7 @@
     }
    },
    "hook": "This painting may hide the quietest pain ever given to a saint.",
-   "views": 129,
+   "views": 130,
    "likes": 12,
    "comments": 1,
    "score": 10.56,
@@ -8361,7 +8361,7 @@
     }
    },
    "hook": "Every time he came home, this face was waiting above his door.",
-   "views": 354,
+   "views": 355,
    "likes": 5,
    "comments": 1,
    "score": 12.53,
@@ -9285,7 +9285,7 @@
     }
    },
    "hook": "One tiny bite just turned this boy's face to pure shock.",
-   "views": 364,
+   "views": 368,
    "likes": 7,
    "comments": 1,
    "score": 10.53,
@@ -11131,7 +11131,7 @@
     }
    },
    "hook": "The severed head in this boy's hand wears the painter's face.",
-   "views": 123,
+   "views": 124,
    "likes": 5,
    "comments": 1,
    "score": 13.02,
@@ -12058,11 +12058,11 @@
    "views": 228,
    "likes": 6,
    "comments": 1,
-   "score": 8.84,
-   "a_views": 228,
-   "a_engagedViews": 86,
-   "a_averageViewPercentage": 53.36,
-   "a_averageViewDuration": 25,
+   "score": 8.81,
+   "a_views": 226,
+   "a_engagedViews": 85,
+   "a_averageViewPercentage": 52.81,
+   "a_averageViewDuration": 24,
    "a_shares": 0,
    "a_subscribersGained": 0,
    "curve": [
@@ -12467,7 +12467,7 @@
      0.282
     ]
    ],
-   "stay": 0.377,
+   "stay": 0.376,
    "drops": [
     {
      "t": 3.2,
@@ -12517,7 +12517,7 @@
     }
    },
    "hook": "What if these flying witches are really dressed by the church?",
-   "views": 89,
+   "views": 90,
    "likes": 3,
    "comments": 1,
    "score": 6.74,
@@ -12979,7 +12979,7 @@
     }
    },
    "hook": "This lonely man is not praying, he is getting ready to fight.",
-   "views": 381,
+   "views": 382,
    "likes": 22,
    "comments": 1,
    "score": 11.32,
@@ -13441,7 +13441,7 @@
     }
    },
    "hook": "What if this famous vampire is really just a kiss?",
-   "views": 274,
+   "views": 275,
    "likes": 6,
    "comments": 3,
    "score": 9.89,
@@ -13903,7 +13903,7 @@
     }
    },
    "hook": "This man stands in front of everyone, and he is alone.",
-   "views": 594,
+   "views": 596,
    "likes": 11,
    "comments": 1,
    "score": 10.71,
@@ -14365,10 +14365,10 @@
     }
    },
    "hook": "Why does this clown's party end in blood?",
-   "views": 178,
-   "likes": 9,
+   "views": 225,
+   "likes": 11,
    "comments": 2,
-   "score": 5.65,
+   "score": 5.95,
    "a_views": 28,
    "a_engagedViews": 14,
    "a_averageViewPercentage": 36.98,
@@ -14404,10 +14404,10 @@
     }
    },
    "hook": "He is watching a trick, and his purse is being stolen.",
-   "views": 446,
-   "likes": 14,
+   "views": 660,
+   "likes": 15,
    "comments": 1,
-   "score": 6.47
+   "score": 6.76
   },
   "Je8ehBx0owQ": {
    "story": "the-vision-of-saint-jerome-parmigianino",
@@ -14437,10 +14437,10 @@
     }
    },
    "hook": "Something about this painting feels wrong, and it's his stare.",
-   "views": 363,
-   "likes": 12,
+   "views": 546,
+   "likes": 14,
    "comments": 1,
-   "score": 6.3
+   "score": 6.61
   },
   "Tg5xm66uzfY": {
    "story": "the-man-with-the-golden-helmet-rembrandt",
@@ -14470,12 +14470,44 @@
     }
    },
    "hook": "This painting may hide a tired old man under all that glory.",
-   "views": 162,
-   "likes": 7,
+   "views": 369,
+   "likes": 16,
    "comments": 2,
-   "score": 5.49
+   "score": 6.48
+  },
+  "VZOTvMKec7Y": {
+   "story": "franz-von-stuck-stuck",
+   "slot": "E2026-12-02#2",
+   "title": "The forgotten prince of art who stares at you",
+   "publish_at": "2026-12-02T02:00:00Z",
+   "seconds": 57.6,
+   "f": {
+    "kind": "artwork",
+    "form": "twist",
+    "hook_frame": "he_she",
+    "punch": "FORGOTTEN",
+    "closer": "either_or",
+    "title_pattern": "who",
+    "theme": "watcher",
+    "length": "under 60 s",
+    "writer": "claude",
+    "judge": 6,
+    "judge_scores": {
+     "G": 2,
+     "D": 2,
+     "F": 1,
+     "T": 1,
+     "Y": 0,
+     "S": 0
+    }
+   },
+   "hook": "He was the prince of art in Munich, and then he was forgotten.",
+   "views": 157,
+   "likes": 5,
+   "comments": 1,
+   "score": 5.31
   }
  },
- "read_at": "2026-12-01T21:24:37Z",
+ "read_at": "2026-12-02T10:45:53Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }
