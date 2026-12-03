@@ -1,0 +1,119 @@
+{
+ "total": 47.36897959183675,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.97,
+   "beat": "hook",
+   "say": "This man raises his hands to the light,"
+  },
+  {
+   "t0": 4.19,
+   "t1": 5.41,
+   "beat": "hook",
+   "say": "and gets pierced."
+  },
+  {
+   "t0": 6.06,
+   "t1": 8.91,
+   "beat": "loop",
+   "say": "It looks like a monk receiving a gentle blessing."
+  },
+  {
+   "t0": 9.51,
+   "t1": 11.34,
+   "beat": "tour",
+   "say": "A winged figure in the sky."
+  },
+  {
+   "t0": 11.94,
+   "t1": 13.65,
+   "beat": "tour",
+   "say": "Golden lines run from it."
+  },
+  {
+   "t0": 14.25,
+   "t1": 16.2,
+   "beat": "tour",
+   "say": "And they end in his palms and feet."
+  },
+  {
+   "t0": 16.8,
+   "t1": 19.5,
+   "beat": "who",
+   "say": "Giotto painted it around 1295,"
+  },
+  {
+   "t0": 19.72,
+   "t1": 21.34,
+   "beat": "who",
+   "say": "for a church in Pisa."
+  },
+  {
+   "t0": 21.94,
+   "t1": 23.58,
+   "beat": "stakes",
+   "say": "It dropped the stiff saints"
+  },
+  {
+   "t0": 23.58,
+   "t1": 25.34,
+   "beat": "stakes",
+   "say": "of its day for a moment of action."
+  },
+  {
+   "t0": 26.34,
+   "t1": 28.4,
+   "beat": "rehook",
+   "say": "So what is really happening to him?"
+  },
+  {
+   "t0": 29.0,
+   "t1": 30.27,
+   "beat": "fact",
+   "say": "The title names it:"
+  },
+  {
+   "t0": 30.49,
+   "t1": 32.36,
+   "beat": "fact",
+   "say": "he is receiving the stigmata."
+  },
+  {
+   "t0": 32.96,
+   "t1": 36.41,
+   "beat": "fact",
+   "say": "In 1813 Napoleon's looting took it to the Louvre."
+  },
+  {
+   "t0": 37.01,
+   "t1": 38.38,
+   "beat": "fact",
+   "say": "It was one of the paintings"
+  },
+  {
+   "t0": 38.38,
+   "t1": 39.58,
+   "beat": "fact",
+   "say": "that never went back."
+  },
+  {
+   "t0": 40.18,
+   "t1": 42.51,
+   "beat": "flip",
+   "say": "The blessing and the wound arrive together."
+  },
+  {
+   "t0": 43.31,
+   "t1": 44.68,
+   "beat": "question",
+   "say": "So is this a gift,"
+  },
+  {
+   "t0": 44.9,
+   "t1": 47.02,
+   "beat": "question",
+   "say": "or a wound that never closes?"
+  }
+ ]
+}

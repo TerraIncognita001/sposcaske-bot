@@ -510,7 +510,7 @@
     }
    },
    "hook": "There's a terrifying detail on this violin, and it explains why the painter stopped to listen.",
-   "views": 139,
+   "views": 140,
    "likes": 11,
    "comments": 1,
    "score": 11.61,
@@ -11131,7 +11131,7 @@
     }
    },
    "hook": "The severed head in this boy's hand wears the painter's face.",
-   "views": 126,
+   "views": 127,
    "likes": 5,
    "comments": 1,
    "score": 12.97,
@@ -12517,17 +12517,17 @@
     }
    },
    "hook": "What if these flying witches are really dressed by the church?",
-   "views": 90,
+   "views": 91,
    "likes": 3,
    "comments": 1,
-   "score": 6.7,
-   "a_views": 90,
+   "score": 6.74,
+   "a_views": 89,
    "a_engagedViews": 25,
    "a_averageViewPercentage": 50.49,
    "a_averageViewDuration": 28,
    "a_shares": 0,
    "a_subscribersGained": 0,
-   "stay": 0.278,
+   "stay": 0.281,
    "curve": [
     [
      0.01,
@@ -12982,10 +12982,10 @@
    "views": 382,
    "likes": 22,
    "comments": 1,
-   "score": 11.33,
-   "a_views": 383,
-   "a_engagedViews": 185,
-   "a_averageViewPercentage": 58.34,
+   "score": 11.32,
+   "a_views": 382,
+   "a_engagedViews": 184,
+   "a_averageViewPercentage": 58.59000000000001,
    "a_averageViewDuration": 33,
    "a_shares": 0,
    "a_subscribersGained": 2,
@@ -13391,7 +13391,7 @@
      0.353
     ]
    ],
-   "stay": 0.483,
+   "stay": 0.482,
    "drops": [
     {
      "t": 4.5,
@@ -13441,17 +13441,17 @@
     }
    },
    "hook": "What if this famous vampire is really just a kiss?",
-   "views": 275,
+   "views": 276,
    "likes": 6,
    "comments": 3,
-   "score": 10.06,
-   "a_views": 274,
+   "score": 10.09,
+   "a_views": 273,
    "a_engagedViews": 126,
    "a_averageViewPercentage": 41.49,
    "a_averageViewDuration": 22,
    "a_shares": 0,
    "a_subscribersGained": 0,
-   "stay": 0.46,
+   "stay": 0.462,
    "curve": [
     [
      0.01,
@@ -13903,7 +13903,7 @@
     }
    },
    "hook": "This man stands in front of everyone, and he is alone.",
-   "views": 597,
+   "views": 598,
    "likes": 11,
    "comments": 1,
    "score": 10.75,
@@ -14827,7 +14827,7 @@
     }
    },
    "hook": "He is watching a trick, and his purse is being stolen.",
-   "views": 811,
+   "views": 814,
    "likes": 18,
    "comments": 1,
    "score": 11.74,
@@ -15289,8 +15289,8 @@
     }
    },
    "hook": "Something about this painting feels wrong, and it's his stare.",
-   "views": 669,
-   "likes": 20,
+   "views": 753,
+   "likes": 21,
    "comments": 2,
    "score": 10.93,
    "a_views": 197,
@@ -15329,10 +15329,10 @@
     }
    },
    "hook": "This painting may hide a tired old man under all that glory.",
-   "views": 474,
-   "likes": 22,
+   "views": 547,
+   "likes": 23,
    "comments": 2,
-   "score": 6.73
+   "score": 6.82
   },
   "VZOTvMKec7Y": {
    "story": "franz-von-stuck-stuck",
@@ -15361,10 +15361,10 @@
     }
    },
    "hook": "He was the prince of art in Munich, and then he was forgotten.",
-   "views": 481,
-   "likes": 15,
+   "views": 530,
+   "likes": 17,
    "comments": 1,
-   "score": 6.54
+   "score": 6.64
   },
   "In2942BoPqw": {
    "story": "portrait-of-beatrice-cenci-reni",
@@ -15393,12 +15393,77 @@
     }
    },
    "hook": "She is looking back at you, and Rome called her guilty.",
-   "views": 447,
-   "likes": 12,
+   "views": 951,
+   "likes": 20,
+   "comments": 2,
+   "score": 7.12
+  },
+  "Eku55pN-39E": {
+   "story": "the-seven-deadly-sins-and-the-four-last-things-b",
+   "slot": "E2026-12-03#2",
+   "title": "A king slept under this eye of God",
+   "publish_at": "2026-12-03T02:00:00Z",
+   "seconds": 59.9,
+   "f": {
+    "kind": "artwork",
+    "form": "twist",
+    "hook_frame": "what_if",
+    "punch": "WATCHING",
+    "closer": "either_or",
+    "title_pattern": "other",
+    "theme": "watcher",
+    "century": "16th",
+    "length": "under 60 s",
+    "writer": "claude",
+    "judge": 8,
+    "judge_scores": {
+     "G": 2,
+     "D": 0,
+     "F": 2,
+     "T": 2,
+     "Y": 1,
+     "S": 1
+    }
+   },
+   "hook": "What if this whole painting is one giant eye, and it's watching?",
+   "views": 72,
+   "likes": 3,
    "comments": 1,
-   "score": 6.43
+   "score": 4.47
+  },
+  "QeRXRyh40As": {
+   "story": "demon-downcast-vrubel",
+   "slot": "E2026-12-03#1",
+   "title": "He repainted this demon until he broke",
+   "publish_at": "2026-12-03T15:00:00Z",
+   "seconds": 49.8,
+   "f": {
+    "kind": "artwork",
+    "form": "hold",
+    "hook_frame": "other",
+    "punch": "MADNESS",
+    "closer": "either_or",
+    "title_pattern": "other",
+    "theme": "fallen",
+    "century": "20th",
+    "length": "under 60 s",
+    "writer": "claude",
+    "judge": 7,
+    "judge_scores": {
+     "G": 2,
+     "D": 1,
+     "F": 1,
+     "T": 1,
+     "Y": 1,
+     "S": 1
+    }
+   },
+   "hook": "Just look at that eye, made by a man sliding into madness.",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
   }
  },
- "read_at": "2026-12-02T21:21:10Z",
+ "read_at": "2026-12-03T15:02:11Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }
