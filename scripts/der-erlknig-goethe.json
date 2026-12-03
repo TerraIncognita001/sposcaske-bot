@@ -1,0 +1,458 @@
+{
+ "id": "der-erlknig-goethe",
+ "kind": "story",
+ "form": "legend",
+ "hook_frame": "What if ___?",
+ "closer": "either_or",
+ "detail": "erlking",
+ "home": null,
+ "subject": {
+  "title": "Erlkönig",
+  "creator": "Johann Wolfgang von Goethe",
+  "year": 1782,
+  "wikidata": "Q684469"
+ },
+ "lead": {
+  "commons": "Moritz_von_Schwind_-_Der_Erlkönig_-_615_-_Österreichische_Galerie_Belvedere.jpg",
+  "width_px": 3840,
+  "aspect": 1.4545,
+  "px": 3508,
+  "license": "Public domain",
+  "credit": "Moritz von Schwind - Der Erlkönig - 615 - Österreichische Galerie Belvedere — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Johann Wolfgang von Goethe",
+  "credit": "Portrait of Johann Wolfgang von Goethe — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "night",
+    "wind",
+    "storm"
+   ]
+  },
+  {
+   "name": "rider",
+   "box": [
+    0.015,
+    0.46,
+    0.51,
+    0.9
+   ],
+   "words": [
+    "horse",
+    "horseback",
+    "rode"
+   ]
+  },
+  {
+   "name": "father",
+   "box": [
+    0.18,
+    0.45,
+    0.42,
+    0.65
+   ],
+   "words": [
+    "father",
+    "boy",
+    "child",
+    "son"
+   ]
+  },
+  {
+   "name": "erlking",
+   "box": [
+    0.25,
+    0.17,
+    0.6,
+    0.58
+   ],
+   "words": [
+    "king",
+    "fog",
+    "spectre"
+   ]
+  },
+  {
+   "name": "erlking_face",
+   "box": [
+    0.29,
+    0.18,
+    0.42,
+    0.32
+   ],
+   "words": [
+    "crown",
+    "face"
+   ]
+  },
+  {
+   "name": "king_hand",
+   "box": [
+    0.26,
+    0.37,
+    0.36,
+    0.47
+   ],
+   "words": [
+    "hand"
+   ]
+  },
+  {
+   "name": "daughters",
+   "box": [
+    0.67,
+    0.23,
+    0.95,
+    0.74
+   ],
+   "words": [
+    "daughters",
+    "daughter"
+   ]
+  },
+  {
+   "name": "reach",
+   "box": [
+    0.53,
+    0.58,
+    0.68,
+    0.7
+   ],
+   "words": [
+    "arm",
+    "reaching"
+   ]
+  },
+  {
+   "name": "willows",
+   "box": [
+    0.56,
+    0.05,
+    1.0,
+    0.85
+   ],
+   "words": [
+    "willows",
+    "trees",
+    "leaves"
+   ]
+  },
+  {
+   "name": "moon",
+   "box": [
+    0.1,
+    0.24,
+    0.19,
+    0.33
+   ],
+   "words": [
+    "moon"
+   ]
+  }
+ ],
+ "punch": "TAKEN",
+ "sentences": [
+  {
+   "slot": "L1",
+   "text": "What if a child on a galloping horse saw the king who came for him, and was taken?",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "horse",
+     "to": "rider"
+    },
+    {
+     "on": "king",
+     "to": "erlking"
+    }
+   ]
+  },
+  {
+   "slot": "L2",
+   "text": "In 1782, a poet named Johann Wolfgang von Goethe wrote a ballad about a father, his son and the Erl-King.",
+   "kind": "FACT",
+   "source": 3
+  },
+  {
+   "slot": "L3",
+   "text": "One night, a father carried his anxious young son on horseback through the wind.",
+   "kind": "FACT",
+   "source": 6,
+   "show": [
+    {
+     "on": "father",
+     "to": "father"
+    },
+    {
+     "on": "horseback",
+     "to": "rider"
+    }
+   ]
+  },
+  {
+   "slot": "L3",
+   "text": "The boy said he could see the Erl-King, king of the fairies.",
+   "kind": "FACT",
+   "source": 9,
+   "show": [
+    {
+     "on": "king",
+     "to": "erlking"
+    }
+   ]
+  },
+  {
+   "slot": "L3",
+   "text": "But instead of a king, his father saw only fog and rustling leaves.",
+   "kind": "FACT",
+   "source": 10,
+   "show": [
+    {
+     "on": "fog",
+     "to": "erlking"
+    },
+    {
+     "on": "leaves",
+     "to": "willows"
+    }
+   ]
+  },
+  {
+   "slot": "L3",
+   "text": "What happened next was a whisper.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "L3",
+   "text": "Every promise sounded sweeter.",
+   "kind": "FACT",
+   "source": 11
+  },
+  {
+   "slot": "L3",
+   "text": "Every daughter seemed closer.",
+   "kind": "FACT",
+   "source": 11,
+   "show": [
+    {
+     "on": "daughter",
+     "to": "daughters"
+    }
+   ]
+  },
+  {
+   "slot": "L3",
+   "text": "Then the king said he would take the child by force.",
+   "kind": "FACT",
+   "source": 12,
+   "show": [
+    {
+     "on": "king",
+     "to": "erlking_face"
+    }
+   ]
+  },
+  {
+   "slot": "L3",
+   "text": "The boy screamed, and his father rode faster.",
+   "kind": "FACT",
+   "source": 13,
+   "show": [
+    {
+     "on": "rode",
+     "to": "rider"
+    }
+   ]
+  },
+  {
+   "slot": "L3",
+   "text": "But when they arrived, the father looked down.",
+   "kind": "FACT",
+   "source": 14,
+   "show": [
+    {
+     "on": "father",
+     "to": "father"
+    }
+   ]
+  },
+  {
+   "slot": "L3",
+   "text": "He was gone.",
+   "kind": "FACT",
+   "source": 14
+  },
+  {
+   "slot": "L4",
+   "text": "Years later, a teenage Franz Schubert set the poem to music, and it made him famous in Vienna.",
+   "kind": "FACT",
+   "source": 28
+  },
+  {
+   "slot": "L4",
+   "text": "It became Goethe's most famous ballad, and the Erl-King took on a life of its own.",
+   "kind": "FACT",
+   "source": 4
+  },
+  {
+   "slot": "L5",
+   "text": "But here's the disturbing part.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "L5",
+   "text": "In one famous setting the king never sings a real tune, as if he lives in the boy's fever.",
+   "kind": "FACT",
+   "source": 43,
+   "show": [
+    {
+     "on": "king",
+     "to": "erlking_face"
+    }
+   ]
+  },
+  {
+   "slot": "L6",
+   "text": "Of course, we cannot know whether the boy saw anything at all.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "L6",
+   "text": "The story comes from Goethe's ballad, built on an old Danish song.",
+   "kind": "FACT",
+   "source": 15
+  },
+  {
+   "slot": "L7",
+   "text": "But imagine holding your child tight, riding as fast as you can, while he begs you to see what you cannot.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "L8",
+   "text": "So let me ask you something.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "L9",
+   "text": "If your child swore a stranger was reaching for him, would you believe him, or would you blame the wind?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "reaching",
+     "to": "reach"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Goethe": "ger-teh",
+  "Erl-King": "erl-king",
+  "Schubert": "shoo-bert"
+ },
+ "meta": {
+  "title": "The boy who saw the king that took him",
+  "description": "Erlkönig, Goethe's ballad of 1782, painted by Moritz von Schwind (Belvedere, Vienna). A father rides through the night with his son; only the boy sees the Erl-King. Schubert's setting of 1815 made the story famous. #history #art",
+  "tags": [
+   "Erlkönig",
+   "Goethe",
+   "Schubert",
+   "Moritz von Schwind",
+   "ballad",
+   "art history",
+   "legend"
+  ],
+  "question": "Would you believe him, or call it only the wind?"
+ },
+ "sources": [
+  {
+   "claim": "It was originally written by Goethe as part of a 1782 Singspiel, Die Fischerin.",
+   "url": "https://en.wikipedia.org/wiki/Erlkönig",
+   "note": "sentence L2"
+  },
+  {
+   "claim": "Summary An anxious young boy is being carried at night by his father on horseback.",
+   "url": "https://en.wikipedia.org/wiki/Erlkönig",
+   "note": "sentence L3"
+  },
+  {
+   "claim": "As the poem unfolds, the son claims to see and hear the \"Erlkönig\" (Erl-King).",
+   "url": "https://en.wikipedia.org/wiki/Erlkönig",
+   "note": "sentence L3"
+  },
+  {
+   "claim": "His father states he cannot see or hear the creature, and he attempts to comfort his son, asserting natural explanations for what the child sees – a wisp of fog, rustling leaves, shimmering willows.",
+   "url": "https://en.wikipedia.org/wiki/Erlkönig",
+   "note": "sentence L3"
+  },
+  {
+   "claim": "The Erl-King attempts to lure the child into joining him, promising amusement, rich clothes, and the attentions of his daughters.",
+   "url": "https://en.wikipedia.org/wiki/Erlkönig",
+   "note": "sentence L3"
+  },
+  {
+   "claim": "The Erl-King attempts to lure the child into joining him, promising amusement, rich clothes, and the attentions of his daughters.",
+   "url": "https://en.wikipedia.org/wiki/Erlkönig",
+   "note": "sentence L3"
+  },
+  {
+   "claim": "Finally, the Erl-King declares that he will take the child by force.",
+   "url": "https://en.wikipedia.org/wiki/Erlkönig",
+   "note": "sentence L3"
+  },
+  {
+   "claim": "The boy shrieks that he has been attacked, spurring the father to ride faster to the Hof.",
+   "url": "https://en.wikipedia.org/wiki/Erlkönig",
+   "note": "sentence L3"
+  },
+  {
+   "claim": "Upon reaching the destination, the child is already dead.",
+   "url": "https://en.wikipedia.org/wiki/Erlkönig",
+   "note": "sentence L3"
+  },
+  {
+   "claim": "Upon reaching the destination, the child is already dead.",
+   "url": "https://en.wikipedia.org/wiki/Erlkönig",
+   "note": "sentence L3"
+  },
+  {
+   "claim": "Franz Schubert composition Franz Schubert composed his Lied \"Erlkönig\" for solo voice and piano at the age of 17 or 18 in 1815, setting text from Goethe's poem.",
+   "url": "https://en.wikipedia.org/wiki/Erlkönig",
+   "note": "sentence L4"
+  },
+  {
+   "claim": "\"Erlkönig\" has been called Goethe's \"most famous ballad\".",
+   "url": "https://en.wikipedia.org/wiki/Erlkönig",
+   "note": "sentence L4"
+  },
+  {
+   "claim": "Loewe's implication is that the Erlking has no substance but merely exists in the child's feverish imagination.",
+   "url": "https://en.wikipedia.org/wiki/Erlkönig",
+   "note": "sentence L5"
+  },
+  {
+   "claim": "Text The legend The story of the Erlkönig derives from the traditional Danish ballad Elveskud: Goethe's poem was inspired by Johann Gottfried Herder's translation of a variant of the ballad (Danmarks ",
+   "url": "https://en.wikipedia.org/wiki/Erlkönig",
+   "note": "sentence L6"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-03"
+}

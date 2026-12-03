@@ -1,0 +1,139 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "night",
+    "wind",
+    "storm"
+   ]
+  },
+  {
+   "name": "rider",
+   "box": [
+    0.015,
+    0.46,
+    0.51,
+    0.9
+   ],
+   "words": [
+    "horse",
+    "horseback",
+    "rode"
+   ]
+  },
+  {
+   "name": "father",
+   "box": [
+    0.18,
+    0.45,
+    0.42,
+    0.65
+   ],
+   "words": [
+    "father",
+    "boy",
+    "child",
+    "son"
+   ]
+  },
+  {
+   "name": "erlking",
+   "box": [
+    0.25,
+    0.17,
+    0.6,
+    0.58
+   ],
+   "words": [
+    "king",
+    "fog",
+    "spectre"
+   ]
+  },
+  {
+   "name": "erlking_face",
+   "box": [
+    0.29,
+    0.18,
+    0.42,
+    0.32
+   ],
+   "words": [
+    "crown",
+    "face"
+   ]
+  },
+  {
+   "name": "king_hand",
+   "box": [
+    0.26,
+    0.37,
+    0.36,
+    0.47
+   ],
+   "words": [
+    "hand"
+   ]
+  },
+  {
+   "name": "daughters",
+   "box": [
+    0.67,
+    0.23,
+    0.95,
+    0.74
+   ],
+   "words": [
+    "daughters",
+    "daughter"
+   ]
+  },
+  {
+   "name": "reach",
+   "box": [
+    0.53,
+    0.58,
+    0.68,
+    0.7
+   ],
+   "words": [
+    "arm",
+    "reaching"
+   ]
+  },
+  {
+   "name": "willows",
+   "box": [
+    0.56,
+    0.05,
+    1.0,
+    0.85
+   ],
+   "words": [
+    "willows",
+    "trees",
+    "leaves"
+   ]
+  },
+  {
+   "name": "moon",
+   "box": [
+    0.1,
+    0.24,
+    0.19,
+    0.33
+   ],
+   "words": [
+    "moon"
+   ]
+  }
+ ],
+ "summary": "Night in a windswept moor: a rider in a brown cloak gallops left on a dark horse holding a child; above them a pale ghostly king in white with a crown stretches out a hand; at right, from behind gnarled willows, pale maidens in light robes reach out, one stretching an arm toward the horse; a low moon behind bare branches."
+}
