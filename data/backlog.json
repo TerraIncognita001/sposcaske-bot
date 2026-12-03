@@ -633,6 +633,104 @@
    "disqualified": null
   },
   {
+   "id": "christ-crowned-with-thorns-bosch",
+   "kind": "artwork",
+   "wikipedia": "Christ Crowned with Thorns (Bosch, London)",
+   "person": "Hieronymus Bosch",
+   "why": "from List of paintings by Hieronymus Bosch",
+   "wikidata": "Q2733729",
+   "picture": "Hieronymus_Bosch_-_Christ_Mocked_(The_Crowning_with_Thorns)_-_Google_Art_Project.jpg",
+   "picture_px": 2395,
+   "score": 9,
+   "scores": {
+    "G": 2,
+    "D": 1,
+    "F": 2,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Jesus locks eyes with the viewer, creating an immediate, piercing personal connection.",
+    "D": "The composition is tightly packed with five figures, focusing on faces rather than a dark void.",
+    "F": "The crown of thorns hovering above his head mimics a divine halo, subverting the scene of mockery.",
+    "T": "The painting depicts the moments before physical violence with a chilling, calm stillness.",
+    "Y": "The viewer is placed in the center of the interrogation, directly confronted by the gaze.",
+    "S": "The symbolism reveals a hidden political critique regarding the Pope's alliances of the era."
+   },
+   "character": {
+    "figure": "Jesus and four tormentors",
+    "threat": "divine mocking of authority",
+    "feeling": "unsettling serenity",
+    "theme": "watcher"
+   },
+   "angle": {
+    "first_impression": "A calm, stoic man surrounded by cruel, aggressive figures.",
+    "detail": "the crown of thorns",
+    "readings": [
+     "a holy man embracing his tragic fate",
+     "a subtle mockery of the Church's corrupt alliances"
+    ],
+    "question": "So, is he looking at you, or is he looking right through your soul?",
+    "punch": [
+     "TRAITOR",
+     "DIVINE",
+     "BETRAY"
+    ],
+    "form": "emotion"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "ecce-homo-caravaggio",
+   "kind": "artwork",
+   "wikipedia": "Ecce Homo (Caravaggio, Genoa)",
+   "person": "Caravaggio",
+   "why": "from List of works by Caravaggio",
+   "wikidata": "Q2325834",
+   "picture": "Caravaggio_(Michelangelo_Merisi)_-_Ecce_Homo_-_Google_Art_Project.jpg",
+   "picture_px": 3265,
+   "score": 9,
+   "scores": {
+    "G": 2,
+    "D": 1,
+    "F": 2,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Pilate looks directly at the viewer, demanding an audience for his display.",
+    "D": "Three figures are clear, but the scene is not high-contrast enough to be fully dark-ground.",
+    "F": "The torturer's expression is not one of hatred, but a gaze of weird, lingering pity.",
+    "T": "The painting captures the tension of the moment before a judgment is made, without gore.",
+    "Y": "The direct gaze of Pilate invites the viewer to participate in the 'behold' moment.",
+    "S": "The story of the secret competition and the artist's own violent life anchors the work."
+   },
+   "character": {
+    "figure": "Pilate, Christ, and torturer",
+    "threat": "A man's life in the balance",
+    "feeling": "Unease and complicity",
+    "theme": "watcher"
+   },
+   "angle": {
+    "first_impression": "A historical scene of a prisoner being presented to the crowd.",
+    "detail": "the pitying look on the torturer's face",
+    "readings": [
+     "The torturer feels a sudden, haunting remorse for his job.",
+     "The torturer is judging the prisoner’s resilience with dark curiosity."
+    ],
+    "question": "So, when you see a man being broken, are you the judge or the watcher?",
+    "punch": [
+     "COMPLICIT",
+     "WITNESS",
+     "JUDGMENT"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
    "id": "lady-jane-grey-delaroche",
    "kind": "artwork",
    "wikipedia": "The Execution of Lady Jane Grey",
@@ -1418,6 +1516,55 @@
    "disqualified": null
   },
   {
+   "id": "saint-peter-rembrandt",
+   "kind": "artwork",
+   "wikipedia": "The Denial of Saint Peter (Rembrandt)",
+   "person": "Rembrandt",
+   "why": "The figure appears from a void, his expression shifting between the weight of betrayal and the vulnerability of a man who knows he is doomed.",
+   "wikidata": "Q3874247",
+   "picture": "Rembrandt_Harmensz._van_Rijn_012.jpg",
+   "picture_px": 5050,
+   "score": 8,
+   "scores": {
+    "G": 1,
+    "D": 1,
+    "F": 2,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The servant woman gazes intently, but the focus is Peter's internal conflict rather than a direct connection to the viewer.",
+    "D": "There are four primary figures in a dimly lit, dramatic space, easily readable on mobile.",
+    "F": "The contrast between the light illuminating the servant's accusing finger and Peter's shadowed, retreating face perfectly captures the betrayal.",
+    "T": "The painting captures the precise, suffocating moment of a moral crisis before any physical violence occurs.",
+    "Y": "A question about whether you would hold your ground under pressure easily brings the viewer into the scene.",
+    "S": "The betrayal of Peter is a well-documented biblical narrative providing a powerful emotional pay-off."
+   },
+   "character": {
+    "figure": "Saint Peter and accusers",
+    "threat": "betrayal of a friend",
+    "feeling": "moral dread",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "A servant woman confronts a man in a dark room.",
+    "detail": "the accusing finger pointing at Peter's face",
+    "readings": [
+     "a servant exposing a coward in the shadows",
+     "a man abandoning his faith to save himself"
+    ],
+    "question": "So, when the light turns on you, do you hold your ground or run?",
+    "punch": [
+     "Betrayal",
+     "Coward",
+     "Denial"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
    "id": "stanczyk-matejko",
    "kind": "artwork",
    "wikipedia": "Stańczyk (painting)",
@@ -1997,6 +2144,55 @@
      "PIERCED",
      "STIGMATA",
      "BLEEDING"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "the-cardsharps-caravaggio",
+   "kind": "artwork",
+   "wikipedia": "The Cardsharps",
+   "person": "Caravaggio",
+   "why": "from List of works by Caravaggio",
+   "wikidata": "Q663133",
+   "picture": "Caravaggio_-_The_Cardsharps_(1596-97)_Kimbell_Art_Museum.jpg",
+   "picture_px": 10113,
+   "score": 7,
+   "scores": {
+    "G": 0,
+    "D": 1,
+    "F": 2,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "All three subjects are looking at the cards or each other; no one looks at the viewer.",
+    "D": "There are three figures in a balanced, well-lit scene, which is less striking than a single figure in darkness.",
+    "F": "The cards hidden behind the back of the cheat are perfectly visible to the viewer while invisible to the dupe.",
+    "T": "The scene is a moment of high tension right before a betrayal, with a dagger visible.",
+    "Y": "A question like 'Would you have noticed the cards behind his back?' puts the viewer in the scene.",
+    "S": "The painting has a rich, traceable history and a clear narrative of duplicity and corruption."
+   },
+   "character": {
+    "figure": "three young men gambling",
+    "threat": "looming betrayal and theft",
+    "feeling": "tense, uneasy",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "Three young men having a friendly game of cards.",
+    "detail": "the hidden cards tucked behind the cheat's belt",
+    "readings": [
+     "a innocent boy being swindled by professionals",
+     "a dangerous lesson on how quickly trust is broken"
+    ],
+    "question": "So, in this game of lies, who are you: the mark or the cheat?",
+    "punch": [
+     "betrayed",
+     "exposed",
+     "tricked"
     ],
     "form": "scene"
    },
@@ -2876,6 +3072,41 @@
    "disqualified": null
   },
   {
+   "id": "the-death-of-socrates-david",
+   "kind": "artwork",
+   "wikipedia": "The Death of Socrates",
+   "person": "Jacques-Louis David",
+   "why": "Socrates reaches for the poison without looking at it, his calm hand contrasting with the visible grief of those who know what comes next.",
+   "wikidata": "Q1752990",
+   "picture": "David_-_The_Death_of_Socrates.jpg",
+   "picture_px": 3896,
+   "score": 3,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 1,
+    "T": 1,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "No figure makes eye contact; the focus is on the philosopher's internal state and the pupils' grief.",
+    "D": "It is a complex scene with many figures and bright, even lighting, lacking the immediate, isolated intensity of a dark-ground composition.",
+    "F": "The detail is the old man Plato sitting at the foot of the bed, which requires knowing he was a young man at the time to be considered a 'flip'.",
+    "T": "The painting captures the aftermath of the death sentence and the sorrow of his followers, rather than a tense, immediate threat.",
+    "Y": "The provided facts and visual composition do not lend themselves to an immediate, direct-address question.",
+    "S": "The story is well-documented via Plato, providing a clear narrative anchor for the scene."
+   },
+   "character": {
+    "figure": "Socrates accepting his death",
+    "threat": "the acceptance of mortality",
+    "feeling": "solemn, intellectual",
+    "theme": "last moment"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
    "id": "the-entombment-of-christ-caravaggio",
    "kind": "artwork",
    "wikipedia": "The Entombment of Christ (Caravaggio)",
@@ -3423,6 +3654,73 @@
    },
    "angle": null,
    "disqualified": "The image is a photograph of a living person (at the time), and the facts lack a specific, non-biographical narrative hook to sustain a dark art-history video."
+  },
+  {
+   "id": "adoration-of-the-magi-bosch",
+   "kind": "artwork",
+   "wikipedia": "Adoration of the Magi (Bosch, Madrid)",
+   "person": "Hieronymus Bosch",
+   "why": "from List of paintings by Hieronymus Bosch",
+   "wikidata": "Q2276130",
+   "picture": "Hieronymus_Bosch_-_Triptych_of_the_Adoration_of_the_Magi_-_WGA2606.jpg",
+   "picture_px": 2711,
+   "score": 0,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 1,
+    "T": 1,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The figures are depicted in religious reverence and do not engage with the viewer.",
+    "D": "The work is a complex, multi-paneled landscape; it is far too busy to be readable on a phone screen.",
+    "F": "The strange semi-naked figure in the doorway of the hut is a jarring detail that subverts the traditional Nativity scene.",
+    "T": "The painting contains subtle, unsettling Boschian oddities that hint at lurking darkness without overt action.",
+    "Y": "The provided facts focus on history and donors rather than creating an immersive, direct address to the user.",
+    "S": "The painting has a rich, specific iconographic history and Boschian symbolism that offers depth beyond simple art history."
+   },
+   "character": {
+    "figure": "The Virgin and Magi",
+    "threat": "Hidden heresy and decay",
+    "feeling": "Unease",
+    "theme": "holy or feared"
+   },
+   "angle": null,
+   "disqualified": "The central panel is too detailed and cluttered to be readable on a phone-sized screen, and the narrative lacks a singular, punchy hook."
+  }
+ ],
+ "rejected": [
+  {
+   "wikipedia": "Self-Portrait (Kramskoi)",
+   "why": "Wikipedia: 7 fact sentences, picture Ivan_Kramskoi_Self_Portrait.png",
+   "on": "2026-12-03"
+  },
+  {
+   "wikipedia": "Saint Sebastian (Ribera)",
+   "why": "Wikipedia: 1 fact sentences, picture None",
+   "on": "2026-12-03"
+  },
+  {
+   "wikipedia": "An Angel Standing in the Sun",
+   "why": "Wikipedia: 18 fact sentences, picture None",
+   "on": "2026-12-03"
+  },
+  {
+   "wikipedia": "Christ in the House of Martha and Mary (Velasquez)",
+   "why": "the picture is only 945 px wide",
+   "on": "2026-12-03"
+  },
+  {
+   "wikipedia": "The Old Guitarist",
+   "why": "the picture is not free ()",
+   "on": "2026-12-03"
+  },
+  {
+   "wikipedia": "Nikolai Gogol",
+   "why": "the picture is only 298 px wide",
+   "on": "2026-12-03"
   }
  ]
 }
