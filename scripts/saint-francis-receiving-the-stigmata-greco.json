@@ -1,0 +1,331 @@
+{
+ "id": "saint-francis-receiving-the-stigmata-greco",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "This ___ ...",
+ "closer": "either_or",
+ "detail": "hand",
+ "home": "face",
+ "subject": {
+  "title": "Saint Francis Receiving the Stigmata",
+  "creator": "El Greco",
+  "year": 1295,
+  "wikidata": "Q23904"
+ },
+ "lead": {
+  "commons": "Saint_François_d'Assise_recevant_les_stigmates_-_Giotto_-_Musée_du_Louvre_Peintures_INV_309_;_MR_253_-_detoure_fond_blanc.jpg",
+  "width_px": 3840,
+  "aspect": 0.539,
+  "px": 5869,
+  "license": "Public domain",
+  "credit": "Saint François d'Assise recevant les stigmates - Giotto - Musée du Louvre Peintures INV 309 ; MR 253 - detoure fond blanc — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Giotto",
+  "credit": "Portrait of Giotto — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "panel",
+    "gold"
+   ]
+  },
+  {
+   "name": "francis",
+   "box": [
+    0.19,
+    0.42,
+    0.63,
+    0.73
+   ],
+   "words": [
+    "monk",
+    "saint",
+    "francis"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.26,
+    0.41,
+    0.4,
+    0.49
+   ],
+   "words": [
+    "face",
+    "eyes"
+   ]
+  },
+  {
+   "name": "hand",
+   "box": [
+    0.46,
+    0.41,
+    0.56,
+    0.48
+   ],
+   "words": [
+    "hands",
+    "palms"
+   ]
+  },
+  {
+   "name": "feet",
+   "box": [
+    0.18,
+    0.66,
+    0.66,
+    0.72
+   ],
+   "words": [
+    "feet"
+   ]
+  },
+  {
+   "name": "seraph",
+   "box": [
+    0.42,
+    0.14,
+    0.86,
+    0.44
+   ],
+   "words": [
+    "figure",
+    "wings",
+    "seraph"
+   ]
+  },
+  {
+   "name": "rays",
+   "box": [
+    0.25,
+    0.2,
+    0.86,
+    0.7
+   ],
+   "words": [
+    "lines",
+    "rays",
+    "light"
+   ]
+  },
+  {
+   "name": "predella",
+   "box": [
+    0.11,
+    0.76,
+    0.91,
+    0.94
+   ],
+   "words": [
+    "scenes",
+    "birds"
+   ]
+  }
+ ],
+ "punch": "PIERCED",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "This man raises his hands to the light, and gets pierced.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "man",
+     "to": "face"
+    },
+    {
+     "on": "pierced",
+     "to": "hand"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "It looks like a monk receiving a gentle blessing.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "monk",
+     "to": "francis"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "A winged figure in the sky.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "figure",
+     "to": "seraph"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "Golden lines run from it.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "lines",
+     "to": "rays"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "And they end in his palms and feet.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "palms",
+     "to": "hand"
+    },
+    {
+     "on": "feet",
+     "to": "feet"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "Giotto painted it around 1295, for a church in Pisa.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "H5",
+   "text": "It dropped the stiff saints of its day for a moment of action.",
+   "kind": "FACT",
+   "source": 15,
+   "show": [
+    {
+     "on": "action",
+     "to": "rays"
+    }
+   ]
+  },
+  {
+   "slot": "H6",
+   "text": "So what is really happening to him?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "him",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "The title names it: he is receiving the stigmata.",
+   "kind": "FACT",
+   "source": 1,
+   "show": [
+    {
+     "on": "stigmata",
+     "to": "hand"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "In 1813 Napoleon's looting took it to the Louvre.",
+   "kind": "FACT",
+   "source": 7
+  },
+  {
+   "slot": "H7",
+   "text": "It was one of the paintings that never went back.",
+   "kind": "FACT",
+   "source": 10
+  },
+  {
+   "slot": "H8",
+   "text": "The blessing and the wound arrive together.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "wound",
+     "to": "hand"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So is this a gift, or a wound that never closes?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "wound",
+     "to": "hand"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Giotto": "jot-toh"
+ },
+ "meta": {
+  "title": "Giotto's pierced saint that Napoleon kept",
+  "description": "Saint Francis Receiving the Stigmata, painted by Giotto around 1295-1300 for San Francesco in Pisa, now in the Louvre. Golden lines run from the winged figure to the saint's hands and feet. Taken to Paris in 1813, it never went back. #history #art",
+  "tags": [
+   "Giotto",
+   "Saint Francis",
+   "stigmata",
+   "Louvre",
+   "Napoleon",
+   "art history",
+   "Gothic painting"
+  ],
+  "question": "A gift from heaven, or a wound that never closes?"
+ },
+ "sources": [
+  {
+   "claim": "Saint Francis Receiving the Stigmata is a panel painting in tempera by the Italian artist Giotto, painted around 1295–1300 for the Church of Saint Francis in Pisa and it is now in the Musée du Louvre ",
+   "url": "https://en.wikipedia.org/wiki/Saint_Francis_Receiving_the_Stigmata_(Giotto)",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "The scene was innovative as it abandoned the Italo-Byzantine tradition of inexpressive figures as the center of paintings in favor of a moment of action as the principal subject (compare the works of ",
+   "url": "https://en.wikipedia.org/wiki/Saint_Francis_Receiving_the_Stigmata_(Giotto)",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "Saint Francis Receiving the Stigmata is a panel painting in tempera by the Italian artist Giotto, painted around 1295–1300 for the Church of Saint Francis in Pisa and it is now in the Musée du Louvre ",
+   "url": "https://en.wikipedia.org/wiki/Saint_Francis_Receiving_the_Stigmata_(Giotto)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "In 1813 it became property of the Louvre (inv. 309), as part of the Napoleonic looting of art in Italy, together with Cimabue's Maestà, also from San Francesco.",
+   "url": "https://en.wikipedia.org/wiki/Saint_Francis_Receiving_the_Stigmata_(Giotto)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "After the restitution of artworks seized at the time, the panel was one of the paintings that remained in France.",
+   "url": "https://en.wikipedia.org/wiki/Saint_Francis_Receiving_the_Stigmata_(Giotto)",
+   "note": "sentence H7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-03"
+}
