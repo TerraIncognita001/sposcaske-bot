@@ -1,0 +1,141 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "men",
+    "crowd",
+    "scene"
+   ]
+  },
+  {
+   "name": "christ",
+   "box": [
+    0.33,
+    0.09,
+    0.9,
+    0.75
+   ],
+   "words": [
+    "jesus",
+    "christ",
+    "white"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.45,
+    0.21,
+    0.62,
+    0.38
+   ],
+   "words": [
+    "face",
+    "eyes"
+   ]
+  },
+  {
+   "name": "crown",
+   "box": [
+    0.36,
+    0.09,
+    0.63,
+    0.21
+   ],
+   "words": [
+    "crown",
+    "thorns",
+    "halo"
+   ]
+  },
+  {
+   "name": "oak_soldier",
+   "box": [
+    0.64,
+    0.08,
+    0.95,
+    0.44
+   ],
+   "words": [
+    "soldier",
+    "collar"
+   ]
+  },
+  {
+   "name": "oak",
+   "box": [
+    0.74,
+    0.08,
+    0.92,
+    0.2
+   ],
+   "words": [
+    "oak",
+    "leaves"
+   ]
+  },
+  {
+   "name": "green_soldier",
+   "box": [
+    0.03,
+    0.01,
+    0.45,
+    0.36
+   ],
+   "words": [
+    "bolt",
+    "arrow",
+    "green"
+   ]
+  },
+  {
+   "name": "turk",
+   "box": [
+    0.08,
+    0.44,
+    0.24,
+    0.66
+   ],
+   "words": [
+    "turk",
+    "old"
+   ]
+  },
+  {
+   "name": "hand",
+   "box": [
+    0.42,
+    0.5,
+    0.62,
+    0.64
+   ],
+   "words": [
+    "hand",
+    "cloak",
+    "robe"
+   ]
+  },
+  {
+   "name": "gauntlet",
+   "box": [
+    0.25,
+    0.23,
+    0.46,
+    0.5
+   ],
+   "words": [
+    "glove",
+    "armour",
+    "gauntlet"
+   ]
+  }
+ ],
+ "summary": "Christ in a white robe with long red hair stands in the centre looking calmly out at the viewer, while four men crowd round him: a soldier in a green turban with a crossbow bolt through it holds a crown of thorns above his head with an armoured glove; a soldier with oak leaves on his hat and a spiked collar grips his shoulder; below, an old man with a crescent moon on his red hood and a man in pink who pulls at his robe."
+}
