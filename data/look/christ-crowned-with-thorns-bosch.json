@@ -9,9 +9,22 @@
     1
    ],
    "words": [
-    "men",
-    "crowd",
     "scene"
+   ]
+  },
+  {
+   "name": "group",
+   "box": [
+    0.0,
+    0.04,
+    1.0,
+    0.6
+   ],
+   "words": [
+    "crowd",
+    "men",
+    "tormentors",
+    "thugs"
    ]
   },
   {

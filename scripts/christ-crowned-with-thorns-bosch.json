@@ -36,9 +36,22 @@
     1.0
    ],
    "words": [
-    "men",
-    "crowd",
     "scene"
+   ]
+  },
+  {
+   "name": "group",
+   "box": [
+    0.0,
+    0.04,
+    1.0,
+    0.6
+   ],
+   "words": [
+    "crowd",
+    "men",
+    "tormentors",
+    "thugs"
    ]
   },
   {
@@ -174,7 +187,7 @@
    "show": [
     {
      "on": "crowd",
-     "to": "main_action"
+     "to": "group"
     },
     {
      "on": "pope",
