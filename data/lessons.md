@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-04T20:44Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-04T21:21Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 36 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -42,12 +42,12 @@ Learning is **ON**: 36 videos counted (on at 8 videos public for 3 days; a value
 | 2026-11-30 15:00 | 815 | 0.563 | 44.39 | 12.38 | He is watching a trick, and his purse is being stolen. | 3.9 s −65.7 % [hook: and his purse is being stolen.]; 18.4 s −3.7 % [who: Hieronymus Bosch or his workshop painted it around 1502.]; 20.3 s −2.6 % [who: Hieronymus Bosch or his workshop painted it around 1502.] |
 | 2026-12-01 02:00 | 757 | 0.513 | 64.67 | 12.03 | Something about this painting feels wrong, and it's his stare. | 4.4 s −20.9 % [hook: Something about this painting feels wrong,]; 8.8 s −21.9 % [ident: painted by Parmigianino around 1527.]; 18.8 s −3.8 % [usual: She sits in a burst] |
 | 2026-12-01 15:00 | 557 | 0.471 | 70.64 | 11.35 | This painting may hide a tired old man under all that glory. | 4.2 s −34.7 % [hook: a tired old man under all that glory.]; 9.8 s −5.1 % [tour: Feathers on top.]; 12.1 s −2.0 % [tour: Light pours over the metal.] |
-| 2026-12-02 02:00 | 558 | 0.499 | 48.3 | 11.59 | He was the prince of art in Munich, and then he was forgotten. | 4.6 s −7.8 % [hook: and then he was forgotten.]; 5.8 s −39.7 % [hook: and then he was forgotten.]; 16.7 s −6.2 % [usual: He taught painting at the Munich Academy for decades.] |
+| 2026-12-02 02:00 | 559 | 0.499 | 48.3 | 11.59 | He was the prince of art in Munich, and then he was forgotten. | 4.6 s −7.8 % [hook: and then he was forgotten.]; 5.8 s −39.7 % [hook: and then he was forgotten.]; 16.7 s −6.2 % [usual: He taught painting at the Munich Academy for decades.] |
 | 2026-12-02 15:00 | 1008 | 0.411 | 62.14999999999999 | 10.39 | She is looking back at you, and Rome called her guilty. | 4.3 s −36.1 % [hook: and Rome called her guilty.]; 10.0 s −4.6 % [tour: Soft white robes.] |
-| 2026-12-03 02:00 | 192 | 0.439 | 50.78 | 9.2 | What if this whole painting is one giant eye, and it's watching? | — |
-| 2026-12-03 15:00 | 852 | — | — | 6.97 | Just look at that eye, made by a man sliding into madness. | — |
-| 2026-12-04 02:00 | 986 | — | — | 7.14 | Why does only one face in this swarm of demons stay calm? | — |
-| 2026-12-04 15:00 | 221 | — | — | 5.77 | This man raises his hands to the light, and gets pierced. | — |
+| 2026-12-03 02:00 | 217 | 0.439 | 50.78 | 9.2 | What if this whole painting is one giant eye, and it's watching? | — |
+| 2026-12-03 15:00 | 861 | — | — | 6.97 | Just look at that eye, made by a man sliding into madness. | — |
+| 2026-12-04 02:00 | 989 | — | — | 7.15 | Why does only one face in this swarm of demons stay calm? | — |
+| 2026-12-04 15:00 | 259 | — | — | 6.01 | This man raises his hands to the light, and gets pierced. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
