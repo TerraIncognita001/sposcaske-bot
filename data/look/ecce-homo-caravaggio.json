@@ -1,0 +1,134 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "crowd",
+    "scene"
+   ]
+  },
+  {
+   "name": "christ",
+   "box": [
+    0.11,
+    0.15,
+    0.56,
+    0.86
+   ],
+   "words": [
+    "prisoner",
+    "christ"
+   ]
+  },
+  {
+   "name": "christ_face",
+   "box": [
+    0.25,
+    0.21,
+    0.42,
+    0.33
+   ],
+   "words": [
+    "eyes"
+   ]
+  },
+  {
+   "name": "crown",
+   "box": [
+    0.25,
+    0.15,
+    0.43,
+    0.22
+   ],
+   "words": [
+    "crown",
+    "thorns"
+   ]
+  },
+  {
+   "name": "hands",
+   "box": [
+    0.12,
+    0.67,
+    0.36,
+    0.85
+   ],
+   "words": [
+    "hands",
+    "rope"
+   ]
+  },
+  {
+   "name": "torturer",
+   "box": [
+    0.5,
+    0.04,
+    0.8,
+    0.5
+   ],
+   "words": [
+    "torturer"
+   ]
+  },
+  {
+   "name": "torturer_face",
+   "box": [
+    0.52,
+    0.1,
+    0.7,
+    0.27
+   ],
+   "words": [
+    "pity",
+    "gentle",
+    "cruelty"
+   ]
+  },
+  {
+   "name": "pilate",
+   "box": [
+    0.72,
+    0.2,
+    1.0,
+    0.86
+   ],
+   "words": [
+    "black",
+    "pilate"
+   ]
+  },
+  {
+   "name": "pilate_face",
+   "box": [
+    0.73,
+    0.27,
+    0.95,
+    0.46
+   ],
+   "words": [
+    "beard",
+    "staring"
+   ]
+  },
+  {
+   "name": "pilate_hands",
+   "box": [
+    0.44,
+    0.55,
+    0.59,
+    0.69
+   ],
+   "words": [
+    "palm",
+    "presenting"
+   ]
+  }
+ ],
+ "summary": "Christ, bare-chested and crowned with thorns, stands with eyes lowered and hands bound with rope, holding a reed; behind him a young man in a white turban lifts a red robe onto his shoulders, looking down at him; at right a bearded old man in a black cap and coat stares straight out and holds out an open hand, presenting him."
+}

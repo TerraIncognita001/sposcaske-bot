@@ -1,0 +1,351 @@
+{
+ "id": "ecce-homo-caravaggio",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "Something about ___",
+ "closer": "either_or",
+ "detail": "torturer_face",
+ "home": "torturer_face",
+ "subject": {
+  "title": "Ecce Homo",
+  "creator": "Caravaggio",
+  "year": 1605,
+  "wikidata": "Q2325834"
+ },
+ "lead": {
+  "commons": "Caravaggio_(Michelangelo_Merisi)_-_Ecce_Homo_-_Google_Art_Project.jpg",
+  "width_px": 3840,
+  "aspect": 0.799,
+  "px": 3265,
+  "license": "Public domain",
+  "credit": "Caravaggio (Michelangelo Merisi) - Ecce Homo - Google Art Project — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Caravaggio",
+  "credit": "Portrait of Caravaggio — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "crowd",
+    "scene"
+   ]
+  },
+  {
+   "name": "christ",
+   "box": [
+    0.11,
+    0.15,
+    0.56,
+    0.86
+   ],
+   "words": [
+    "prisoner",
+    "christ"
+   ]
+  },
+  {
+   "name": "christ_face",
+   "box": [
+    0.25,
+    0.21,
+    0.42,
+    0.33
+   ],
+   "words": [
+    "eyes"
+   ]
+  },
+  {
+   "name": "crown",
+   "box": [
+    0.25,
+    0.15,
+    0.43,
+    0.22
+   ],
+   "words": [
+    "crown",
+    "thorns"
+   ]
+  },
+  {
+   "name": "hands",
+   "box": [
+    0.12,
+    0.67,
+    0.36,
+    0.85
+   ],
+   "words": [
+    "hands",
+    "rope"
+   ]
+  },
+  {
+   "name": "torturer",
+   "box": [
+    0.5,
+    0.04,
+    0.8,
+    0.5
+   ],
+   "words": [
+    "torturer"
+   ]
+  },
+  {
+   "name": "torturer_face",
+   "box": [
+    0.52,
+    0.1,
+    0.7,
+    0.27
+   ],
+   "words": [
+    "pity",
+    "gentle",
+    "cruelty"
+   ]
+  },
+  {
+   "name": "pilate",
+   "box": [
+    0.72,
+    0.2,
+    1.0,
+    0.86
+   ],
+   "words": [
+    "black",
+    "pilate"
+   ]
+  },
+  {
+   "name": "pilate_face",
+   "box": [
+    0.73,
+    0.27,
+    0.95,
+    0.46
+   ],
+   "words": [
+    "beard",
+    "staring"
+   ]
+  },
+  {
+   "name": "pilate_hands",
+   "box": [
+    0.44,
+    0.55,
+    0.59,
+    0.69
+   ],
+   "words": [
+    "palm",
+    "presenting"
+   ]
+  }
+ ],
+ "punch": "PITY",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "Something about the man behind him looks almost like pity.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "man",
+     "to": "torturer_face"
+    },
+    {
+     "on": "pity",
+     "to": "torturer_face"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "It looks like a prisoner shown to a crowd.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "prisoner",
+     "to": "christ"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "A crown of thorns.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "crown",
+     "to": "crown"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "Hands tied with rope.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "hands",
+     "to": "hands"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "And a man in black, staring straight at us.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "staring",
+     "to": "pilate_face"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "Caravaggio painted it around 1605.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "H5",
+   "text": "Pilate shows Christ to the crowd: behold the man.",
+   "kind": "FACT",
+   "source": 10,
+   "show": [
+    {
+     "on": "pilate",
+     "to": "pilate"
+    }
+   ]
+  },
+  {
+   "slot": "H6",
+   "text": "So why does the torturer look so gentle?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "gentle",
+     "to": "torturer_face"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "He seems to mix cruelty with pity.",
+   "kind": "FACT",
+   "source": 14,
+   "show": [
+    {
+     "on": "cruelty",
+     "to": "torturer_face"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "Caravaggio dropped the old habit of painting him as a monster.",
+   "kind": "FACT",
+   "source": 24
+  },
+  {
+   "slot": "H7",
+   "text": "That summer Caravaggio was arrested, and fled to Genoa.",
+   "kind": "FACT",
+   "source": 20
+  },
+  {
+   "slot": "H8",
+   "text": "The man who hurts him may be the one who feels it.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "feels",
+     "to": "torturer_face"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So is that pity on his face, or a gentler kind of cruelty?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "pity",
+     "to": "torturer_face"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Caravaggio": "ka-ra-vah-jo",
+  "Pilate": "pie-lut"
+ },
+ "meta": {
+  "title": "Caravaggio's torturer who almost looks sorry",
+  "description": "Ecce Homo, attributed to Caravaggio, around 1605, Palazzo Bianco, Genoa. Pilate shows Christ to the crowd, and the torturer behind him seems to mix cruelty with pity. #history #art",
+  "tags": [
+   "Caravaggio",
+   "Ecce Homo",
+   "Genoa",
+   "Palazzo Bianco",
+   "baroque",
+   "art history",
+   "Pilate"
+  ],
+  "question": "Pity on his face, or a gentler kind of cruelty?"
+ },
+ "sources": [
+  {
+   "claim": "Ecce Homo (c. 1605/06 or 1609 according to John Gash) is a painting of the moment from the Passion of Jesus by the Italian Baroque master Caravaggio.",
+   "url": "https://en.wikipedia.org/wiki/Ecce_Homo_(Caravaggio,_Genoa)",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "Pontius Pilate displays Christ to the crowd with the words, \"Ecce homo!\" (\"Behold the man\").",
+   "url": "https://en.wikipedia.org/wiki/Ecce_Homo_(Caravaggio,_Genoa)",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "The forms are visible close-up and modelled by dramatic light, the absence of depth or background, and the psychological realism of, the torturer, who seems to mix sadism with pity.",
+   "url": "https://en.wikipedia.org/wiki/Ecce_Homo_(Caravaggio,_Genoa)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "It is instructive to compare the two paintings: Caravaggio, unlike Cigoli,  has dropped the convention of showing Christ's torturer as a grotesque, and has shown Pilate dressed as a 17th-century offic",
+   "url": "https://en.wikipedia.org/wiki/Ecce_Homo_(Caravaggio,_Genoa)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "Consequently, Caravaggio fled to Genoa until the end of August.",
+   "url": "https://en.wikipedia.org/wiki/Ecce_Homo_(Caravaggio,_Genoa)",
+   "note": "sentence H7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-04"
+}
