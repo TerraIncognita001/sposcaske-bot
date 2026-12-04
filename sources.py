@@ -99,19 +99,33 @@ def find_commons(query, min_width=1100, limit=12):
     return out
 
 
-def free_portrait(name):
+def free_portrait(name, qid=None):
     """v1.24: a public-domain / CC0 portrait OF the person on Commons, or None. Every part of the name must be in the
     file name, after 'portrait' or before 'self' ('Rosalba Carriera Portrait Antoine Watteau', 'Kramskoi Self Portrait'),
-    never after 'by' ('Anne of Cleves by Hans Holbein'), never another Goya ('Portrait de Mariano Goya')."""
-    parts = [t.lower() for t in re.split(r"[\s-]+", name) if t.lower() not in ("the", "younger", "elder", "de", "van", "von", "der")]
-    sur, gap = re.escape(parts[-1]), r"(?:(?! - |,|\(|\bby\b).){0,40}"
-    for q in (f"portrait of {name}", f"{name} self-portrait", f"{name} portrait"):
-        for fn, w, lic in find_commons(q, min_width=600):
-            low = fn.lower()
-            if not all(p in low for p in parts) or re.search(r"signature|tomb|grave|house|statue", low):
-                continue
-            if re.search(rf"portrait{gap}{sur}|{sur}{gap}self", low):
-                return fn
+    never after 'by' ('Anne of Cleves by Hans Holbein'), never another Goya ('Portrait de Mariano Goya').
+    v1.30: with the person's Wikidata id its English aliases are tried too, and a file named exactly after the person
+    counts ('Giotto' -> alias 'Giotto di Bondone' -> 'Giotto di Bondone.jpg'; Dec 3, the run fell on a CC portrait)."""
+    names = [name]
+    if qid:                                                            # v1.30: one-word painters (Giotto, Titian, Raphael)
+        e = ((api("www.wikidata.org", action="wbgetentities", ids=qid, props="labels|aliases", languages="en") or {}).get("entities", {}).get(qid, {})) or {}
+        for v in [e.get("labels", {}).get("en", {})] + e.get("aliases", {}).get("en", []):
+            if v.get("value") and v["value"] not in names and len(v["value"].split()) > 1:
+                names.append(v["value"])
+    for nm in names[:5]:
+        parts = [t.lower() for t in re.split(r"[\s-]+", nm) if t.lower() not in ("the", "younger", "elder", "de", "van", "von", "der", "di", "da")]
+        if not parts:
+            continue
+        sur, gap = re.escape(parts[-1]), r"(?:(?! - |,|\(|\bby\b).){0,40}"
+        for q in (f"portrait of {nm}", f"{nm} self-portrait", f"{nm} portrait"):
+            for fn, w, lic in find_commons(q, min_width=600):
+                low = fn.lower()
+                stem = re.sub(r"\s*\((cropped|detail)\)$", "", re.sub(r"\.\w+$", "", low)).strip()
+                if stem == nm.lower():                                 # v1.30: the file is named after the person
+                    return fn
+                if not all(p in low for p in parts) or re.search(r"signature|tomb|grave|house|statue", low):
+                    continue
+                if re.search(rf"portrait{gap}{sur}|{sur}{gap}self", low):
+                    return fn
     return None
 
 
@@ -196,7 +210,7 @@ def resolve(story_path, work):
             found.append(f"{key}: portrait of {f['portrait_of']} -> {v['commons']} ({qid})")
             got = licence([v["commons"]]).get(v["commons"].replace("_", " ")) if v.get("commons") else None
             if got and not FREE.match(got[0]):                         # v1.24: Wikidata's photo is CC BY-SA -> a public-domain portrait from Commons (Watteau, Nov 27; Andrii: 'Роби')
-                alt = free_portrait(f["portrait_of"])
+                alt = free_portrait(f["portrait_of"], qid)                       # v1.30: with the Wikidata id, for its aliases
                 found.append(f"{key}: '{v['commons']}' is {got[0]} -> {alt or 'no free portrait found'}")
                 v["commons"] = alt or v["commons"]
         if not v.get("commons") and f.get("query"):

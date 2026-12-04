@@ -5,6 +5,14 @@ The system is taken from the warehouse `ww2-bot` (Andrii, 2026-11-13: 'візь�
 Andrii, date ('his words'): what changed, the numbers, why`. Search here before changing a behaviour: it may have been
 tried and rolled back.
 
+- v1.30 = A FREE PORTRAIT FOR ONE-NAME PAINTERS, Andrii, Dec 4 2026 ('1. Так'): `sources.free_portrait(name, qid)`
+  also tries the person's Wikidata English label and aliases and accepts a file named exactly after the person. Why:
+  on Dec 3 the dry run of Saint Francis fell, Wikidata's 'Uffizi Giotto.jpg' is CC BY-SA 3.0 and the v1.24 search for
+  'Giotto' found nothing; now Giotto -> 'Giotto di Bondone.jpg', Titian, Raphael and Caravaggio get portraits too
+  (Watteau and Gérôme as before).
+- NOTE on v1.26 (Andrii, Dec 4: '2. Так'): two different changes went out under this one number on Nov 29-30, from
+  two sessions at the same time: 'topics of 6 and more' and 'the audit against the reference'. Both are live; the
+  branch sposcaske-v1.26 points at the audit. The numbering goes on from v1.27.
 - v1.29 = THE SCOUT REMEMBERS WHAT IT REFUSED, Andrii, Nov 30 2026 ('так, роби запам'ятовування відхилених тем').
   Why: Gemini kept proposing topics refused before judging (Isabella and the Pot of Basil, 432 px, came in three
   scouts running; What Is Truth? twice), each taking a place of the 10-20 candidates. Now a refusal of the topic itself
