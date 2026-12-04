@@ -1,8 +1,8 @@
 {
  "_about": "written by learn.py (v1.09) from data/stats.json. on = false: the bot ignores this file.",
- "updated": "2026-12-04T08:43Z",
+ "updated": "2026-12-04T20:44Z",
  "on": true,
- "videos_counted": 35,
+ "videos_counted": 36,
  "rule": "on at 8 videos public for 3 days; a value needs 3 videos",
  "mult": {
   "form": {
@@ -12,60 +12,60 @@
     "m": 1.15
    },
    "hold": {
-    "n": 9,
-    "mean": 11.07,
+    "n": 10,
+    "mean": 11.11,
     "m": 1.03
    },
    "twist": {
     "n": 13,
-    "mean": 10.7,
+    "mean": 10.73,
     "m": 0.99
    },
    "riddle": {
     "n": 9,
-    "mean": 9.93,
+    "mean": 9.92,
     "m": 0.92
    }
   },
   "hook_frame": {
    "he_she": {
     "n": 1,
-    "mean": 12.29,
+    "mean": 12.38,
     "m": 1.0
    },
    "reason": {
     "n": 1,
-    "mean": 12.13,
+    "mean": 12.1,
     "m": 1.0
    },
    "may_hide": {
-    "n": 3,
-    "mean": 11.91,
-    "m": 1.1
+    "n": 4,
+    "mean": 11.76,
+    "m": 1.09
    },
    "detail_most_miss": {
     "n": 2,
-    "mean": 11.3,
+    "mean": 11.25,
     "m": 1.0
    },
    "something_about": {
     "n": 5,
-    "mean": 11.19,
+    "mean": 11.23,
     "m": 1.04
    },
    "this_x": {
     "n": 6,
-    "mean": 10.93,
+    "mean": 10.95,
     "m": 1.01
    },
    "other": {
     "n": 6,
-    "mean": 10.87,
-    "m": 1.01
+    "mean": 10.88,
+    "m": 1.0
    },
    "what_if": {
     "n": 7,
-    "mean": 10.27,
+    "mean": 10.29,
     "m": 0.95
    },
    "why": {
@@ -81,8 +81,8 @@
   },
   "closer": {
    "either_or": {
-    "n": 27,
-    "mean": 10.97,
+    "n": 28,
+    "mean": 10.99,
     "m": 1.02
    },
    "open": {
@@ -93,63 +93,68 @@
   },
   "kind": {
    "artwork": {
-    "n": 34,
-    "mean": 10.93,
+    "n": 35,
+    "mean": 10.95,
     "m": 1.01
    }
   },
   "theme": {
    "watcher": {
     "n": 7,
-    "mean": 12.2,
+    "mean": 12.21,
     "m": 1.13
    },
    " holy or feared": {
     "n": 1,
-    "mean": 12.13,
+    "mean": 12.1,
     "m": 1.0
    },
    "pact": {
     "n": 1,
-    "mean": 12.0,
+    "mean": 11.98,
     "m": 1.0
    },
    "fallen": {
     "n": 3,
     "mean": 11.41,
-    "m": 1.06
+    "m": 1.05
    },
    "false calm": {
-    "n": 13,
-    "mean": 10.81,
+    "n": 14,
+    "mean": 10.86,
     "m": 1.0
    },
    "last moment": {
     "n": 3,
-    "mean": 10.55,
+    "mean": 10.57,
     "m": 0.98
    },
    "innocence in danger": {
     "n": 2,
-    "mean": 9.53,
+    "mean": 9.55,
     "m": 1.0
    },
    "holy or feared": {
     "n": 4,
-    "mean": 9.12,
+    "mean": 9.19,
     "m": 0.85
    }
   },
   "century": {
    "17th": {
     "n": 3,
-    "mean": 12.58,
-    "m": 1.17
+    "mean": 12.59,
+    "m": 1.16
    },
    "16th": {
     "n": 8,
-    "mean": 11.47,
+    "mean": 11.49,
     "m": 1.06
+   },
+   "20th": {
+    "n": 1,
+    "mean": 11.35,
+    "m": 1.0
    },
    "19th": {
     "n": 15,
@@ -158,7 +163,7 @@
    },
    "18th": {
     "n": 4,
-    "mean": 9.22,
+    "mean": 9.25,
     "m": 0.85
    }
   },
@@ -170,19 +175,19 @@
    },
    "60-75 s": {
     "n": 5,
-    "mean": 10.92,
-    "m": 1.01
+    "mean": 10.87,
+    "m": 1.0
    },
    "under 60 s": {
-    "n": 26,
-    "mean": 10.52,
-    "m": 0.97
+    "n": 27,
+    "mean": 10.57,
+    "m": 0.98
    }
   },
   "writer": {
    "claude": {
-    "n": 33,
-    "mean": 10.97,
+    "n": 34,
+    "mean": 10.99,
     "m": 1.02
    },
    "gemini": {
@@ -198,35 +203,35 @@
   },
   "title_pattern": {
    "who": {
-    "n": 13,
-    "mean": 10.99,
+    "n": 14,
+    "mean": 11.03,
     "m": 1.02
    },
    "other": {
     "n": 12,
-    "mean": 10.95,
+    "mean": 10.96,
     "m": 1.01
    },
    "action": {
     "n": 7,
-    "mean": 10.89,
+    "mean": 10.91,
     "m": 1.01
    },
    "why": {
     "n": 2,
-    "mean": 10.55,
+    "mean": 10.59,
     "m": 1.0
    }
   }
  },
  "judge_weights": {
-  "G": 1.16,
+  "G": 1.15,
   "D": 1.31,
-  "F": 0.79,
-  "T": 0.64,
-  "Y": 1.0,
+  "F": 0.78,
+  "T": 0.63,
+  "Y": 0.95,
   "S": 1.0
  },
- "judge_fit": -0.03,
- "mean_score": 10.8
+ "judge_fit": -0.06,
+ "mean_score": 10.82
 }
