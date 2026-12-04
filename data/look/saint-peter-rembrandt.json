@@ -1,0 +1,121 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "room",
+    "scene"
+   ]
+  },
+  {
+   "name": "peter",
+   "box": [
+    0.43,
+    0.09,
+    0.74,
+    0.6
+   ],
+   "words": [
+    "peter",
+    "saint",
+    "robe"
+   ]
+  },
+  {
+   "name": "peter_face",
+   "box": [
+    0.53,
+    0.14,
+    0.64,
+    0.26
+   ],
+   "words": [
+    "face"
+   ]
+  },
+  {
+   "name": "peter_hand",
+   "box": [
+    0.79,
+    0.4,
+    0.9,
+    0.5
+   ],
+   "words": [
+    "palm"
+   ]
+  },
+  {
+   "name": "woman",
+   "box": [
+    0.26,
+    0.13,
+    0.52,
+    0.48
+   ],
+   "words": [
+    "woman",
+    "girl",
+    "servant"
+   ]
+  },
+  {
+   "name": "candle_hand",
+   "box": [
+    0.42,
+    0.23,
+    0.54,
+    0.38
+   ],
+   "words": [
+    "hand",
+    "candle"
+   ]
+  },
+  {
+   "name": "soldier",
+   "box": [
+    0.12,
+    0.34,
+    0.48,
+    0.98
+   ],
+   "words": [
+    "soldiers",
+    "armour"
+   ]
+  },
+  {
+   "name": "helmet",
+   "box": [
+    0.36,
+    0.74,
+    0.53,
+    0.97
+   ],
+   "words": [
+    "helmet"
+   ]
+  },
+  {
+   "name": "background",
+   "box": [
+    0.66,
+    0.1,
+    1.0,
+    0.5
+   ],
+   "words": [
+    "dark",
+    "background"
+   ]
+  }
+ ],
+ "summary": "A dark room lit by a single candle: a young servant woman raises her hand around the flame and turns its light on an old man in a white robe and hood, who opens one hand at his side; a soldier in armour sits at left looking up at him, another stands in shadow behind; a helmet and a sword lie in the foreground; dim figures in the background at right."
+}

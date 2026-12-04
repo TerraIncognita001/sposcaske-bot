@@ -1,0 +1,348 @@
+{
+ "id": "saint-peter-rembrandt",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "There's ___",
+ "closer": "either_or",
+ "detail": "candle_hand",
+ "home": "peter_face",
+ "subject": {
+  "title": "The Denial of Saint Peter",
+  "creator": "Rembrandt",
+  "year": 1660,
+  "wikidata": "Q3874247"
+ },
+ "lead": {
+  "commons": "Rembrandt_Harmensz._van_Rijn_012.jpg",
+  "width_px": 3840,
+  "aspect": 1.0928,
+  "px": 5050,
+  "license": "Public domain",
+  "credit": "Rembrandt Harmensz. van Rijn 012 — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Rembrandt",
+  "credit": "Portrait of Rembrandt — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "room",
+    "scene"
+   ]
+  },
+  {
+   "name": "peter",
+   "box": [
+    0.43,
+    0.09,
+    0.74,
+    0.6
+   ],
+   "words": [
+    "peter",
+    "saint",
+    "robe"
+   ]
+  },
+  {
+   "name": "peter_face",
+   "box": [
+    0.53,
+    0.14,
+    0.64,
+    0.26
+   ],
+   "words": [
+    "face"
+   ]
+  },
+  {
+   "name": "peter_hand",
+   "box": [
+    0.79,
+    0.4,
+    0.9,
+    0.5
+   ],
+   "words": [
+    "palm"
+   ]
+  },
+  {
+   "name": "woman",
+   "box": [
+    0.26,
+    0.13,
+    0.52,
+    0.48
+   ],
+   "words": [
+    "woman",
+    "girl",
+    "servant"
+   ]
+  },
+  {
+   "name": "candle_hand",
+   "box": [
+    0.42,
+    0.23,
+    0.54,
+    0.38
+   ],
+   "words": [
+    "hand",
+    "candle"
+   ]
+  },
+  {
+   "name": "soldier",
+   "box": [
+    0.12,
+    0.34,
+    0.48,
+    0.98
+   ],
+   "words": [
+    "soldiers",
+    "armour"
+   ]
+  },
+  {
+   "name": "helmet",
+   "box": [
+    0.36,
+    0.74,
+    0.53,
+    0.97
+   ],
+   "words": [
+    "helmet"
+   ]
+  },
+  {
+   "name": "background",
+   "box": [
+    0.66,
+    0.1,
+    1.0,
+    0.5
+   ],
+   "words": [
+    "dark",
+    "background"
+   ]
+  }
+ ],
+ "punch": "COWARD",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "There's a candle in this dark room, and it is about to expose a coward.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "candle",
+     "to": "candle_hand"
+    },
+    {
+     "on": "coward",
+     "to": "peter_face"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is The Denial of Saint Peter, painted by Rembrandt in 1660.",
+   "kind": "FACT",
+   "source": 8
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see an old saint, glowing in the light like a holy man.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "saint",
+     "to": "peter"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "A servant woman has just recognised him as a follower of Jesus.",
+   "kind": "FACT",
+   "source": 4,
+   "show": [
+    {
+     "on": "woman",
+     "to": "woman"
+    }
+   ]
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "Peter, in a white robe, opens his palm like a man with nothing to hide.",
+   "kind": "FACT",
+   "source": 5,
+   "show": [
+    {
+     "on": "palm",
+     "to": "peter_hand"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at the girl's hand.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "hand",
+     "to": "candle_hand"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "She cups the candle and throws its light on his face.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "face",
+     "to": "peter_face"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to the Gospels, Jesus had just been taken to the high priest.",
+   "kind": "FACT",
+   "source": 3
+  },
+  {
+   "slot": "T7",
+   "text": "Peter is gesturing his denial, while armed soldiers watch.",
+   "kind": "FACT",
+   "source": 5,
+   "show": [
+    {
+     "on": "soldiers",
+     "to": "soldier"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "And in the dark behind them, Christ looks back over his shoulder.",
+   "kind": "FACT",
+   "source": 6,
+   "show": [
+    {
+     "on": "dark",
+     "to": "background"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "It isn't a saint in the light.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T8",
+   "text": "It's a man caught lying, and the light won't let him hide.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "man",
+     "to": "peter_face"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So is that light making him holy, or showing what he really is?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "light",
+     "to": "peter_face"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Rembrandt": "rem-brant"
+ },
+ "meta": {
+  "title": "The candle that caught Saint Peter lying",
+  "description": "The Denial of Saint Peter, painted by Rembrandt in 1660, Rijksmuseum, Amsterdam. A servant woman recognises Peter, and her candle lights his face as he denies knowing Jesus. #history #art",
+  "tags": [
+   "Rembrandt",
+   "Denial of Saint Peter",
+   "Rijksmuseum",
+   "baroque",
+   "chiaroscuro",
+   "art history",
+   "Dutch Golden Age"
+  ],
+  "question": "Is the light making him holy, or showing what he is?"
+ },
+ "sources": [
+  {
+   "claim": "It is signed and dated, \"Rembrandt 1660\".",
+   "url": "https://en.wikipedia.org/wiki/The_Denial_of_Saint_Peter_(Rembrandt)",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "The apostle Peter has gone after Jesus, where a servant woman had recognised him as one of Jesus's followers.",
+   "url": "https://en.wikipedia.org/wiki/The_Denial_of_Saint_Peter_(Rembrandt)",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "Peter in a white robe gestures his denial, as two armed guards observe to the left.",
+   "url": "https://en.wikipedia.org/wiki/The_Denial_of_Saint_Peter_(Rembrandt)",
+   "note": "sentence T4"
+  },
+  {
+   "claim": "After the Last Supper, Jesus has been arrested, and taken to the house of the high priest Caiaphas for trial by the Sanhedrin.",
+   "url": "https://en.wikipedia.org/wiki/The_Denial_of_Saint_Peter_(Rembrandt)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "Peter in a white robe gestures his denial, as two armed guards observe to the left.",
+   "url": "https://en.wikipedia.org/wiki/The_Denial_of_Saint_Peter_(Rembrandt)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "In the background, Christ looks over his shoulder as he is led away to Pilate's court.",
+   "url": "https://en.wikipedia.org/wiki/The_Denial_of_Saint_Peter_(Rembrandt)",
+   "note": "sentence T7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-04"
+}
