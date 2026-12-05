@@ -137,8 +137,7 @@
     0.83
    ],
    "words": [
-    "belt",
-    "extra"
+    "belt"
    ]
   },
   {
@@ -168,7 +167,7 @@
     },
     {
      "on": "robbed",
-     "to": "mark_face"
+     "to": "mark"
     }
    ]
   },
