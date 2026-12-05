@@ -13903,7 +13903,7 @@
     }
    },
    "hook": "This man stands in front of everyone, and he is alone.",
-   "views": 602,
+   "views": 606,
    "likes": 11,
    "comments": 1,
    "score": 10.73,
@@ -15751,7 +15751,7 @@
     }
    },
    "hook": "This painting may hide a tired old man under all that glory.",
-   "views": 557,
+   "views": 559,
    "likes": 23,
    "comments": 2,
    "score": 11.35,
@@ -16212,7 +16212,7 @@
     }
    },
    "hook": "He was the prince of art in Munich, and then he was forgotten.",
-   "views": 559,
+   "views": 560,
    "likes": 19,
    "comments": 1,
    "score": 11.59,
@@ -17129,8 +17129,8 @@
     }
    },
    "hook": "What if this whole painting is one giant eye, and it's watching?",
-   "views": 217,
-   "likes": 11,
+   "views": 234,
+   "likes": 13,
    "comments": 1,
    "score": 9.2,
    "a_views": 66,
@@ -17169,10 +17169,10 @@
     }
    },
    "hook": "Just look at that eye, made by a man sliding into madness.",
-   "views": 861,
+   "views": 914,
    "likes": 16,
    "comments": 1,
-   "score": 6.97
+   "score": 7.02
   },
   "QTCYWhFWz5Q": {
    "story": "the-temptation-of-st-anthony-schongauer",
@@ -17202,7 +17202,7 @@
     }
    },
    "hook": "Why does only one face in this swarm of demons stay calm?",
-   "views": 989,
+   "views": 992,
    "likes": 22,
    "comments": 1,
    "score": 7.15
@@ -17235,12 +17235,45 @@
     }
    },
    "hook": "This man raises his hands to the light, and gets pierced.",
-   "views": 259,
-   "likes": 11,
+   "views": 289,
+   "likes": 13,
    "comments": 1,
-   "score": 6.01
+   "score": 6.19
+  },
+  "JklV2Mrs4mU": {
+   "story": "they-did-not-expect-him-repin",
+   "slot": "E2026-12-05#2",
+   "title": "Repin could not stop repainting this face",
+   "publish_at": "2026-12-05T02:00:00Z",
+   "seconds": 59.9,
+   "f": {
+    "kind": "artwork",
+    "form": "twist",
+    "hook_frame": "he_she",
+    "punch": "EXILE",
+    "closer": "either_or",
+    "title_pattern": "other",
+    "theme": "false calm",
+    "century": "19th",
+    "length": "under 60 s",
+    "writer": "claude",
+    "judge": 6,
+    "judge_scores": {
+     "G": 2,
+     "D": 0,
+     "F": 1,
+     "T": 1,
+     "Y": 1,
+     "S": 1
+    }
+   },
+   "hook": "They were not expecting him, because he came back from exile.",
+   "views": 42,
+   "likes": 0,
+   "comments": 1,
+   "score": 3.84
   }
  },
- "read_at": "2026-12-04T21:21:13Z",
+ "read_at": "2026-12-05T02:51:35Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }

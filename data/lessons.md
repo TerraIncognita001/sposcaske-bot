@@ -1,14 +1,13 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-04T21:21Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-05T02:51Z from `data/stats.json`. Do not edit by hand.
 
-Learning is **ON**: 36 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
+Learning is **ON**: 37 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
 ## Videos
 
 | public (UTC) | views | stayed | avg % viewed | score | hook | where viewers left |
 |---|---|---|---|---|---|---|
-| 2026-11-15 02:00 | 155 | 0.536 | 65.52 | 11.37 | There's a terrifying detail on this violin, and it explains why the painter stopped to lis | 5.5 s −25.0 % [hook: and it explains why the painter stopped to listen.]; 11.5 s −25.0 % [ident: painted by Arnold Böcklin in 1872.]; 53.4 s −8.4 % [reveal: As if the song ends when that string breaks.] |
 | 2026-11-15 15:00 | 68 | 0.439 | 76.3 | 9.65 | Something about this peaceful sleeping woman feels completely wrong, filled with hidden dr | 6.0 s −18.1 % [hook: Something about this peaceful sleeping woman feels completely wrong,]; 9.7 s −13.6 % [ident: This is The Nightmare,]; 11.5 s −13.6 % [ident: painted by Henry Fuseli in 1781.] |
 | 2026-11-16 02:00 | 1253 | 0.557 | 50.6 | 12.86 | This painting may hide something that sits in total darkness, completely awake. | 4.2 s −35.5 % [hook: that sits in total darkness,]; 9.0 s −3.0 % [ident: This is Lucifer,]; 10.3 s −7.3 % [ident: painted by Franz Stuck in 1890.] |
 | 2026-11-16 15:00 | 139 | 0.345 | 66.96 | 9.12 | There's a grey shape on this floor, and it's a skull. | 3.4 s −19.6 % [hook: There's a disturbing detail]; 6.3 s −17.4 % [hook: in this diplomatic room most people miss.]; 9.7 s −13.0 % [ident: painted by Hans Holbein the Younger in 1533.] |
@@ -37,39 +36,40 @@ Learning is **ON**: 36 videos counted (on at 8 videos public for 3 days; a value
 | 2026-11-28 02:00 | 91 | 0.297 | 47.63 | 6.97 | What if these flying witches are really dressed by the church? | 5.1 s −16.7 % [hook: are really dressed by the church?]; 9.1 s −16.7 % [ident: painted by Francisco Goya in 1798.]; 15.9 s −11.1 % [usual: It was one] |
 | 2026-11-28 15:00 | 382 | 0.484 | 58.37 | 11.35 | This lonely man is not praying, he is getting ready to fight. | 4.5 s −49.2 % [hook: he is getting ready to fight.]; 14.7 s −2.2 % [tour: The dawn is grey behind him.]; 28.3 s −2.2 % [stakes: Why would a collector pay] |
 | 2026-11-29 02:00 | 276 | 0.464 | 41.05 | 10.12 | What if this famous vampire is really just a kiss? | 3.8 s −56.0 % [hook: What if this famous vampire]; 13.1 s −3.0 % [usual: Everyone knows it by another name, Vampire.]; 23.5 s −5.0 % [seems: Her red hair pours over him,] |
-| 2026-11-29 15:00 | 602 | 0.446 | 60.97 | 10.73 | This man stands in front of everyone, and he is alone. | 3.9 s −40.4 % [hook: This man stands in front of everyone,]; 11.1 s −3.0 % [tour: His sleeves are too long.]; 46.8 s −3.4 % [question: or the only one missing the joke?] |
+| 2026-11-29 15:00 | 606 | 0.446 | 60.97 | 10.73 | This man stands in front of everyone, and he is alone. | 3.9 s −40.4 % [hook: This man stands in front of everyone,]; 11.1 s −3.0 % [tour: His sleeves are too long.]; 46.8 s −3.4 % [question: or the only one missing the joke?] |
 | 2026-11-30 02:00 | 227 | 0.418 | 45.25 | 9.62 | Why does this clown's party end in blood? | 4.3 s −56.3 % [hook: Why does this clown's party end in blood?]; 16.0 s −7.4 % [usual: A grey winter morning, bare trees,]; 23.5 s −5.0 % [seems: A harlequin, a doge,] |
 | 2026-11-30 15:00 | 815 | 0.563 | 44.39 | 12.38 | He is watching a trick, and his purse is being stolen. | 3.9 s −65.7 % [hook: and his purse is being stolen.]; 18.4 s −3.7 % [who: Hieronymus Bosch or his workshop painted it around 1502.]; 20.3 s −2.6 % [who: Hieronymus Bosch or his workshop painted it around 1502.] |
 | 2026-12-01 02:00 | 757 | 0.513 | 64.67 | 12.03 | Something about this painting feels wrong, and it's his stare. | 4.4 s −20.9 % [hook: Something about this painting feels wrong,]; 8.8 s −21.9 % [ident: painted by Parmigianino around 1527.]; 18.8 s −3.8 % [usual: She sits in a burst] |
-| 2026-12-01 15:00 | 557 | 0.471 | 70.64 | 11.35 | This painting may hide a tired old man under all that glory. | 4.2 s −34.7 % [hook: a tired old man under all that glory.]; 9.8 s −5.1 % [tour: Feathers on top.]; 12.1 s −2.0 % [tour: Light pours over the metal.] |
-| 2026-12-02 02:00 | 559 | 0.499 | 48.3 | 11.59 | He was the prince of art in Munich, and then he was forgotten. | 4.6 s −7.8 % [hook: and then he was forgotten.]; 5.8 s −39.7 % [hook: and then he was forgotten.]; 16.7 s −6.2 % [usual: He taught painting at the Munich Academy for decades.] |
+| 2026-12-01 15:00 | 559 | 0.471 | 70.64 | 11.35 | This painting may hide a tired old man under all that glory. | 4.2 s −34.7 % [hook: a tired old man under all that glory.]; 9.8 s −5.1 % [tour: Feathers on top.]; 12.1 s −2.0 % [tour: Light pours over the metal.] |
+| 2026-12-02 02:00 | 560 | 0.499 | 48.3 | 11.59 | He was the prince of art in Munich, and then he was forgotten. | 4.6 s −7.8 % [hook: and then he was forgotten.]; 5.8 s −39.7 % [hook: and then he was forgotten.]; 16.7 s −6.2 % [usual: He taught painting at the Munich Academy for decades.] |
 | 2026-12-02 15:00 | 1008 | 0.411 | 62.14999999999999 | 10.39 | She is looking back at you, and Rome called her guilty. | 4.3 s −36.1 % [hook: and Rome called her guilty.]; 10.0 s −4.6 % [tour: Soft white robes.] |
-| 2026-12-03 02:00 | 217 | 0.439 | 50.78 | 9.2 | What if this whole painting is one giant eye, and it's watching? | — |
-| 2026-12-03 15:00 | 861 | — | — | 6.97 | Just look at that eye, made by a man sliding into madness. | — |
-| 2026-12-04 02:00 | 989 | — | — | 7.15 | Why does only one face in this swarm of demons stay calm? | — |
-| 2026-12-04 15:00 | 259 | — | — | 6.01 | This man raises his hands to the light, and gets pierced. | — |
+| 2026-12-03 02:00 | 234 | 0.439 | 50.78 | 9.2 | What if this whole painting is one giant eye, and it's watching? | — |
+| 2026-12-03 15:00 | 914 | — | — | 7.02 | Just look at that eye, made by a man sliding into madness. | — |
+| 2026-12-04 02:00 | 992 | — | — | 7.15 | Why does only one face in this swarm of demons stay calm? | — |
+| 2026-12-04 15:00 | 289 | — | — | 6.19 | This man raises his hands to the light, and gets pierced. | — |
+| 2026-12-05 02:00 | 42 | — | — | 3.84 | They were not expecting him, because he came back from exile. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
-**form**: emotion ×1.15 (n=4, mean 12.46); hold ×1.03 (n=10, mean 11.11); twist ×0.99 (n=13, mean 10.73); riddle ×0.92 (n=9, mean 9.92)
+**form**: emotion ×1.15 (n=4, mean 12.46); hold ×1.02 (n=10, mean 11.11); twist ×1.0 (n=14, mean 10.79); riddle ×0.91 (n=9, mean 9.92)
 
-**hook_frame**: he_she ×1.0 (n=1, mean 12.38); reason ×1.0 (n=1, mean 12.1); may_hide ×1.09 (n=4, mean 11.76); detail_most_miss ×1.0 (n=2, mean 11.25); something_about ×1.04 (n=5, mean 11.23); this_x ×1.01 (n=6, mean 10.95); other ×1.0 (n=6, mean 10.88); what_if ×0.95 (n=7, mean 10.29); why ×1.0 (n=2, mean 9.63); about_to ×1.0 (n=2, mean 8.62)
+**hook_frame**: reason ×1.0 (n=1, mean 12.1); he_she ×1.0 (n=2, mean 11.98); may_hide ×1.08 (n=4, mean 11.76); detail_most_miss ×1.0 (n=2, mean 11.25); something_about ×1.04 (n=5, mean 11.23); this_x ×1.01 (n=6, mean 10.95); other ×1.0 (n=6, mean 10.88); what_if ×0.95 (n=7, mean 10.29); why ×1.0 (n=2, mean 9.63); about_to ×1.0 (n=2, mean 8.62)
 
-**closer**: either_or ×1.02 (n=28, mean 10.99); open ×1.0 (n=7, mean 10.79)
+**closer**: either_or ×1.02 (n=29, mean 11.01); open ×0.99 (n=7, mean 10.79)
 
-**kind**: artwork ×1.01 (n=35, mean 10.95)
+**kind**: artwork ×1.01 (n=36, mean 10.97)
 
-**theme**: watcher ×1.13 (n=7, mean 12.21);  holy or feared ×1.0 (n=1, mean 12.1); pact ×1.0 (n=1, mean 11.98); fallen ×1.05 (n=3, mean 11.41); false calm ×1.0 (n=14, mean 10.86); last moment ×0.98 (n=3, mean 10.57); innocence in danger ×1.0 (n=2, mean 9.55); holy or feared ×0.85 (n=4, mean 9.19)
+**theme**: watcher ×1.12 (n=8, mean 12.13);  holy or feared ×1.0 (n=1, mean 12.1); pact ×1.0 (n=1, mean 11.98); fallen ×1.05 (n=3, mean 11.41); false calm ×1.0 (n=14, mean 10.86); last moment ×0.97 (n=3, mean 10.57); innocence in danger ×1.0 (n=2, mean 9.55); holy or feared ×0.85 (n=4, mean 9.19)
 
 **century**: 17th ×1.16 (n=3, mean 12.59); 16th ×1.06 (n=8, mean 11.49); 20th ×1.0 (n=1, mean 11.35); 19th ×0.96 (n=15, mean 10.36); 18th ×0.85 (n=4, mean 9.25)
 
-**length**: over 75 s ×1.15 (n=4, mean 12.46); 60-75 s ×1.0 (n=5, mean 10.87); under 60 s ×0.98 (n=27, mean 10.57)
+**length**: over 75 s ×1.15 (n=4, mean 12.46); 60-75 s ×1.0 (n=5, mean 10.87); under 60 s ×0.98 (n=28, mean 10.61)
 
-**writer**: claude ×1.02 (n=34, mean 10.99); gemini ×1.0 (n=1, mean 9.65); hand ×1.0 (n=1, mean 6.33)
+**writer**: claude ×1.02 (n=35, mean 11.01); gemini ×1.0 (n=1, mean 9.65); hand ×1.0 (n=1, mean 6.33)
 
-**title_pattern**: who ×1.02 (n=14, mean 11.03); other ×1.01 (n=12, mean 10.96); action ×1.01 (n=7, mean 10.91); why ×1.0 (n=2, mean 10.59)
+**title_pattern**: who ×1.02 (n=15, mean 11.06); other ×1.01 (n=12, mean 10.96); action ×1.01 (n=7, mean 10.91); why ×1.0 (n=2, mean 10.59)
 
 ## The judge's scale on our numbers
 
-Weights of the six marks (1.0 = as the judge gives them): G 1.15, D 1.31, F 0.78, T 0.63, Y 0.95, S 1.0.
-Correlation of the judge's total with our score: -0.06.
+Weights of the six marks (1.0 = as the judge gives them): G 1.16, D 1.31, F 0.77, T 0.62, Y 0.92, S 0.93.
+Correlation of the judge's total with our score: -0.08.
