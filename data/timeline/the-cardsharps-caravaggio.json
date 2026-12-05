@@ -1,0 +1,131 @@
+{
+ "total": 52.06378684807257,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.84,
+   "beat": "hook",
+   "say": "He is playing cards with new friends,"
+  },
+  {
+   "t0": 4.06,
+   "t1": 5.46,
+   "beat": "hook",
+   "say": "and he is being robbed."
+  },
+  {
+   "t0": 6.11,
+   "t1": 7.69,
+   "beat": "ident",
+   "say": "This is The Cardsharps,"
+  },
+  {
+   "t0": 7.91,
+   "t1": 11.19,
+   "beat": "ident",
+   "say": "painted by Caravaggio around 1596."
+  },
+  {
+   "t0": 11.79,
+   "t1": 14.56,
+   "beat": "usual",
+   "say": "Most people see three young men enjoying"
+  },
+  {
+   "t0": 14.56,
+   "t1": 15.29,
+   "beat": "usual",
+   "say": "a friendly game."
+  },
+  {
+   "t0": 15.89,
+   "t1": 18.75,
+   "beat": "usual",
+   "say": "A well-dressed, innocent boy studies his cards."
+  },
+  {
+   "t0": 19.35,
+   "t1": 21.09,
+   "beat": "seems",
+   "say": "And the picture seems to agree."
+  },
+  {
+   "t0": 21.69,
+   "t1": 24.11,
+   "beat": "seems",
+   "say": "An older man peers over the boy's shoulder."
+  },
+  {
+   "t0": 24.71,
+   "t1": 26.52,
+   "beat": "turn",
+   "say": "But look at the other boy's back."
+  },
+  {
+   "t0": 27.12,
+   "t1": 29.29,
+   "beat": "detail",
+   "say": "Extra cards are tucked into his belt."
+  },
+  {
+   "t0": 29.89,
+   "t1": 31.8,
+   "beat": "fact",
+   "say": "According to art historians,"
+  },
+  {
+   "t0": 32.02,
+   "t1": 34.76,
+   "beat": "fact",
+   "say": "the older man is signalling to his young partner."
+  },
+  {
+   "t0": 35.36,
+   "t1": 37.46,
+   "beat": "fact",
+   "say": "His glove even has split fingers."
+  },
+  {
+   "t0": 38.06,
+   "t1": 40.25,
+   "beat": "fact",
+   "say": "And the cheat keeps a dagger at his side."
+  },
+  {
+   "t0": 40.85,
+   "t1": 42.62,
+   "beat": "flip",
+   "say": "It isn't a friendly game."
+  },
+  {
+   "t0": 43.22,
+   "t1": 44.06,
+   "beat": "flip",
+   "say": "It's a trap,"
+  },
+  {
+   "t0": 44.28,
+   "t1": 45.94,
+   "beat": "flip",
+   "say": "and the boy is the only one"
+  },
+  {
+   "t0": 45.94,
+   "t1": 46.7,
+   "beat": "flip",
+   "say": "who can't see it."
+  },
+  {
+   "t0": 47.5,
+   "t1": 49.64,
+   "beat": "question",
+   "say": "So who are you in this game, the boy,"
+  },
+  {
+   "t0": 49.86,
+   "t1": 51.71,
+   "beat": "question",
+   "say": "or the man reading his cards?"
+  }
+ ]
+}

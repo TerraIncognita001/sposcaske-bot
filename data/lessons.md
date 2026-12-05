@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-05T20:22Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-05T21:19Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 38 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -8,7 +8,7 @@ Learning is **ON**: 38 videos counted (on at 8 videos public for 3 days; a value
 
 | public (UTC) | views | stayed | avg % viewed | score | hook | where viewers left |
 |---|---|---|---|---|---|---|
-| 2026-11-16 02:00 | 1253 | 0.557 | 50.6 | 12.85 | This painting may hide something that sits in total darkness, completely awake. | 4.2 s −35.5 % [hook: that sits in total darkness,]; 9.0 s −3.0 % [ident: This is Lucifer,]; 10.3 s −7.3 % [ident: painted by Franz Stuck in 1890.] |
+| 2026-11-16 02:00 | 1254 | 0.557 | 50.6 | 12.85 | This painting may hide something that sits in total darkness, completely awake. | 4.2 s −35.5 % [hook: that sits in total darkness,]; 9.0 s −3.0 % [ident: This is Lucifer,]; 10.3 s −7.3 % [ident: painted by Franz Stuck in 1890.] |
 | 2026-11-16 15:00 | 139 | 0.345 | 66.96 | 9.12 | There's a grey shape on this floor, and it's a skull. | 3.4 s −19.6 % [hook: There's a disturbing detail]; 6.3 s −17.4 % [hook: in this diplomatic room most people miss.]; 9.7 s −13.0 % [ident: painted by Hans Holbein the Younger in 1533.] |
 | 2026-11-17 02:00 | 718 | 0.572 | 73.26 | 13.32 | There's something colder than anger about the way this old man looks back at you. | 4.6 s −24.2 % [hook: the way this old man looks back at you.]; 10.4 s −16.7 % [ident: painted by Diego Velázquez in 1650.]; 35.8 s −2.8 % [look: There's suspicion there.] |
 | 2026-11-17 15:00 | 341 | 0.381 | 45.4 | 9.27 | What if this young queen has to find her own death completely blind? | 18.9 s −4.0 % [setup: and the executioner waiting.]; 27.5 s −2.4 % [triad: Jane can't touch it. Jane just keeps searching.]; 43.0 s −2.3 % [backstory: But Queen Mary had her beheaded anyway.] |
@@ -37,17 +37,17 @@ Learning is **ON**: 38 videos counted (on at 8 videos public for 3 days; a value
 | 2026-11-29 02:00 | 276 | 0.464 | 41.05 | 10.12 | What if this famous vampire is really just a kiss? | 3.8 s −56.0 % [hook: What if this famous vampire]; 13.1 s −3.0 % [usual: Everyone knows it by another name, Vampire.]; 23.5 s −5.0 % [seems: Her red hair pours over him,] |
 | 2026-11-29 15:00 | 607 | 0.444 | 60.97 | 10.69 | This man stands in front of everyone, and he is alone. | 3.9 s −40.4 % [hook: This man stands in front of everyone,]; 11.1 s −3.0 % [tour: His sleeves are too long.]; 46.8 s −3.4 % [question: or the only one missing the joke?] |
 | 2026-11-30 02:00 | 227 | 0.418 | 45.25 | 9.62 | Why does this clown's party end in blood? | 4.3 s −56.3 % [hook: Why does this clown's party end in blood?]; 16.0 s −7.4 % [usual: A grey winter morning, bare trees,]; 23.5 s −5.0 % [seems: A harlequin, a doge,] |
-| 2026-11-30 15:00 | 815 | 0.563 | 44.36 | 12.39 | He is watching a trick, and his purse is being stolen. | 3.9 s −65.6 % [hook: and his purse is being stolen.]; 18.4 s −3.8 % [who: Hieronymus Bosch or his workshop painted it around 1502.]; 20.3 s −2.6 % [who: Hieronymus Bosch or his workshop painted it around 1502.] |
-| 2026-12-01 02:00 | 757 | 0.512 | 64.74 | 12.02 | Something about this painting feels wrong, and it's his stare. | 4.4 s −20.8 % [hook: Something about this painting feels wrong,]; 8.8 s −21.8 % [ident: painted by Parmigianino around 1527.]; 18.8 s −3.8 % [usual: She sits in a burst] |
+| 2026-11-30 15:00 | 816 | 0.563 | 44.36 | 12.39 | He is watching a trick, and his purse is being stolen. | 3.9 s −65.6 % [hook: and his purse is being stolen.]; 18.4 s −3.8 % [who: Hieronymus Bosch or his workshop painted it around 1502.]; 20.3 s −2.6 % [who: Hieronymus Bosch or his workshop painted it around 1502.] |
+| 2026-12-01 02:00 | 758 | 0.512 | 64.74 | 12.02 | Something about this painting feels wrong, and it's his stare. | 4.4 s −20.8 % [hook: Something about this painting feels wrong,]; 8.8 s −21.8 % [ident: painted by Parmigianino around 1527.]; 18.8 s −3.8 % [usual: She sits in a burst] |
 | 2026-12-01 15:00 | 560 | 0.47 | 69.76 | 11.32 | This painting may hide a tired old man under all that glory. | 4.2 s −35.1 % [hook: a tired old man under all that glory.]; 9.8 s −5.0 % [tour: Feathers on top.]; 12.1 s −1.9 % [tour: Light pours over the metal.] |
-| 2026-12-02 02:00 | 561 | 0.505 | 49.12 | 11.85 | He was the prince of art in Munich, and then he was forgotten. | 4.6 s −7.1 % [hook: and then he was forgotten.]; 5.8 s −39.9 % [hook: and then he was forgotten.]; 16.1 s −8.4 % [usual: He taught painting at the Munich Academy for decades.] |
+| 2026-12-02 02:00 | 562 | 0.505 | 49.12 | 11.85 | He was the prince of art in Munich, and then he was forgotten. | 4.6 s −7.1 % [hook: and then he was forgotten.]; 5.8 s −39.9 % [hook: and then he was forgotten.]; 16.1 s −8.4 % [usual: He taught painting at the Munich Academy for decades.] |
 | 2026-12-02 15:00 | 1010 | 0.415 | 71.05 | 10.62 | She is looking back at you, and Rome called her guilty. | 4.3 s −34.5 % [hook: and Rome called her guilty.]; 10.0 s −4.5 % [tour: Soft white robes.]; 17.5 s −1.7 % [who: It was long credited to Guido Reni.] |
 | 2026-12-03 02:00 | 257 | 0.478 | 42.85 | 10.11 | What if this whole painting is one giant eye, and it's watching? | 4.2 s −14.9 % [hook: What if this whole painting is one giant eye,]; 6.0 s −19.2 % [hook: and it's watching?]; 8.4 s −21.2 % [ident: This is The Seven Deadly Sins] |
 | 2026-12-03 15:00 | 1004 | 0.399 | 58.550000000000004 | 9.74 | Just look at that eye, made by a man sliding into madness. | 4.5 s −30.2 % [hook: made by a man sliding into madness.]; 9.5 s −6.7 % [loop: a fallen angel crushed among the mountains.]; 12.9 s −11.2 % [tour: A crown of red stones.] |
-| 2026-12-04 02:00 | 1024 | 0.522 | 49.8 | 11.98 | Why does only one face in this swarm of demons stay calm? | — |
-| 2026-12-04 15:00 | 1063 | — | — | 7.43 | This man raises his hands to the light, and gets pierced. | — |
+| 2026-12-04 02:00 | 1025 | 0.522 | 49.8 | 11.98 | Why does only one face in this swarm of demons stay calm? | — |
+| 2026-12-04 15:00 | 1096 | — | — | 7.46 | This man raises his hands to the light, and gets pierced. | — |
 | 2026-12-05 02:00 | 1070 | — | — | 7.37 | They were not expecting him, because he came back from exile. | — |
-| 2026-12-05 15:00 | 265 | — | — | 5.77 | Something about the man behind him looks almost like pity. | — |
+| 2026-12-05 15:00 | 291 | — | — | 5.86 | Something about the man behind him looks almost like pity. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 

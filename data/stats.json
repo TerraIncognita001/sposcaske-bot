@@ -1434,7 +1434,7 @@
     }
    },
    "hook": "This painting may hide something that sits in total darkness, completely awake.",
-   "views": 1253,
+   "views": 1254,
    "likes": 39,
    "comments": 3,
    "score": 12.85,
@@ -14827,7 +14827,7 @@
     }
    },
    "hook": "He is watching a trick, and his purse is being stolen.",
-   "views": 815,
+   "views": 816,
    "likes": 18,
    "comments": 1,
    "score": 12.39,
@@ -15289,7 +15289,7 @@
     }
    },
    "hook": "Something about this painting feels wrong, and it's his stare.",
-   "views": 757,
+   "views": 758,
    "likes": 21,
    "comments": 2,
    "score": 12.02,
@@ -16212,7 +16212,7 @@
     }
    },
    "hook": "He was the prince of art in Munich, and then he was forgotten.",
-   "views": 561,
+   "views": 562,
    "likes": 19,
    "comments": 2,
    "score": 11.85,
@@ -18059,7 +18059,7 @@
     }
    },
    "hook": "Why does only one face in this swarm of demons stay calm?",
-   "views": 1024,
+   "views": 1025,
    "likes": 23,
    "comments": 1,
    "score": 11.98,
@@ -18099,10 +18099,10 @@
     }
    },
    "hook": "This man raises his hands to the light, and gets pierced.",
-   "views": 1063,
-   "likes": 46,
+   "views": 1096,
+   "likes": 48,
    "comments": 1,
-   "score": 7.43
+   "score": 7.46
   },
   "JklV2Mrs4mU": {
    "story": "they-did-not-expect-him-repin",
@@ -18165,12 +18165,12 @@
     }
    },
    "hook": "Something about the man behind him looks almost like pity.",
-   "views": 265,
+   "views": 291,
    "likes": 3,
    "comments": 1,
-   "score": 5.77
+   "score": 5.86
   }
  },
- "read_at": "2026-12-05T20:22:48Z",
+ "read_at": "2026-12-05T21:19:57Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }
