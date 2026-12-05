@@ -1,0 +1,364 @@
+{
+ "id": "the-cardsharps-caravaggio",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "He ___",
+ "closer": "either_or",
+ "detail": "hidden_cards",
+ "home": "mark_face",
+ "subject": {
+  "title": "The Cardsharps",
+  "creator": "Caravaggio",
+  "year": 1596,
+  "wikidata": "Q663133"
+ },
+ "lead": {
+  "commons": "Caravaggio_-_The_Cardsharps_(1596-97)_Kimbell_Art_Museum.jpg",
+  "width_px": 3840,
+  "aspect": 1.3913,
+  "px": 10113,
+  "license": "Public domain",
+  "credit": "Caravaggio - The Cardsharps (1596-97) Kimbell Art Museum — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Caravaggio",
+  "credit": "Portrait of Caravaggio — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "game",
+    "table"
+   ]
+  },
+  {
+   "name": "mark",
+   "box": [
+    0.03,
+    0.06,
+    0.5,
+    0.78
+   ],
+   "words": [
+    "innocent",
+    "dressed"
+   ]
+  },
+  {
+   "name": "mark_face",
+   "box": [
+    0.18,
+    0.19,
+    0.32,
+    0.41
+   ],
+   "words": [
+    "boy"
+   ]
+  },
+  {
+   "name": "mark_cards",
+   "box": [
+    0.3,
+    0.47,
+    0.4,
+    0.6
+   ],
+   "words": [
+    "cards"
+   ]
+  },
+  {
+   "name": "older_face",
+   "box": [
+    0.33,
+    0.07,
+    0.47,
+    0.28
+   ],
+   "words": [
+    "older",
+    "shoulder"
+   ]
+  },
+  {
+   "name": "glove",
+   "box": [
+    0.42,
+    0.2,
+    0.53,
+    0.4
+   ],
+   "words": [
+    "glove",
+    "fingers",
+    "signalling"
+   ]
+  },
+  {
+   "name": "cheat_face",
+   "box": [
+    0.58,
+    0.2,
+    0.69,
+    0.41
+   ],
+   "words": [
+    "partner"
+   ]
+  },
+  {
+   "name": "cheat_back",
+   "box": [
+    0.6,
+    0.35,
+    1.0,
+    0.85
+   ],
+   "words": [
+    "back"
+   ]
+  },
+  {
+   "name": "hidden_cards",
+   "box": [
+    0.8,
+    0.7,
+    0.96,
+    0.83
+   ],
+   "words": [
+    "belt",
+    "extra"
+   ]
+  },
+  {
+   "name": "dagger",
+   "box": [
+    0.68,
+    0.78,
+    0.88,
+    0.99
+   ],
+   "words": [
+    "dagger"
+   ]
+  }
+ ],
+ "punch": "ROBBED",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "He is playing cards with new friends, and he is being robbed.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "he",
+     "to": "mark_face"
+    },
+    {
+     "on": "robbed",
+     "to": "mark_face"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is The Cardsharps, painted by Caravaggio around 1596.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see three young men enjoying a friendly game.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "game",
+     "to": "main_action"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "A well-dressed, innocent boy studies his cards.",
+   "kind": "FACT",
+   "source": 7,
+   "show": [
+    {
+     "on": "cards",
+     "to": "mark_cards"
+    }
+   ]
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "An older man peers over the boy's shoulder.",
+   "kind": "FACT",
+   "source": 8,
+   "show": [
+    {
+     "on": "older",
+     "to": "older_face"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at the other boy's back.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "back",
+     "to": "cheat_back"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "Extra cards are tucked into his belt.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "belt",
+     "to": "hidden_cards"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to art historians, the older man is signalling to his young partner.",
+   "kind": "FACT",
+   "source": 8,
+   "show": [
+    {
+     "on": "signalling",
+     "to": "glove"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "His glove even has split fingers.",
+   "kind": "FACT",
+   "source": 12,
+   "show": [
+    {
+     "on": "glove",
+     "to": "glove"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "And the cheat keeps a dagger at his side.",
+   "kind": "FACT",
+   "source": 9,
+   "show": [
+    {
+     "on": "dagger",
+     "to": "dagger"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "It isn't a friendly game.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T8",
+   "text": "It's a trap, and the boy is the only one who can't see it.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "boy",
+     "to": "mark_face"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So who are you in this game, the boy, or the man reading his cards?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "boy",
+     "to": "mark_face"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Caravaggio": "ka-ra-vah-jo"
+ },
+ "meta": {
+  "title": "Two cheats and one boy who never sees it",
+  "description": "The Cardsharps, painted by Caravaggio around 1596, Kimbell Art Museum. A rich boy studies his cards while an older man signals over his shoulder and the other boy hides extra cards in his belt. #history #art",
+  "tags": [
+   "Caravaggio",
+   "The Cardsharps",
+   "Kimbell Art Museum",
+   "cheating",
+   "baroque",
+   "art history",
+   "genre painting"
+  ],
+  "question": "The boy, or the man reading his cards?"
+ },
+ "sources": [
+  {
+   "claim": "The Cardsharps (Italian: I bari) is a c. 1596–1597 painting by the Italian Baroque artist Caravaggio.",
+   "url": "https://en.wikipedia.org/wiki/The_Cardsharps",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "Composition The painting shows an expensively dressed but unworldly boy playing cards with another boy.",
+   "url": "https://en.wikipedia.org/wiki/The_Cardsharps",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "The second boy, a cardsharp, has extra cards tucked in his belt behind his back, out of sight of the mark but not the viewer, and a sinister older man is peering over the dupe's shoulder and signaling",
+   "url": "https://en.wikipedia.org/wiki/The_Cardsharps",
+   "note": "sentence T4"
+  },
+  {
+   "claim": "The second boy, a cardsharp, has extra cards tucked in his belt behind his back, out of sight of the mark but not the viewer, and a sinister older man is peering over the dupe's shoulder and signaling",
+   "url": "https://en.wikipedia.org/wiki/The_Cardsharps",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "The subjects of The Fortune Teller and Cardsharps offered something new: realistic scenes of street life, highlighted by the attention to little details such as the split fingers on the older man's gl",
+   "url": "https://en.wikipedia.org/wiki/The_Cardsharps",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "The second boy has a dagger handy at his side.",
+   "url": "https://en.wikipedia.org/wiki/The_Cardsharps",
+   "note": "sentence T7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-05"
+}

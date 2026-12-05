@@ -1,0 +1,131 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "game",
+    "table"
+   ]
+  },
+  {
+   "name": "mark",
+   "box": [
+    0.03,
+    0.06,
+    0.5,
+    0.78
+   ],
+   "words": [
+    "innocent",
+    "dressed"
+   ]
+  },
+  {
+   "name": "mark_face",
+   "box": [
+    0.18,
+    0.19,
+    0.32,
+    0.41
+   ],
+   "words": [
+    "boy"
+   ]
+  },
+  {
+   "name": "mark_cards",
+   "box": [
+    0.3,
+    0.47,
+    0.4,
+    0.6
+   ],
+   "words": [
+    "cards"
+   ]
+  },
+  {
+   "name": "older_face",
+   "box": [
+    0.33,
+    0.07,
+    0.47,
+    0.28
+   ],
+   "words": [
+    "older",
+    "shoulder"
+   ]
+  },
+  {
+   "name": "glove",
+   "box": [
+    0.42,
+    0.2,
+    0.53,
+    0.4
+   ],
+   "words": [
+    "glove",
+    "fingers",
+    "signalling"
+   ]
+  },
+  {
+   "name": "cheat_face",
+   "box": [
+    0.58,
+    0.2,
+    0.69,
+    0.41
+   ],
+   "words": [
+    "partner"
+   ]
+  },
+  {
+   "name": "cheat_back",
+   "box": [
+    0.6,
+    0.35,
+    1.0,
+    0.85
+   ],
+   "words": [
+    "back"
+   ]
+  },
+  {
+   "name": "hidden_cards",
+   "box": [
+    0.8,
+    0.7,
+    0.96,
+    0.83
+   ],
+   "words": [
+    "belt",
+    "extra"
+   ]
+  },
+  {
+   "name": "dagger",
+   "box": [
+    0.68,
+    0.78,
+    0.88,
+    0.99
+   ],
+   "words": [
+    "dagger"
+   ]
+  }
+ ],
+ "summary": "Three figures at a table with a red cloth: at left a well-dressed boy in dark velvet looks down at his cards; behind him an older man in a feathered hat peers over his shoulder and raises a gloved hand with split fingertips; at right a boy in a striped yellow and black doublet turns toward him, hiding extra cards in his belt behind his back, a dagger at his side; a backgammon board on the table."
+}
