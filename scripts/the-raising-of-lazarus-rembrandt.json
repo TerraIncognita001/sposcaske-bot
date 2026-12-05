@@ -1,0 +1,339 @@
+{
+ "id": "the-raising-of-lazarus-rembrandt",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "Why ___?",
+ "closer": "either_or",
+ "detail": "christ_face",
+ "home": "christ_face",
+ "subject": {
+  "title": "The Raising of Lazarus",
+  "creator": "Rembrandt",
+  "year": 1630,
+  "wikidata": "Q7759351"
+ },
+ "lead": {
+  "commons": "Rembrandt_Harmensz._van_Rijn_-_The_Raising_of_Lazarus_-_Google_Art_Project.jpg",
+  "width_px": 3840,
+  "aspect": 0.8384,
+  "px": 4113,
+  "license": "Public domain",
+  "credit": "Rembrandt Harmensz. van Rijn - The Raising of Lazarus - Google Art Project — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Rembrandt",
+  "credit": "Portrait of Rembrandt — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "painting"
+   ]
+  },
+  {
+   "name": "christ",
+   "box": [
+    0.24,
+    0.14,
+    0.56,
+    0.69
+   ],
+   "words": [
+    "miracle",
+    "christ",
+    "robe"
+   ]
+  },
+  {
+   "name": "christ_face",
+   "box": [
+    0.35,
+    0.22,
+    0.43,
+    0.3
+   ],
+   "words": [
+    "face",
+    "magician",
+    "drained"
+   ]
+  },
+  {
+   "name": "raised_hand",
+   "box": [
+    0.25,
+    0.13,
+    0.32,
+    0.19
+   ],
+   "words": [
+    "hand"
+   ]
+  },
+  {
+   "name": "lazarus",
+   "box": [
+    0.58,
+    0.67,
+    0.97,
+    0.83
+   ],
+   "words": [
+    "grave",
+    "lazarus",
+    "dead"
+   ]
+  },
+  {
+   "name": "lazarus_face",
+   "box": [
+    0.68,
+    0.665,
+    0.8,
+    0.745
+   ],
+   "words": [
+    "pale"
+   ]
+  },
+  {
+   "name": "mary",
+   "box": [
+    0.15,
+    0.56,
+    0.37,
+    0.66
+   ],
+   "words": [
+    "woman",
+    "arms"
+   ]
+  },
+  {
+   "name": "witnesses",
+   "box": [
+    0.0,
+    0.33,
+    0.37,
+    0.7
+   ],
+   "words": [
+    "witnesses",
+    "crowd"
+   ]
+  },
+  {
+   "name": "weapons",
+   "box": [
+    0.71,
+    0.18,
+    0.97,
+    0.45
+   ],
+   "words": [
+    "sword",
+    "weapons"
+   ]
+  }
+ ],
+ "punch": "DRAINED",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "Why does the man raising the dead look so drained?",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "man",
+     "to": "christ_face"
+    },
+    {
+     "on": "drained",
+     "to": "christ_face"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "It looks like a triumphant miracle in a dark tomb.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "miracle",
+     "to": "christ"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "A hand raised high.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "hand",
+     "to": "raised_hand"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "A pale man rising from the grave.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "grave",
+     "to": "lazarus"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "And a woman throwing up her arms.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "woman",
+     "to": "mary"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "Rembrandt painted it around 1630.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "H5",
+   "text": "Lazarus wakes in the dark, the witnesses stand in light.",
+   "kind": "FACT",
+   "source": 5,
+   "show": [
+    {
+     "on": "witnesses",
+     "to": "witnesses"
+    }
+   ]
+  },
+  {
+   "slot": "H6",
+   "text": "So why isn't his face full of victory?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "face",
+     "to": "christ_face"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "Sister Wendy Beckett saw a weary magician here, not a triumphant savior.",
+   "kind": "FACT",
+   "source": 13,
+   "show": [
+    {
+     "on": "magician",
+     "to": "christ_face"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "In a later etching, Rembrandt made him more of a healer.",
+   "kind": "FACT",
+   "source": 13
+  },
+  {
+   "slot": "H7",
+   "text": "He kept it until he went bankrupt.",
+   "kind": "FACT",
+   "source": 18
+  },
+  {
+   "slot": "H8",
+   "text": "Bringing back the dead seems to cost him something.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "dead",
+     "to": "lazarus"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So is this a triumph, or a miracle that left him drained?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "drained",
+     "to": "christ_face"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Rembrandt": "rem-brant",
+  "Lazarus": "la-za-rus"
+ },
+ "meta": {
+  "title": "Rembrandt's weary Christ at the open tomb",
+  "description": "The Raising of Lazarus, painted by Rembrandt around 1630-1632, Los Angeles County Museum of Art. Sister Wendy Beckett saw in it a weary magician rather than a triumphant savior. #history #art",
+  "tags": [
+   "Rembrandt",
+   "Raising of Lazarus",
+   "LACMA",
+   "chiaroscuro",
+   "miracle",
+   "art history",
+   "Dutch Golden Age"
+  ],
+  "question": "A triumph, or a miracle that left him drained?"
+ },
+ "sources": [
+  {
+   "claim": "The Raising of Lazarus is an oil-on-panel painting by the Dutch artist Rembrandt from early in his career; it was probably painted between 1630 and 1632.",
+   "url": "https://en.wikipedia.org/wiki/The_Raising_of_Lazarus_(Rembrandt)",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "Lazarus is in the darker half of the painting while the figures at left are far more illuminated than he.",
+   "url": "https://en.wikipedia.org/wiki/The_Raising_of_Lazarus_(Rembrandt)",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "The 1642 etching also depicts Christ as more of a healer, rather than the enchanter of this work. (Sister Wendy Beckett opines that Jesus is portrayed in this work as a weary magician rather than a tr",
+   "url": "https://en.wikipedia.org/wiki/The_Raising_of_Lazarus_(Rembrandt)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "The 1642 etching also depicts Christ as more of a healer, rather than the enchanter of this work. (Sister Wendy Beckett opines that Jesus is portrayed in this work as a weary magician rather than a tr",
+   "url": "https://en.wikipedia.org/wiki/The_Raising_of_Lazarus_(Rembrandt)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "Provenance Raising of Lazarus was owned by Rembrandt for most of his life; it was sold in his bankruptcy sale in 1656.",
+   "url": "https://en.wikipedia.org/wiki/The_Raising_of_Lazarus_(Rembrandt)",
+   "note": "sentence H7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-05"
+}
