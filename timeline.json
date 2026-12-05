@@ -1,0 +1,345 @@
+{
+ "total": 52.06378684807257,
+ "stage": [
+  1080,
+  776
+ ],
+ "y_off": 572,
+ "events": {
+  "voice_start": 1.65,
+  "hook_end": 5.458730158730159,
+  "ident_start": 6.108730158730159,
+  "title_on": 5.358730158730159,
+  "title_off": 6.308730158730159,
+  "burn": 6.29873015873016,
+  "image_shots": [
+   [
+    8.911143726897151,
+    11.11114372689715,
+    "portrait"
+   ]
+  ],
+  "white": [
+   11.11114372689715
+  ]
+ },
+ "focus_audit": [
+  {
+   "t": 1.65,
+   "word": "he",
+   "line": "He is playing cards with new friends,",
+   "ok": true,
+   "shown": "mark_face:100% in, 43% of frame"
+  },
+  {
+   "t": 2.49,
+   "word": "cards",
+   "line": "He is playing cards with new friends,",
+   "ok": true,
+   "shown": "mark_cards:100% in, 17% of frame"
+  },
+  {
+   "t": 4.31,
+   "word": "he",
+   "line": "and he is being robbed.",
+   "ok": true,
+   "shown": "mark_face:100% in, 40% of frame"
+  },
+  {
+   "t": 5.05,
+   "word": "robbed",
+   "line": "and he is being robbed.",
+   "ok": true,
+   "shown": "mark:100% in, 34% of frame"
+  },
+  {
+   "t": 8.99,
+   "word": "caravaggio",
+   "line": "painted by Caravaggio around 1596.",
+   "ok": true,
+   "shown": "portrait"
+  },
+  {
+   "t": 15.06,
+   "word": "game",
+   "line": "a friendly game.",
+   "ok": true,
+   "shown": "main_action:93% in, 100% of frame"
+  },
+  {
+   "t": 16.83,
+   "word": "innocent",
+   "line": "A well-dressed, innocent boy studies his cards.",
+   "ok": true,
+   "shown": "mark:100% in, 36% of frame; main_action:93% in, 100% of frame"
+  },
+  {
+   "t": 17.37,
+   "word": "boy",
+   "line": "A well-dressed, innocent boy studies his cards.",
+   "ok": true,
+   "shown": "mark_face:100% in, 40% of frame"
+  },
+  {
+   "t": 18.37,
+   "word": "cards",
+   "line": "A well-dressed, innocent boy studies his cards.",
+   "ok": true,
+   "shown": "mark_cards:85% in, 15% of frame"
+  },
+  {
+   "t": 21.88,
+   "word": "older",
+   "line": "An older man peers over the boy's shoulder.",
+   "ok": true,
+   "shown": "older_face:100% in, 38% of frame"
+  },
+  {
+   "t": 23.32,
+   "word": "boy's",
+   "line": "An older man peers over the boy's shoulder.",
+   "ok": true,
+   "shown": "mark_face:21% in, 9% of frame; older_face:100% in, 41% of frame"
+  },
+  {
+   "t": 23.61,
+   "word": "shoulder",
+   "line": "An older man peers over the boy's shoulder.",
+   "ok": true,
+   "shown": "older_face:100% in, 42% of frame"
+  },
+  {
+   "t": 25.96,
+   "word": "boy's",
+   "line": "But look at the other boy's back.",
+   "ok": true,
+   "shown": "mark_face:0% in, 0% of frame; cheat_back:100% in, 52% of frame"
+  },
+  {
+   "t": 26.24,
+   "word": "back",
+   "line": "But look at the other boy's back.",
+   "ok": true,
+   "shown": "cheat_back:100% in, 52% of frame"
+  },
+  {
+   "t": 27.47,
+   "word": "cards",
+   "line": "Extra cards are tucked into his belt.",
+   "ok": true,
+   "shown": "mark_cards:100% in, 13% of frame"
+  },
+  {
+   "t": 29.0,
+   "word": "belt",
+   "line": "Extra cards are tucked into his belt.",
+   "ok": true,
+   "shown": "hidden_cards:100% in, 27% of frame"
+  },
+  {
+   "t": 32.25,
+   "word": "older",
+   "line": "the older man is signalling to his young partner.",
+   "ok": true,
+   "shown": "older_face:100% in, 38% of frame"
+  },
+  {
+   "t": 32.99,
+   "word": "signalling",
+   "line": "the older man is signalling to his young partner.",
+   "ok": true,
+   "shown": "glove:71% in, 21% of frame"
+  },
+  {
+   "t": 34.32,
+   "word": "partner",
+   "line": "the older man is signalling to his young partner.",
+   "ok": true,
+   "shown": "cheat_face:75% in, 23% of frame"
+  },
+  {
+   "t": 35.62,
+   "word": "glove",
+   "line": "His glove even has split fingers.",
+   "ok": true,
+   "shown": "glove:100% in, 29% of frame"
+  },
+  {
+   "t": 36.96,
+   "word": "fingers",
+   "line": "His glove even has split fingers.",
+   "ok": true,
+   "shown": "glove:100% in, 31% of frame"
+  },
+  {
+   "t": 39.24,
+   "word": "dagger",
+   "line": "And the cheat keeps a dagger at his side.",
+   "ok": true,
+   "shown": "dagger:100% in, 55% of frame"
+  },
+  {
+   "t": 42.25,
+   "word": "game",
+   "line": "It isn't a friendly game.",
+   "ok": true,
+   "shown": "main_action:100% in, 100% of frame"
+  },
+  {
+   "t": 44.75,
+   "word": "boy",
+   "line": "and the boy is the only one",
+   "ok": true,
+   "shown": "mark_face:100% in, 40% of frame"
+  },
+  {
+   "t": 48.83,
+   "word": "game",
+   "line": "So who are you in this game, the boy,",
+   "ok": true,
+   "shown": "main_action:100% in, 100% of frame"
+  },
+  {
+   "t": 49.41,
+   "word": "boy",
+   "line": "So who are you in this game, the boy,",
+   "ok": true,
+   "shown": "mark_face:100% in, 40% of frame"
+  },
+  {
+   "t": 51.34,
+   "word": "cards",
+   "line": "or the man reading his cards?",
+   "ok": true,
+   "shown": "mark_cards:85% in, 15% of frame"
+  }
+ ],
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.84,
+   "beat": "hook",
+   "say": "He is playing cards with new friends,"
+  },
+  {
+   "t0": 4.06,
+   "t1": 5.46,
+   "beat": "hook",
+   "say": "and he is being robbed."
+  },
+  {
+   "t0": 6.11,
+   "t1": 7.69,
+   "beat": "ident",
+   "say": "This is The Cardsharps,"
+  },
+  {
+   "t0": 7.91,
+   "t1": 11.19,
+   "beat": "ident",
+   "say": "painted by Caravaggio around 1596."
+  },
+  {
+   "t0": 11.79,
+   "t1": 14.56,
+   "beat": "usual",
+   "say": "Most people see three young men enjoying"
+  },
+  {
+   "t0": 14.56,
+   "t1": 15.29,
+   "beat": "usual",
+   "say": "a friendly game."
+  },
+  {
+   "t0": 15.89,
+   "t1": 18.75,
+   "beat": "usual",
+   "say": "A well-dressed, innocent boy studies his cards."
+  },
+  {
+   "t0": 19.35,
+   "t1": 21.09,
+   "beat": "seems",
+   "say": "And the picture seems to agree."
+  },
+  {
+   "t0": 21.69,
+   "t1": 24.11,
+   "beat": "seems",
+   "say": "An older man peers over the boy's shoulder."
+  },
+  {
+   "t0": 24.71,
+   "t1": 26.52,
+   "beat": "turn",
+   "say": "But look at the other boy's back."
+  },
+  {
+   "t0": 27.12,
+   "t1": 29.29,
+   "beat": "detail",
+   "say": "Extra cards are tucked into his belt."
+  },
+  {
+   "t0": 29.89,
+   "t1": 31.8,
+   "beat": "fact",
+   "say": "According to art historians,"
+  },
+  {
+   "t0": 32.02,
+   "t1": 34.76,
+   "beat": "fact",
+   "say": "the older man is signalling to his young partner."
+  },
+  {
+   "t0": 35.36,
+   "t1": 37.46,
+   "beat": "fact",
+   "say": "His glove even has split fingers."
+  },
+  {
+   "t0": 38.06,
+   "t1": 40.25,
+   "beat": "fact",
+   "say": "And the cheat keeps a dagger at his side."
+  },
+  {
+   "t0": 40.85,
+   "t1": 42.62,
+   "beat": "flip",
+   "say": "It isn't a friendly game."
+  },
+  {
+   "t0": 43.22,
+   "t1": 44.06,
+   "beat": "flip",
+   "say": "It's a trap,"
+  },
+  {
+   "t0": 44.28,
+   "t1": 45.94,
+   "beat": "flip",
+   "say": "and the boy is the only one"
+  },
+  {
+   "t0": 45.94,
+   "t1": 46.7,
+   "beat": "flip",
+   "say": "who can't see it."
+  },
+  {
+   "t0": 47.5,
+   "t1": 49.64,
+   "beat": "question",
+   "say": "So who are you in this game, the boy,"
+  },
+  {
+   "t0": 49.86,
+   "t1": 51.71,
+   "beat": "question",
+   "say": "or the man reading his cards?"
+  }
+ ]
+}

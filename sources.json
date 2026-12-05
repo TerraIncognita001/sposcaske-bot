@@ -1,0 +1,28 @@
+{
+ "story": "the-cardsharps-caravaggio",
+ "found": [
+  "portrait: portrait of Caravaggio -> Bild-Ottavio Leoni, Caravaggio.jpg (Q42207)"
+ ],
+ "pictures": [
+  {
+   "key": "main",
+   "commons": "Caravaggio_-_The_Cardsharps_(1596-97)_Kimbell_Art_Museum.jpg",
+   "licence_in_story": "Public domain",
+   "licence_on_commons": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Caravaggio_-_The_Cardsharps_(1596-97)_Kimbell_Art_Museum.jpg",
+   "from": "download (200)",
+   "sha1": "76e05be0e6c5ec229f7f9f4407660d0c443d8709"
+  },
+  {
+   "key": "portrait",
+   "commons": "Bild-Ottavio Leoni, Caravaggio.jpg",
+   "licence_in_story": "Public domain",
+   "licence_on_commons": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Bild-Ottavio_Leoni,_Caravaggio.jpg",
+   "from": "download (200)",
+   "sha1": "c1507d4378bc562d7bfe2b2db3037f1f05a70ecc",
+   "crop": "whole picture (no face found)"
+  }
+ ],
+ "problems": []
+}

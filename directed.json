@@ -1,0 +1,546 @@
+{
+ "schema": 1,
+ "id": "the-cardsharps-caravaggio",
+ "template": "painting",
+ "kind": "artwork",
+ "form": "twist",
+ "priority": 10,
+ "artwork": {
+  "title": "The Cardsharps",
+  "artist": "Caravaggio",
+  "year": 1596,
+  "collection": null,
+  "wikidata": "Q663133"
+ },
+ "images": {
+  "main": {
+   "commons": "Caravaggio_-_The_Cardsharps_(1596-97)_Kimbell_Art_Museum.jpg",
+   "width_px": 3840,
+   "aspect": 1.3913,
+   "px": 10113,
+   "license": "Public domain",
+   "credit": "Caravaggio - The Cardsharps (1596-97) Kimbell Art Museum — Wikimedia Commons"
+  },
+  "portrait": {
+   "credit": "Portrait of Caravaggio — Wikimedia Commons",
+   "license": "Public domain",
+   "find": {
+    "portrait_of": "Caravaggio",
+    "work": "Q663133"
+   }
+  }
+ },
+ "focus": {
+  "main_action": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "mark": [
+   0.03,
+   0.06,
+   0.5,
+   0.78
+  ],
+  "mark_face": [
+   0.18,
+   0.19,
+   0.32,
+   0.41
+  ],
+  "mark_cards": [
+   0.3,
+   0.47,
+   0.4,
+   0.6
+  ],
+  "older_face": [
+   0.33,
+   0.07,
+   0.47,
+   0.28
+  ],
+  "glove": [
+   0.42,
+   0.2,
+   0.53,
+   0.4
+  ],
+  "cheat_face": [
+   0.58,
+   0.2,
+   0.69,
+   0.41
+  ],
+  "cheat_back": [
+   0.6,
+   0.35,
+   1.0,
+   0.85
+  ],
+  "hidden_cards": [
+   0.8,
+   0.7,
+   0.96,
+   0.83
+  ],
+  "dagger": [
+   0.68,
+   0.78,
+   0.88,
+   0.99
+  ]
+ },
+ "names": {
+  "game": [
+   "main_action",
+   "full",
+   "card"
+  ],
+  "table": [
+   "main_action",
+   "full",
+   "card"
+  ],
+  "innocent": [
+   "mark",
+   "main_action",
+   "full",
+   "card"
+  ],
+  "dressed": [
+   "mark",
+   "main_action",
+   "full",
+   "card"
+  ],
+  "boy": [
+   "mark_face"
+  ],
+  "cards": [
+   "mark_cards"
+  ],
+  "older": [
+   "older_face"
+  ],
+  "shoulder": [
+   "older_face"
+  ],
+  "glove": [
+   "glove"
+  ],
+  "fingers": [
+   "glove"
+  ],
+  "signalling": [
+   "glove"
+  ],
+  "partner": [
+   "cheat_face"
+  ],
+  "back": [
+   "cheat_back",
+   "main_action",
+   "full",
+   "card"
+  ],
+  "belt": [
+   "hidden_cards"
+  ],
+  "dagger": [
+   "dagger"
+  ]
+ },
+ "hook_title": "ROBBED",
+ "lines": [
+  {
+   "beat": "hook",
+   "say": "He is playing cards with new friends,",
+   "names": {
+    "he": [
+     "mark_face"
+    ]
+   },
+   "cam": [
+    {
+     "to": "mark_face",
+     "how": "cut",
+     "on": "he"
+    },
+    {
+     "to": "mark_cards",
+     "how": "cut",
+     "on": "cards"
+    }
+   ]
+  },
+  {
+   "beat": "hook",
+   "say": "and he is being robbed.",
+   "names": {
+    "he": [
+     "mark_face"
+    ],
+    "robbed": [
+     "mark"
+    ]
+   },
+   "cam": [
+    {
+     "to": "mark_face",
+     "how": "cut",
+     "on": "he"
+    },
+    {
+     "to": "mark",
+     "how": "cut",
+     "on": "robbed"
+    },
+    {
+     "to": "full",
+     "on": "being"
+    }
+   ]
+  },
+  {
+   "beat": "ident",
+   "say": "This is The Cardsharps,",
+   "cam": [
+    {
+     "to": "full",
+     "how": "cut",
+     "at": 0.14
+    },
+    {
+     "to": "card",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "beat": "ident",
+   "say": "painted by Caravaggio around 1596.",
+   "names": {
+    "caravaggio": [
+     "portrait"
+    ]
+   },
+   "cam": {
+    "image": "portrait",
+    "on": "caravaggio"
+   }
+  },
+  {
+   "beat": "usual",
+   "say": "Most people see three young men enjoying",
+   "cam": {
+    "scene": "main",
+    "to": "full",
+    "push": true
+   }
+  },
+  {
+   "beat": "usual",
+   "say": "a friendly game.",
+   "names": {
+    "game": [
+     "main_action"
+    ]
+   },
+   "cam": {
+    "to": "main_action",
+    "on": "game"
+   }
+  },
+  {
+   "beat": "usual",
+   "say": "A well-dressed, innocent boy studies his cards.",
+   "names": {
+    "cards": [
+     "mark_cards"
+    ]
+   },
+   "cam": [
+    {
+     "to": "full",
+     "how": "cut",
+     "push": true
+    },
+    {
+     "to": "mark",
+     "on": "innocent"
+    },
+    {
+     "to": "mark_face",
+     "on": "boy"
+    },
+    {
+     "to": "mark_cards",
+     "on": "cards"
+    }
+   ]
+  },
+  {
+   "beat": "seems",
+   "say": "And the picture seems to agree.",
+   "cam": {
+    "to": "full",
+    "how": "cut",
+    "push": true
+   }
+  },
+  {
+   "beat": "seems",
+   "say": "An older man peers over the boy's shoulder.",
+   "names": {
+    "older": [
+     "older_face"
+    ],
+    "boy's": [
+     "mark_face",
+     "older_face"
+    ]
+   },
+   "cam": {
+    "to": "older_face",
+    "how": "cut"
+   }
+  },
+  {
+   "beat": "turn",
+   "say": "But look at the other boy's back.",
+   "names": {
+    "boy's": [
+     "mark_face",
+     "cheat_back"
+    ],
+    "back": [
+     "cheat_back"
+    ]
+   },
+   "accent": true,
+   "cam": {
+    "to": "cheat_back",
+    "on": "back"
+   }
+  },
+  {
+   "beat": "detail",
+   "say": "Extra cards are tucked into his belt.",
+   "names": {
+    "belt": [
+     "hidden_cards"
+    ]
+   },
+   "cam": [
+    {
+     "to": "mark_cards",
+     "on": "cards"
+    },
+    {
+     "to": "hidden_cards",
+     "on": "belt"
+    }
+   ]
+  },
+  {
+   "beat": "fact",
+   "say": "According to art historians,",
+   "cam": {
+    "to": "full",
+    "how": "cut",
+    "push": true
+   }
+  },
+  {
+   "beat": "fact",
+   "say": "the older man is signalling to his young partner.",
+   "names": {
+    "signalling": [
+     "glove"
+    ]
+   },
+   "cam": [
+    {
+     "to": "older_face",
+     "on": "older"
+    },
+    {
+     "to": "glove",
+     "on": "signalling"
+    },
+    {
+     "to": "cheat_face",
+     "on": "partner"
+    }
+   ]
+  },
+  {
+   "beat": "fact",
+   "say": "His glove even has split fingers.",
+   "names": {
+    "glove": [
+     "glove"
+    ]
+   },
+   "cam": {
+    "to": "glove",
+    "how": "cut"
+   }
+  },
+  {
+   "beat": "fact",
+   "say": "And the cheat keeps a dagger at his side.",
+   "names": {
+    "dagger": [
+     "dagger"
+    ]
+   },
+   "cam": [
+    {
+     "to": "full",
+     "how": "cut",
+     "push": true
+    },
+    {
+     "to": "dagger",
+     "on": "dagger"
+    }
+   ]
+  },
+  {
+   "beat": "flip",
+   "say": "It isn't a friendly game.",
+   "cam": {
+    "to": "main_action",
+    "how": "cut",
+    "on": "game"
+   }
+  },
+  {
+   "beat": "flip",
+   "say": "It's a trap,"
+  },
+  {
+   "beat": "flip",
+   "say": "and the boy is the only one",
+   "names": {
+    "boy": [
+     "mark_face"
+    ]
+   },
+   "cam": {
+    "to": "mark_face",
+    "how": "cut",
+    "on": "boy"
+   }
+  },
+  {
+   "beat": "flip",
+   "say": "who can't see it."
+  },
+  {
+   "beat": "question",
+   "say": "So who are you in this game, the boy,",
+   "names": {
+    "boy": [
+     "mark_face"
+    ]
+   },
+   "pause_before": 0.2,
+   "cam": [
+    {
+     "to": "main_action",
+     "on": "game"
+    },
+    {
+     "to": "mark_face",
+     "on": "boy"
+    }
+   ]
+  },
+  {
+   "beat": "question",
+   "say": "or the man reading his cards?",
+   "cam": {
+    "to": "mark_cards",
+    "on": "cards"
+   }
+  }
+ ],
+ "sentences": [
+  "He is playing cards with new friends, and he is being robbed.",
+  "This is The Cardsharps, painted by Caravaggio around 1596.",
+  "Most people see three young men enjoying a friendly game.",
+  "A well-dressed, innocent boy studies his cards.",
+  "And the picture seems to agree.",
+  "An older man peers over the boy's shoulder.",
+  "But look at the other boy's back.",
+  "Extra cards are tucked into his belt.",
+  "According to art historians, the older man is signalling to his young partner.",
+  "His glove even has split fingers.",
+  "And the cheat keeps a dagger at his side.",
+  "It isn't a friendly game.",
+  "It's a trap, and the boy is the only one who can't see it.",
+  "So who are you in this game, the boy, or the man reading his cards?"
+ ],
+ "pronounce": {
+  "Caravaggio": "ka-ra-vah-jo"
+ },
+ "music": {
+  "mood": [
+   "dark",
+   "ambient",
+   "humming"
+  ],
+  "file": null
+ },
+ "meta": {
+  "title": "Two cheats and one boy who never sees it",
+  "description": "The Cardsharps, painted by Caravaggio around 1596, Kimbell Art Museum. A rich boy studies his cards while an older man signals over his shoulder and the other boy hides extra cards in his belt. #history #art",
+  "tags": [
+   "Caravaggio",
+   "The Cardsharps",
+   "Kimbell Art Museum",
+   "cheating",
+   "baroque",
+   "art history",
+   "genre painting"
+  ],
+  "question": "The boy, or the man reading his cards?"
+ },
+ "sources": [
+  {
+   "claim": "The Cardsharps (Italian: I bari) is a c. 1596–1597 painting by the Italian Baroque artist Caravaggio.",
+   "url": "https://en.wikipedia.org/wiki/The_Cardsharps",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "Composition The painting shows an expensively dressed but unworldly boy playing cards with another boy.",
+   "url": "https://en.wikipedia.org/wiki/The_Cardsharps",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "The second boy, a cardsharp, has extra cards tucked in his belt behind his back, out of sight of the mark but not the viewer, and a sinister older man is peering over the dupe's shoulder and signaling",
+   "url": "https://en.wikipedia.org/wiki/The_Cardsharps",
+   "note": "sentence T4"
+  },
+  {
+   "claim": "The second boy, a cardsharp, has extra cards tucked in his belt behind his back, out of sight of the mark but not the viewer, and a sinister older man is peering over the dupe's shoulder and signaling",
+   "url": "https://en.wikipedia.org/wiki/The_Cardsharps",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "The subjects of The Fortune Teller and Cardsharps offered something new: realistic scenes of street life, highlighted by the attention to little details such as the split fingers on the older man's gl",
+   "url": "https://en.wikipedia.org/wiki/The_Cardsharps",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "The second boy has a dagger handy at his side.",
+   "url": "https://en.wikipedia.org/wiki/The_Cardsharps",
+   "note": "sentence T7"
+  }
+ ],
+ "open": "mark_face"
+}
