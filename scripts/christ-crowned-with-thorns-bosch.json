@@ -1,0 +1,371 @@
+{
+ "id": "christ-crowned-with-thorns-bosch",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "There's ___",
+ "closer": "either_or",
+ "detail": "oak",
+ "home": "face",
+ "subject": {
+  "title": "Christ Crowned with Thorns",
+  "creator": "Hieronymus Bosch",
+  "year": 1510,
+  "wikidata": "Q2733729"
+ },
+ "lead": {
+  "commons": "Hieronymus_Bosch_-_Christ_Mocked_(The_Crowning_with_Thorns)_-_Google_Art_Project.jpg",
+  "width_px": 3840,
+  "aspect": 0.7983,
+  "px": 2395,
+  "license": "Public domain",
+  "credit": "Hieronymus Bosch - Christ Mocked (The Crowning with Thorns) - Google Art Project — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Hieronymus Bosch",
+  "credit": "Portrait of Hieronymus Bosch — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "scene"
+   ]
+  },
+  {
+   "name": "christ",
+   "box": [
+    0.33,
+    0.09,
+    0.9,
+    0.75
+   ],
+   "words": [
+    "jesus",
+    "christ",
+    "white"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.45,
+    0.21,
+    0.62,
+    0.38
+   ],
+   "words": [
+    "face",
+    "eyes"
+   ]
+  },
+  {
+   "name": "crown",
+   "box": [
+    0.36,
+    0.09,
+    0.63,
+    0.21
+   ],
+   "words": [
+    "crown",
+    "thorns",
+    "halo"
+   ]
+  },
+  {
+   "name": "oak_soldier",
+   "box": [
+    0.64,
+    0.08,
+    0.95,
+    0.44
+   ],
+   "words": [
+    "soldier",
+    "collar"
+   ]
+  },
+  {
+   "name": "oak",
+   "box": [
+    0.74,
+    0.08,
+    0.92,
+    0.2
+   ],
+   "words": [
+    "oak",
+    "leaves"
+   ]
+  },
+  {
+   "name": "green_soldier",
+   "box": [
+    0.03,
+    0.01,
+    0.45,
+    0.36
+   ],
+   "words": [
+    "bolt",
+    "arrow",
+    "green"
+   ]
+  },
+  {
+   "name": "turk",
+   "box": [
+    0.08,
+    0.44,
+    0.24,
+    0.66
+   ],
+   "words": [
+    "turk",
+    "old"
+   ]
+  },
+  {
+   "name": "hand",
+   "box": [
+    0.42,
+    0.5,
+    0.62,
+    0.64
+   ],
+   "words": [
+    "hand",
+    "cloak",
+    "robe"
+   ]
+  },
+  {
+   "name": "gauntlet",
+   "box": [
+    0.25,
+    0.23,
+    0.46,
+    0.5
+   ],
+   "words": [
+    "glove",
+    "armour",
+    "gauntlet"
+   ]
+  }
+ ],
+ "punch": "POPE",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "There's a hidden insult in this picture, and it is aimed at the pope.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "insult",
+     "to": "oak_soldier"
+    },
+    {
+     "on": "pope",
+     "to": "oak"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is Christ Crowned with Thorns, painted by Hieronymus Bosch around 1510.",
+   "kind": "FACT",
+   "source": 2
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see Christ, calm, surrounded by cruelty.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "christ",
+     "to": "christ"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "A serene Jesus in white gazes calmly out of the picture.",
+   "kind": "FACT",
+   "source": 7,
+   "show": [
+    {
+     "on": "jesus",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "The crown of thorns above his head even forms a halo.",
+   "kind": "FACT",
+   "source": 10,
+   "show": [
+    {
+     "on": "crown",
+     "to": "crown"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at the soldier on the right.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "soldier",
+     "to": "oak_soldier"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "Oak leaves on his hat, and a spiked collar.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "oak",
+     "to": "oak"
+    },
+    {
+     "on": "collar",
+     "to": "oak_soldier"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to art historians, those oak leaves pointed to Pope Julius the Second.",
+   "kind": "FACT",
+   "source": 23,
+   "show": [
+    {
+     "on": "leaves",
+     "to": "oak"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "Below, the old man is marked as a Turk by the moon on his hood.",
+   "kind": "FACT",
+   "source": 24,
+   "show": [
+    {
+     "on": "turk",
+     "to": "turk"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "In the first sketch the scene was more brutal, and Bosch toned the cruelty down.",
+   "kind": "FACT",
+   "source": 12
+  },
+  {
+   "slot": "T8",
+   "text": "It isn't just cruelty.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T8",
+   "text": "It's the powers of the world, gathered around one calm face.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "face",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So is he their prisoner, or the only one judging them?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "judging",
+     "to": "face"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Hieronymus": "hee-ro-nee-mus",
+  "Julius": "joo-lee-us"
+ },
+ "meta": {
+  "title": "Bosch hid a pope among Christ's tormentors",
+  "description": "Christ Crowned with Thorns, painted by Hieronymus Bosch around 1510, National Gallery, London. The oak leaves on the soldier's hat were read in its time as a sign of Pope Julius II. #history #art",
+  "tags": [
+   "Bosch",
+   "Christ Crowned with Thorns",
+   "National Gallery",
+   "Julius II",
+   "hidden symbols",
+   "art history",
+   "Early Netherlandish"
+  ],
+  "question": "Their prisoner, or the only one judging them?"
+ },
+ "sources": [
+  {
+   "claim": "It is held in the National Gallery in London, which dates it to around 1510, though some art historians prefer earlier dates.",
+   "url": "https://en.wikipedia.org/wiki/Christ_Crowned_with_Thorns_(Bosch,_London)",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "A serene Jesus, dressed in white at the centre of the busy scene, is gazing calmly from the picture, in contrast with the violent intent of the four men around him.",
+   "url": "https://en.wikipedia.org/wiki/Christ_Crowned_with_Thorns_(Bosch,_London)",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "The position of the crown of thorns creates a halo above the head of Jesus.",
+   "url": "https://en.wikipedia.org/wiki/Christ_Crowned_with_Thorns_(Bosch,_London)",
+   "note": "sentence T4"
+  },
+  {
+   "claim": "For example, the oak leaves in the hat of the figure at top right would have been understood at the time to refer to Pope Julius II, a member of the della Rovere family; and the other soldier, with th",
+   "url": "https://en.wikipedia.org/wiki/Christ_Crowned_with_Thorns_(Bosch,_London)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "The lower figures represent the bourgeoisie and the peasantry; the lower figure on the right is identified as a Jew by his physiognomy, and the one on the left as a Turk by the crescent moon and star ",
+   "url": "https://en.wikipedia.org/wiki/Christ_Crowned_with_Thorns_(Bosch,_London)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "Examination of the picture has shown that in the preliminary sketch, the scene was more brutal, and the cruelty has been toned down in the final version, making the men's expressions more enigmatic.",
+   "url": "https://en.wikipedia.org/wiki/Christ_Crowned_with_Thorns_(Bosch,_London)",
+   "note": "sentence T7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-06"
+}
