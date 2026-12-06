@@ -1,8 +1,8 @@
 {
  "_about": "written by learn.py (v1.09) from data/stats.json. on = false: the bot ignores this file.",
- "updated": "2026-12-06T14:43Z",
+ "updated": "2026-12-06T20:23Z",
  "on": true,
- "videos_counted": 39,
+ "videos_counted": 40,
  "rule": "on at 8 videos public for 3 days; a value needs 3 videos",
  "mult": {
   "form": {
@@ -12,65 +12,65 @@
     "m": 1.15
    },
    "hold": {
-    "n": 11,
-    "mean": 11.06,
-    "m": 1.02
+    "n": 12,
+    "mean": 10.98,
+    "m": 1.01
    },
    "twist": {
     "n": 15,
-    "mean": 10.77,
-    "m": 0.99
+    "mean": 10.79,
+    "m": 1.0
    },
    "riddle": {
     "n": 9,
-    "mean": 9.92,
+    "mean": 9.91,
     "m": 0.92
    }
   },
   "hook_frame": {
    "reason": {
     "n": 1,
-    "mean": 12.1,
+    "mean": 12.04,
     "m": 1.0
    },
    "may_hide": {
     "n": 4,
-    "mean": 11.75,
+    "mean": 11.76,
     "m": 1.09
    },
    "he_she": {
     "n": 3,
-    "mean": 11.62,
+    "mean": 11.61,
     "m": 1.07
    },
    "detail_most_miss": {
     "n": 2,
-    "mean": 11.3,
+    "mean": 11.31,
     "m": 1.0
    },
    "something_about": {
     "n": 5,
-    "mean": 11.22,
+    "mean": 11.2,
     "m": 1.04
    },
    "this_x": {
     "n": 6,
-    "mean": 10.94,
+    "mean": 10.95,
     "m": 1.01
    },
    "other": {
-    "n": 6,
-    "mean": 10.88,
-    "m": 1.0
+    "n": 7,
+    "mean": 10.76,
+    "m": 0.99
    },
    "what_if": {
     "n": 8,
-    "mean": 10.27,
-    "m": 0.95
+    "mean": 10.33,
+    "m": 0.96
    },
    "why": {
     "n": 2,
-    "mean": 9.63,
+    "mean": 9.61,
     "m": 1.0
    },
    "about_to": {
@@ -81,27 +81,27 @@
   },
   "closer": {
    "either_or": {
-    "n": 31,
-    "mean": 10.98,
+    "n": 32,
+    "mean": 10.97,
     "m": 1.01
    },
    "open": {
     "n": 7,
-    "mean": 10.78,
+    "mean": 10.76,
     "m": 1.0
    }
   },
   "kind": {
    "artwork": {
-    "n": 38,
-    "mean": 10.95,
+    "n": 39,
+    "mean": 10.93,
     "m": 1.01
    }
   },
   "theme": {
    " holy or feared": {
     "n": 1,
-    "mean": 12.1,
+    "mean": 12.04,
     "m": 1.0
    },
    "pact": {
@@ -111,13 +111,13 @@
    },
    "watcher": {
     "n": 9,
-    "mean": 11.93,
-    "m": 1.1
+    "mean": 11.98,
+    "m": 1.11
    },
    "fallen": {
-    "n": 3,
-    "mean": 11.41,
-    "m": 1.05
+    "n": 4,
+    "mean": 11.05,
+    "m": 1.02
    },
    "false calm": {
     "n": 14,
@@ -126,7 +126,7 @@
    },
    "last moment": {
     "n": 4,
-    "mean": 10.58,
+    "mean": 10.56,
     "m": 0.98
    },
    "innocence in danger": {
@@ -136,25 +136,25 @@
    },
    "holy or feared": {
     "n": 4,
-    "mean": 9.19,
+    "mean": 9.2,
     "m": 0.85
    }
   },
   "century": {
    "17th": {
     "n": 3,
-    "mean": 12.59,
+    "mean": 12.58,
     "m": 1.16
-   },
-   "20th": {
-    "n": 1,
-    "mean": 11.34,
-    "m": 1.0
    },
    "16th": {
     "n": 9,
-    "mean": 11.34,
+    "mean": 11.39,
     "m": 1.05
+   },
+   "20th": {
+    "n": 2,
+    "mean": 10.68,
+    "m": 1.0
    },
    "19th": {
     "n": 15,
@@ -163,7 +163,7 @@
    },
    "18th": {
     "n": 4,
-    "mean": 9.22,
+    "mean": 9.2,
     "m": 0.85
    }
   },
@@ -175,24 +175,24 @@
    },
    "60-75 s": {
     "n": 5,
-    "mean": 10.87,
+    "mean": 10.86,
     "m": 1.0
    },
    "under 60 s": {
-    "n": 30,
+    "n": 31,
     "mean": 10.6,
     "m": 0.98
    }
   },
   "writer": {
    "claude": {
-    "n": 37,
-    "mean": 10.98,
+    "n": 38,
+    "mean": 10.97,
     "m": 1.01
    },
    "gemini": {
     "n": 1,
-    "mean": 9.56,
+    "mean": 9.46,
     "m": 1.0
    },
    "hand": {
@@ -213,8 +213,8 @@
     "m": 1.01
    },
    "other": {
-    "n": 14,
-    "mean": 10.87,
+    "n": 15,
+    "mean": 10.83,
     "m": 1.0
    },
    "why": {
@@ -225,13 +225,13 @@
   }
  },
  "judge_weights": {
-  "G": 1.14,
-  "D": 1.32,
-  "F": 0.76,
-  "T": 0.61,
+  "G": 1.13,
+  "D": 1.31,
+  "F": 0.79,
+  "T": 0.65,
   "Y": 0.89,
   "S": 0.89
  },
- "judge_fit": -0.09,
- "mean_score": 10.83
+ "judge_fit": -0.07,
+ "mean_score": 10.82
 }

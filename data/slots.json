@@ -362,8 +362,7 @@
    "story": "portrait-of-cardinal-fernando-nio-de-guevara-gre",
    "title": "The calm cardinal who ran the inquisition",
    "publish_at": "2026-12-06T15:00:00Z",
-   "seconds": 47.7,
-   "comment_pending": "A holy man, or a judge watching you? 👇"
+   "seconds": 47.7
   },
   "E2026-12-07#2": {
    "tries": 1,
@@ -373,6 +372,15 @@
    "publish_at": "2026-12-07T02:00:00Z",
    "seconds": 52.1,
    "comment_pending": "The boy, or the man reading his cards? 👇"
+  },
+  "E2026-12-07#1": {
+   "tries": 1,
+   "video": "hYo4rB-HTDE",
+   "story": "the-raising-of-lazarus-rembrandt",
+   "title": "Rembrandt's weary christ at the open tomb",
+   "publish_at": "2026-12-07T15:00:00Z",
+   "seconds": 47.1,
+   "comment_pending": "A triumph, or a miracle that left him drained? 👇"
   }
  }
 }
