@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-06T20:23Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-06T21:21Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 40 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -43,11 +43,11 @@ Learning is **ON**: 40 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-03 02:00 | 255 | 0.494 | 42.92 | 10.61 | What if this whole painting is one giant eye, and it's watching? | 4.2 s −57.0 % [hook: What if this whole painting is one giant eye,]; 16.8 s −2.0 % [usual: Most people see a round chart of sins,]; 18.0 s −13.0 % [usual: like a lesson for children.] |
 | 2026-12-03 15:00 | 1004 | 0.409 | 50.44 | 10.01 | Just look at that eye, made by a man sliding into madness. | 4.5 s −28.7 % [hook: made by a man sliding into madness.]; 9.5 s −6.0 % [loop: a fallen angel crushed among the mountains.]; 12.9 s −10.7 % [tour: A crown of red stones.] |
 | 2026-12-04 02:00 | 1030 | 0.531 | 74.77 | 12.61 | Why does only one face in this swarm of demons stay calm? | 7.3 s −8.5 % [ident: This is The Temptation of Saint Anthony,]; 9.1 s −14.3 % [ident: engraved by Martin Schongauer around 1470.]; 17.6 s −8.6 % [usual: Grotesque demons swarm around him,] |
-| 2026-12-04 15:00 | 1132 | 0.43 | 50.34 | 10.3 | This man raises his hands to the light, and gets pierced. | 4.3 s −35.3 % [hook: This man raises his hands to the light,]; 10.9 s −2.6 % [tour: A winged figure in the sky.]; 18.5 s −3.0 % [who: Giotto painted it around 1295,] |
+| 2026-12-04 15:00 | 1131 | 0.43 | 50.34 | 10.3 | This man raises his hands to the light, and gets pierced. | 4.3 s −35.3 % [hook: This man raises his hands to the light,]; 10.9 s −2.6 % [tour: A winged figure in the sky.]; 18.5 s −3.0 % [who: Giotto painted it around 1295,] |
 | 2026-12-05 02:00 | 1080 | 0.436 | 49.48 | 10.5 | They were not expecting him, because he came back from exile. | — |
 | 2026-12-05 15:00 | 488 | — | — | 6.48 | Something about the man behind him looks almost like pity. | — |
 | 2026-12-06 02:00 | 403 | — | — | 6.66 | There's a candle in this dark room, and it is about to expose a coward. | — |
-| 2026-12-06 15:00 | 159 | — | — | 5.18 | The detail most people miss is that this man is your judge. | — |
+| 2026-12-06 15:00 | 193 | — | — | 5.48 | The detail most people miss is that this man is your judge. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 

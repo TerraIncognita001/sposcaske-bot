@@ -1,0 +1,161 @@
+{
+ "total": 60.16768707482995,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.86,
+   "beat": "hook",
+   "say": "There's a hidden insult in this picture,"
+  },
+  {
+   "t0": 4.08,
+   "t1": 5.71,
+   "beat": "hook",
+   "say": "and it is aimed at the pope."
+  },
+  {
+   "t0": 6.36,
+   "t1": 8.45,
+   "beat": "ident",
+   "say": "This is Christ Crowned with Thorns,"
+  },
+  {
+   "t0": 8.67,
+   "t1": 11.8,
+   "beat": "ident",
+   "say": "painted by Hieronymus Bosch around 1510."
+  },
+  {
+   "t0": 12.4,
+   "t1": 14.46,
+   "beat": "usual",
+   "say": "Most people see Christ, calm,"
+  },
+  {
+   "t0": 14.68,
+   "t1": 16.38,
+   "beat": "usual",
+   "say": "surrounded by cruelty."
+  },
+  {
+   "t0": 16.98,
+   "t1": 18.09,
+   "beat": "usual",
+   "say": "A serene Jesus"
+  },
+  {
+   "t0": 18.09,
+   "t1": 20.43,
+   "beat": "usual",
+   "say": "in white gazes calmly out of the picture."
+  },
+  {
+   "t0": 21.03,
+   "t1": 22.78,
+   "beat": "seems",
+   "say": "And the picture seems to agree."
+  },
+  {
+   "t0": 23.38,
+   "t1": 25.37,
+   "beat": "seems",
+   "say": "The crown of thorns above"
+  },
+  {
+   "t0": 25.37,
+   "t1": 26.85,
+   "beat": "seems",
+   "say": "his head even forms a halo."
+  },
+  {
+   "t0": 27.45,
+   "t1": 29.25,
+   "beat": "turn",
+   "say": "But look at the soldier on the right."
+  },
+  {
+   "t0": 29.85,
+   "t1": 31.22,
+   "beat": "detail",
+   "say": "Oak leaves on his hat,"
+  },
+  {
+   "t0": 31.44,
+   "t1": 32.79,
+   "beat": "detail",
+   "say": "and a spiked collar."
+  },
+  {
+   "t0": 33.39,
+   "t1": 35.3,
+   "beat": "fact",
+   "say": "According to art historians,"
+  },
+  {
+   "t0": 35.52,
+   "t1": 38.59,
+   "beat": "fact",
+   "say": "those oak leaves pointed to Pope Julius the Second."
+  },
+  {
+   "t0": 39.19,
+   "t1": 39.84,
+   "beat": "fact",
+   "say": "Below,"
+  },
+  {
+   "t0": 40.06,
+   "t1": 41.59,
+   "beat": "fact",
+   "say": "the old man is marked"
+  },
+  {
+   "t0": 41.59,
+   "t1": 43.22,
+   "beat": "fact",
+   "say": "as a Turk by the moon on his hood."
+  },
+  {
+   "t0": 43.82,
+   "t1": 46.26,
+   "beat": "fact",
+   "say": "In the first sketch the scene was more brutal,"
+  },
+  {
+   "t0": 46.48,
+   "t1": 48.52,
+   "beat": "fact",
+   "say": "and Bosch toned the cruelty down."
+  },
+  {
+   "t0": 49.12,
+   "t1": 50.64,
+   "beat": "flip",
+   "say": "It isn't just cruelty."
+  },
+  {
+   "t0": 51.24,
+   "t1": 53.03,
+   "beat": "flip",
+   "say": "It's the powers of the world,"
+  },
+  {
+   "t0": 53.25,
+   "t1": 55.27,
+   "beat": "flip",
+   "say": "gathered around one calm face."
+  },
+  {
+   "t0": 56.07,
+   "t1": 57.76,
+   "beat": "question",
+   "say": "So is he their prisoner,"
+  },
+  {
+   "t0": 57.98,
+   "t1": 59.82,
+   "beat": "question",
+   "say": "or the only one judging them?"
+  }
+ ]
+}
