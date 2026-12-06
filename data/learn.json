@@ -1,6 +1,6 @@
 {
  "_about": "written by learn.py (v1.09) from data/stats.json. on = false: the bot ignores this file.",
- "updated": "2026-12-06T02:15Z",
+ "updated": "2026-12-06T14:43Z",
  "on": true,
  "videos_counted": 39,
  "rule": "on at 8 videos public for 3 days; a value needs 3 videos",
@@ -18,7 +18,7 @@
    },
    "twist": {
     "n": 15,
-    "mean": 10.76,
+    "mean": 10.77,
     "m": 0.99
    },
    "riddle": {
@@ -94,7 +94,7 @@
   "kind": {
    "artwork": {
     "n": 38,
-    "mean": 10.94,
+    "mean": 10.95,
     "m": 1.01
    }
   },
@@ -146,15 +146,15 @@
     "mean": 12.59,
     "m": 1.16
    },
+   "20th": {
+    "n": 1,
+    "mean": 11.34,
+    "m": 1.0
+   },
    "16th": {
     "n": 9,
     "mean": 11.34,
     "m": 1.05
-   },
-   "20th": {
-    "n": 1,
-    "mean": 11.32,
-    "m": 1.0
    },
    "19th": {
     "n": 15,

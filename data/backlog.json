@@ -2199,6 +2199,55 @@
    "disqualified": null
   },
   {
+   "id": "the-alchemist-bega",
+   "kind": "artwork",
+   "wikipedia": "The Alchemist Discovering Phosphorus",
+   "person": "Cornelis Bega",
+   "why": "A solitary figure in a dark room sits amidst failed experiments, his eyes searching the viewer for an answer to his ruinous obsession.",
+   "wikidata": "Q1652023",
+   "picture": "Joseph_Wright_of_Derby_The_Alchemist.jpg",
+   "picture_px": 4724,
+   "score": 7,
+   "scores": {
+    "G": 0,
+    "D": 1,
+    "F": 2,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "No figures look directly at the viewer; the alchemist stares at his glowing experiment.",
+    "D": "The scene is complex with multiple figures and background elements, lacking the immediate, punchy focus of a single figure in darkness.",
+    "F": "The flip is powerful: the scene looks like a holy religious miracle but is actually the boiling of putrid urine.",
+    "T": "The atmosphere is uncanny and charged with tension, suggesting an obsessive discovery that borders on the divine or forbidden.",
+    "Y": "A direct question about whether the viewer sees a miracle or something vile keeps them engaged.",
+    "S": "The story of Hennig Brand's 1669 discovery of phosphorus is a well-documented legend that provides a dark payoff."
+   },
+   "character": {
+    "figure": "an obsessive old alchemist",
+    "threat": "obsession with the vile",
+    "feeling": "holy filth",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "A holy man witnesses a divine miracle in a cathedral.",
+    "detail": "the glowing flask of boiling urine",
+    "readings": [
+     "a man witnessing a miracle of divine light",
+     "a man blinded by the glory of putrid waste"
+    ],
+    "question": "So, is this a holy revelation, or are you just watching a man boil filth?",
+    "punch": [
+     "VILE",
+     "HOLY",
+     "URINE"
+    ],
+    "form": "riddle"
+   },
+   "disqualified": null
+  },
+  {
    "id": "the-raising-of-lazarus-rembrandt",
    "kind": "artwork",
    "wikipedia": "The Raising of Lazarus (Rembrandt)",
@@ -2688,6 +2737,104 @@
    "disqualified": null
   },
   {
+   "id": "count-ugolino-carpeaux",
+   "kind": "artwork",
+   "wikipedia": "Ugolino della Gherardesca",
+   "person": "Jean-Baptiste Carpeaux",
+   "why": "A sculpture of a man whose face, frozen in a mask of desperation and cruelty, reflects a pact with hunger that consumes his humanity.",
+   "wikidata": "Q706003",
+   "picture": "Ugolino.jpg",
+   "picture_px": 1841,
+   "score": 5,
+   "scores": {
+    "G": 1,
+    "D": 2,
+    "F": 0,
+    "T": 1,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "His eyes look upward and away, missing direct eye contact with the viewer.",
+    "D": "A single portrait bust framed against a dark etched background, instantly readable on a phone screen.",
+    "F": "The portrait shows an anxious, furrowed face, but there is no hidden visual detail or visual contradiction to discover.",
+    "T": "The expression conveys anguish and guilt without showing any explicit violence.",
+    "Y": "The composition keeps the viewer outside as an observer of a portrait print.",
+    "S": "Ugolino is a named historical figure whose life and accusations of treason are documented and dramatized in Dante's Divine Comedy."
+   },
+   "character": {
+    "figure": "Ugolino della Gherardesca",
+    "threat": "accusation of treason and starvation",
+    "feeling": "grim foreboding",
+    "theme": "fallen"
+   },
+   "angle": {
+    "first_impression": "An old Italian nobleman looking tormented in an engraved portrait",
+    "detail": "the hollow, wide-eyed stare",
+    "readings": [
+     "a leader ruined by political betrayal",
+     "a tyrant facing eternal condemnation"
+    ],
+    "question": "So did he betray his own city to survive, or was he framed?",
+    "punch": [
+     "TRAITOR",
+     "STARVED",
+     "CURSED"
+    ],
+    "form": "emotion"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "the-musicians-caravaggio",
+   "kind": "artwork",
+   "wikipedia": "The Musicians (Caravaggio)",
+   "person": "Caravaggio",
+   "why": "from List of works by Caravaggio",
+   "wikidata": "Q655705",
+   "picture": "Caravaggio_-_I_Musici.jpg",
+   "picture_px": 3835,
+   "score": 5,
+   "scores": {
+    "G": 2,
+    "D": 0,
+    "F": 1,
+    "T": 1,
+    "Y": 1,
+    "S": 0
+   },
+   "reasons": {
+    "G": "The central figure looks directly at the viewer with a melancholy, questioning expression.",
+    "D": "The painting features four figures in a relatively bright, stage-like setting; it lacks the high-contrast isolation required for the dark/dramatic effect.",
+    "F": "The flip requires explaining that the 'musician' is actually Caravaggio himself and the scene is a staged allegory, not a candid jam session.",
+    "T": "There is a sense of intimate, quiet longing, but no clear, looming threat or 'forbidden' tension.",
+    "Y": "It is easy to invite the viewer in by asking 'who is actually listening to the music?'",
+    "S": "The facts provide history and provenance, but no singular 'legend' or 'claimed' story defines the piece."
+   },
+   "character": {
+    "figure": "Four youths making music",
+    "threat": "performative melancholy",
+    "feeling": "intimate longing",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "Four young men are gathered together, playing music in harmony.",
+    "detail": "the detached gaze of the lute player",
+    "readings": [
+     "a moment of pure artistic inspiration",
+     "a performance of artificial, manufactured desire"
+    ],
+    "question": "So, are they performing for each other, or are they waiting for you?",
+    "punch": [
+     "staged",
+     "masked",
+     "hollow"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
    "id": "death-of-marat-david",
    "kind": "artwork",
    "wikipedia": "The Death of Marat",
@@ -2967,6 +3114,41 @@
    "disqualified": null
   },
   {
+   "id": "nativity-with-saint-francis-and-saint-lawrence-c",
+   "kind": "artwork",
+   "wikipedia": "Nativity with Saint Francis and Saint Lawrence",
+   "person": "Caravaggio",
+   "why": "from List of works by Caravaggio",
+   "wikidata": "Q1433194",
+   "picture": "Caravaggio-Nativity(1600).jpg",
+   "picture_px": 2232,
+   "score": 4,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 1,
+    "T": 1,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "No figure makes eye contact; they are all focused on the infant or the divine.",
+    "D": "There are six figures in a complex scene, losing readability at phone size.",
+    "F": "The flip is the contrast between the sacred atmosphere and the fact that it was treated as a floor mat by a mob boss.",
+    "T": "The painting itself is a missing, stolen object held by the Mafia, creating a sense of loss and criminal shadow.",
+    "Y": "The video can ask, 'Where would you hide a masterpiece stolen by the Mafia?'",
+    "S": "The account of Mannoia and the legend of the Mafia boss using it as a mat are well-documented facts."
+   },
+   "character": {
+    "figure": "A nativity of figures",
+    "threat": "Lost masterpiece in Mafia hands",
+    "feeling": "Desecration",
+    "theme": "false calm"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
    "id": "the-execution-of-marshal-ney-grme",
    "kind": "artwork",
    "wikipedia": "The Execution of Marshal Ney",
@@ -3107,6 +3289,41 @@
    "disqualified": null
   },
   {
+   "id": "charles-iv-of-spain-and-his-family-goya",
+   "kind": "artwork",
+   "wikipedia": "Charles IV of Spain and His Family",
+   "person": "Francisco Goya",
+   "why": "from List of works by Francisco Goya",
+   "wikidata": "Q920030",
+   "picture": "La_familia_de_Carlos_IV.jpg",
+   "picture_px": 2869,
+   "score": 3,
+   "scores": {
+    "G": 1,
+    "D": 0,
+    "F": 1,
+    "T": 0,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Goya is looking at the viewer from the shadows, but the rest of the figures are distracted.",
+    "D": "It is a large group portrait with many figures, making it impossible to read clearly on a small phone screen.",
+    "F": "The detail is the tension between the regal attire and the blunt, somewhat unflattering realism of the faces, requiring context.",
+    "T": "The painting shows a royal family in a formal setting; there is no immediate sense of threat or danger.",
+    "Y": "The facts are historical and descriptive rather than engaging the viewer directly.",
+    "S": "The painting is a well-documented historic work by Goya featuring named members of the Spanish monarchy."
+   },
+   "character": {
+    "figure": "The Spanish Royal Family",
+    "threat": "Impending historical collapse",
+    "feeling": "Awkward formality",
+    "theme": "false calm"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
    "id": "the-entombment-of-christ-caravaggio",
    "kind": "artwork",
    "wikipedia": "The Entombment of Christ (Caravaggio)",
@@ -3172,6 +3389,76 @@
     "threat": "none, it is a peaceful study",
     "feeling": "scholarly, quiet",
     "theme": "other"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
+   "id": "saint-jerome-in-his-study-drer",
+   "kind": "artwork",
+   "wikipedia": "Saint Jerome in His Study (Dürer)",
+   "person": "Albrecht Dürer",
+   "why": "The saint sits in an empty, stifling space, but the skull on the table watches him back, framing the scene as a quiet confrontation with mortality.",
+   "wikidata": "Q1198912",
+   "picture": "Dürer-Hieronymus-im-Gehäus.jpg",
+   "picture_px": 3049,
+   "score": 2,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 1,
+    "T": 0,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Saint Jerome is bent over his desk looking down at his work, and the sleeping animals do not look out.",
+    "D": "The composition is a detailed, bright room filled with furniture, windows, architecture, and objects rather than figures against darkness.",
+    "F": "A human skull sits quietly on the sunlit window sill, though its symbolic contrast to the cozy study requires explanation.",
+    "T": "The scene is entirely calm and peaceful with no immediate danger or uncanny threat present.",
+    "Y": "The picture creates a self-contained, secluded atmosphere that keeps the viewer strictly on the outside.",
+    "S": "Refers to Saint Jerome and the story of his tame lion from the Golden Legend."
+   },
+   "character": {
+    "figure": "Saint Jerome in his study",
+    "threat": "reminder of mortality and death",
+    "feeling": "peaceful contemplation",
+    "theme": "false calm"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
+   "id": "the-garden-of-earthly-delights-bosch",
+   "kind": "artwork",
+   "wikipedia": "The Garden of Earthly Delights",
+   "person": "Hieronymus Bosch",
+   "why": "from List of paintings by Hieronymus Bosch",
+   "wikidata": "Q321303",
+   "picture": "The_Garden_of_earthly_delights.jpg",
+   "picture_px": 39137,
+   "score": 2,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 1,
+    "T": 0,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The painting is a vast, dense crowd scene with no central figure meeting the viewer's gaze.",
+    "D": "It is a complex triptych with hundreds of small figures; it is impossible to read as a single or dual figure composition on a phone screen.",
+    "F": "The flip is the contrast between the paradisiacal central scene and the hellish right panel, but it requires explanation to be understood.",
+    "T": "The painting depicts a chaotic, crowded narrative rather than a single moment of suspenseful tension.",
+    "Y": "The sheer density of the work prevents a direct, personal connection to a specific figure.",
+    "S": "The work has a clear, well-documented history, though the specific intent of the central panel remains a legendary historical debate."
+   },
+   "character": {
+    "figure": "hundreds of human figures",
+    "threat": "the inevitability of sin and judgment",
+    "feeling": "overwhelmed and curious",
+    "theme": "false calm"
    },
    "angle": null,
    "disqualified": null
@@ -3721,6 +4008,36 @@
    "wikipedia": "Nikolai Gogol",
    "why": "the picture is only 298 px wide",
    "on": "2026-12-03"
+  },
+  {
+   "wikipedia": "Saint Sebastian (Botticelli)",
+   "why": "Wikipedia: 12 fact sentences, picture None",
+   "on": "2026-12-06"
+  },
+  {
+   "wikipedia": "Head of Medusa (Leonardo da Vinci)",
+   "why": "Wikipedia: 20 fact sentences, picture None",
+   "on": "2026-12-06"
+  },
+  {
+   "wikipedia": "The Triumph of Death (Bruegel)",
+   "why": "the picture is not free (CC BY-SA 4.0)",
+   "on": "2026-12-06"
+  },
+  {
+   "wikipedia": "Faust",
+   "why": "the picture is only 600 px wide",
+   "on": "2026-12-06"
+  },
+  {
+   "wikipedia": "Bartholomew the Apostle",
+   "why": "the picture is only 1419 px wide",
+   "on": "2026-12-06"
+  },
+  {
+   "wikipedia": "Ecce Homo (Bosch, Frankfurt)",
+   "why": "the picture is not free (PDM-owner)",
+   "on": "2026-12-06"
   }
  ]
 }
