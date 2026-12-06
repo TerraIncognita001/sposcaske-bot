@@ -1,16 +1,15 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-05T21:19Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-06T02:15Z from `data/stats.json`. Do not edit by hand.
 
-Learning is **ON**: 38 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
+Learning is **ON**: 39 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
 ## Videos
 
 | public (UTC) | views | stayed | avg % viewed | score | hook | where viewers left |
 |---|---|---|---|---|---|---|
-| 2026-11-16 02:00 | 1254 | 0.557 | 50.6 | 12.85 | This painting may hide something that sits in total darkness, completely awake. | 4.2 s −35.5 % [hook: that sits in total darkness,]; 9.0 s −3.0 % [ident: This is Lucifer,]; 10.3 s −7.3 % [ident: painted by Franz Stuck in 1890.] |
 | 2026-11-16 15:00 | 139 | 0.345 | 66.96 | 9.12 | There's a grey shape on this floor, and it's a skull. | 3.4 s −19.6 % [hook: There's a disturbing detail]; 6.3 s −17.4 % [hook: in this diplomatic room most people miss.]; 9.7 s −13.0 % [ident: painted by Hans Holbein the Younger in 1533.] |
-| 2026-11-17 02:00 | 718 | 0.572 | 73.26 | 13.32 | There's something colder than anger about the way this old man looks back at you. | 4.6 s −24.2 % [hook: the way this old man looks back at you.]; 10.4 s −16.7 % [ident: painted by Diego Velázquez in 1650.]; 35.8 s −2.8 % [look: There's suspicion there.] |
+| 2026-11-17 02:00 | 723 | 0.572 | 73.26 | 13.32 | There's something colder than anger about the way this old man looks back at you. | 4.6 s −24.2 % [hook: the way this old man looks back at you.]; 10.4 s −16.7 % [ident: painted by Diego Velázquez in 1650.]; 35.8 s −2.8 % [look: There's suspicion there.] |
 | 2026-11-17 15:00 | 341 | 0.381 | 45.4 | 9.27 | What if this young queen has to find her own death completely blind? | 18.9 s −4.0 % [setup: and the executioner waiting.]; 27.5 s −2.4 % [triad: Jane can't touch it. Jane just keeps searching.]; 43.0 s −2.3 % [backstory: But Queen Mary had her beheaded anyway.] |
 | 2026-11-18 02:00 | 200 | 0.66 | 75.2 | 13.69 | What if this is not a monster's scream at all, but the purest terror you have ever seen? | 26.2 s −8.1 % [turn: But look at his eyes.]; 77.5 s −9.7 % [empathy: Or would you become the monster yourself?]; 82.1 s −6.5 % [marker: That's what makes this painting] |
 | 2026-11-18 15:00 | 190 | 0.442 | 44.44 | 9.65 | Why does one of these terrifying night creatures act almost like a friend? | 10.9 s −8.7 % [ident: engraved by Francisco Goya in 1799.]; 31.5 s −5.0 % [backstory: According to Goya's own caption,]; 40.7 s −6.2 % [backstory: But united with reason,] |
@@ -45,31 +44,32 @@ Learning is **ON**: 38 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-03 02:00 | 257 | 0.478 | 42.85 | 10.11 | What if this whole painting is one giant eye, and it's watching? | 4.2 s −14.9 % [hook: What if this whole painting is one giant eye,]; 6.0 s −19.2 % [hook: and it's watching?]; 8.4 s −21.2 % [ident: This is The Seven Deadly Sins] |
 | 2026-12-03 15:00 | 1004 | 0.399 | 58.550000000000004 | 9.74 | Just look at that eye, made by a man sliding into madness. | 4.5 s −30.2 % [hook: made by a man sliding into madness.]; 9.5 s −6.7 % [loop: a fallen angel crushed among the mountains.]; 12.9 s −11.2 % [tour: A crown of red stones.] |
 | 2026-12-04 02:00 | 1025 | 0.522 | 49.8 | 11.98 | Why does only one face in this swarm of demons stay calm? | — |
-| 2026-12-04 15:00 | 1096 | — | — | 7.46 | This man raises his hands to the light, and gets pierced. | — |
-| 2026-12-05 02:00 | 1070 | — | — | 7.37 | They were not expecting him, because he came back from exile. | — |
-| 2026-12-05 15:00 | 291 | — | — | 5.86 | Something about the man behind him looks almost like pity. | — |
+| 2026-12-04 15:00 | 1104 | — | — | 7.49 | This man raises his hands to the light, and gets pierced. | — |
+| 2026-12-05 02:00 | 1072 | — | — | 7.38 | They were not expecting him, because he came back from exile. | — |
+| 2026-12-05 15:00 | 397 | — | — | 6.21 | Something about the man behind him looks almost like pity. | — |
+| 2026-12-06 02:00 | 8 | — | — | 2.31 | There's a candle in this dark room, and it is about to expose a coward. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
-**form**: emotion ×1.15 (n=4, mean 12.46); hold ×1.02 (n=11, mean 11.06); twist ×1.0 (n=14, mean 10.81); riddle ×0.91 (n=9, mean 9.92)
+**form**: emotion ×1.15 (n=4, mean 12.46); hold ×1.02 (n=11, mean 11.06); twist ×0.99 (n=15, mean 10.76); riddle ×0.92 (n=9, mean 9.92)
 
-**hook_frame**: reason ×1.0 (n=1, mean 12.1); may_hide ×1.08 (n=4, mean 11.75); he_she ×1.07 (n=3, mean 11.62); detail_most_miss ×1.0 (n=2, mean 11.3); something_about ×1.03 (n=5, mean 11.22); this_x ×1.01 (n=6, mean 10.94); other ×1.0 (n=6, mean 10.88); what_if ×0.95 (n=7, mean 10.29); why ×1.0 (n=2, mean 9.63); about_to ×1.0 (n=2, mean 8.62)
+**hook_frame**: reason ×1.0 (n=1, mean 12.1); may_hide ×1.09 (n=4, mean 11.75); he_she ×1.07 (n=3, mean 11.62); detail_most_miss ×1.0 (n=2, mean 11.3); something_about ×1.04 (n=5, mean 11.22); this_x ×1.01 (n=6, mean 10.94); other ×1.0 (n=6, mean 10.88); what_if ×0.95 (n=8, mean 10.27); why ×1.0 (n=2, mean 9.63); about_to ×1.0 (n=2, mean 8.62)
 
-**closer**: either_or ×1.02 (n=30, mean 11.01); open ×0.99 (n=7, mean 10.78)
+**closer**: either_or ×1.01 (n=31, mean 10.98); open ×1.0 (n=7, mean 10.78)
 
-**kind**: artwork ×1.01 (n=37, mean 10.97)
+**kind**: artwork ×1.01 (n=38, mean 10.94)
 
-**theme**: watcher ×1.12 (n=8, mean 12.16);  holy or feared ×1.0 (n=1, mean 12.1); pact ×1.0 (n=1, mean 11.98); fallen ×1.05 (n=3, mean 11.41); false calm ×1.0 (n=14, mean 10.86); last moment ×0.98 (n=4, mean 10.58); innocence in danger ×1.0 (n=2, mean 9.55); holy or feared ×0.85 (n=4, mean 9.19)
+**theme**:  holy or feared ×1.0 (n=1, mean 12.1); pact ×1.0 (n=1, mean 11.98); watcher ×1.1 (n=9, mean 11.93); fallen ×1.05 (n=3, mean 11.41); false calm ×1.0 (n=14, mean 10.86); last moment ×0.98 (n=4, mean 10.58); innocence in danger ×1.0 (n=2, mean 9.55); holy or feared ×0.85 (n=4, mean 9.19)
 
-**century**: 17th ×1.16 (n=3, mean 12.59); 16th ×1.06 (n=8, mean 11.49); 20th ×1.0 (n=1, mean 11.32); 19th ×0.96 (n=15, mean 10.37); 18th ×0.85 (n=4, mean 9.22)
+**century**: 17th ×1.16 (n=3, mean 12.59); 16th ×1.05 (n=9, mean 11.34); 20th ×1.0 (n=1, mean 11.32); 19th ×0.96 (n=15, mean 10.37); 18th ×0.85 (n=4, mean 9.22)
 
-**length**: over 75 s ×1.15 (n=4, mean 12.46); 60-75 s ×1.0 (n=5, mean 10.87); under 60 s ×0.98 (n=29, mean 10.62)
+**length**: over 75 s ×1.15 (n=4, mean 12.46); 60-75 s ×1.0 (n=5, mean 10.87); under 60 s ×0.98 (n=30, mean 10.6)
 
-**writer**: claude ×1.01 (n=36, mean 11.01); gemini ×1.0 (n=1, mean 9.56); hand ×1.0 (n=1, mean 6.33)
+**writer**: claude ×1.01 (n=37, mean 10.98); gemini ×1.0 (n=1, mean 9.56); hand ×1.0 (n=1, mean 6.33)
 
-**title_pattern**: who ×1.02 (n=15, mean 11.08); other ×1.01 (n=13, mean 10.93); action ×1.01 (n=7, mean 10.91); why ×1.0 (n=2, mean 10.59)
+**title_pattern**: who ×1.02 (n=15, mean 11.08); action ×1.01 (n=7, mean 10.91); other ×1.0 (n=14, mean 10.87); why ×1.0 (n=2, mean 10.59)
 
 ## The judge's scale on our numbers
 
-Weights of the six marks (1.0 = as the judge gives them): G 1.16, D 1.31, F 0.78, T 0.62, Y 0.9, S 0.9.
+Weights of the six marks (1.0 = as the judge gives them): G 1.14, D 1.32, F 0.76, T 0.61, Y 0.89, S 0.89.
 Correlation of the judge's total with our score: -0.09.
