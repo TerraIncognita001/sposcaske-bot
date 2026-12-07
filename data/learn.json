@@ -1,19 +1,19 @@
 {
  "_about": "written by learn.py (v1.09) from data/stats.json. on = false: the bot ignores this file.",
- "updated": "2026-12-07T02:27Z",
+ "updated": "2026-12-07T21:20Z",
  "on": true,
- "videos_counted": 41,
+ "videos_counted": 42,
  "rule": "on at 8 videos public for 3 days; a value needs 3 videos",
  "mult": {
   "form": {
    "emotion": {
     "n": 4,
-    "mean": 12.46,
+    "mean": 12.45,
     "m": 1.15
    },
    "hold": {
-    "n": 12,
-    "mean": 10.98,
+    "n": 13,
+    "mean": 10.95,
     "m": 1.01
    },
    "twist": {
@@ -23,7 +23,7 @@
    },
    "riddle": {
     "n": 9,
-    "mean": 9.91,
+    "mean": 9.93,
     "m": 0.91
    }
   },
@@ -50,27 +50,27 @@
    },
    "something_about": {
     "n": 5,
-    "mean": 11.2,
+    "mean": 11.19,
     "m": 1.03
    },
    "this_x": {
-    "n": 6,
-    "mean": 10.95,
-    "m": 1.01
+    "n": 7,
+    "mean": 10.9,
+    "m": 1.0
    },
    "other": {
     "n": 7,
-    "mean": 10.76,
+    "mean": 10.78,
     "m": 0.99
    },
    "why": {
     "n": 3,
-    "mean": 10.61,
+    "mean": 10.6,
     "m": 0.98
    },
    "what_if": {
     "n": 8,
-    "mean": 10.35,
+    "mean": 10.37,
     "m": 0.95
    },
    "about_to": {
@@ -81,7 +81,7 @@
   },
   "closer": {
    "either_or": {
-    "n": 33,
+    "n": 34,
     "mean": 11.02,
     "m": 1.01
    },
@@ -93,8 +93,8 @@
   },
   "kind": {
    "artwork": {
-    "n": 40,
-    "mean": 10.98,
+    "n": 41,
+    "mean": 10.97,
     "m": 1.01
    }
   },
@@ -116,7 +116,7 @@
    },
    "fallen": {
     "n": 4,
-    "mean": 11.05,
+    "mean": 11.12,
     "m": 1.02
    },
    "false calm": {
@@ -126,7 +126,7 @@
    },
    "last moment": {
     "n": 4,
-    "mean": 10.57,
+    "mean": 10.56,
     "m": 0.97
    },
    "innocence in danger": {
@@ -135,20 +135,20 @@
     "m": 1.0
    },
    "holy or feared": {
-    "n": 4,
-    "mean": 9.2,
-    "m": 0.85
+    "n": 5,
+    "mean": 9.48,
+    "m": 0.87
    }
   },
   "century": {
    "15th": {
     "n": 1,
-    "mean": 12.61,
+    "mean": 12.59,
     "m": 1.0
    },
    "17th": {
     "n": 3,
-    "mean": 12.58,
+    "mean": 12.57,
     "m": 1.16
    },
    "16th": {
@@ -158,41 +158,46 @@
    },
    "20th": {
     "n": 2,
-    "mean": 10.67,
+    "mean": 10.73,
+    "m": 1.0
+   },
+   "13th": {
+    "n": 1,
+    "mean": 10.57,
     "m": 1.0
    },
    "19th": {
     "n": 15,
-    "mean": 10.37,
-    "m": 0.95
+    "mean": 10.38,
+    "m": 0.96
    },
    "18th": {
     "n": 4,
-    "mean": 9.2,
+    "mean": 9.19,
     "m": 0.85
    }
   },
   "length": {
    "over 75 s": {
     "n": 4,
-    "mean": 12.46,
+    "mean": 12.45,
     "m": 1.15
    },
    "60-75 s": {
     "n": 6,
-    "mean": 11.15,
+    "mean": 11.17,
     "m": 1.03
    },
    "under 60 s": {
-    "n": 31,
+    "n": 32,
     "mean": 10.6,
     "m": 0.98
    }
   },
   "writer": {
    "claude": {
-    "n": 39,
-    "mean": 11.02,
+    "n": 40,
+    "mean": 11.01,
     "m": 1.01
    },
    "gemini": {
@@ -209,12 +214,12 @@
   "title_pattern": {
    "who": {
     "n": 15,
-    "mean": 11.08,
+    "mean": 11.09,
     "m": 1.02
    },
    "other": {
-    "n": 16,
-    "mean": 10.96,
+    "n": 17,
+    "mean": 10.94,
     "m": 1.01
    },
    "action": {
@@ -231,12 +236,12 @@
  },
  "judge_weights": {
   "G": 1.15,
-  "D": 1.26,
-  "F": 0.83,
-  "T": 0.61,
-  "Y": 0.9,
+  "D": 1.27,
+  "F": 0.82,
+  "T": 0.62,
+  "Y": 0.94,
   "S": 0.9
  },
- "judge_fit": -0.1,
+ "judge_fit": -0.09,
  "mean_score": 10.86
 }

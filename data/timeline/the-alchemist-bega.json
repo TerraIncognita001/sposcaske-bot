@@ -1,0 +1,131 @@
+{
+ "total": 50.72433106575964,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.09,
+   "beat": "hook",
+   "say": "The detail most people miss"
+  },
+  {
+   "t0": 3.09,
+   "t1": 5.11,
+   "beat": "hook",
+   "say": "is that this glow is urine."
+  },
+  {
+   "t0": 5.76,
+   "t1": 8.01,
+   "beat": "loop",
+   "say": "It looks like a holy man kneeling"
+  },
+  {
+   "t0": 8.01,
+   "t1": 8.75,
+   "beat": "loop",
+   "say": "before a miracle."
+  },
+  {
+   "t0": 9.35,
+   "t1": 10.91,
+   "beat": "tour",
+   "say": "Gothic arches above."
+  },
+  {
+   "t0": 11.51,
+   "t1": 12.88,
+   "beat": "tour",
+   "say": "A shining flask."
+  },
+  {
+   "t0": 13.48,
+   "t1": 15.15,
+   "beat": "tour",
+   "say": "And his arms spread wide,"
+  },
+  {
+   "t0": 15.37,
+   "t1": 16.67,
+   "beat": "tour",
+   "say": "as if in prayer."
+  },
+  {
+   "t0": 17.27,
+   "t1": 21.12,
+   "beat": "who",
+   "say": "Joseph Wright of Derby painted it in 1771."
+  },
+  {
+   "t0": 21.72,
+   "t1": 23.83,
+   "beat": "stakes",
+   "say": "He hunts the stone that makes gold,"
+  },
+  {
+   "t0": 24.05,
+   "t1": 26.03,
+   "beat": "stakes",
+   "say": "and finds phosphorus instead."
+  },
+  {
+   "t0": 27.03,
+   "t1": 29.35,
+   "beat": "rehook",
+   "say": "So why does his lab look like a church?"
+  },
+  {
+   "t0": 29.95,
+   "t1": 32.68,
+   "beat": "fact",
+   "say": "The real process meant boiling down urine."
+  },
+  {
+   "t0": 33.28,
+   "t1": 34.95,
+   "beat": "fact",
+   "say": "One old recipe asked for fifty"
+  },
+  {
+   "t0": 34.95,
+   "t1": 36.6,
+   "beat": "fact",
+   "say": "or sixty pails of it,"
+  },
+  {
+   "t0": 36.82,
+   "t1": 38.61,
+   "beat": "fact",
+   "say": "putrid and full of worms."
+  },
+  {
+   "t0": 39.21,
+   "t1": 41.15,
+   "beat": "fact",
+   "say": "Its mystery disturbed viewers,"
+  },
+  {
+   "t0": 41.37,
+   "t1": 42.7,
+   "beat": "fact",
+   "say": "and it did not sell."
+  },
+  {
+   "t0": 43.3,
+   "t1": 45.7,
+   "beat": "flip",
+   "say": "Wright painted filth like a revelation."
+  },
+  {
+   "t0": 46.5,
+   "t1": 48.01,
+   "beat": "question",
+   "say": "So is this a holy light,"
+  },
+  {
+   "t0": 48.23,
+   "t1": 50.37,
+   "beat": "question",
+   "say": "or a man kneeling to boiled urine?"
+  }
+ ]
+}
