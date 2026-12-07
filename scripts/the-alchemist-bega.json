@@ -1,0 +1,326 @@
+{
+ "id": "the-alchemist-bega",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "The detail ___",
+ "closer": "either_or",
+ "detail": "flask",
+ "home": "alchemist_face",
+ "subject": {
+  "title": "The Alchemist Discovering Phosphorus",
+  "creator": "Cornelis Bega",
+  "year": 1771,
+  "wikidata": "Q1652023"
+ },
+ "lead": {
+  "commons": "Joseph_Wright_of_Derby_The_Alchemist.jpg",
+  "width_px": 3840,
+  "aspect": 0.7711,
+  "px": 4724,
+  "license": "Public domain",
+  "credit": "Joseph Wright of Derby The Alchemist — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Joseph Wright of Derby",
+  "credit": "Portrait of Joseph Wright of Derby — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "painting"
+   ]
+  },
+  {
+   "name": "alchemist",
+   "box": [
+    0.38,
+    0.53,
+    0.76,
+    0.98
+   ],
+   "words": [
+    "alchemist",
+    "kneeling",
+    "arms"
+   ]
+  },
+  {
+   "name": "alchemist_face",
+   "box": [
+    0.51,
+    0.59,
+    0.64,
+    0.69
+   ],
+   "words": [
+    "face",
+    "man"
+   ]
+  },
+  {
+   "name": "flask",
+   "box": [
+    0.63,
+    0.66,
+    0.78,
+    0.79
+   ],
+   "words": [
+    "flask",
+    "glow",
+    "light"
+   ]
+  },
+  {
+   "name": "beam",
+   "box": [
+    0.62,
+    0.53,
+    0.78,
+    0.71
+   ],
+   "words": [
+    "shining",
+    "phosphorus"
+   ]
+  },
+  {
+   "name": "assistants",
+   "box": [
+    0.16,
+    0.48,
+    0.49,
+    0.64
+   ],
+   "words": [
+    "assistants",
+    "boy"
+   ]
+  },
+  {
+   "name": "window",
+   "box": [
+    0.78,
+    0.25,
+    0.995,
+    0.49
+   ],
+   "words": [
+    "window"
+   ]
+  },
+  {
+   "name": "vault",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    0.32
+   ],
+   "words": [
+    "arches",
+    "church",
+    "vault"
+   ]
+  }
+ ],
+ "punch": "URINE",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "The detail most people miss is that this glow is urine.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "detail",
+     "to": "alchemist_face"
+    },
+    {
+     "on": "urine",
+     "to": "flask"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "It looks like a holy man kneeling before a miracle.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "man",
+     "to": "alchemist_face"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "Gothic arches above.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "arches",
+     "to": "vault"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "A shining flask.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "flask",
+     "to": "flask"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "And his arms spread wide, as if in prayer.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "arms",
+     "to": "alchemist"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "Joseph Wright of Derby painted it in 1771.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "H5",
+   "text": "He hunts the stone that makes gold, and finds phosphorus instead.",
+   "kind": "FACT",
+   "source": 5,
+   "show": [
+    {
+     "on": "phosphorus",
+     "to": "beam"
+    }
+   ]
+  },
+  {
+   "slot": "H6",
+   "text": "So why does his lab look like a church?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "church",
+     "to": "vault"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "The real process meant boiling down urine.",
+   "kind": "FACT",
+   "source": 7,
+   "show": [
+    {
+     "on": "urine",
+     "to": "flask"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "One old recipe asked for fifty or sixty pails of it, putrid and full of worms.",
+   "kind": "FACT",
+   "source": 8
+  },
+  {
+   "slot": "H7",
+   "text": "Its mystery disturbed viewers, and it did not sell.",
+   "kind": "FACT",
+   "source": 18
+  },
+  {
+   "slot": "H8",
+   "text": "Wright painted filth like a revelation.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "revelation",
+     "to": "alchemist_face"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So is this a holy light, or a man kneeling to boiled urine?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "urine",
+     "to": "flask"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Derby": "dar-bee"
+ },
+ "meta": {
+  "title": "This holy glow is boiling urine",
+  "description": "The Alchemist Discovering Phosphorus, painted by Joseph Wright of Derby in 1771 and reworked in 1795. The church-like light comes from boiled-down urine, the real recipe for phosphorus. #history #art",
+  "tags": [
+   "Joseph Wright of Derby",
+   "The Alchemist",
+   "phosphorus",
+   "Hennig Brand",
+   "chiaroscuro",
+   "art history",
+   "Enlightenment"
+  ],
+  "question": "A holy light, or a man kneeling to boiled urine?"
+ },
+ "sources": [
+  {
+   "claim": "The Alchemist Discovering Phosphorus is a painting by Joseph Wright of Derby originally completed in 1771 then reworked in 1795.",
+   "url": "https://en.wikipedia.org/wiki/The_Alchemist_Discovering_Phosphorus",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "Description The picture shows the alchemist trying to produce the elusive Philosopher's stone, which could turn ordinary metal into gold, but instead, to his amazement, he discovers phosphorus.",
+   "url": "https://en.wikipedia.org/wiki/The_Alchemist_Discovering_Phosphorus",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "He also gave a very favourable impression of the actual process, which involves the reduction by boiling of urine.",
+   "url": "https://en.wikipedia.org/wiki/The_Alchemist_Discovering_Phosphorus",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "A 1730 description of the manufacture of phosphorus described the need for 50 or 60 pails of urine that was both putrid and \"bred worms\".",
+   "url": "https://en.wikipedia.org/wiki/The_Alchemist_Discovering_Phosphorus",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "Its mystery disturbed 18th-century viewers, and although Wright was an internationally recognised artist, the painting was not sold when he first exhibited it.",
+   "url": "https://en.wikipedia.org/wiki/The_Alchemist_Discovering_Phosphorus",
+   "note": "sentence H7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-07"
+}
