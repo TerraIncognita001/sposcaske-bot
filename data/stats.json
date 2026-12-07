@@ -18521,7 +18521,7 @@
     }
    },
    "hook": "This man raises his hands to the light, and gets pierced.",
-   "views": 1136,
+   "views": 1135,
    "likes": 52,
    "comments": 1,
    "score": 10.57,
@@ -19023,7 +19023,7 @@
     }
    },
    "hook": "Something about the man behind him looks almost like pity.",
-   "views": 542,
+   "views": 540,
    "likes": 12,
    "comments": 2,
    "score": 7.87,
@@ -19525,7 +19525,7 @@
     }
    },
    "hook": "The detail most people miss is that this man is your judge.",
-   "views": 318,
+   "views": 317,
    "likes": 8,
    "comments": 2,
    "score": 6.17
@@ -19558,10 +19558,10 @@
     }
    },
    "hook": "He is playing cards with new friends, and he is being robbed.",
-   "views": 105,
+   "views": 91,
    "likes": 3,
    "comments": 1,
-   "score": 4.85
+   "score": 4.71
   },
   "hYo4rB-HTDE": {
    "story": "the-raising-of-lazarus-rembrandt",
@@ -19591,12 +19591,12 @@
     }
    },
    "hook": "Why does the man raising the dead look so drained?",
-   "views": 82,
+   "views": 104,
    "likes": 4,
-   "comments": 0,
-   "score": 4.55
+   "comments": 1,
+   "score": 4.87
   }
  },
- "read_at": "2026-12-07T21:20:52Z",
+ "read_at": "2026-12-07T21:25:09Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }

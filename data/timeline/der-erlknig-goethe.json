@@ -1,0 +1,293 @@
+{
+ "total": 99.07417233560095,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 2.97,
+   "beat": "hook",
+   "say": "What if a child on"
+  },
+  {
+   "t0": 2.97,
+   "t1": 3.98,
+   "beat": "hook",
+   "say": "a galloping horse saw the king"
+  },
+  {
+   "t0": 3.98,
+   "t1": 5.19,
+   "beat": "hook",
+   "say": "who came for him,"
+  },
+  {
+   "t0": 5.41,
+   "t1": 6.53,
+   "beat": "hook",
+   "say": "and was taken?"
+  },
+  {
+   "t0": 7.18,
+   "t1": 8.91,
+   "beat": "ident",
+   "say": "In 1782,"
+  },
+  {
+   "t0": 9.13,
+   "t1": 11.82,
+   "beat": "ident",
+   "say": "a poet named Johann Wolfgang von Goethe wrote"
+  },
+  {
+   "t0": 11.82,
+   "t1": 13.7,
+   "beat": "ident",
+   "say": "a ballad about a father,"
+  },
+  {
+   "t0": 13.92,
+   "t1": 15.58,
+   "beat": "ident",
+   "say": "his son and the Erl-King."
+  },
+  {
+   "t0": 16.18,
+   "t1": 16.9,
+   "beat": "story",
+   "say": "One night,"
+  },
+  {
+   "t0": 17.12,
+   "t1": 19.57,
+   "beat": "story",
+   "say": "a father carried his anxious young son"
+  },
+  {
+   "t0": 19.57,
+   "t1": 20.91,
+   "beat": "story",
+   "say": "on horseback through the wind."
+  },
+  {
+   "t0": 21.51,
+   "t1": 23.59,
+   "beat": "story",
+   "say": "The boy said he could see the Erl-King,"
+  },
+  {
+   "t0": 23.81,
+   "t1": 25.25,
+   "beat": "story",
+   "say": "king of the fairies."
+  },
+  {
+   "t0": 25.85,
+   "t1": 27.37,
+   "beat": "story",
+   "say": "But instead of a king,"
+  },
+  {
+   "t0": 27.59,
+   "t1": 30.56,
+   "beat": "story",
+   "say": "his father saw only fog and rustling leaves."
+  },
+  {
+   "t0": 31.16,
+   "t1": 33.12,
+   "beat": "story",
+   "say": "What happened next was a whisper."
+  },
+  {
+   "t0": 33.72,
+   "t1": 35.59,
+   "beat": "story",
+   "say": "Every promise sounded sweeter."
+  },
+  {
+   "t0": 36.19,
+   "t1": 38.01,
+   "beat": "story",
+   "say": "Every daughter seemed closer."
+  },
+  {
+   "t0": 38.61,
+   "t1": 39.73,
+   "beat": "story",
+   "say": "Then the king said"
+  },
+  {
+   "t0": 39.73,
+   "t1": 41.38,
+   "beat": "story",
+   "say": "he would take the child by force."
+  },
+  {
+   "t0": 41.98,
+   "t1": 43.25,
+   "beat": "story",
+   "say": "The boy screamed,"
+  },
+  {
+   "t0": 43.47,
+   "t1": 45.26,
+   "beat": "story",
+   "say": "and his father rode faster."
+  },
+  {
+   "t0": 45.86,
+   "t1": 47.17,
+   "beat": "story",
+   "say": "But when they arrived,"
+  },
+  {
+   "t0": 47.39,
+   "t1": 48.83,
+   "beat": "story",
+   "say": "the father looked down."
+  },
+  {
+   "t0": 49.43,
+   "t1": 50.37,
+   "beat": "story",
+   "say": "He was gone."
+  },
+  {
+   "t0": 50.97,
+   "t1": 51.94,
+   "beat": "aftermath",
+   "say": "Years later,"
+  },
+  {
+   "t0": 52.16,
+   "t1": 55.04,
+   "beat": "aftermath",
+   "say": "a teenage Franz Schubert set the poem to music,"
+  },
+  {
+   "t0": 55.26,
+   "t1": 57.34,
+   "beat": "aftermath",
+   "say": "and it made him famous in Vienna."
+  },
+  {
+   "t0": 57.94,
+   "t1": 60.45,
+   "beat": "aftermath",
+   "say": "It became Goethe's most famous ballad,"
+  },
+  {
+   "t0": 60.67,
+   "t1": 62.35,
+   "beat": "aftermath",
+   "say": "and the Erl-King took on"
+  },
+  {
+   "t0": 62.35,
+   "t1": 63.12,
+   "beat": "aftermath",
+   "say": "a life of its own."
+  },
+  {
+   "t0": 64.12,
+   "t1": 65.82,
+   "beat": "marker",
+   "say": "But here's the disturbing part."
+  },
+  {
+   "t0": 66.82,
+   "t1": 68.34,
+   "beat": "marker",
+   "say": "In one famous setting"
+  },
+  {
+   "t0": 68.34,
+   "t1": 70.42,
+   "beat": "marker",
+   "say": "the king never sings a real tune,"
+  },
+  {
+   "t0": 70.64,
+   "t1": 72.78,
+   "beat": "marker",
+   "say": "as if he lives in the boy's fever."
+  },
+  {
+   "t0": 73.38,
+   "t1": 74.17,
+   "beat": "honesty",
+   "say": "Of course,"
+  },
+  {
+   "t0": 74.39,
+   "t1": 75.61,
+   "beat": "honesty",
+   "say": "we cannot know whether"
+  },
+  {
+   "t0": 75.61,
+   "t1": 77.18,
+   "beat": "honesty",
+   "say": "the boy saw anything at all."
+  },
+  {
+   "t0": 77.78,
+   "t1": 79.98,
+   "beat": "honesty",
+   "say": "The story comes from Goethe's ballad,"
+  },
+  {
+   "t0": 80.2,
+   "t1": 82.02,
+   "beat": "honesty",
+   "say": "built on an old Danish song."
+  },
+  {
+   "t0": 82.62,
+   "t1": 84.78,
+   "beat": "empathy",
+   "say": "But imagine holding your child tight,"
+  },
+  {
+   "t0": 85.0,
+   "t1": 86.91,
+   "beat": "empathy",
+   "say": "riding as fast as you can,"
+  },
+  {
+   "t0": 87.13,
+   "t1": 89.25,
+   "beat": "empathy",
+   "say": "while he begs you to see what you cannot."
+  },
+  {
+   "t0": 89.85,
+   "t1": 91.42,
+   "beat": "ask",
+   "say": "So let me ask you something."
+  },
+  {
+   "t0": 92.22,
+   "t1": 93.68,
+   "beat": "question",
+   "say": "If your child swore"
+  },
+  {
+   "t0": 93.68,
+   "t1": 95.24,
+   "beat": "question",
+   "say": "a stranger was reaching for him,"
+  },
+  {
+   "t0": 95.46,
+   "t1": 96.82,
+   "beat": "question",
+   "say": "would you believe him,"
+  },
+  {
+   "t0": 97.04,
+   "t1": 98.72,
+   "beat": "question",
+   "say": "or would you blame the wind?"
+  }
+ ]
+}

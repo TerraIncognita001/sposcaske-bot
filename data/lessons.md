@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-07T21:20Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-07T21:25Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 42 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -41,13 +41,13 @@ Learning is **ON**: 42 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-03 02:00 | 255 | 0.502 | 42.92 | 10.73 | What if this whole painting is one giant eye, and it's watching? | 4.2 s −57.0 % [hook: What if this whole painting is one giant eye,]; 16.8 s −2.0 % [usual: Most people see a round chart of sins,]; 18.0 s −13.0 % [usual: like a lesson for children.] |
 | 2026-12-03 15:00 | 1004 | 0.415 | 50.16 | 10.13 | Just look at that eye, made by a man sliding into madness. | 4.5 s −29.0 % [hook: made by a man sliding into madness.]; 8.5 s −12.0 % [loop: a fallen angel crushed among the mountains.]; 12.9 s −8.4 % [tour: A crown of red stones.] |
 | 2026-12-04 02:00 | 1032 | 0.528 | 75.97 | 12.59 | Why does only one face in this swarm of demons stay calm? | 7.3 s −8.3 % [ident: This is The Temptation of Saint Anthony,]; 9.1 s −13.9 % [ident: engraved by Martin Schongauer around 1470.]; 17.6 s −8.3 % [usual: Grotesque demons swarm around him,] |
-| 2026-12-04 15:00 | 1136 | 0.426 | 51.96000000000001 | 10.57 | This man raises his hands to the light, and gets pierced. | 4.3 s −10.0 % [hook: This man raises his hands to the light,]; 6.2 s −23.4 % [loop: It looks like a monk receiving a gentle blessing.]; 14.2 s −2.7 % [tour: Golden lines run from it.] |
+| 2026-12-04 15:00 | 1135 | 0.426 | 51.96000000000001 | 10.57 | This man raises his hands to the light, and gets pierced. | 4.3 s −10.0 % [hook: This man raises his hands to the light,]; 6.2 s −23.4 % [loop: It looks like a monk receiving a gentle blessing.]; 14.2 s −2.7 % [tour: Golden lines run from it.] |
 | 2026-12-05 02:00 | 1087 | 0.437 | 49.13 | 10.51 | They were not expecting him, because he came back from exile. | — |
-| 2026-12-05 15:00 | 542 | 0.306 | 45.52 | 7.87 | Something about the man behind him looks almost like pity. | 4.2 s −17.6 % [hook: behind him looks almost like pity.]; 6.6 s −9.6 % [loop: It looks like a prisoner shown to a crowd.]; 8.0 s −13.9 % [loop: It looks like a prisoner shown to a crowd.] |
+| 2026-12-05 15:00 | 540 | 0.306 | 45.52 | 7.87 | Something about the man behind him looks almost like pity. | 4.2 s −17.6 % [hook: behind him looks almost like pity.]; 6.6 s −9.6 % [loop: It looks like a prisoner shown to a crowd.]; 8.0 s −13.9 % [loop: It looks like a prisoner shown to a crowd.] |
 | 2026-12-06 02:00 | 472 | 0.396 | 53.71 | 9.15 | There's a candle in this dark room, and it is about to expose a coward. | — |
-| 2026-12-06 15:00 | 318 | — | — | 6.17 | The detail most people miss is that this man is your judge. | — |
-| 2026-12-07 02:00 | 105 | — | — | 4.85 | He is playing cards with new friends, and he is being robbed. | — |
-| 2026-12-07 15:00 | 82 | — | — | 4.55 | Why does the man raising the dead look so drained? | — |
+| 2026-12-06 15:00 | 317 | — | — | 6.17 | The detail most people miss is that this man is your judge. | — |
+| 2026-12-07 02:00 | 91 | — | — | 4.71 | He is playing cards with new friends, and he is being robbed. | — |
+| 2026-12-07 15:00 | 104 | — | — | 4.87 | Why does the man raising the dead look so drained? | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
