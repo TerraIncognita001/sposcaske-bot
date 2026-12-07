@@ -244,6 +244,55 @@
    "disqualified": null
   },
   {
+   "id": "manuel-osorio-manrique-de-ziga-goya",
+   "kind": "artwork",
+   "wikipedia": "Manuel Osorio Manrique de Zúñiga",
+   "person": "Francisco Goya",
+   "why": "from List of works by Francisco Goya",
+   "wikidata": "Q3035829",
+   "picture": "Don_Manuel_Osorio_Manrique_de_Zúñiga.jpg",
+   "picture_px": 5151,
+   "score": 10,
+   "scores": {
+    "G": 2,
+    "D": 2,
+    "F": 2,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The boy stares directly out at the viewer while three predatory cats intently watch the bird.",
+    "D": "A single central figure in vivid red stands out clearly against a dark, plain background.",
+    "F": "A sweet child portrait flips instantly when you notice predatory cats lurking in the shadows around his pet bird.",
+    "T": "The moment before a kill is captured without violent action—the cats watch intently, ready to pounce on innocence.",
+    "Y": "The boy looks straight into your eyes, asking if you see the danger at his feet.",
+    "S": "The boy Manuel died at age eight, giving historical weight to Goya's grim symbolism."
+   },
+   "character": {
+    "figure": "a boy in bright red",
+    "threat": "cats stalking his pet bird",
+    "feeling": "unsettling tension",
+    "theme": "innocence in danger"
+   },
+   "angle": {
+    "first_impression": "a sweet child portrait in bright red silk costume",
+    "detail": "the wide eyes of the lurking cats",
+    "readings": [
+     "a charming portrait of childhood innocence",
+     "a sinister allegory of predatory forces waiting to strike"
+    ],
+    "question": "So do you see a sweet child portrait, or a warning of doomed innocence?",
+    "punch": [
+     "cats",
+     "prey",
+     "danger"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
    "id": "lucifer-von-stuck",
    "kind": "artwork",
    "wikipedia": "Lucifer (Stuck)",
@@ -1565,6 +1614,104 @@
    "disqualified": null
   },
   {
+   "id": "lady-macbeth-sleepwalking-fuseli",
+   "kind": "artwork",
+   "wikipedia": "Lady Macbeth Sleepwalking",
+   "person": "Henry Fuseli",
+   "why": "A wide-eyed figure emerges from darkness clutching a candle, staring blankly at the viewer while frantically trying to rub away an invisible stain.",
+   "wikidata": "Q18936876",
+   "picture": "Lady_Macbeth_somnambule_-_Johann_Heinrich_Füssli_-_Musée_du_Louvre_Peintures_RF_1970_29.jpg",
+   "picture_px": 6945,
+   "score": 8,
+   "scores": {
+    "G": 2,
+    "D": 1,
+    "F": 1,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The central figure of Lady Macbeth is being secretly watched from the dark right corner by two crouching onlookers.",
+    "D": "Features three figures total in a dark, nocturnal Gothic setting dominated by one illuminated woman.",
+    "F": "Her eyes are wide open in wild panic, but she is sound asleep and completely unseeing of her surroundings.",
+    "T": "Atmosphere of severe psychological terror and haunting guilt with zero physical violence shown.",
+    "Y": "Directly engages the viewer to question whether they are watching someone awake or trapped in a nightmare.",
+    "S": "Based directly on Shakespeare's tragedy Macbeth and the famous recorded sleepwalking scene."
+   },
+   "character": {
+    "figure": "Lady Macbeth sleepwalking under watch",
+    "threat": "consumed by guilt in her sleep",
+    "feeling": "eerie psychological nightmare",
+    "theme": "watcher"
+   },
+   "angle": {
+    "first_impression": "A panicked woman carrying a flame through dark castle halls",
+    "detail": "the wide unseeing eyes staring into darkness",
+    "readings": [
+     "a terrorised woman fleeing a threat in the dark",
+     "a sleepwalker trapped inside her own guilty conscience"
+    ],
+    "question": "So can you ever escape a crime when your eyes betray you while asleep?",
+    "punch": [
+     "GUILT",
+     "ASLEEP",
+     "HAUNTED"
+    ],
+    "form": "emotion"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "the-denial-of-saint-peter-caravaggio",
+   "kind": "artwork",
+   "wikipedia": "The Denial of Saint Peter (Caravaggio)",
+   "person": "Caravaggio",
+   "why": "from List of works by Caravaggio",
+   "wikidata": "Q2270778",
+   "picture": "The_Denial_of_Saint_Peter-Caravaggio_(1610).jpg",
+   "picture_px": 7344,
+   "score": 8,
+   "scores": {
+    "G": 2,
+    "D": 1,
+    "F": 1,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Peter is being intently watched and accused by both the soldier and the maid.",
+    "D": "Three half-length figures emerging from deep chiaroscuro darkness.",
+    "F": "Peter points to his own chest while denying he knows Jesus, betraying his guilt.",
+    "T": "High psychological threat of arrest and betrayal with no physical violence shown.",
+    "Y": "The viewer is asked if they would break under the exact same pressure.",
+    "S": "The Gospel story of Peter's triple denial recorded in Scripture."
+   },
+   "character": {
+    "figure": "Saint Peter and his accusers",
+    "threat": "betraying a friend to save oneself",
+    "feeling": "guilt and terror",
+    "theme": "last moment"
+   },
+   "angle": {
+    "first_impression": "an old man cornered by a soldier and a woman",
+    "detail": "his fingers pointing at his own chest",
+    "readings": [
+     "an involuntary gesture of defense",
+     "an unconscious confession of guilt"
+    ],
+    "question": "So would you deny the person you loved most to save your life?",
+    "punch": [
+     "GUILT",
+     "BETRAY",
+     "DENIAL"
+    ],
+    "form": "emotion"
+   },
+   "disqualified": null
+  },
+  {
    "id": "stanczyk-matejko",
    "kind": "artwork",
    "wikipedia": "Stańczyk (painting)",
@@ -2541,6 +2688,55 @@
    "disqualified": null
   },
   {
+   "id": "the-calling-of-saint-matthew-caravaggio",
+   "kind": "artwork",
+   "wikipedia": "The Calling of Saint Matthew",
+   "person": "Caravaggio",
+   "why": "from List of works by Caravaggio",
+   "wikidata": "Q969377",
+   "picture": "Caravaggio_—_The_Calling_of_Saint_Matthew.jpg",
+   "picture_px": 8792,
+   "score": 6,
+   "scores": {
+    "G": 1,
+    "D": 1,
+    "F": 1,
+    "T": 1,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The men at the table stare across the room at the newcomers, but no one looks out at the viewer.",
+    "D": "Strong chiaroscuro and darkness, but seven figures spread across a wide horizontal composition dilute phone impact.",
+    "F": "The bearded man points, but whether he points at his own chest or at the slumped boy requires explanation to see.",
+    "T": "Tense psychological confrontation in a gloomy den with sidearms visible, but no physical danger or horror.",
+    "Y": "The viewer can be asked immediately whether the finger points at the man or the boy beside him.",
+    "S": "The Gospel of Matthew accounts for the scene, with documented historical debate over the figures."
+   },
+   "character": {
+    "figure": "tax collectors and Christ",
+    "threat": "an inescapable summons from the shadows",
+    "feeling": "sudden exposure",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "men counting coins in a dark room interrupted by a visitor",
+    "detail": "the bearded man's pointing finger",
+    "readings": [
+     "pointing to his own chest in disbelief",
+     "pointing to the boy beside him to deflect blame"
+    ],
+    "question": "So when the light fell across the table, who was really chosen?",
+    "punch": [
+     "CHOSEN",
+     "GUILTY",
+     "CALLED"
+    ],
+    "form": "riddle"
+   },
+   "disqualified": null
+  },
+  {
    "id": "the-face-of-christ-kramskoi",
    "kind": "artwork",
    "wikipedia": "Fyodor Dostoevsky",
@@ -3324,6 +3520,111 @@
    "disqualified": null
   },
   {
+   "id": "melencolia-i-drer",
+   "kind": "artwork",
+   "wikipedia": "Melencolia I",
+   "person": "Albrecht Dürer",
+   "why": "A winged genius sits shadowed and immobile, staring broodily into space while her tools of creation lie abandoned at her feet.",
+   "wikidata": "Q1362177",
+   "picture": "Albrecht_Dürer_-_Melencolia_I_-_Google_Art_Project_(_AGDdr3EHmNGyA).jpg",
+   "picture_px": 3562,
+   "score": 3,
+   "scores": {
+    "G": 1,
+    "D": 0,
+    "F": 1,
+    "T": 0,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The winged figure has a heavy, brooding gaze, but her eyes look downward into the distance rather than meeting the viewer.",
+    "D": "The composition is packed with dozens of intricate objects, symbols, and geometric shapes, making it far too cluttered for a one-second phone view.",
+    "F": "The concept of a powerful divine creature paralyzed by creative inertia is compelling, but it requires extensive art-historical explanation to be understood.",
+    "T": "The scene conveys intellectual paralysis and grief, but contains no active threat, uncanny danger, or tension.",
+    "Y": "The dense allegorical symbolism keeps the viewer on the outside analyzing a puzzle rather than experiencing a personal moment.",
+    "S": "Backed by Albrecht Dürer's personal notes from 1514, the recent death of his mother, and Renaissance psychological treatises."
+   },
+   "character": {
+    "figure": "brooding winged genius",
+    "threat": "paralysis of creative spirit",
+    "feeling": "melancholic stillness",
+    "theme": "other"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
+   "id": "triptych-of-the-temptation-of-st-anthony-bosch",
+   "kind": "artwork",
+   "wikipedia": "Triptych of the Temptation of St. Anthony",
+   "person": "Hieronymus Bosch",
+   "why": "from List of paintings by Hieronymus Bosch",
+   "wikidata": "Q1217288",
+   "picture": "Jeroen_Bosch_(ca._1450-1516)_-_De_verzoeking_van_de_heilige_Antonius_(ca.1500)_-_Lissabon_Museu_Nacional_de_Arte_Antiga_19-10-2010_16-21-31.jpg",
+   "picture_px": 3474,
+   "score": 3,
+   "scores": {
+    "G": 1,
+    "D": 0,
+    "F": 1,
+    "T": 0,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Saint Anthony in the central panel turns back toward the viewer, but his face is tiny amid the wide composition.",
+    "D": "A sprawling three-panel triptych filled with dozens of small figures, buildings, and landscape detail.",
+    "F": "The saint turns calmly to look back while surrounded by grotesque temptations, but the detail must be pointed out in the crowd.",
+    "T": "Surreal monsters, demons, and destruction are in full view across the panels.",
+    "Y": "The busy panoramic composition keeps the viewer outside as a distant observer.",
+    "S": "Based on recorded legends of Saint Anthony by Athanasius of Alexandria and Jacopo da Varazze's Golden Legend."
+   },
+   "character": {
+    "figure": "Saint Anthony among demons",
+    "threat": "spiritual torment by surreal creatures",
+    "feeling": "overwhelmed",
+    "theme": "innocence in danger"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
+   "id": "the-hermit-saints-bosch",
+   "kind": "artwork",
+   "wikipedia": "The Hermit Saints",
+   "person": "Hieronymus Bosch",
+   "why": "from List of paintings by Hieronymus Bosch",
+   "wikidata": "Q2389534",
+   "picture": "Hieronymus_Bosch_-_Hermit_Saints_Triptych.jpg",
+   "picture_px": 53039,
+   "score": 3,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 1,
+    "T": 1,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "None of the saints or creatures look straight out at the viewer; all figures face inward or in profile toward objects of prayer.",
+    "D": "The triptych format splits the visual into three narrow, cluttered panels with complex landscapes and small details that are unreadable at a glance on a phone screen.",
+    "F": "Saint Jerome prays to a crucifix attached to a strange pagan ruin, but this detail requires explanation rather than standing out immediately.",
+    "T": "Demonic creatures and corrupt ruins surround the saints in quiet isolation, creating eerie tension without showing active violence.",
+    "Y": " The distant, compartmentalized scenes treat the viewer as an outside observer of holy devotion rather than involving them directly.",
+    "S": "The painting illustrates famous Christian hermit saints (Anthony, Jerome, Giles) whose lives and temptations are recorded in religious texts and legends."
+   },
+   "character": {
+    "figure": "three hermit saints in solitude",
+    "threat": "demonic temptations surrounding holy men",
+    "feeling": "unease",
+    "theme": "holy or feared"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
    "id": "the-entombment-of-christ-caravaggio",
    "kind": "artwork",
    "wikipedia": "The Entombment of Christ (Caravaggio)",
@@ -3528,6 +3829,41 @@
     "figure": "basket of decaying fruit",
     "threat": "natural decay and passage of time",
     "feeling": "indifference",
+    "theme": "false calm"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
+   "id": "bullfight-goya",
+   "kind": "artwork",
+   "wikipedia": "Bullfight (Goya)",
+   "person": "Francisco Goya",
+   "why": "from List of works by Francisco Goya",
+   "wikidata": "Q20178241",
+   "picture": "Francisco_José_de_Goya_y_Lucientes_(Francisco_de_Goya)_(Spanish_-_Bullfight,_Suerte_de_Varas_-_Google_Art_Project.jpg",
+   "picture_px": 4129,
+   "score": 1,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 1,
+    "T": 0,
+    "Y": 0,
+    "S": 0
+   },
+   "reasons": {
+    "G": "No figure makes eye contact with the viewer; all eyes are fixed inside the arena.",
+    "D": "The scene is crowded with several picadors, horses, a bull, and arena spectators in the background.",
+    "F": "The bull stands still and composed while men panic around it, but the detail takes time to unpack.",
+    "T": "Violence and gore are shown directly, including blood dripping from the gored horse.",
+    "Y": "The high wide perspective keeps the viewer strictly as an outside spectator in the stands.",
+    "S": "The facts provide standard art history about Goya's exile and auction records, not a specific legend."
+   },
+   "character": {
+    "figure": "a calm bull facing picadors",
+    "threat": "bloody violence in the arena",
+    "feeling": "grim chaos",
     "theme": "false calm"
    },
    "angle": null,
@@ -4038,6 +4374,41 @@
    "wikipedia": "Ecce Homo (Bosch, Frankfurt)",
    "why": "the picture is not free (PDM-owner)",
    "on": "2026-12-06"
+  },
+  {
+   "wikipedia": "Death and the Miser",
+   "why": "Wikipedia: 60 fact sentences, picture None",
+   "on": "2026-12-07"
+  },
+  {
+   "wikipedia": "Saint Joseph the Carpenter",
+   "why": "the picture is only 1029 px wide",
+   "on": "2026-12-07"
+  },
+  {
+   "wikipedia": "The Magic Circle (Waterhouse)",
+   "why": "the picture is only 1255 px wide",
+   "on": "2026-12-07"
+  },
+  {
+   "wikipedia": "Conscience: Judas",
+   "why": "the picture is only 962 px wide",
+   "on": "2026-12-07"
+  },
+  {
+   "wikipedia": "The Dog (Goya)",
+   "why": "the picture is only 903 px wide",
+   "on": "2026-12-07"
+  },
+  {
+   "wikipedia": "Isabella and the Pot of Basil (painting)",
+   "why": "the picture is only 432 px wide",
+   "on": "2026-12-07"
+  },
+  {
+   "wikipedia": "Judith and Her Maidservant (Gentileschi, Detroit)",
+   "why": "the picture is only 1541 px wide",
+   "on": "2026-12-07"
   }
  ]
 }
