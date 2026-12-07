@@ -15,14 +15,13 @@
   {
    "name": "alchemist",
    "box": [
-    0.38,
-    0.53,
-    0.76,
-    0.98
+    0.34,
+    0.56,
+    0.8,
+    0.82
    ],
    "words": [
     "alchemist",
-    "kneeling",
     "arms"
    ]
   },
