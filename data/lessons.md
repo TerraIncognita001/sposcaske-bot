@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-08T21:24Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-08T23:28Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 44 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -44,10 +44,10 @@ Learning is **ON**: 44 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-05 15:00 | 543 | 0.303 | 42.83 | 7.85 | Something about the man behind him looks almost like pity. | 4.2 s −20.8 % [hook: behind him looks almost like pity.]; 6.6 s −10.1 % [loop: It looks like a prisoner shown to a crowd.]; 8.0 s −13.8 % [loop: It looks like a prisoner shown to a crowd.] |
 | 2026-12-06 02:00 | 476 | 0.418 | 53.75 | 10.07 | There's a candle in this dark room, and it is about to expose a coward. | 3.6 s −33.7 % [hook: There's a candle in this dark room,]; 10.9 s −14.4 % [ident: painted by Rembrandt in 1660.]; 57.8 s −10.5 % [question: So is that light making him holy,] |
 | 2026-12-06 15:00 | 409 | 0.307 | 55.43 | 7.78 | The detail most people miss is that this man is your judge. | 3.8 s −31.2 % [hook: is that this man is your judge.]; 10.5 s −11.3 % [tour: Rings on his fingers.]; 17.6 s −7.6 % [who: El Greco painted him in 1600.] |
-| 2026-12-07 02:00 | 146 | 0.455 | 52.76 | 9.48 | He is playing cards with new friends, and he is being robbed. | — |
-| 2026-12-07 15:00 | 146 | — | — | 5.27 | Why does the man raising the dead look so drained? | — |
-| 2026-12-08 02:00 | 1067 | — | — | 7.25 | There's a hidden insult in this picture, and it is aimed at the pope. | — |
-| 2026-12-08 15:00 | 171 | — | — | 5.33 | The detail most people miss is that this glow is urine. | — |
+| 2026-12-07 02:00 | 147 | 0.455 | 52.76 | 9.48 | He is playing cards with new friends, and he is being robbed. | — |
+| 2026-12-07 15:00 | 148 | — | — | 5.29 | Why does the man raising the dead look so drained? | — |
+| 2026-12-08 02:00 | 1065 | — | — | 7.25 | There's a hidden insult in this picture, and it is aimed at the pope. | — |
+| 2026-12-08 15:00 | 256 | — | — | 5.87 | The detail most people miss is that this glow is urine. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
