@@ -386,8 +386,7 @@
    "story": "christ-crowned-with-thorns-bosch",
    "title": "Bosch hid a pope among christ's tormentors",
    "publish_at": "2026-12-08T02:00:00Z",
-   "seconds": 60.2,
-   "comment_pending": "Their prisoner, or the only one judging them? 👇"
+   "seconds": 60.2
   },
   "E2026-12-08#1": {
    "tries": 1,
@@ -395,8 +394,7 @@
    "story": "the-alchemist-bega",
    "title": "This holy glow is boiling urine",
    "publish_at": "2026-12-08T15:00:00Z",
-   "seconds": 50.7,
-   "comment_pending": "A holy light, or a man kneeling to boiled urine? 👇"
+   "seconds": 50.7
   },
   "E2026-12-09#2": {
    "tries": 1,
@@ -406,6 +404,15 @@
    "publish_at": "2026-12-09T02:00:00Z",
    "seconds": 99.1,
    "comment_pending": "Would you believe him, or call it only the wind? 👇"
+  },
+  "E2026-12-09#1": {
+   "tries": 1,
+   "video": "_IMcW_hy9u8",
+   "story": "manuel-osorio-manrique-de-ziga-goya",
+   "title": "Goya's boy in red and the cats behind him",
+   "publish_at": "2026-12-09T15:00:00Z",
+   "seconds": 62.3,
+   "comment_pending": "Innocence on display, or innocence being watched? 👇"
   }
  }
 }

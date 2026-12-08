@@ -1,0 +1,155 @@
+{
+ "total": 62.286190476190484,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 4.18,
+   "beat": "hook",
+   "say": "What if the sweetest child portrait ever painted"
+  },
+  {
+   "t0": 4.18,
+   "t1": 5.72,
+   "beat": "hook",
+   "say": "is really about prey?"
+  },
+  {
+   "t0": 6.37,
+   "t1": 9.92,
+   "beat": "ident",
+   "say": "This is Manuel Osorio Manrique de Zúñiga,"
+  },
+  {
+   "t0": 10.14,
+   "t1": 13.84,
+   "beat": "ident",
+   "say": "painted by Francisco Goya around 1787."
+  },
+  {
+   "t0": 14.44,
+   "t1": 17.58,
+   "beat": "usual",
+   "say": "Most people see one of the most charming portraits"
+  },
+  {
+   "t0": 17.58,
+   "t1": 18.48,
+   "beat": "usual",
+   "say": "of a child ever made."
+  },
+  {
+   "t0": 19.08,
+   "t1": 21.48,
+   "beat": "usual",
+   "say": "A small boy in a red silk costume,"
+  },
+  {
+   "t0": 21.7,
+   "t1": 23.76,
+   "beat": "usual",
+   "say": "with a silver sash and white shoes."
+  },
+  {
+   "t0": 24.36,
+   "t1": 26.11,
+   "beat": "seems",
+   "say": "And the picture seems to agree."
+  },
+  {
+   "t0": 26.71,
+   "t1": 28.79,
+   "beat": "seems",
+   "say": "He holds a pet magpie on a string,"
+  },
+  {
+   "t0": 29.01,
+   "t1": 30.95,
+   "beat": "seems",
+   "say": "with Goya's card in its beak."
+  },
+  {
+   "t0": 31.55,
+   "t1": 33.45,
+   "beat": "turn",
+   "say": "But look at the shadows behind him."
+  },
+  {
+   "t0": 34.05,
+   "t1": 35.7,
+   "beat": "detail",
+   "say": "Three cats, eyes wide,"
+  },
+  {
+   "t0": 35.92,
+   "t1": 37.16,
+   "beat": "detail",
+   "say": "fixed on the bird."
+  },
+  {
+   "t0": 37.76,
+   "t1": 39.65,
+   "beat": "fact",
+   "say": "According to art historians,"
+  },
+  {
+   "t0": 39.87,
+   "t1": 42.73,
+   "beat": "fact",
+   "say": "the caged birds may stand for the innocent soul,"
+  },
+  {
+   "t0": 42.95,
+   "t1": 44.39,
+   "beat": "fact",
+   "say": "and the cats for evil."
+  },
+  {
+   "t0": 44.99,
+   "t1": 47.25,
+   "beat": "fact",
+   "say": "Goya put a cat among the monsters"
+  },
+  {
+   "t0": 47.25,
+   "t1": 48.52,
+   "beat": "fact",
+   "say": "in The Sleep of Reason too."
+  },
+  {
+   "t0": 49.12,
+   "t1": 51.14,
+   "beat": "fact",
+   "say": "Manuel died at the age of eight."
+  },
+  {
+   "t0": 51.74,
+   "t1": 53.42,
+   "beat": "flip",
+   "say": "It isn't a sweet portrait."
+  },
+  {
+   "t0": 54.02,
+   "t1": 56.41,
+   "beat": "flip",
+   "say": "It's a child standing between the hunters"
+  },
+  {
+   "t0": 56.41,
+   "t1": 57.14,
+   "beat": "flip",
+   "say": "and the hunted."
+  },
+  {
+   "t0": 57.94,
+   "t1": 60.06,
+   "beat": "question",
+   "say": "So is this innocence on display,"
+  },
+  {
+   "t0": 60.28,
+   "t1": 61.94,
+   "beat": "question",
+   "say": "or innocence being watched?"
+  }
+ ]
+}
