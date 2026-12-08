@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-07T21:25Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-08T01:50Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 42 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -30,8 +30,8 @@ Learning is **ON**: 42 videos counted (on at 8 videos public for 3 days; a value
 | 2026-11-27 15:00 | 232 | 0.379 | 53.92 | 8.9 | The angel in this room has no face, only light. | 3.2 s −38.4 % [hook: The angel in this room has no face,]; 7.4 s −15.1 % [loop: Everyone sees a gentle holy scene.]; 12.1 s −14.0 % [tour: Her hands are clenched together.] |
 | 2026-11-28 02:00 | 91 | 0.297 | 47.63 | 6.97 | What if these flying witches are really dressed by the church? | 5.1 s −16.7 % [hook: are really dressed by the church?]; 9.1 s −16.7 % [ident: painted by Francisco Goya in 1798.]; 15.9 s −11.1 % [usual: It was one] |
 | 2026-11-28 15:00 | 382 | 0.484 | 58.37 | 11.35 | This lonely man is not praying, he is getting ready to fight. | 4.5 s −49.2 % [hook: he is getting ready to fight.]; 14.7 s −2.2 % [tour: The dawn is grey behind him.]; 28.3 s −2.2 % [stakes: Why would a collector pay] |
-| 2026-11-29 02:00 | 278 | 0.464 | 41.05 | 10.12 | What if this famous vampire is really just a kiss? | 3.8 s −56.0 % [hook: What if this famous vampire]; 13.1 s −3.0 % [usual: Everyone knows it by another name, Vampire.]; 23.5 s −5.0 % [seems: Her red hair pours over him,] |
-| 2026-11-29 15:00 | 608 | 0.443 | 61.13000000000001 | 10.69 | This man stands in front of everyone, and he is alone. | 3.9 s −40.4 % [hook: This man stands in front of everyone,]; 11.1 s −3.0 % [tour: His sleeves are too long.]; 46.8 s −3.4 % [question: or the only one missing the joke?] |
+| 2026-11-29 02:00 | 279 | 0.464 | 41.05 | 10.12 | What if this famous vampire is really just a kiss? | 3.8 s −56.0 % [hook: What if this famous vampire]; 13.1 s −3.0 % [usual: Everyone knows it by another name, Vampire.]; 23.5 s −5.0 % [seems: Her red hair pours over him,] |
+| 2026-11-29 15:00 | 609 | 0.443 | 61.13000000000001 | 10.69 | This man stands in front of everyone, and he is alone. | 3.9 s −40.4 % [hook: This man stands in front of everyone,]; 11.1 s −3.0 % [tour: His sleeves are too long.]; 46.8 s −3.4 % [question: or the only one missing the joke?] |
 | 2026-11-30 02:00 | 227 | 0.414 | 45.25 | 9.56 | Why does this clown's party end in blood? | 4.3 s −56.3 % [hook: Why does this clown's party end in blood?]; 16.0 s −7.4 % [usual: A grey winter morning, bare trees,]; 23.5 s −5.0 % [seems: A harlequin, a doge,] |
 | 2026-11-30 15:00 | 816 | 0.564 | 44.29 | 12.4 | He is watching a trick, and his purse is being stolen. | 3.9 s −65.6 % [hook: and his purse is being stolen.]; 18.4 s −3.8 % [who: Hieronymus Bosch or his workshop painted it around 1502.]; 20.3 s −2.6 % [who: Hieronymus Bosch or his workshop painted it around 1502.] |
 | 2026-12-01 02:00 | 757 | 0.511 | 64.74 | 12.01 | Something about this painting feels wrong, and it's his stare. | 4.4 s −20.8 % [hook: Something about this painting feels wrong,]; 8.8 s −21.8 % [ident: painted by Parmigianino around 1527.]; 18.8 s −3.8 % [usual: She sits in a burst] |
@@ -41,13 +41,13 @@ Learning is **ON**: 42 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-03 02:00 | 255 | 0.502 | 42.92 | 10.73 | What if this whole painting is one giant eye, and it's watching? | 4.2 s −57.0 % [hook: What if this whole painting is one giant eye,]; 16.8 s −2.0 % [usual: Most people see a round chart of sins,]; 18.0 s −13.0 % [usual: like a lesson for children.] |
 | 2026-12-03 15:00 | 1004 | 0.415 | 50.16 | 10.13 | Just look at that eye, made by a man sliding into madness. | 4.5 s −29.0 % [hook: made by a man sliding into madness.]; 8.5 s −12.0 % [loop: a fallen angel crushed among the mountains.]; 12.9 s −8.4 % [tour: A crown of red stones.] |
 | 2026-12-04 02:00 | 1032 | 0.528 | 75.97 | 12.59 | Why does only one face in this swarm of demons stay calm? | 7.3 s −8.3 % [ident: This is The Temptation of Saint Anthony,]; 9.1 s −13.9 % [ident: engraved by Martin Schongauer around 1470.]; 17.6 s −8.3 % [usual: Grotesque demons swarm around him,] |
-| 2026-12-04 15:00 | 1135 | 0.426 | 51.96000000000001 | 10.57 | This man raises his hands to the light, and gets pierced. | 4.3 s −10.0 % [hook: This man raises his hands to the light,]; 6.2 s −23.4 % [loop: It looks like a monk receiving a gentle blessing.]; 14.2 s −2.7 % [tour: Golden lines run from it.] |
-| 2026-12-05 02:00 | 1087 | 0.437 | 49.13 | 10.51 | They were not expecting him, because he came back from exile. | — |
-| 2026-12-05 15:00 | 540 | 0.306 | 45.52 | 7.87 | Something about the man behind him looks almost like pity. | 4.2 s −17.6 % [hook: behind him looks almost like pity.]; 6.6 s −9.6 % [loop: It looks like a prisoner shown to a crowd.]; 8.0 s −13.9 % [loop: It looks like a prisoner shown to a crowd.] |
-| 2026-12-06 02:00 | 472 | 0.396 | 53.71 | 9.15 | There's a candle in this dark room, and it is about to expose a coward. | — |
-| 2026-12-06 15:00 | 317 | — | — | 6.17 | The detail most people miss is that this man is your judge. | — |
-| 2026-12-07 02:00 | 91 | — | — | 4.71 | He is playing cards with new friends, and he is being robbed. | — |
-| 2026-12-07 15:00 | 104 | — | — | 4.87 | Why does the man raising the dead look so drained? | — |
+| 2026-12-04 15:00 | 1136 | 0.426 | 51.96000000000001 | 10.57 | This man raises his hands to the light, and gets pierced. | 4.3 s −10.0 % [hook: This man raises his hands to the light,]; 6.2 s −23.4 % [loop: It looks like a monk receiving a gentle blessing.]; 14.2 s −2.7 % [tour: Golden lines run from it.] |
+| 2026-12-05 02:00 | 1088 | 0.437 | 49.13 | 10.51 | They were not expecting him, because he came back from exile. | — |
+| 2026-12-05 15:00 | 542 | 0.306 | 45.52 | 7.87 | Something about the man behind him looks almost like pity. | 4.2 s −17.6 % [hook: behind him looks almost like pity.]; 6.6 s −9.6 % [loop: It looks like a prisoner shown to a crowd.]; 8.0 s −13.9 % [loop: It looks like a prisoner shown to a crowd.] |
+| 2026-12-06 02:00 | 476 | 0.396 | 53.71 | 9.15 | There's a candle in this dark room, and it is about to expose a coward. | — |
+| 2026-12-06 15:00 | 366 | — | — | 6.26 | The detail most people miss is that this man is your judge. | — |
+| 2026-12-07 02:00 | 118 | — | — | 4.96 | He is playing cards with new friends, and he is being robbed. | — |
+| 2026-12-07 15:00 | 123 | — | — | 5.04 | Why does the man raising the dead look so drained? | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
