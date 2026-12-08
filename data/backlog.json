@@ -293,6 +293,55 @@
    "disqualified": null
   },
   {
+   "id": "self-portrait-with-dr-arrieta-goya",
+   "kind": "artwork",
+   "wikipedia": "Self-Portrait with Dr Arrieta",
+   "person": "Francisco Goya",
+   "why": "A dying Goya is cradled by his compassionate doctor while shadowy, sinister faces emerge from the black background right behind them.",
+   "wikidata": "Q2736720",
+   "picture": "Francisco_Goya_Self-Portrait_with_Dr_Arrieta_MIA_5214.jpg",
+   "picture_px": 6457,
+   "score": 10,
+   "scores": {
+    "G": 2,
+    "D": 2,
+    "F": 2,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Dr. Arrieta watches Goya intently while eerie, shadowy faces stare from the darkness behind them.",
+    "D": "Two central lit figures emerge vividly against a pitch-black background, instantly readable on a phone screen.",
+    "F": "The looming background shadows suggest a sinister deathbed ritual, but it is actually a portrait of tender care and deep gratitude.",
+    "T": "Goya slumps on the brink of death surrounded by shadowy phantoms, creating intense psychological dread without showing violence.",
+    "Y": "Directly asks the viewer whether they see a violent end or an act of devotion.",
+    "S": "Documented historical event: Goya painted this ex-voto portrait for his real physician, Dr. Eugenio Arrieta, after surviving his 1819 illness."
+   },
+   "character": {
+    "figure": "Goya and Dr. Arrieta",
+    "threat": "dying on the brink of death",
+    "feeling": "haunting gratitude",
+    "theme": "innocence in danger"
+   },
+   "angle": {
+    "first_impression": "A dying man being consumed by sinister shadows in the dark",
+    "detail": "the shadowy faces lurking in the dark background",
+    "readings": [
+     "a dying artist's nightmare vision of death",
+     "a profound gesture of gratitude for saving a life"
+    ],
+    "question": "So would you see a doctor saving his friend, or death waiting in the shadows?",
+    "punch": [
+     "SAVED",
+     "SHADOW",
+     "GRATITUDE"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
    "id": "lucifer-von-stuck",
    "kind": "artwork",
    "wikipedia": "Lucifer (Stuck)",
@@ -1712,6 +1761,55 @@
    "disqualified": null
   },
   {
+   "id": "agnus-dei-zurbarn",
+   "kind": "artwork",
+   "wikipedia": "Agnus Dei (Zurbarán)",
+   "person": "Francisco de Zurbarán",
+   "why": "A bound lamb lies quietly on a dark stone, its open eyes looking out peacefully in the moment right before sacrifice.",
+   "wikidata": "Q4693305",
+   "picture": "Francisco_de_Zurbarán_006.jpg",
+   "picture_px": 2952,
+   "score": 8,
+   "scores": {
+    "G": 0,
+    "D": 2,
+    "F": 2,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The lamb's eyes are closed in peaceful surrender; no gaze meets the viewer.",
+    "D": "A single animal illuminated against a deep black backdrop, instantly clear on a phone screen.",
+    "F": "It looks like a sleeping lamb at first glance, but a close crop reveals its feet are bound with rope for slaughter.",
+    "T": "The tension of impending sacrifice is present, yet no knife, blood, or slaughterer is shown.",
+    "Y": "The scene directly invites the question of how you would react facing inevitable sacrifice.",
+    "S": "Grounded in scripture (John 1:29) as the symbolic Agnus Dei submitting silently to its fate."
+   },
+   "character": {
+    "figure": "a bound young lamb",
+    "threat": "impending sacrifice and quiet slaughter",
+    "feeling": "haunting serenity",
+    "theme": "innocence in danger"
+   },
+   "angle": {
+    "first_impression": "A peaceful lamb sleeping quietly on a dark stone ledge",
+    "detail": "the bound feet tied with cord",
+    "readings": [
+     "a helpless animal waiting calmly for slaughter",
+     "the ultimate symbol of silent sacred sacrifice"
+    ],
+    "question": "So would you accept your fate so peacefully if your hands were tied?",
+    "punch": [
+     "SILENT",
+     "BOUND",
+     "SACRIFICE"
+    ],
+    "form": "riddle"
+   },
+   "disqualified": null
+  },
+  {
    "id": "stanczyk-matejko",
    "kind": "artwork",
    "wikipedia": "Stańczyk (painting)",
@@ -2395,6 +2493,104 @@
    "disqualified": null
   },
   {
+   "id": "the-wounded-angel-simberg",
+   "kind": "artwork",
+   "wikipedia": "The Wounded Angel",
+   "person": "Hugo Simberg",
+   "why": "Two stern boys carry a injured, blindfolded angel; the boy on the right stares straight at the viewer with an unsettling, defiant glare.",
+   "wikidata": "Q471289",
+   "picture": "The_Wounded_Angel_-_Hugo_Simberg.jpg",
+   "picture_px": 8537,
+   "score": 7,
+   "scores": {
+    "G": 2,
+    "D": 1,
+    "F": 1,
+    "T": 1,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The boy on the right turns his head to lock eyes directly with the viewer.",
+    "D": "Three figures moving across a plain landscape in daylight.",
+    "F": "The snowdrops held by the blindfolded angel contrast with her injuries, but require context to fully flip the mood.",
+    "T": "Shows the quiet, sombre aftermath of an unseen injury rather than active violence.",
+    "Y": "The boy's severe stare directly engages the viewer, asking if you are an intruder or accomplice.",
+    "S": "Rooted in artist Hugo Simberg's personal recovery from meningitis and documented in his cathedral frescoes."
+   },
+   "character": {
+    "figure": "two boys carrying a wounded angel",
+    "threat": "innocence harmed and carried away in silence",
+    "feeling": "haunting sorrow",
+    "theme": "innocence in danger"
+   },
+   "angle": {
+    "first_impression": "Two solemn boys carrying a blindfolded, injured angel across a barren landscape",
+    "detail": "the stern glare of the rear boy",
+    "readings": [
+     "devoted children rescuing a fallen spirit",
+     "grim captors hiding what was done to her"
+    ],
+    "question": "So why does the boy stare at you as if you caused her fall?",
+    "punch": [
+     "FALLEN",
+     "GUILTY",
+     "STARE"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "la-belle-dame-sans-merci-waterhouse",
+   "kind": "artwork",
+   "wikipedia": "La Belle Dame sans Merci (Dicksee)",
+   "person": "John William Waterhouse",
+   "why": "A knight leans down toward a beautiful faery woman, whose locked gaze and hair wrapped around his neck flip a romance into a trap.",
+   "wikidata": "Q111974964",
+   "picture": "La_Belle_Dam_Sans_Merci.jpg",
+   "picture_px": 3000,
+   "score": 7,
+   "scores": {
+    "G": 1,
+    "D": 1,
+    "F": 1,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The knight and the woman lock eyes in intense focus, but neither gaze turns out to meet the viewer.",
+    "D": "Two main figures dominate the composition, set against a detailed outdoor landscape in daylight rather than dark emptiness.",
+    "F": "It appears to be a sweet romantic ride, but it requires the story to realize she is a siren enthralling a doomed victim.",
+    "T": "The moment of spellbinding danger is captured perfectly right before his downfall, with zero violence shown.",
+    "Y": "The viewer can easily be put in the knight's place: would you fall under her spell?",
+    "S": "Grounded in John Keats' famous 1819 named poem 'La Belle Dame sans Merci'."
+   },
+   "character": {
+    "figure": "a knight and an enchantress",
+    "threat": "losing his soul to a siren spell",
+    "feeling": "haunting romance",
+    "theme": "innocence in danger"
+   },
+   "angle": {
+    "first_impression": "A brave knight sharing a romantic moment with a beautiful lady",
+    "detail": "his transfixed gaze",
+    "readings": [
+     "a noble warrior falling in love",
+     "a doomed man trapped in a spell"
+    ],
+    "question": "So would you recognize the trap before looking into her eyes?",
+    "punch": [
+     "TRAP",
+     "SPELL",
+     "DOOM"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
    "id": "the-raising-of-lazarus-rembrandt",
    "kind": "artwork",
    "wikipedia": "The Raising of Lazarus (Rembrandt)",
@@ -2737,6 +2933,55 @@
    "disqualified": null
   },
   {
+   "id": "the-inquisition-tribunal-goya",
+   "kind": "artwork",
+   "wikipedia": "The Inquisition Tribunal",
+   "person": "Francisco Goya",
+   "why": "from List of works by Francisco Goya",
+   "wikidata": "Q3819135",
+   "picture": "Francisco_de_Goya_-_Escena_de_Inquisición_-_Google_Art_Project.jpg",
+   "picture_px": 4597,
+   "score": 6,
+   "scores": {
+    "G": 1,
+    "D": 0,
+    "F": 1,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The judges and monks watch the accused attentively, but no character looks straight at the viewer.",
+    "D": "The composition is a wide, crowded interior filled with dozens of figures in darkness.",
+    "F": "The flame patterns painted on the tall pointed capirote hats require explanation to realize they mean burning at the stake.",
+    "T": "The imminent threat of execution hangs heavily over the quiet court without showing explicit violence.",
+    "Y": "The video can ask the viewer whether they would survive being brought before this tribunal.",
+    "S": "Goya's personal history of being twice summoned by the Spanish Inquisition grounds the narrative."
+   },
+   "character": {
+    "figure": "condemned prisoners in pointed hats",
+    "threat": "being burned alive at the stake",
+    "feeling": "dread",
+    "theme": "innocence in danger"
+   },
+   "angle": {
+    "first_impression": "A crowded silent trial taking place inside a dark church",
+    "detail": "the flame painted on the prisoner's tall cone hat",
+    "readings": [
+     "a solemn religious judgment",
+     "a death sentence by burning at the stake"
+    ],
+    "question": "So if you stood before this secret court, would you confess or burn?",
+    "punch": [
+     "GUILTY",
+     "DOOMED",
+     "BURN"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
    "id": "the-face-of-christ-kramskoi",
    "kind": "artwork",
    "wikipedia": "Fyodor Dostoevsky",
@@ -3027,6 +3272,202 @@
      "hollow"
     ],
     "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "the-crucifixion-of-saint-wilgefortis-bosch",
+   "kind": "artwork",
+   "wikipedia": "The Crucifixion of Saint Wilgefortis",
+   "person": "Hieronymus Bosch",
+   "why": "from List of paintings by Hieronymus Bosch",
+   "wikidata": "Q2390224",
+   "picture": "BoschTheCrucifixionOfStJulia.jpg",
+   "picture_px": 53671,
+   "score": 5,
+   "scores": {
+    "G": 2,
+    "D": 0,
+    "F": 1,
+    "T": 1,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The crucified saint is watched and pointed at by the gathered crowd below.",
+    "D": "The triptych contains dozens of figures across three panels set in broad landscapes.",
+    "F": "She hangs on a cross in a pristine royal gown, but her identity and meaning require explanation.",
+    "T": "An execution is shown with a man fainting, but there is no blood or overt physical violence.",
+    "Y": "The composition functions as an altarpiece, leaving the modern viewer strictly outside the spectacle.",
+    "S": "The facts detail the competing legends of Saint Wilgefortis and Saint Julia of Corsica."
+   },
+   "character": {
+    "figure": "Saint Wilgefortis on the cross",
+    "threat": "execution of a defiant martyr",
+    "feeling": "solemn pity",
+    "theme": "holy or feared"
+   },
+   "angle": {
+    "first_impression": "a woman crowned and crucified before a curious crowd",
+    "detail": "the pristine pink royal gown",
+    "readings": [
+     "a triumphant bride of Christ ascending to salvation",
+     "a brutal public execution disguised as royal ceremony"
+    ],
+    "question": "So did Bosch paint a holy victory, or the cruelest spectacle in Venice?",
+    "punch": [
+     "CROWN",
+     "BRIDE",
+     "MARTYR"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "portrait-of-the-duke-of-wellington-goya",
+   "kind": "artwork",
+   "wikipedia": "Portrait of the Duke of Wellington (Goya)",
+   "person": "Francisco Goya",
+   "why": "from List of works by Francisco Goya",
+   "wikidata": "Q7232352",
+   "picture": "Francisco_Goya_-_Portrait_of_the_Duke_of_Wellington.jpg",
+   "picture_px": 3406,
+   "score": 5,
+   "scores": {
+    "G": 1,
+    "D": 2,
+    "F": 1,
+    "T": 0,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "His head turns slightly toward the viewer, but his expression is a conventional portrait gaze rather than a direct, gripping connection.",
+    "D": "A single bust-length portrait isolated against a dark, empty background, easily readable on a phone screen.",
+    "F": "Behind the gleaming medals and bright uniform lies an exhausted, hollow face, though the fatigue requires context to fully appreciate.",
+    "T": "It is a formal official portrait; no threat, uncanny tension, or forbidden danger is present.",
+    "Y": "The viewer remains a distant spectator of an official historical portrait.",
+    "S": "Clear historical records exist detailing Goya's sittings with Wellington after Salamanca, as well as the famous 1961 theft."
+   },
+   "character": {
+    "figure": "the Duke of Wellington",
+    "threat": "exhaustion masked by military glory",
+    "feeling": "weariness",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "a triumphant war hero decorated in grand military honours",
+    "detail": "the tired eyes of a battle-weary general",
+    "readings": [
+     "a fearless commander decorated in glory",
+     "a man drained by the horror of war"
+    ],
+    "question": "So when you look into his eyes, do you see victory or exhaustion?",
+    "punch": [
+     "WEARY",
+     "GLORY",
+     "HOLLOW"
+    ],
+    "form": "emotion"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "supper-at-emmaus-caravaggio",
+   "kind": "artwork",
+   "wikipedia": "Supper at Emmaus (Caravaggio, London)",
+   "person": "Caravaggio",
+   "why": "from List of works by Caravaggio",
+   "wikidata": "Q318947",
+   "picture": "1602-3_Caravaggio,Supper_at_Emmaus_National_Gallery,_London.jpg",
+   "picture_px": 5946,
+   "score": 5,
+   "scores": {
+    "G": 0,
+    "D": 1,
+    "F": 1,
+    "T": 1,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "None of the four figures look out at the viewer; their focus is entirely within the table interaction.",
+    "D": "Four figures emerge from a stark, dark background, fitting the medium category of 3 to 6 figures.",
+    "F": "The teetering basket on the edge and extended hands signal a sudden disruption, but the flip requires explaining the Gospel context of the unrecognized Christ.",
+    "T": "A dramatic moment of shock and divine revelation without any physical violence or blood shown.",
+    "Y": "The disciple's arm thrusts dramatically into the viewer's immediate space, inviting the viewer into the moment.",
+    "S": "Based on the Gospel of Luke account of Christ at Emmaus with named disciples Luke and Cleopas."
+   },
+   "character": {
+    "figure": "Christ and his astonished disciples",
+    "threat": "sudden divine disruption of reality",
+    "feeling": "shock and awe",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "A quiet tavern dinner shared among four men",
+    "detail": "the teetering basket of fruit on the edge",
+    "readings": [
+     "an ordinary meal interrupted by a accident",
+     "the exact moment reality breaks open"
+    ],
+    "question": "So would you have recognized who was sitting at your table?",
+    "punch": [
+     "SHOCK",
+     "REVEAL",
+     "DIVINE"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "death-of-the-virgin-caravaggio",
+   "kind": "artwork",
+   "wikipedia": "Death of the Virgin (Caravaggio)",
+   "person": "Caravaggio",
+   "why": "from List of works by Caravaggio",
+   "wikidata": "Q597114",
+   "picture": "Death_of_the_Virgin-Caravaggio_(1606).jpg",
+   "picture_px": 9458,
+   "score": 5,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 2,
+    "T": 1,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Every figure looks down at the body or covers their face in grief; no eyes meet the viewer.",
+    "D": "A crowded scene packed with over ten figures surrounding the bed, too dense for immediate one-second reading on a phone.",
+    "F": "What looks like a holy deathbed scene is contradicted by her swollen, bare feet revealing the bloated body of a drowned prostitute.",
+    "T": "The painting shows quiet grief and the immediate aftermath of death without showing explicit violence or blood.",
+    "Y": "The viewer is invited to judge whether they are looking at a divine saint or a dead woman from the streets.",
+    "S": "Documented historical scandal where Carmelite priests rejected the painting because Caravaggio used a known prostitute as the model."
+   },
+   "character": {
+    "figure": "the dead Virgin Mary",
+    "threat": "sacrilege of a prostitute painted as holy",
+    "feeling": "sober shock",
+    "theme": "holy or feared"
+   },
+   "angle": {
+    "first_impression": "a solemn sacred painting of the Virgin Mary's quiet passing",
+    "detail": "her bare swollen feet",
+    "readings": [
+     "the holy mother dying in divine grace",
+     "a drowned prostitute lying in mortal decay"
+    ],
+    "question": "So would you accept a drowned street walker as your altar holy virgin?",
+    "punch": [
+     "SACRED",
+     "PROSTITUTE",
+     "MORTAL"
+    ],
+    "form": "legend"
    },
    "disqualified": null
   },
@@ -4409,6 +4850,36 @@
    "wikipedia": "Judith and Her Maidservant (Gentileschi, Detroit)",
    "why": "the picture is only 1541 px wide",
    "on": "2026-12-07"
+  },
+  {
+   "wikipedia": "The Ghost of a Flea",
+   "why": "the picture is only 1162 px wide",
+   "on": "2026-12-08"
+  },
+  {
+   "wikipedia": "What Is Truth? (painting)",
+   "why": "the picture is only 1029 px wide",
+   "on": "2026-12-08"
+  },
+  {
+   "wikipedia": "Magdalene with the Smoking Flame",
+   "why": "the picture is only 900 px wide",
+   "on": "2026-12-08"
+  },
+  {
+   "wikipedia": "Pan (painting)",
+   "why": "the picture is not free ()",
+   "on": "2026-12-08"
+  },
+  {
+   "wikipedia": "Theophilus of Adana",
+   "why": "the picture is only 424 px wide",
+   "on": "2026-12-08"
+  },
+  {
+   "wikipedia": "List of drawings by Hieronymus Bosch",
+   "why": "Wikipedia: 7 fact sentences, picture Infernal-landscape.jpg",
+   "on": "2026-12-08"
   }
  ]
 }
