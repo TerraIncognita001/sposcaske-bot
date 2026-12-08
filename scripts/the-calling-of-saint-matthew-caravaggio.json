@@ -1,0 +1,354 @@
+{
+ "id": "the-calling-of-saint-matthew-caravaggio",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "They ___",
+ "closer": "either_or",
+ "detail": "matthew_hand",
+ "home": "matthew_face",
+ "subject": {
+  "title": "The Calling of Saint Matthew",
+  "creator": "Caravaggio",
+  "year": 1599,
+  "wikidata": "Q969377"
+ },
+ "lead": {
+  "commons": "Caravaggio_—_The_Calling_of_Saint_Matthew.jpg",
+  "width_px": 3840,
+  "aspect": 1.059,
+  "px": 8792,
+  "license": "Public domain",
+  "credit": "Caravaggio — The Calling of Saint Matthew — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Caravaggio",
+  "credit": "Portrait of Caravaggio — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "painting"
+   ]
+  },
+  {
+   "name": "table",
+   "box": [
+    0.07,
+    0.38,
+    0.56,
+    0.7
+   ],
+   "words": [
+    "table",
+    "men",
+    "tax"
+   ]
+  },
+  {
+   "name": "matthew",
+   "box": [
+    0.25,
+    0.37,
+    0.45,
+    0.62
+   ],
+   "words": [
+    "matthew",
+    "bearded"
+   ]
+  },
+  {
+   "name": "matthew_face",
+   "box": [
+    0.27,
+    0.4,
+    0.37,
+    0.5
+   ],
+   "words": [
+    "face"
+   ]
+  },
+  {
+   "name": "matthew_hand",
+   "box": [
+    0.3,
+    0.49,
+    0.41,
+    0.58
+   ],
+   "words": [
+    "finger"
+   ]
+  },
+  {
+   "name": "youth",
+   "box": [
+    0.1,
+    0.47,
+    0.3,
+    0.62
+   ],
+   "words": [
+    "young",
+    "counting"
+   ]
+  },
+  {
+   "name": "christ",
+   "box": [
+    0.62,
+    0.34,
+    0.95,
+    0.6
+   ],
+   "words": [
+    "christ",
+    "jesus"
+   ]
+  },
+  {
+   "name": "christ_hand",
+   "box": [
+    0.62,
+    0.37,
+    0.72,
+    0.45
+   ],
+   "words": [
+    "hand",
+    "arm"
+   ]
+  },
+  {
+   "name": "beam",
+   "box": [
+    0.5,
+    0.28,
+    1.0,
+    0.48
+   ],
+   "words": [
+    "light",
+    "beam"
+   ]
+  },
+  {
+   "name": "window",
+   "box": [
+    0.5,
+    0.0,
+    0.81,
+    0.34
+   ],
+   "words": [
+    "window"
+   ]
+  }
+ ],
+ "punch": "CHOSEN",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "They are counting money, and one of them has just been chosen.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "money",
+     "to": "table"
+    },
+    {
+     "on": "chosen",
+     "to": "matthew_face"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "It looks like a tax office, men busy at a table.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "table",
+     "to": "table"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "A beam of light from above.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "light",
+     "to": "beam"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "A hand reaching out of the dark.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "hand",
+     "to": "christ_hand"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "And a bearded man pointing at himself.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "bearded",
+     "to": "matthew"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "Caravaggio painted it in 1599 for a chapel in Rome.",
+   "kind": "FACT",
+   "source": 2
+  },
+  {
+   "slot": "H5",
+   "text": "Jesus walks in and points at the tax collector Matthew.",
+   "kind": "FACT",
+   "source": 12,
+   "show": [
+    {
+     "on": "jesus",
+     "to": "christ"
+    }
+   ]
+  },
+  {
+   "slot": "H6",
+   "text": "So which one is Matthew?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "matthew",
+     "to": "matthew_face"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "Most art historians say the bearded man, asking: me?",
+   "kind": "FACT",
+   "source": 16,
+   "show": [
+    {
+     "on": "me",
+     "to": "matthew_hand"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "Others say he points at the young man still counting coins.",
+   "kind": "FACT",
+   "source": 18,
+   "show": [
+    {
+     "on": "young",
+     "to": "youth"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "Pope Francis said of it: this is me, a sinner.",
+   "kind": "FACT",
+   "source": 30
+  },
+  {
+   "slot": "H8",
+   "text": "The finger asks a question that is never answered.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "finger",
+     "to": "matthew_hand"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So is he saying me, or him?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "him",
+     "to": "matthew_hand"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Caravaggio": "ka-ra-vah-jo"
+ },
+ "meta": {
+  "title": "One finger in this room means me, or him",
+  "description": "The Calling of Saint Matthew, painted by Caravaggio in 1599-1600 for the Contarelli Chapel, San Luigi dei Francesi, Rome. Christ points into the tax office; the bearded man points at himself, or at the young man counting coins. #history #art",
+  "tags": [
+   "Caravaggio",
+   "Calling of Saint Matthew",
+   "San Luigi dei Francesi",
+   "Rome",
+   "baroque",
+   "art history",
+   "Contarelli Chapel"
+  ],
+  "question": "Me, or him?"
+ },
+ "sources": [
+  {
+   "claim": "It was completed in 1599–1600 for the Contarelli Chapel in the church of the French congregation, San Luigi dei Francesi in Rome, where it remains.",
+   "url": "https://en.wikipedia.org/wiki/The_Calling_of_Saint_Matthew",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "Jesus Christ and Saint Peter have entered the room, and Jesus is pointing at Matthew.",
+   "url": "https://en.wikipedia.org/wiki/The_Calling_of_Saint_Matthew",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "In this reading, he points to his own chest in disbelief (\"Me?\"), reacting to Christ's summons while preparing to rise.",
+   "url": "https://en.wikipedia.org/wiki/The_Calling_of_Saint_Matthew",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "An alternative hypothesis argues that the bearded man points instead at the young man counting coins at the far left (\"Him?\"), identifying the slumped youth as Matthew before his awakening.",
+   "url": "https://en.wikipedia.org/wiki/The_Calling_of_Saint_Matthew",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "Referring both to Christ's outstretched arm and Matthew's response, Francis said, \"This is me, a sinner on whom the Lord has turned his gaze.\" Other paintings of the same topic There are many other ea",
+   "url": "https://en.wikipedia.org/wiki/The_Calling_of_Saint_Matthew",
+   "note": "sentence H7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-08"
+}
