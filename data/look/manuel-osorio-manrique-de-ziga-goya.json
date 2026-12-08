@@ -1,0 +1,122 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "portrait"
+   ]
+  },
+  {
+   "name": "boy",
+   "box": [
+    0.3,
+    0.17,
+    0.7,
+    0.65
+   ],
+   "words": [
+    "boy",
+    "red",
+    "costume",
+    "child"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.4,
+    0.19,
+    0.6,
+    0.33
+   ],
+   "words": [
+    "face",
+    "pale"
+   ]
+  },
+  {
+   "name": "cats",
+   "box": [
+    0.05,
+    0.58,
+    0.38,
+    0.79
+   ],
+   "words": [
+    "cats"
+   ]
+  },
+  {
+   "name": "cat_eyes",
+   "box": [
+    0.21,
+    0.6,
+    0.33,
+    0.69
+   ],
+   "words": [
+    "eyes",
+    "black"
+   ]
+  },
+  {
+   "name": "magpie",
+   "box": [
+    0.06,
+    0.78,
+    0.38,
+    0.9
+   ],
+   "words": [
+    "magpie",
+    "bird",
+    "card"
+   ]
+  },
+  {
+   "name": "cage",
+   "box": [
+    0.56,
+    0.63,
+    0.92,
+    0.81
+   ],
+   "words": [
+    "cage",
+    "finches"
+   ]
+  },
+  {
+   "name": "string",
+   "box": [
+    0.2,
+    0.48,
+    0.66,
+    0.7
+   ],
+   "words": [
+    "string"
+   ]
+  },
+  {
+   "name": "inscription",
+   "box": [
+    0.0,
+    0.93,
+    1.0,
+    0.99
+   ],
+   "words": [
+    "name",
+    "letters"
+   ]
+  }
+ ],
+ "summary": "A small boy in a red silk suit with a lace collar and a silver sash stands holding a string tied to a magpie that has a card in its beak; at left three cats, one black in the shadow, stare at the magpie with wide eyes; at right a green cage full of finches; an inscription with his name along the bottom."
+}

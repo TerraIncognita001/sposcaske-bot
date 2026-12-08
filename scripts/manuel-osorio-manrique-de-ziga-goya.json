@@ -1,0 +1,357 @@
+{
+ "id": "manuel-osorio-manrique-de-ziga-goya",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "What if ___?",
+ "closer": "either_or",
+ "detail": "cat_eyes",
+ "home": "face",
+ "subject": {
+  "title": "Manuel Osorio Manrique de Zúñiga",
+  "creator": "Francisco Goya",
+  "year": 1787,
+  "wikidata": "Q3035829"
+ },
+ "lead": {
+  "commons": "Don_Manuel_Osorio_Manrique_de_Zúñiga.jpg",
+  "width_px": 3840,
+  "aspect": 0.7379,
+  "px": 5151,
+  "license": "Public domain",
+  "credit": "Don Manuel Osorio Manrique de Zúñiga — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Francisco Goya",
+  "credit": "Portrait of Francisco Goya — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "portrait"
+   ]
+  },
+  {
+   "name": "boy",
+   "box": [
+    0.3,
+    0.17,
+    0.7,
+    0.65
+   ],
+   "words": [
+    "boy",
+    "red",
+    "costume",
+    "child"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.4,
+    0.19,
+    0.6,
+    0.33
+   ],
+   "words": [
+    "face",
+    "pale"
+   ]
+  },
+  {
+   "name": "cats",
+   "box": [
+    0.05,
+    0.58,
+    0.38,
+    0.79
+   ],
+   "words": [
+    "cats"
+   ]
+  },
+  {
+   "name": "cat_eyes",
+   "box": [
+    0.21,
+    0.6,
+    0.33,
+    0.69
+   ],
+   "words": [
+    "eyes",
+    "black"
+   ]
+  },
+  {
+   "name": "magpie",
+   "box": [
+    0.06,
+    0.78,
+    0.38,
+    0.9
+   ],
+   "words": [
+    "magpie",
+    "bird",
+    "card"
+   ]
+  },
+  {
+   "name": "cage",
+   "box": [
+    0.56,
+    0.63,
+    0.92,
+    0.81
+   ],
+   "words": [
+    "cage",
+    "finches"
+   ]
+  },
+  {
+   "name": "string",
+   "box": [
+    0.2,
+    0.48,
+    0.66,
+    0.7
+   ],
+   "words": [
+    "string"
+   ]
+  },
+  {
+   "name": "inscription",
+   "box": [
+    0.0,
+    0.93,
+    1.0,
+    0.99
+   ],
+   "words": [
+    "name",
+    "letters"
+   ]
+  }
+ ],
+ "punch": "PREY",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "What if the sweetest child portrait ever painted is really about prey?",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "child",
+     "to": "face"
+    },
+    {
+     "on": "prey",
+     "to": "cat_eyes"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is Manuel Osorio Manrique de Zúñiga, painted by Francisco Goya around 1787.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see one of the most charming portraits of a child ever made.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "child",
+     "to": "boy"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "A small boy in a red silk costume, with a silver sash and white shoes.",
+   "kind": "FACT",
+   "source": 12,
+   "show": [
+    {
+     "on": "costume",
+     "to": "boy"
+    }
+   ]
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "He holds a pet magpie on a string, with Goya's card in its beak.",
+   "kind": "FACT",
+   "source": 13,
+   "show": [
+    {
+     "on": "magpie",
+     "to": "magpie"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at the shadows behind him.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "shadows",
+     "to": "cats"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "Three cats, eyes wide, fixed on the bird.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "cats",
+     "to": "cats"
+    },
+    {
+     "on": "eyes",
+     "to": "cat_eyes"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to art historians, the caged birds may stand for the innocent soul, and the cats for evil.",
+   "kind": "FACT",
+   "source": 17,
+   "show": [
+    {
+     "on": "birds",
+     "to": "cage"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "Goya put a cat among the monsters in The Sleep of Reason too.",
+   "kind": "FACT",
+   "source": 18
+  },
+  {
+   "slot": "T7",
+   "text": "Manuel died at the age of eight.",
+   "kind": "FACT",
+   "source": 10,
+   "show": [
+    {
+     "on": "manuel",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "It isn't a sweet portrait.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T8",
+   "text": "It's a child standing between the hunters and the hunted.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "child",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So is this innocence on display, or innocence being watched?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "watched",
+     "to": "cat_eyes"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Goya": "goy-ah",
+  "Osorio": "o-so-ree-o",
+  "Manrique": "man-ree-keh",
+  "Zúñiga": "zoo-nyee-ga",
+  "Manuel": "man-well"
+ },
+ "meta": {
+  "title": "Goya's boy in red and the cats behind him",
+  "description": "Manuel Osorio Manrique de Zúñiga, painted by Francisco Goya around 1787-88, Metropolitan Museum of Art. Three cats stare at the boy's pet magpie; the boy died at eight. #history #art",
+  "tags": [
+   "Goya",
+   "Red Boy",
+   "Manuel Osorio",
+   "Metropolitan Museum",
+   "cats",
+   "art history",
+   "portrait"
+  ],
+  "question": "Innocence on display, or innocence being watched?"
+ },
+ "sources": [
+  {
+   "claim": "Manuel Osorio Manrique de Zúñiga is a large full-length portrait in oil painted in 1787–88 by the Spanish artist Francisco Goya.",
+   "url": "https://en.wikipedia.org/wiki/Manuel_Osorio_Manrique_de_Zúñiga",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "Description Manuel is dressed in a red silk costume with white collar and cuffs, silver satin sash, and white shoes decorated with bows.",
+   "url": "https://en.wikipedia.org/wiki/Manuel_Osorio_Manrique_de_Zúñiga",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "He holds a string attached to his pet magpie, with Goya's visiting card in its beak.",
+   "url": "https://en.wikipedia.org/wiki/Manuel_Osorio_Manrique_de_Zúñiga",
+   "note": "sentence T4"
+  },
+  {
+   "claim": "The caged birds may symbolize the innocent soul, the cats may be an evil force.",
+   "url": "https://en.wikipedia.org/wiki/Manuel_Osorio_Manrique_de_Zúñiga",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "For example, Goya shows a cat among the creatures in The Sleep of Reason Produces Monsters, part of The Caprices.",
+   "url": "https://en.wikipedia.org/wiki/Manuel_Osorio_Manrique_de_Zúñiga",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "This painting, from 1787–88, depicts Altimira's youngest son, Manuel, who was born in April 1784 and died at age eight on June 12, 1792.",
+   "url": "https://en.wikipedia.org/wiki/Manuel_Osorio_Manrique_de_Zúñiga",
+   "note": "sentence T7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-08"
+}
