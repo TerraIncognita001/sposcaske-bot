@@ -1,0 +1,96 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "painting"
+   ]
+  },
+  {
+   "name": "lady",
+   "box": [
+    0.12,
+    0.17,
+    0.88,
+    0.6
+   ],
+   "words": [
+    "woman",
+    "queen",
+    "macbeth"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.39,
+    0.2,
+    0.5,
+    0.31
+   ],
+   "words": [
+    "face",
+    "eyes"
+   ]
+  },
+  {
+   "name": "candle",
+   "box": [
+    0.2,
+    0.18,
+    0.39,
+    0.31
+   ],
+   "words": [
+    "candle",
+    "flame"
+   ]
+  },
+  {
+   "name": "hand",
+   "box": [
+    0.76,
+    0.19,
+    0.9,
+    0.31
+   ],
+   "words": [
+    "hand",
+    "palm"
+   ]
+  },
+  {
+   "name": "watchers",
+   "box": [
+    0.6,
+    0.42,
+    1.0,
+    0.6
+   ],
+   "words": [
+    "watchers",
+    "doctor"
+   ]
+  },
+  {
+   "name": "gown",
+   "box": [
+    0.15,
+    0.3,
+    0.6,
+    0.75
+   ],
+   "words": [
+    "gown",
+    "nightgown"
+   ]
+  }
+ ],
+ "summary": "In a dark castle hall a red-haired woman in a pale gown strides forward barefoot, holding up a burning candle in one hand and pushing the other hand out, her eyes wide open and blank; in the shadows at right a bearded man and a frightened woman sit watching her."
+}

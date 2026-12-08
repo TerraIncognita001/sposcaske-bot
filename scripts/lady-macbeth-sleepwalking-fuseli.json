@@ -1,0 +1,313 @@
+{
+ "id": "lady-macbeth-sleepwalking-fuseli",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "Her ___",
+ "closer": "either_or",
+ "detail": "face",
+ "home": "face",
+ "subject": {
+  "title": "Lady Macbeth Sleepwalking",
+  "creator": "Henry Fuseli",
+  "year": 1784,
+  "wikidata": "Q18936876"
+ },
+ "lead": {
+  "commons": "Lady_Macbeth_somnambule_-_Johann_Heinrich_Füssli_-_Musée_du_Louvre_Peintures_RF_1970_29.jpg",
+  "width_px": 3840,
+  "aspect": 0.7298,
+  "px": 6945,
+  "license": "Public domain",
+  "credit": "Lady Macbeth somnambule - Johann Heinrich Füssli - Musée du Louvre Peintures RF 1970 29 — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Henry Fuseli",
+  "credit": "Portrait of Henry Fuseli — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "painting"
+   ]
+  },
+  {
+   "name": "lady",
+   "box": [
+    0.12,
+    0.17,
+    0.88,
+    0.6
+   ],
+   "words": [
+    "woman",
+    "queen",
+    "macbeth"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.39,
+    0.2,
+    0.5,
+    0.31
+   ],
+   "words": [
+    "face",
+    "eyes"
+   ]
+  },
+  {
+   "name": "candle",
+   "box": [
+    0.2,
+    0.18,
+    0.39,
+    0.31
+   ],
+   "words": [
+    "candle",
+    "flame"
+   ]
+  },
+  {
+   "name": "hand",
+   "box": [
+    0.76,
+    0.19,
+    0.9,
+    0.31
+   ],
+   "words": [
+    "hand",
+    "palm"
+   ]
+  },
+  {
+   "name": "watchers",
+   "box": [
+    0.6,
+    0.42,
+    1.0,
+    0.6
+   ],
+   "words": [
+    "watchers",
+    "doctor"
+   ]
+  },
+  {
+   "name": "gown",
+   "box": [
+    0.15,
+    0.3,
+    0.6,
+    0.75
+   ],
+   "words": [
+    "gown",
+    "nightgown"
+   ]
+  }
+ ],
+ "punch": "ASLEEP",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "Her eyes are wide open, and she is fast asleep.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "eyes",
+     "to": "face"
+    },
+    {
+     "on": "asleep",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "It looks like a woman running from something in the dark.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "woman",
+     "to": "lady"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "A burning candle.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "candle",
+     "to": "candle"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "A hand pushing the air away.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "hand",
+     "to": "hand"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "And two people watching from the shadows.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "watching",
+     "to": "watchers"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "Henry Fuseli painted it around 1784.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "H5",
+   "text": "She is Lady Macbeth, sleepwalking, from Shakespeare's tragedy.",
+   "kind": "FACT",
+   "source": 2,
+   "show": [
+    {
+     "on": "macbeth",
+     "to": "lady"
+    }
+   ]
+  },
+  {
+   "slot": "H6",
+   "text": "So what is she running from?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "running",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "Fuseli painted her life-size, as tall as the viewer.",
+   "kind": "FACT",
+   "source": 2,
+   "show": [
+    {
+     "on": "size",
+     "to": "lady"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "He was known for Gothic scenes, and he kept coming back to Macbeth.",
+   "kind": "FACT",
+   "source": 4
+  },
+  {
+   "slot": "H7",
+   "text": "Since 1970 she has walked the halls of the Louvre.",
+   "kind": "FACT",
+   "source": 6
+  },
+  {
+   "slot": "H8",
+   "text": "There is no one chasing her.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "her",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So is she running from the dark, or from what she did?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "did",
+     "to": "face"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Fuseli": "few-zeh-lee",
+  "Macbeth": "mak-beth"
+ },
+ "meta": {
+  "title": "She is wide awake, and she is asleep",
+  "description": "Lady Macbeth Sleepwalking, painted by Henry Fuseli around 1784, Louvre. Life-size, eyes open, candle in hand: Shakespeare's queen walks in her sleep while a doctor and a gentlewoman watch. #history #art",
+  "tags": [
+   "Fuseli",
+   "Lady Macbeth",
+   "Shakespeare",
+   "sleepwalking",
+   "Louvre",
+   "art history",
+   "Romanticism"
+  ],
+  "question": "Running from the dark, or from what she did?"
+ },
+ "sources": [
+  {
+   "claim": "Lady Macbeth Sleepwalking is a c. 1784 oil painting by the Swiss artist Henry Fuseli.",
+   "url": "https://en.wikipedia.org/wiki/Lady_Macbeth_Sleepwalking",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "Based on the Sleepwalking scene of the 1606 tragedy Macbeth by William Shakespeare, it depicts a life-size Lady Macbeth sleepwalking.",
+   "url": "https://en.wikipedia.org/wiki/Lady_Macbeth_Sleepwalking",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "Based on the Sleepwalking scene of the 1606 tragedy Macbeth by William Shakespeare, it depicts a life-size Lady Macbeth sleepwalking.",
+   "url": "https://en.wikipedia.org/wiki/Lady_Macbeth_Sleepwalking",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "He produced a number of pictures inspired by Macbeth.",
+   "url": "https://en.wikipedia.org/wiki/Lady_Macbeth_Sleepwalking",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "Today it is in the collection of the Louvre in Paris, having been purchased in 1970.",
+   "url": "https://en.wikipedia.org/wiki/Lady_Macbeth_Sleepwalking",
+   "note": "sentence H7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-08"
+}
