@@ -1,0 +1,125 @@
+{
+ "total": 47.51331065759637,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.38,
+   "beat": "hook",
+   "say": "Her eyes are wide open,"
+  },
+  {
+   "t0": 3.6,
+   "t1": 5.24,
+   "beat": "hook",
+   "say": "and she is fast asleep."
+  },
+  {
+   "t0": 5.89,
+   "t1": 7.46,
+   "beat": "loop",
+   "say": "It looks like a woman running"
+  },
+  {
+   "t0": 7.46,
+   "t1": 8.79,
+   "beat": "loop",
+   "say": "from something in the dark."
+  },
+  {
+   "t0": 9.39,
+   "t1": 10.62,
+   "beat": "tour",
+   "say": "A burning candle."
+  },
+  {
+   "t0": 11.22,
+   "t1": 13.03,
+   "beat": "tour",
+   "say": "A hand pushing the air away."
+  },
+  {
+   "t0": 13.63,
+   "t1": 15.88,
+   "beat": "tour",
+   "say": "And two people watching from the shadows."
+  },
+  {
+   "t0": 16.48,
+   "t1": 19.88,
+   "beat": "who",
+   "say": "Henry Fuseli painted it around 1784."
+  },
+  {
+   "t0": 20.48,
+   "t1": 22.78,
+   "beat": "stakes",
+   "say": "She is Lady Macbeth, sleepwalking,"
+  },
+  {
+   "t0": 23.0,
+   "t1": 24.72,
+   "beat": "stakes",
+   "say": "from Shakespeare's tragedy."
+  },
+  {
+   "t0": 25.72,
+   "t1": 27.42,
+   "beat": "rehook",
+   "say": "So what is she running from?"
+  },
+  {
+   "t0": 28.02,
+   "t1": 30.19,
+   "beat": "fact",
+   "say": "Fuseli painted her life-size,"
+  },
+  {
+   "t0": 30.41,
+   "t1": 31.94,
+   "beat": "fact",
+   "say": "as tall as the viewer."
+  },
+  {
+   "t0": 32.54,
+   "t1": 34.42,
+   "beat": "fact",
+   "say": "He was known for Gothic scenes,"
+  },
+  {
+   "t0": 34.64,
+   "t1": 36.72,
+   "beat": "fact",
+   "say": "and he kept coming back to Macbeth."
+  },
+  {
+   "t0": 37.32,
+   "t1": 38.71,
+   "beat": "fact",
+   "say": "Since 1970 she has walked"
+  },
+  {
+   "t0": 38.71,
+   "t1": 40.58,
+   "beat": "fact",
+   "say": "the halls of the Louvre."
+  },
+  {
+   "t0": 41.18,
+   "t1": 42.85,
+   "beat": "flip",
+   "say": "There is no one chasing her."
+  },
+  {
+   "t0": 43.65,
+   "t1": 45.57,
+   "beat": "question",
+   "say": "So is she running from the dark,"
+  },
+  {
+   "t0": 45.79,
+   "t1": 47.16,
+   "beat": "question",
+   "say": "or from what she did?"
+  }
+ ]
+}
