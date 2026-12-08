@@ -1,0 +1,120 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "painting"
+   ]
+  },
+  {
+   "name": "peter",
+   "box": [
+    0.53,
+    0.06,
+    0.99,
+    1.0
+   ],
+   "words": [
+    "peter",
+    "old"
+   ]
+  },
+  {
+   "name": "peter_face",
+   "box": [
+    0.72,
+    0.1,
+    0.86,
+    0.44
+   ],
+   "words": [
+    "face",
+    "eyes"
+   ]
+  },
+  {
+   "name": "peter_hands",
+   "box": [
+    0.56,
+    0.46,
+    0.76,
+    0.72
+   ],
+   "words": [
+    "chest",
+    "fingers"
+   ]
+  },
+  {
+   "name": "woman_face",
+   "box": [
+    0.35,
+    0.1,
+    0.48,
+    0.34
+   ],
+   "words": [
+    "woman",
+    "servant"
+   ]
+  },
+  {
+   "name": "woman_finger",
+   "box": [
+    0.44,
+    0.5,
+    0.6,
+    0.68
+   ],
+   "words": [
+    "finger",
+    "pointing"
+   ]
+  },
+  {
+   "name": "soldier",
+   "box": [
+    0.12,
+    0.1,
+    0.47,
+    0.66
+   ],
+   "words": [
+    "soldier",
+    "helmet"
+   ]
+  },
+  {
+   "name": "glove",
+   "box": [
+    0.32,
+    0.4,
+    0.47,
+    0.66
+   ],
+   "words": [
+    "glove"
+   ]
+  },
+  {
+   "name": "fire",
+   "box": [
+    0.55,
+    0.15,
+    0.72,
+    0.45
+   ],
+   "words": [
+    "fire",
+    "sparks"
+   ]
+  }
+ ],
+ "summary": "Three half-length figures in a dark room lit by a fire: at left a soldier in an ornate helmet, seen from behind, points with a gloved hand; beside him a young woman in a white veil points at the old man; at right bald, bearded Peter in a brown and yellow cloak turns his eyes away and touches his own chest with his fingers; sparks drift in the background."
+}

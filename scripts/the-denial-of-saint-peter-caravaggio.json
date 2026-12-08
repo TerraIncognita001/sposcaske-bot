@@ -1,0 +1,330 @@
+{
+ "id": "the-denial-of-saint-peter-caravaggio",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "Just look ___",
+ "closer": "either_or",
+ "detail": "peter_hands",
+ "home": "peter_face",
+ "subject": {
+  "title": "The Denial of Saint Peter",
+  "creator": "Caravaggio",
+  "year": 1610,
+  "wikidata": "Q2270778"
+ },
+ "lead": {
+  "commons": "The_Denial_of_Saint_Peter-Caravaggio_(1610).jpg",
+  "width_px": 3840,
+  "aspect": 1.3873,
+  "px": 7344,
+  "license": "Public domain",
+  "credit": "The Denial of Saint Peter-Caravaggio (1610) — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Caravaggio",
+  "credit": "Portrait of Caravaggio — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "painting"
+   ]
+  },
+  {
+   "name": "peter",
+   "box": [
+    0.53,
+    0.06,
+    0.99,
+    1.0
+   ],
+   "words": [
+    "peter",
+    "old"
+   ]
+  },
+  {
+   "name": "peter_face",
+   "box": [
+    0.72,
+    0.1,
+    0.86,
+    0.44
+   ],
+   "words": [
+    "face",
+    "eyes"
+   ]
+  },
+  {
+   "name": "peter_hands",
+   "box": [
+    0.56,
+    0.46,
+    0.76,
+    0.72
+   ],
+   "words": [
+    "chest",
+    "fingers"
+   ]
+  },
+  {
+   "name": "woman_face",
+   "box": [
+    0.35,
+    0.1,
+    0.48,
+    0.34
+   ],
+   "words": [
+    "woman",
+    "servant"
+   ]
+  },
+  {
+   "name": "woman_finger",
+   "box": [
+    0.44,
+    0.5,
+    0.6,
+    0.68
+   ],
+   "words": [
+    "finger",
+    "pointing"
+   ]
+  },
+  {
+   "name": "soldier",
+   "box": [
+    0.12,
+    0.1,
+    0.47,
+    0.66
+   ],
+   "words": [
+    "soldier",
+    "helmet"
+   ]
+  },
+  {
+   "name": "glove",
+   "box": [
+    0.32,
+    0.4,
+    0.47,
+    0.66
+   ],
+   "words": [
+    "glove"
+   ]
+  },
+  {
+   "name": "fire",
+   "box": [
+    0.55,
+    0.15,
+    0.72,
+    0.45
+   ],
+   "words": [
+    "fire",
+    "sparks"
+   ]
+  }
+ ],
+ "punch": "DENIAL",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "Just look at his fingers, pressed to his chest in denial.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "fingers",
+     "to": "peter_hands"
+    },
+    {
+     "on": "denial",
+     "to": "peter_face"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "It looks like an old man cornered in a dark room.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "old",
+     "to": "peter"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "A soldier in a helmet.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "soldier",
+     "to": "soldier"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "A woman pointing at him.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "pointing",
+     "to": "woman_finger"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "And his eyes turned away.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "eyes",
+     "to": "peter_face"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "Caravaggio painted it around 1610.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "H5",
+   "text": "Jesus has just been arrested, and Peter is denying he ever knew him.",
+   "kind": "FACT",
+   "source": 2,
+   "show": [
+    {
+     "on": "peter",
+     "to": "peter"
+    }
+   ]
+  },
+  {
+   "slot": "H6",
+   "text": "So who is he really pointing at?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "pointing",
+     "to": "peter_hands"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "It is thought to be one of Caravaggio's last two paintings.",
+   "kind": "FACT",
+   "source": 4
+  },
+  {
+   "slot": "H7",
+   "text": "He probably finished it in Naples, in the summer of 1610.",
+   "kind": "FACT",
+   "source": 5
+  },
+  {
+   "slot": "H7",
+   "text": "It now hangs in the Metropolitan Museum in New York.",
+   "kind": "FACT",
+   "source": 3
+  },
+  {
+   "slot": "H8",
+   "text": "His hands say me, while his mouth says no.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "hands",
+     "to": "peter_hands"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So is he denying his friend, or confessing to us?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "confessing",
+     "to": "peter_face"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Caravaggio": "ka-ra-vah-jo"
+ },
+ "meta": {
+  "title": "Peter's hands give away his lie",
+  "description": "The Denial of Saint Peter, painted by Caravaggio around 1610, one of his last two paintings, Metropolitan Museum of Art. A soldier and a servant woman point at Peter; his own fingers point at his chest. #history #art",
+  "tags": [
+   "Caravaggio",
+   "Denial of Saint Peter",
+   "Metropolitan Museum",
+   "Naples",
+   "baroque",
+   "art history",
+   "last works"
+  ],
+  "question": "Denying his friend, or confessing to us?"
+ },
+ "sources": [
+  {
+   "claim": "The Denial of Saint Peter (La Negazione di Pietro) is a painting finished around 1610 by the Italian Baroque painter Caravaggio.",
+   "url": "https://en.wikipedia.org/wiki/The_Denial_of_Saint_Peter_(Caravaggio)",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "It depicts Peter denying Jesus after Jesus was arrested.",
+   "url": "https://en.wikipedia.org/wiki/The_Denial_of_Saint_Peter_(Caravaggio)",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "Provenance The Denial of Saint Peter is generally thought to be one of the last two works by Caravaggio, the other being The Martyrdom of Saint Ursula.",
+   "url": "https://en.wikipedia.org/wiki/The_Denial_of_Saint_Peter_(Caravaggio)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "It was probably finished at Naples in the summer of 1610.",
+   "url": "https://en.wikipedia.org/wiki/The_Denial_of_Saint_Peter_(Caravaggio)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "The painting is housed in the Metropolitan Museum of Art in New York City.",
+   "url": "https://en.wikipedia.org/wiki/The_Denial_of_Saint_Peter_(Caravaggio)",
+   "note": "sentence H7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-08"
+}
