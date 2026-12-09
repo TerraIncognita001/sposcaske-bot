@@ -1,0 +1,321 @@
+{
+ "id": "agnus-dei-zurbarn",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "Something about ___",
+ "closer": "either_or",
+ "detail": "feet",
+ "home": "head",
+ "subject": {
+  "title": "Agnus Dei",
+  "creator": "Francisco de Zurbarán",
+  "year": 1635,
+  "wikidata": "Q4693305"
+ },
+ "lead": {
+  "commons": "Francisco_de_Zurbarán_006.jpg",
+  "width_px": 3840,
+  "aspect": 1.6872,
+  "px": 2952,
+  "license": "Public domain",
+  "credit": "Francisco de Zurbarán 006 — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Francisco de Zurbarán",
+  "credit": "Portrait of Francisco de Zurbarán — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "painting"
+   ]
+  },
+  {
+   "name": "lamb",
+   "box": [
+    0.1,
+    0.14,
+    0.9,
+    0.95
+   ],
+   "words": [
+    "lamb",
+    "animal",
+    "wool"
+   ]
+  },
+  {
+   "name": "head",
+   "box": [
+    0.1,
+    0.38,
+    0.31,
+    0.72
+   ],
+   "words": [
+    "head",
+    "eyes",
+    "face"
+   ]
+  },
+  {
+   "name": "horns",
+   "box": [
+    0.19,
+    0.33,
+    0.31,
+    0.75
+   ],
+   "words": [
+    "horns"
+   ]
+  },
+  {
+   "name": "feet",
+   "box": [
+    0.57,
+    0.65,
+    0.77,
+    0.94
+   ],
+   "words": [
+    "legs",
+    "feet",
+    "bound",
+    "tied"
+   ]
+  },
+  {
+   "name": "cord",
+   "box": [
+    0.6,
+    0.68,
+    0.71,
+    0.82
+   ],
+   "words": [
+    "cord",
+    "rope"
+   ]
+  },
+  {
+   "name": "ledge",
+   "box": [
+    0.0,
+    0.7,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "stone",
+    "ledge",
+    "altar"
+   ]
+  }
+ ],
+ "punch": "BOUND",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "Something about this sleeping lamb feels wrong, and it's because its legs are bound.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "lamb",
+     "to": "head"
+    },
+    {
+     "on": "bound",
+     "to": "feet"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is Agnus Dei, painted by Francisco de Zurbarán around 1635.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see a gentle animal asleep on a stone.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "animal",
+     "to": "lamb"
+    },
+    {
+     "on": "stone",
+     "to": "ledge"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "The soft curls of its wool are painted with rare delicacy.",
+   "kind": "FACT",
+   "source": 16,
+   "show": [
+    {
+     "on": "wool",
+     "to": "lamb"
+    }
+   ]
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "Its eyes are closed, its head rests quietly on the ledge.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "eyes",
+     "to": "head"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at its legs.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "legs",
+     "to": "feet"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "They are crossed and tied with a cord.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "cord",
+     "to": "cord"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to the Gospel of John, Jesus is the Lamb of God who takes away the sin of the world.",
+   "kind": "FACT",
+   "source": 3
+  },
+  {
+   "slot": "T7",
+   "text": "One version of this picture is even known as the Ram with its legs tied.",
+   "kind": "FACT",
+   "source": 10,
+   "show": [
+    {
+     "on": "tied",
+     "to": "feet"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "A BBC series used it to mark a guilty man on the path to ruin.",
+   "kind": "FACT",
+   "source": 30
+  },
+  {
+   "slot": "T8",
+   "text": "It isn't a lamb asleep.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T8",
+   "text": "It's a sacrifice, waiting on the altar.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "altar",
+     "to": "ledge"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So is it resting, or waiting for the knife?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "resting",
+     "to": "head"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Zurbarán": "thoor-ba-rahn",
+  "Agnus": "ahn-yoos",
+  "Dei": "day-ee"
+ },
+ "meta": {
+  "title": "This sleeping lamb has its legs tied",
+  "description": "Agnus Dei, painted by Francisco de Zurbarán between 1635 and 1640, Museo del Prado. A ram lamb lies on a stone ledge, eyes closed, legs crossed and bound: the Lamb of God as a sacrifice. #history #art",
+  "tags": [
+   "Zurbarán",
+   "Agnus Dei",
+   "Lamb of God",
+   "Prado",
+   "sacrifice",
+   "art history",
+   "Spanish Baroque"
+  ],
+  "question": "Resting, or waiting for the knife?"
+ },
+ "sources": [
+  {
+   "claim": "Agnus Dei (Latin for Lamb of God) is an oil painting completed between 1635 and 1640 by the Spanish Baroque artist Francisco de Zurbarán.",
+   "url": "https://en.wikipedia.org/wiki/Agnus_Dei_(Zurbarán)",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "The virtuosity of its brushstrokes, the quality and simplicity of the corkscrew curls, make it one of the most elegant and substantive works of the Spanish Baroque.",
+   "url": "https://en.wikipedia.org/wiki/Agnus_Dei_(Zurbarán)",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "The Lamb of God is an allusion to Christ's title as recorded in John's Gospel (John 1:29), where John the Baptist describes Jesus as \"The Lamb of God who takes away the sin of the World\".",
+   "url": "https://en.wikipedia.org/wiki/Agnus_Dei_(Zurbarán)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "Agnus Dei Plandiura Dated and signed in 1632, the Agnus Dei Plandiura, also known as the Ram with its legs tied, is an oil painting of 60 × 83 cm (centimeters), and one of the best versions, is curren",
+   "url": "https://en.wikipedia.org/wiki/Agnus_Dei_(Zurbarán)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "Its repeated use is to symbolise the trussed nature of the guilty character who has put himself on the path to perdition.",
+   "url": "https://en.wikipedia.org/wiki/Agnus_Dei_(Zurbarán)",
+   "note": "sentence T7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-09"
+}
