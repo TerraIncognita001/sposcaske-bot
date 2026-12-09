@@ -1,0 +1,131 @@
+{
+ "total": 48.534739229024936,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.19,
+   "beat": "hook",
+   "say": "Just look at his fingers,"
+  },
+  {
+   "t0": 3.41,
+   "t1": 5.3,
+   "beat": "hook",
+   "say": "pressed to his chest in denial."
+  },
+  {
+   "t0": 5.95,
+   "t1": 8.0,
+   "beat": "loop",
+   "say": "It looks like an old man cornered"
+  },
+  {
+   "t0": 8.0,
+   "t1": 8.77,
+   "beat": "loop",
+   "say": "in a dark room."
+  },
+  {
+   "t0": 9.37,
+   "t1": 10.91,
+   "beat": "tour",
+   "say": "A soldier in a helmet."
+  },
+  {
+   "t0": 11.51,
+   "t1": 13.09,
+   "beat": "tour",
+   "say": "A woman pointing at him."
+  },
+  {
+   "t0": 13.69,
+   "t1": 15.31,
+   "beat": "tour",
+   "say": "And his eyes turned away."
+  },
+  {
+   "t0": 15.91,
+   "t1": 18.76,
+   "beat": "who",
+   "say": "Caravaggio painted it around 1610."
+  },
+  {
+   "t0": 19.36,
+   "t1": 21.38,
+   "beat": "stakes",
+   "say": "Jesus has just been arrested,"
+  },
+  {
+   "t0": 21.6,
+   "t1": 23.97,
+   "beat": "stakes",
+   "say": "and Peter is denying he ever knew him."
+  },
+  {
+   "t0": 24.97,
+   "t1": 26.92,
+   "beat": "rehook",
+   "say": "So who is he really pointing at?"
+  },
+  {
+   "t0": 27.52,
+   "t1": 29.22,
+   "beat": "fact",
+   "say": "It is thought to be one"
+  },
+  {
+   "t0": 29.22,
+   "t1": 31.08,
+   "beat": "fact",
+   "say": "of Caravaggio's last two paintings."
+  },
+  {
+   "t0": 31.68,
+   "t1": 33.76,
+   "beat": "fact",
+   "say": "He probably finished it in Naples,"
+  },
+  {
+   "t0": 33.98,
+   "t1": 35.92,
+   "beat": "fact",
+   "say": "in the summer of 1610."
+  },
+  {
+   "t0": 36.52,
+   "t1": 37.46,
+   "beat": "fact",
+   "say": "It now hangs"
+  },
+  {
+   "t0": 37.46,
+   "t1": 40.04,
+   "beat": "fact",
+   "say": "in the Metropolitan Museum in New York."
+  },
+  {
+   "t0": 40.64,
+   "t1": 41.93,
+   "beat": "flip",
+   "say": "His hands say me,"
+  },
+  {
+   "t0": 42.15,
+   "t1": 43.73,
+   "beat": "flip",
+   "say": "while his mouth says no."
+  },
+  {
+   "t0": 44.53,
+   "t1": 46.44,
+   "beat": "question",
+   "say": "So is he denying his friend,"
+  },
+  {
+   "t0": 46.66,
+   "t1": 48.18,
+   "beat": "question",
+   "say": "or confessing to us?"
+  }
+ ]
+}
