@@ -1,0 +1,121 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "painting"
+   ]
+  },
+  {
+   "name": "goya",
+   "box": [
+    0.38,
+    0.22,
+    0.9,
+    0.9
+   ],
+   "words": [
+    "patient",
+    "robe"
+   ]
+  },
+  {
+   "name": "goya_face",
+   "box": [
+    0.56,
+    0.25,
+    0.78,
+    0.42
+   ],
+   "words": [
+    "face",
+    "eyes"
+   ]
+  },
+  {
+   "name": "doctor",
+   "box": [
+    0.18,
+    0.18,
+    0.68,
+    0.72
+   ],
+   "words": [
+    "doctor",
+    "arrieta"
+   ]
+  },
+  {
+   "name": "doctor_face",
+   "box": [
+    0.42,
+    0.2,
+    0.6,
+    0.36
+   ],
+   "words": [
+    "gaze"
+   ]
+  },
+  {
+   "name": "glass",
+   "box": [
+    0.52,
+    0.37,
+    0.67,
+    0.47
+   ],
+   "words": [
+    "glass",
+    "medicine"
+   ]
+  },
+  {
+   "name": "hands",
+   "box": [
+    0.42,
+    0.7,
+    0.75,
+    0.86
+   ],
+   "words": [
+    "hands",
+    "sheet"
+   ]
+  },
+  {
+   "name": "shadows",
+   "box": [
+    0.0,
+    0.32,
+    0.2,
+    0.52
+   ],
+   "words": [
+    "figures",
+    "shadows",
+    "faces"
+   ]
+  },
+  {
+   "name": "bed",
+   "box": [
+    0.05,
+    0.78,
+    0.98,
+    1.0
+   ],
+   "words": [
+    "bed",
+    "red"
+   ]
+  }
+ ],
+ "summary": "A pale old man in a grey robe sits on a bed, head tilted back, eyes closed, clutching the sheet with both hands; behind him a younger man in a green coat holds him up and lifts a glass of medicine to his lips; dim ghostly faces watch from the darkness at left and right; a red bed cover below."
+}

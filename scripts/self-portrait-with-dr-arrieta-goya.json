@@ -1,0 +1,349 @@
+{
+ "id": "self-portrait-with-dr-arrieta-goya",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "This ___ ...",
+ "closer": "either_or",
+ "detail": "shadows",
+ "home": "goya_face",
+ "subject": {
+  "title": "Self-Portrait with Dr Arrieta",
+  "creator": "Francisco Goya",
+  "year": 1820,
+  "wikidata": "Q2736720"
+ },
+ "lead": {
+  "commons": "Francisco_Goya_Self-Portrait_with_Dr_Arrieta_MIA_5214.jpg",
+  "width_px": 3840,
+  "aspect": 0.7334,
+  "px": 6457,
+  "license": "Public domain",
+  "credit": "Francisco Goya Self-Portrait with Dr Arrieta MIA 5214 — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Francisco Goya",
+  "credit": "Portrait of Francisco Goya — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "painting"
+   ]
+  },
+  {
+   "name": "goya",
+   "box": [
+    0.38,
+    0.22,
+    0.9,
+    0.9
+   ],
+   "words": [
+    "patient",
+    "robe"
+   ]
+  },
+  {
+   "name": "goya_face",
+   "box": [
+    0.56,
+    0.25,
+    0.78,
+    0.42
+   ],
+   "words": [
+    "face",
+    "eyes"
+   ]
+  },
+  {
+   "name": "doctor",
+   "box": [
+    0.18,
+    0.18,
+    0.68,
+    0.72
+   ],
+   "words": [
+    "doctor",
+    "arrieta"
+   ]
+  },
+  {
+   "name": "doctor_face",
+   "box": [
+    0.42,
+    0.2,
+    0.6,
+    0.36
+   ],
+   "words": [
+    "gaze"
+   ]
+  },
+  {
+   "name": "glass",
+   "box": [
+    0.52,
+    0.37,
+    0.67,
+    0.47
+   ],
+   "words": [
+    "glass",
+    "medicine"
+   ]
+  },
+  {
+   "name": "hands",
+   "box": [
+    0.42,
+    0.7,
+    0.75,
+    0.86
+   ],
+   "words": [
+    "hands",
+    "sheet"
+   ]
+  },
+  {
+   "name": "shadows",
+   "box": [
+    0.0,
+    0.32,
+    0.2,
+    0.52
+   ],
+   "words": [
+    "figures",
+    "shadows",
+    "faces"
+   ]
+  },
+  {
+   "name": "bed",
+   "box": [
+    0.05,
+    0.78,
+    0.98,
+    1.0
+   ],
+   "words": [
+    "bed",
+    "red"
+   ]
+  }
+ ],
+ "punch": "SAVED",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "This man was sure he was dying, and he painted the moment he was saved.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "man",
+     "to": "goya_face"
+    },
+    {
+     "on": "saved",
+     "to": "glass"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is Self-Portrait with Dr Arrieta, painted by Francisco Goya in 1820.",
+   "kind": "FACT",
+   "source": 2
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see a sick old man and the doctor holding him up.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "doctor",
+     "to": "doctor"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "Goya grips his bed-sheet as if clinging onto life.",
+   "kind": "FACT",
+   "source": 18,
+   "show": [
+    {
+     "on": "sheet",
+     "to": "hands"
+    }
+   ]
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "The doctor gently lifts a glass of medicine to his lips.",
+   "kind": "FACT",
+   "source": 19,
+   "show": [
+    {
+     "on": "medicine",
+     "to": "glass"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at the dark behind them.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "dark",
+     "to": "shadows"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "Faces are waiting in the shadows.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "faces",
+     "to": "shadows"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to art historians, those shadowy figures seem to be faces of doom.",
+   "kind": "FACT",
+   "source": 20,
+   "show": [
+    {
+     "on": "figures",
+     "to": "shadows"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "Yet the inscription below thanks Arrieta for saving his life.",
+   "kind": "FACT",
+   "source": 10,
+   "show": [
+    {
+     "on": "arrieta",
+     "to": "doctor"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "Goya lived another eight years.",
+   "kind": "FACT",
+   "source": 11
+  },
+  {
+   "slot": "T8",
+   "text": "It isn't a picture of dying.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T8",
+   "text": "It's a thank-you note, painted with death still in the room.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "room",
+     "to": "shadows"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So who is closer to him, the doctor, or the faces in the dark?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "faces",
+     "to": "shadows"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Goya": "goy-ah",
+  "Arrieta": "ar-ree-eh-ta"
+ },
+ "meta": {
+  "title": "Goya painted the doctor who saved his life",
+  "description": "Self-Portrait with Dr Arrieta, painted by Francisco Goya in 1820, Minneapolis Institute of Art. Goya, gravely ill, is held up by his doctor while shadowy faces wait in the dark. #history #art",
+  "tags": [
+   "Goya",
+   "Dr Arrieta",
+   "self-portrait",
+   "Minneapolis Institute of Art",
+   "illness",
+   "art history",
+   "Romanticism"
+  ],
+  "question": "The doctor, or the faces in the dark?"
+ },
+ "sources": [
+  {
+   "claim": "The work is an oil on canvas, painted in 1820, and is currently held in the Minneapolis Institute of Art, Minnesota.",
+   "url": "https://en.wikipedia.org/wiki/Self-Portrait_with_Dr_Arrieta",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "He grasps his bed-sheet as if clinging onto life and is supported from behind by the arm of Arrieta.",
+   "url": "https://en.wikipedia.org/wiki/Self-Portrait_with_Dr_Arrieta",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "The doctor gently encourages his patient to take medicine.",
+   "url": "https://en.wikipedia.org/wiki/Self-Portrait_with_Dr_Arrieta",
+   "note": "sentence T4"
+  },
+  {
+   "claim": "Shadowy figures in the background seem to be faces of doom.",
+   "url": "https://en.wikipedia.org/wiki/Self-Portrait_with_Dr_Arrieta",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "An inscription below the figures explains why Goya made the picture:Goya, in gratitude to his friend Arrieta: for the compassion and care with which he saved his life during the acute and dangerous il",
+   "url": "https://en.wikipedia.org/wiki/Self-Portrait_with_Dr_Arrieta",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "He painted it in 1820.Goya may have expected to die, but under Arrieta's care, he was nursed back to health and lived another eight years.",
+   "url": "https://en.wikipedia.org/wiki/Self-Portrait_with_Dr_Arrieta",
+   "note": "sentence T7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-09"
+}
