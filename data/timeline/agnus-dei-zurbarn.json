@@ -1,0 +1,161 @@
+{
+ "total": 59.30034013605444,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 4.2,
+   "beat": "hook",
+   "say": "Something about this sleeping lamb feels wrong,"
+  },
+  {
+   "t0": 4.42,
+   "t1": 6.54,
+   "beat": "hook",
+   "say": "and it's because its legs are bound."
+  },
+  {
+   "t0": 7.19,
+   "t1": 8.83,
+   "beat": "ident",
+   "say": "This is Agnus Dei,"
+  },
+  {
+   "t0": 9.05,
+   "t1": 13.17,
+   "beat": "ident",
+   "say": "painted by Francisco de Zurbarán around 1635."
+  },
+  {
+   "t0": 13.77,
+   "t1": 14.48,
+   "beat": "usual",
+   "say": "Most people see"
+  },
+  {
+   "t0": 14.48,
+   "t1": 16.95,
+   "beat": "usual",
+   "say": "a gentle animal asleep on a stone."
+  },
+  {
+   "t0": 17.55,
+   "t1": 20.0,
+   "beat": "usual",
+   "say": "The soft curls of its wool are painted"
+  },
+  {
+   "t0": 20.0,
+   "t1": 21.13,
+   "beat": "usual",
+   "say": "with rare delicacy."
+  },
+  {
+   "t0": 21.73,
+   "t1": 23.47,
+   "beat": "seems",
+   "say": "And the picture seems to agree."
+  },
+  {
+   "t0": 24.07,
+   "t1": 25.55,
+   "beat": "seems",
+   "say": "Its eyes are closed,"
+  },
+  {
+   "t0": 25.77,
+   "t1": 27.92,
+   "beat": "seems",
+   "say": "its head rests quietly on the ledge."
+  },
+  {
+   "t0": 28.52,
+   "t1": 29.97,
+   "beat": "turn",
+   "say": "But look at its legs."
+  },
+  {
+   "t0": 30.57,
+   "t1": 32.72,
+   "beat": "detail",
+   "say": "They are crossed and tied with a cord."
+  },
+  {
+   "t0": 33.32,
+   "t1": 35.49,
+   "beat": "fact",
+   "say": "According to the Gospel of John,"
+  },
+  {
+   "t0": 35.71,
+   "t1": 37.53,
+   "beat": "fact",
+   "say": "Jesus is the Lamb of God"
+  },
+  {
+   "t0": 37.53,
+   "t1": 39.4,
+   "beat": "fact",
+   "say": "who takes away the sin of the world."
+  },
+  {
+   "t0": 40.0,
+   "t1": 42.6,
+   "beat": "fact",
+   "say": "One version of this picture is even known"
+  },
+  {
+   "t0": 42.6,
+   "t1": 44.41,
+   "beat": "fact",
+   "say": "as the Ram with its legs tied."
+  },
+  {
+   "t0": 45.01,
+   "t1": 46.48,
+   "beat": "fact",
+   "say": "A bbc series used"
+  },
+  {
+   "t0": 46.48,
+   "t1": 47.99,
+   "beat": "fact",
+   "say": "it to mark a guilty man"
+  },
+  {
+   "t0": 47.99,
+   "t1": 49.25,
+   "beat": "fact",
+   "say": "on the path to ruin."
+  },
+  {
+   "t0": 49.85,
+   "t1": 51.51,
+   "beat": "flip",
+   "say": "It isn't a lamb asleep."
+  },
+  {
+   "t0": 52.11,
+   "t1": 53.37,
+   "beat": "flip",
+   "say": "It's a sacrifice,"
+  },
+  {
+   "t0": 53.59,
+   "t1": 55.03,
+   "beat": "flip",
+   "say": "waiting on the altar."
+  },
+  {
+   "t0": 55.83,
+   "t1": 57.21,
+   "beat": "question",
+   "say": "So is it resting,"
+  },
+  {
+   "t0": 57.43,
+   "t1": 58.95,
+   "beat": "question",
+   "say": "or waiting for the knife?"
+  }
+ ]
+}

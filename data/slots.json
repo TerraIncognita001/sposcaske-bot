@@ -426,8 +426,7 @@
    "story": "self-portrait-with-dr-arrieta-goya",
    "title": "Goya painted the doctor who saved his life",
    "publish_at": "2026-12-10T15:00:00Z",
-   "seconds": 56.3,
-   "comment_pending": "The doctor, or the faces in the dark? 👇"
+   "seconds": 56.3
   },
   "E2026-12-11#2": {
    "tries": 1,
@@ -437,6 +436,15 @@
    "publish_at": "2026-12-11T02:00:00Z",
    "seconds": 48.5,
    "comment_pending": "Denying his friend, or confessing to us? 👇"
+  },
+  "E2026-12-11#1": {
+   "tries": 1,
+   "video": "ttLQ9Bqj59k",
+   "story": "agnus-dei-zurbarn",
+   "title": "This sleeping lamb has its legs tied",
+   "publish_at": "2026-12-11T15:00:00Z",
+   "seconds": 59.3,
+   "comment_pending": "Resting, or waiting for the knife? 👇"
   }
  }
 }
