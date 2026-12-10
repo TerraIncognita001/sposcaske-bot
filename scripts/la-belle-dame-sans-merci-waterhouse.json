@@ -1,0 +1,334 @@
+{
+ "id": "la-belle-dame-sans-merci-waterhouse",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "He ___",
+ "closer": "either_or",
+ "detail": "knight_face",
+ "home": "knight_face",
+ "subject": {
+  "title": "La Belle Dame sans Merci",
+  "creator": "John William Waterhouse",
+  "year": 1902,
+  "wikidata": "Q111974964"
+ },
+ "lead": {
+  "commons": "La_Belle_Dam_Sans_Merci.jpg",
+  "width_px": 3840,
+  "aspect": 1.3588,
+  "px": 3000,
+  "license": "Public domain",
+  "credit": "La Belle Dam Sans Merci — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Frank Dicksee",
+  "credit": "Portrait of Frank Dicksee — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "painting"
+   ]
+  },
+  {
+   "name": "knight",
+   "box": [
+    0.4,
+    0.26,
+    0.86,
+    0.66
+   ],
+   "words": [
+    "knight",
+    "armour"
+   ]
+  },
+  {
+   "name": "knight_face",
+   "box": [
+    0.6,
+    0.25,
+    0.69,
+    0.36
+   ],
+   "words": [
+    "eyes",
+    "face"
+   ]
+  },
+  {
+   "name": "lady",
+   "box": [
+    0.31,
+    0.15,
+    0.76,
+    0.45
+   ],
+   "words": [
+    "lady",
+    "woman",
+    "hair"
+   ]
+  },
+  {
+   "name": "lady_face",
+   "box": [
+    0.53,
+    0.17,
+    0.63,
+    0.29
+   ],
+   "words": [
+    "enchantress"
+   ]
+  },
+  {
+   "name": "lady_hand",
+   "box": [
+    0.29,
+    0.24,
+    0.38,
+    0.32
+   ],
+   "words": [
+    "reins",
+    "hand"
+   ]
+  },
+  {
+   "name": "horse",
+   "box": [
+    0.04,
+    0.3,
+    0.45,
+    0.75
+   ],
+   "words": [
+    "horse"
+   ]
+  },
+  {
+   "name": "helmet",
+   "box": [
+    0.41,
+    0.55,
+    0.52,
+    0.68
+   ],
+   "words": [
+    "helmet"
+   ]
+  },
+  {
+   "name": "roses",
+   "box": [
+    0.82,
+    0.6,
+    1.0,
+    0.98
+   ],
+   "words": [
+    "roses",
+    "flowers"
+   ]
+  }
+ ],
+ "punch": "TRAP",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "He looks up at her face, and walks straight into the trap.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "he",
+     "to": "knight_face"
+    },
+    {
+     "on": "trap",
+     "to": "lady_face"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "It looks like a knight helping a lady onto his horse.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "knight",
+     "to": "knight"
+    },
+    {
+     "on": "horse",
+     "to": "horse"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "Her hand on the reins.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "hand",
+     "to": "lady_hand"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "His helmet off.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "helmet",
+     "to": "helmet"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "And his eyes locked on hers.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "eyes",
+     "to": "knight_face"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "Frank Dicksee painted it in 1902.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "H5",
+   "text": "It shows a virtuous knight caught by an enchantress.",
+   "kind": "FACT",
+   "source": 2,
+   "show": [
+    {
+     "on": "enchantress",
+     "to": "lady_face"
+    }
+   ]
+  },
+  {
+   "slot": "H6",
+   "text": "So who is leading whom?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "leading",
+     "to": "lady_hand"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "It comes from a ballad by the poet John Keats.",
+   "kind": "FACT",
+   "source": 3
+  },
+  {
+   "slot": "H7",
+   "text": "The same poem drew John William Waterhouse to paint her too.",
+   "kind": "FACT",
+   "source": 3
+  },
+  {
+   "slot": "H7",
+   "text": "It was one of Dicksee's last great story paintings.",
+   "kind": "FACT",
+   "source": 5
+  },
+  {
+   "slot": "H8",
+   "text": "She holds the reins, and he has already let go.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "reins",
+     "to": "lady_hand"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So is he falling in love, or walking into her trap?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "trap",
+     "to": "knight_face"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Dicksee": "dik-see",
+  "Keats": "keets"
+ },
+ "meta": {
+  "title": "The knight who looked up and was lost",
+  "description": "La Belle Dame sans Merci, painted by Frank Dicksee in 1902, Bristol Museum and Art Gallery. From Keats's ballad: a virtuous knight ensnared by an enchantress who holds the reins. #history #art",
+  "tags": [
+   "Frank Dicksee",
+   "La Belle Dame sans Merci",
+   "Keats",
+   "Pre-Raphaelite",
+   "Bristol",
+   "art history",
+   "enchantress"
+  ],
+  "question": "Falling in love, or walking into her trap?"
+ },
+ "sources": [
+  {
+   "claim": "La Belle Dame sans Merci is an oil painting on canvas by the British artist Frank Dicksee, from 1902.",
+   "url": "https://en.wikipedia.org/wiki/La_Belle_Dame_sans_Merci_(Dicksee)",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "It depicts a virtuous knight ensared by an enchantress.",
+   "url": "https://en.wikipedia.org/wiki/La_Belle_Dame_sans_Merci_(Dicksee)",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "The painting is based on the 1819 ballad La Belle Dame sans Merci by the Romantic poet John Keats which had inspired paintings by several artists including Dicksee's contemporary John William Waterhou",
+   "url": "https://en.wikipedia.org/wiki/La_Belle_Dame_sans_Merci_(Dicksee)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "The painting is based on the 1819 ballad La Belle Dame sans Merci by the Romantic poet John Keats which had inspired paintings by several artists including Dicksee's contemporary John William Waterhou",
+   "url": "https://en.wikipedia.org/wiki/La_Belle_Dame_sans_Merci_(Dicksee)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "This was one or his last major narrative paintings before he switched increasing to portraits during the Edwardian era.",
+   "url": "https://en.wikipedia.org/wiki/La_Belle_Dame_sans_Merci_(Dicksee)",
+   "note": "sentence H7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-10"
+}

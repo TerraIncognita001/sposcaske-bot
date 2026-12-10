@@ -1,0 +1,119 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "painting"
+   ]
+  },
+  {
+   "name": "knight",
+   "box": [
+    0.4,
+    0.26,
+    0.86,
+    0.66
+   ],
+   "words": [
+    "knight",
+    "armour"
+   ]
+  },
+  {
+   "name": "knight_face",
+   "box": [
+    0.6,
+    0.25,
+    0.69,
+    0.36
+   ],
+   "words": [
+    "eyes",
+    "face"
+   ]
+  },
+  {
+   "name": "lady",
+   "box": [
+    0.31,
+    0.15,
+    0.76,
+    0.45
+   ],
+   "words": [
+    "lady",
+    "woman",
+    "hair"
+   ]
+  },
+  {
+   "name": "lady_face",
+   "box": [
+    0.53,
+    0.17,
+    0.63,
+    0.29
+   ],
+   "words": [
+    "enchantress"
+   ]
+  },
+  {
+   "name": "lady_hand",
+   "box": [
+    0.29,
+    0.24,
+    0.38,
+    0.32
+   ],
+   "words": [
+    "reins",
+    "hand"
+   ]
+  },
+  {
+   "name": "horse",
+   "box": [
+    0.04,
+    0.3,
+    0.45,
+    0.75
+   ],
+   "words": [
+    "horse"
+   ]
+  },
+  {
+   "name": "helmet",
+   "box": [
+    0.41,
+    0.55,
+    0.52,
+    0.68
+   ],
+   "words": [
+    "helmet"
+   ]
+  },
+  {
+   "name": "roses",
+   "box": [
+    0.82,
+    0.6,
+    1.0,
+    0.98
+   ],
+   "words": [
+    "roses",
+    "flowers"
+   ]
+  }
+ ],
+ "summary": "At dusk on a wooded hillside a knight in silver armour walks beside a dark horse with a red bridle, his helmet under his arm, his face turned up; a red-haired woman in a pink gown leans down from the saddle toward him, one hand on the reins; wild roses at right."
+}
