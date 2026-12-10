@@ -1,0 +1,333 @@
+{
+ "id": "the-wounded-angel-simberg",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "Why ___?",
+ "closer": "either_or",
+ "detail": "boy_face",
+ "home": "boy_face",
+ "subject": {
+  "title": "The Wounded Angel",
+  "creator": "Hugo Simberg",
+  "year": 1903,
+  "wikidata": "Q471289"
+ },
+ "lead": {
+  "commons": "The_Wounded_Angel_-_Hugo_Simberg.jpg",
+  "width_px": 3840,
+  "aspect": 1.2427,
+  "px": 8537,
+  "license": "Public domain",
+  "credit": "The Wounded Angel - Hugo Simberg — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Hugo Simberg",
+  "credit": "Portrait of Hugo Simberg — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "painting",
+    "procession"
+   ]
+  },
+  {
+   "name": "angel",
+   "box": [
+    0.36,
+    0.16,
+    0.73,
+    0.6
+   ],
+   "words": [
+    "angel",
+    "girl"
+   ]
+  },
+  {
+   "name": "angel_head",
+   "box": [
+    0.4,
+    0.18,
+    0.56,
+    0.38
+   ],
+   "words": [
+    "bandage",
+    "head",
+    "blindfold"
+   ]
+  },
+  {
+   "name": "wing",
+   "box": [
+    0.5,
+    0.17,
+    0.72,
+    0.55
+   ],
+   "words": [
+    "wing",
+    "blood"
+   ]
+  },
+  {
+   "name": "flowers",
+   "box": [
+    0.34,
+    0.52,
+    0.42,
+    0.61
+   ],
+   "words": [
+    "snowdrops",
+    "flowers"
+   ]
+  },
+  {
+   "name": "boy_back",
+   "box": [
+    0.66,
+    0.0,
+    0.95,
+    0.45
+   ],
+   "words": [
+    "boy"
+   ]
+  },
+  {
+   "name": "boy_face",
+   "box": [
+    0.73,
+    0.03,
+    0.88,
+    0.22
+   ],
+   "words": [
+    "stare",
+    "glare",
+    "eyes"
+   ]
+  },
+  {
+   "name": "boy_front",
+   "box": [
+    0.1,
+    0.18,
+    0.38,
+    0.62
+   ],
+   "words": [
+    "hat",
+    "black"
+   ]
+  }
+ ],
+ "punch": "STARE",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "Why does this boy carrying an angel look at you with such a stare?",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "boy",
+     "to": "boy_face"
+    },
+    {
+     "on": "stare",
+     "to": "boy_face"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is The Wounded Angel, painted by Hugo Simberg in 1903.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see two boys carrying a hurt angel to safety.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "angel",
+     "to": "angel"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "Her forehead is bandaged, and her wing is bloodied.",
+   "kind": "FACT",
+   "source": 4,
+   "show": [
+    {
+     "on": "wing",
+     "to": "wing"
+    }
+   ]
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "She clutches a few snowdrops, a sign of healing and rebirth.",
+   "kind": "FACT",
+   "source": 12,
+   "show": [
+    {
+     "on": "snowdrops",
+     "to": "flowers"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at the boy at the back.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "boy",
+     "to": "boy_back"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "His eyes are not on her, they are on us.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "eyes",
+     "to": "boy_face"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to the Ateneum museum, Finland later voted it the national painting.",
+   "kind": "FACT",
+   "source": 2
+  },
+  {
+   "slot": "T7",
+   "text": "Simberg painted it while recovering from meningitis, and refused to explain it.",
+   "kind": "FACT",
+   "source": 14
+  },
+  {
+   "slot": "T7",
+   "text": "The boys are carrying her toward a school for blind girls.",
+   "kind": "FACT",
+   "source": 11,
+   "show": [
+    {
+     "on": "school",
+     "to": "angel_head"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "It isn't a simple rescue.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T8",
+   "text": "It's a question, and the boy is asking it of you.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "boy",
+     "to": "boy_face"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So is he asking for help, or asking who hurt her?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "her",
+     "to": "angel_head"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Simberg": "sim-berg",
+  "Ateneum": "ah-teh-neh-um",
+  "meningitis": "men-in-jai-tis"
+ },
+ "meta": {
+  "title": "The boy carrying this angel stares at you",
+  "description": "The Wounded Angel, painted by Hugo Simberg in 1903, Ateneum, Helsinki. Two boys carry a blindfolded angel with a bloodied wing; one of them looks straight at us. Voted Finland's national painting in 2006. #history #art",
+  "tags": [
+   "Hugo Simberg",
+   "The Wounded Angel",
+   "Ateneum",
+   "Finland",
+   "symbolism",
+   "art history",
+   "angel"
+  ],
+  "question": "Asking for help, or asking who hurt her?"
+ },
+ "sources": [
+  {
+   "claim": "The Wounded Angel (Finnish: Haavoittunut enkeli; Swedish: Den sårade ängeln; 1903) is a painting by Finnish symbolist painter Hugo Simberg.",
+   "url": "https://en.wikipedia.org/wiki/The_Wounded_Angel",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "The painting The Wounded Angel depicts two boys carrying an injured angel, whose forehead is bandaged and whose wing is bloodied.",
+   "url": "https://en.wikipedia.org/wiki/The_Wounded_Angel",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "She clutches a bunch of snowdrops, symbolic of healing and rebirth.",
+   "url": "https://en.wikipedia.org/wiki/The_Wounded_Angel",
+   "note": "sentence T4"
+  },
+  {
+   "claim": "It is one of the most recognizable of Simberg's works, and was voted Finland's \"national painting\" in a vote held by the Ateneum art museum in 2006.",
+   "url": "https://en.wikipedia.org/wiki/The_Wounded_Angel",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "However, Simberg had been suffering from meningitis, and the painting was a source of strength during his recovery.",
+   "url": "https://en.wikipedia.org/wiki/The_Wounded_Angel",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "At the time, many charity institutions were located in Eläintarha park; in The Wounded Angel, the healthy boys are carrying the injured girl towards the Blind Girls' School and the Home for Cripples.",
+   "url": "https://en.wikipedia.org/wiki/The_Wounded_Angel",
+   "note": "sentence T7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-10"
+}
