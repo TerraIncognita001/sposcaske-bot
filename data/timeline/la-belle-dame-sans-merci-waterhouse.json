@@ -1,0 +1,119 @@
+{
+ "total": 43.564285714285724,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.03,
+   "beat": "hook",
+   "say": "He looks up at her face,"
+  },
+  {
+   "t0": 3.25,
+   "t1": 4.95,
+   "beat": "hook",
+   "say": "and walks straight into the trap."
+  },
+  {
+   "t0": 5.6,
+   "t1": 7.58,
+   "beat": "loop",
+   "say": "It looks like a knight helping"
+  },
+  {
+   "t0": 7.58,
+   "t1": 8.57,
+   "beat": "loop",
+   "say": "a lady onto his horse."
+  },
+  {
+   "t0": 9.17,
+   "t1": 10.72,
+   "beat": "tour",
+   "say": "Her hand on the reins."
+  },
+  {
+   "t0": 11.32,
+   "t1": 12.31,
+   "beat": "tour",
+   "say": "His helmet off."
+  },
+  {
+   "t0": 12.91,
+   "t1": 14.86,
+   "beat": "tour",
+   "say": "And his eyes locked on hers."
+  },
+  {
+   "t0": 15.46,
+   "t1": 18.09,
+   "beat": "who",
+   "say": "Frank Dicksee painted it in 1902."
+  },
+  {
+   "t0": 18.69,
+   "t1": 21.64,
+   "beat": "stakes",
+   "say": "It shows a virtuous knight caught by an enchantress."
+  },
+  {
+   "t0": 22.64,
+   "t1": 24.22,
+   "beat": "rehook",
+   "say": "So who is leading whom?"
+  },
+  {
+   "t0": 24.82,
+   "t1": 25.89,
+   "beat": "fact",
+   "say": "It comes from a ballad"
+  },
+  {
+   "t0": 25.89,
+   "t1": 27.56,
+   "beat": "fact",
+   "say": "by the poet John Keats."
+  },
+  {
+   "t0": 28.16,
+   "t1": 29.07,
+   "beat": "fact",
+   "say": "The same poem drew"
+  },
+  {
+   "t0": 29.07,
+   "t1": 31.62,
+   "beat": "fact",
+   "say": "John William Waterhouse to paint her too."
+  },
+  {
+   "t0": 32.22,
+   "t1": 35.09,
+   "beat": "fact",
+   "say": "It was one of Dicksee's last great story paintings."
+  },
+  {
+   "t0": 35.69,
+   "t1": 37.1,
+   "beat": "flip",
+   "say": "She holds the reins,"
+  },
+  {
+   "t0": 37.32,
+   "t1": 38.86,
+   "beat": "flip",
+   "say": "and he has already let go."
+  },
+  {
+   "t0": 39.66,
+   "t1": 41.38,
+   "beat": "question",
+   "say": "So is he falling in love,"
+  },
+  {
+   "t0": 41.6,
+   "t1": 43.21,
+   "beat": "question",
+   "say": "or walking into her trap?"
+  }
+ ]
+}

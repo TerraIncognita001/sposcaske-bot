@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-10T21:19Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-10T21:22Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 48 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -42,11 +42,11 @@ Learning is **ON**: 48 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-06 15:00 | 411 | 0.32 | 53.339999999999996 | 8.2 | The detail most people miss is that this man is your judge. | 4.3 s −5.3 % [hook: is that this man is your judge.]; 6.2 s −24.3 % [loop: It looks like a calm cardinal in red silk.]; 10.5 s −6.8 % [tour: Rings on his fingers.] |
 | 2026-12-07 02:00 | 152 | 0.428 | 55.58 | 9.5 | He is playing cards with new friends, and he is being robbed. | 4.2 s −8.5 % [hook: He is playing cards with new friends,]; 6.3 s −40.0 % [ident: This is The Cardsharps,]; 48.5 s −8.6 % [question: So who are you in this game, the boy,] |
 | 2026-12-07 15:00 | 148 | 0.393 | 46.64 | 8.78 | Why does the man raising the dead look so drained? | 3.8 s −37.3 % [hook: the dead look so drained?]; 8.5 s −11.9 % [loop: in a dark tomb.]; 44.7 s −6.8 % [question: So is this a triumph,] |
-| 2026-12-08 02:00 | 1081 | 0.472 | 74.8 | 11.58 | There's a hidden insult in this picture, and it is aimed at the pope. | 7.2 s −4.2 % [ident: This is Christ Crowned with Thorns,]; 11.4 s −8.3 % [ident: painted by Hieronymus Bosch around 1510.]; 12.6 s −4.2 % [usual: Most people see Christ, calm,] |
+| 2026-12-08 02:00 | 1080 | 0.472 | 74.8 | 11.58 | There's a hidden insult in this picture, and it is aimed at the pope. | 7.2 s −4.2 % [ident: This is Christ Crowned with Thorns,]; 11.4 s −8.3 % [ident: painted by Hieronymus Bosch around 1510.]; 12.6 s −4.2 % [usual: Most people see Christ, calm,] |
 | 2026-12-08 15:00 | 389 | 0.43 | 57.86 | 10.04 | The detail most people miss is that this glow is urine. | 7.1 s −3.6 % [loop: It looks like a holy man kneeling]; 8.1 s −6.0 % [loop: It looks like a holy man kneeling]; 11.2 s −8.3 % [tour: Gothic arches above.] |
 | 2026-12-09 02:00 | 2 | — | 54.85 | 1.18 | What if a child on a galloping horse saw the king who came for him, and was taken? | — |
 | 2026-12-09 15:00 | 0 | — | — | — | What if the sweetest child portrait ever painted is really about prey? | — |
-| 2026-12-10 02:00 | 84 | — | — | 4.56 | Her eyes are wide open, and she is fast asleep. | — |
+| 2026-12-10 02:00 | 83 | — | — | 4.55 | Her eyes are wide open, and she is fast asleep. | — |
 | 2026-12-10 15:00 | 8 | — | — | 2.31 | This man was sure he was dying, and he painted the moment he was saved. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
