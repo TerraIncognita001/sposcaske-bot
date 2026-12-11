@@ -1,0 +1,155 @@
+{
+ "total": 58.055963718820855,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 4.13,
+   "beat": "hook",
+   "say": "Why does this boy carrying an angel look"
+  },
+  {
+   "t0": 4.13,
+   "t1": 5.44,
+   "beat": "hook",
+   "say": "at you with such a stare?"
+  },
+  {
+   "t0": 6.09,
+   "t1": 7.83,
+   "beat": "ident",
+   "say": "This is The Wounded Angel,"
+  },
+  {
+   "t0": 8.05,
+   "t1": 10.92,
+   "beat": "ident",
+   "say": "painted by Hugo Simberg in 1903."
+  },
+  {
+   "t0": 11.52,
+   "t1": 13.94,
+   "beat": "usual",
+   "say": "Most people see two boys carrying"
+  },
+  {
+   "t0": 13.94,
+   "t1": 15.1,
+   "beat": "usual",
+   "say": "a hurt angel to safety."
+  },
+  {
+   "t0": 15.7,
+   "t1": 17.38,
+   "beat": "usual",
+   "say": "Her forehead is bandaged,"
+  },
+  {
+   "t0": 17.6,
+   "t1": 19.16,
+   "beat": "usual",
+   "say": "and her wing is bloodied."
+  },
+  {
+   "t0": 19.76,
+   "t1": 21.51,
+   "beat": "seems",
+   "say": "And the picture seems to agree."
+  },
+  {
+   "t0": 22.11,
+   "t1": 23.97,
+   "beat": "seems",
+   "say": "She clutches a few snowdrops,"
+  },
+  {
+   "t0": 24.19,
+   "t1": 25.97,
+   "beat": "seems",
+   "say": "a sign of healing and rebirth."
+  },
+  {
+   "t0": 26.57,
+   "t1": 28.14,
+   "beat": "turn",
+   "say": "But look at the boy at the back."
+  },
+  {
+   "t0": 28.74,
+   "t1": 30.34,
+   "beat": "detail",
+   "say": "His eyes are not on her,"
+  },
+  {
+   "t0": 30.56,
+   "t1": 31.68,
+   "beat": "detail",
+   "say": "they are on us."
+  },
+  {
+   "t0": 32.28,
+   "t1": 34.6,
+   "beat": "fact",
+   "say": "According to the Ateneum museum,"
+  },
+  {
+   "t0": 34.82,
+   "t1": 37.53,
+   "beat": "fact",
+   "say": "Finland later voted it the national painting."
+  },
+  {
+   "t0": 38.13,
+   "t1": 41.59,
+   "beat": "fact",
+   "say": "Simberg painted it while recovering from meningitis,"
+  },
+  {
+   "t0": 41.81,
+   "t1": 43.51,
+   "beat": "fact",
+   "say": "and refused to explain it."
+  },
+  {
+   "t0": 44.11,
+   "t1": 46.23,
+   "beat": "fact",
+   "say": "The boys are carrying her toward"
+  },
+  {
+   "t0": 46.23,
+   "t1": 47.32,
+   "beat": "fact",
+   "say": "a school for blind girls."
+  },
+  {
+   "t0": 47.92,
+   "t1": 49.76,
+   "beat": "flip",
+   "say": "It isn't a simple rescue."
+  },
+  {
+   "t0": 50.36,
+   "t1": 51.51,
+   "beat": "flip",
+   "say": "It's a question,"
+  },
+  {
+   "t0": 51.73,
+   "t1": 53.65,
+   "beat": "flip",
+   "say": "and the boy is asking it of you."
+  },
+  {
+   "t0": 54.45,
+   "t1": 55.96,
+   "beat": "question",
+   "say": "So is he asking for help,"
+  },
+  {
+   "t0": 56.18,
+   "t1": 57.71,
+   "beat": "question",
+   "say": "or asking who hurt her?"
+  }
+ ]
+}
