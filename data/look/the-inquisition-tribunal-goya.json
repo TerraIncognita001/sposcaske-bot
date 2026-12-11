@@ -1,0 +1,139 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "painting"
+   ]
+  },
+  {
+   "name": "accused",
+   "box": [
+    0.2,
+    0.35,
+    0.45,
+    0.72
+   ],
+   "words": [
+    "man",
+    "accused",
+    "prisoner"
+   ]
+  },
+  {
+   "name": "hat",
+   "box": [
+    0.25,
+    0.35,
+    0.35,
+    0.5
+   ],
+   "words": [
+    "hat",
+    "hats",
+    "flames",
+    "heads"
+   ]
+  },
+  {
+   "name": "robe",
+   "box": [
+    0.25,
+    0.47,
+    0.34,
+    0.6
+   ],
+   "words": [
+    "robe",
+    "sanbenito"
+   ]
+  },
+  {
+   "name": "others",
+   "box": [
+    0.53,
+    0.45,
+    0.83,
+    0.95
+   ],
+   "words": [
+    "others",
+    "three"
+   ]
+  },
+  {
+   "name": "judges",
+   "box": [
+    0.3,
+    0.33,
+    0.51,
+    0.46
+   ],
+   "words": [
+    "candle",
+    "clerks"
+   ]
+  },
+  {
+   "name": "monks",
+   "box": [
+    0.34,
+    0.5,
+    0.57,
+    0.7
+   ],
+   "words": [
+    "monks",
+    "inquisitors",
+    "clerics"
+   ]
+  },
+  {
+   "name": "judge",
+   "box": [
+    0.08,
+    0.57,
+    0.31,
+    0.93
+   ],
+   "words": [
+    "judge",
+    "wig"
+   ]
+  },
+  {
+   "name": "church",
+   "box": [
+    0.38,
+    0.0,
+    0.85,
+    0.42
+   ],
+   "words": [
+    "church",
+    "arches",
+    "columns"
+   ]
+  },
+  {
+   "name": "guests",
+   "box": [
+    0.6,
+    0.4,
+    1.0,
+    0.65
+   ],
+   "words": [
+    "guests",
+    "crowd"
+   ]
+  }
+ ],
+ "summary": "Inside a dark Gothic church a tribunal is in session: an accused man sits on a raised platform in a tall white pointed hat and robe painted with red flames, head bowed; three more accused in pointed hats sit at right; monks and inquisitors crowd around, a secular judge in a wig sits at left, clerks write by candlelight at a lectern behind; a crowd of guests fills the shadows."
+}
