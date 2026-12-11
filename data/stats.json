@@ -510,7 +510,7 @@
     }
    },
    "hook": "There's a terrifying detail on this violin, and it explains why the painter stopped to listen.",
-   "views": 160,
+   "views": 161,
    "likes": 11,
    "comments": 1,
    "score": 11.65,
@@ -9285,7 +9285,7 @@
     }
    },
    "hook": "One tiny bite just turned this boy's face to pure shock.",
-   "views": 372,
+   "views": 373,
    "likes": 7,
    "comments": 1,
    "score": 10.59,
@@ -16673,7 +16673,7 @@
     }
    },
    "hook": "She is looking back at you, and Rome called her guilty.",
-   "views": 1008,
+   "views": 1010,
    "likes": 22,
    "comments": 2,
    "score": 10.63,
@@ -22750,10 +22750,10 @@
     }
    },
    "hook": "Her eyes are wide open, and she is fast asleep.",
-   "views": 83,
+   "views": 94,
    "likes": 1,
    "comments": 1,
-   "score": 4.55
+   "score": 4.67
   },
   "g-KmR6skaTo": {
    "story": "self-portrait-with-dr-arrieta-goya",
@@ -22783,12 +22783,45 @@
     }
    },
    "hook": "This man was sure he was dying, and he painted the moment he was saved.",
-   "views": 8,
+   "views": 12,
    "likes": 1,
    "comments": 1,
-   "score": 2.31
+   "score": 2.68
+  },
+  "X9GSl7LwNbc": {
+   "story": "the-denial-of-saint-peter-caravaggio",
+   "slot": "E2026-12-11#2",
+   "title": "Peter's hands give away his lie",
+   "publish_at": "2026-12-11T02:00:00Z",
+   "seconds": 48.5,
+   "f": {
+    "kind": "artwork",
+    "form": "hold",
+    "hook_frame": "other",
+    "punch": "DENIAL",
+    "closer": "either_or",
+    "title_pattern": "other",
+    "theme": "last moment",
+    "century": "17th",
+    "length": "under 60 s",
+    "writer": "claude",
+    "judge": 8,
+    "judge_scores": {
+     "G": 2,
+     "D": 1,
+     "F": 1,
+     "T": 2,
+     "Y": 1,
+     "S": 1
+    }
+   },
+   "hook": "Just look at his fingers, pressed to his chest in denial.",
+   "views": 42,
+   "likes": 3,
+   "comments": 1,
+   "score": 3.94
   }
  },
- "read_at": "2026-12-10T21:22:47Z",
+ "read_at": "2026-12-11T05:45:49Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }
