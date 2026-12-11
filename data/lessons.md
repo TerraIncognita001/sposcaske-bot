@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-11T21:20Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-11T21:22Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 50 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -44,7 +44,7 @@ Learning is **ON**: 50 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-08 15:00 | 389 | 0.43 | 57.86 | 10.04 | The detail most people miss is that this glow is urine. | 7.1 s −3.6 % [loop: It looks like a holy man kneeling]; 8.1 s −6.0 % [loop: It looks like a holy man kneeling]; 11.2 s −8.3 % [tour: Gothic arches above.] |
 | 2026-12-09 02:00 | 2 | — | 54.85 | 1.18 | What if a child on a galloping horse saw the king who came for him, and was taken? | — |
 | 2026-12-09 15:00 | 0 | — | 0 | — | What if the sweetest child portrait ever painted is really about prey? | — |
-| 2026-12-10 02:00 | 99 | 0.387 | 35.69 | 8.05 | Her eyes are wide open, and she is fast asleep. | — |
+| 2026-12-10 02:00 | 98 | 0.387 | 35.69 | 8.05 | Her eyes are wide open, and she is fast asleep. | — |
 | 2026-12-10 15:00 | 31 | — | — | 3.58 | This man was sure he was dying, and he painted the moment he was saved. | — |
 | 2026-12-11 02:00 | 119 | — | — | 4.97 | Just look at his fingers, pressed to his chest in denial. | — |
 | 2026-12-11 15:00 | 8 | — | — | 2.28 | Something about this sleeping lamb feels wrong, and it's because its legs are bound. | — |

@@ -1,0 +1,119 @@
+{
+ "total": 46.86718820861679,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.08,
+   "beat": "hook",
+   "say": "They are counting money,"
+  },
+  {
+   "t0": 3.3,
+   "t1": 5.4,
+   "beat": "hook",
+   "say": "and one of them has just been chosen."
+  },
+  {
+   "t0": 6.05,
+   "t1": 7.77,
+   "beat": "loop",
+   "say": "It looks like a tax office,"
+  },
+  {
+   "t0": 7.99,
+   "t1": 9.69,
+   "beat": "loop",
+   "say": "men busy at a table."
+  },
+  {
+   "t0": 10.29,
+   "t1": 12.02,
+   "beat": "tour",
+   "say": "A beam of light from above."
+  },
+  {
+   "t0": 12.62,
+   "t1": 14.66,
+   "beat": "tour",
+   "say": "A hand reaching out of the dark."
+  },
+  {
+   "t0": 15.26,
+   "t1": 17.35,
+   "beat": "tour",
+   "say": "And a bearded man pointing at himself."
+  },
+  {
+   "t0": 17.95,
+   "t1": 20.72,
+   "beat": "who",
+   "say": "Caravaggio painted it in 1599"
+  },
+  {
+   "t0": 20.72,
+   "t1": 22.21,
+   "beat": "who",
+   "say": "for a chapel in Rome."
+  },
+  {
+   "t0": 22.81,
+   "t1": 24.14,
+   "beat": "stakes",
+   "say": "Jesus walks in and points"
+  },
+  {
+   "t0": 24.14,
+   "t1": 26.13,
+   "beat": "stakes",
+   "say": "at the tax collector Matthew."
+  },
+  {
+   "t0": 27.13,
+   "t1": 28.78,
+   "beat": "rehook",
+   "say": "So which one is Matthew?"
+  },
+  {
+   "t0": 29.38,
+   "t1": 32.68,
+   "beat": "fact",
+   "say": "Most art historians say the bearded man, asking: me?"
+  },
+  {
+   "t0": 33.28,
+   "t1": 34.3,
+   "beat": "fact",
+   "say": "Others say he points"
+  },
+  {
+   "t0": 34.3,
+   "t1": 36.44,
+   "beat": "fact",
+   "say": "at the young man still counting coins."
+  },
+  {
+   "t0": 37.04,
+   "t1": 38.63,
+   "beat": "fact",
+   "say": "Pope Francis said of it:"
+  },
+  {
+   "t0": 38.85,
+   "t1": 40.34,
+   "beat": "fact",
+   "say": "this is me, a sinner."
+  },
+  {
+   "t0": 40.94,
+   "t1": 43.93,
+   "beat": "flip",
+   "say": "The finger asks a question that is never answered."
+  },
+  {
+   "t0": 44.73,
+   "t1": 46.52,
+   "beat": "question",
+   "say": "So is he saying me, or him?"
+  }
+ ]
+}
