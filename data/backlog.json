@@ -1810,6 +1810,55 @@
    "disqualified": null
   },
   {
+   "id": "the-fortune-teller-caravaggio",
+   "kind": "artwork",
+   "wikipedia": "The Fortune Teller (Caravaggio)",
+   "person": "Caravaggio",
+   "why": "A smiling fortune teller gazes warmly into a young man's eyes to mesmerize him while her hand quietly slides his ring off.",
+   "wikidata": "Q2610675",
+   "picture": "Caravaggio_(Michelangelo_Merisi)_-_Good_Luck_-_Google_Art_Project.jpg",
+   "picture_px": 3880,
+   "score": 8,
+   "scores": {
+    "G": 1,
+    "D": 2,
+    "F": 2,
+    "T": 1,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The two figures lock eyes with each other in an intense gaze, though neither looks out at the viewer.",
+    "D": "Two figures clearly framed against a plain wall, easily readable at phone size in a single second.",
+    "F": "A close crop on the hands shows her finger subtly sliding the ring off his finger while holding his gaze.",
+    "T": "No violence is shown, but a quiet deception and financial trap is actively unfolding behind a warm smile.",
+    "Y": "The viewer can be asked if they would have been seduced by her eyes while being robbed.",
+    "S": "Supported by Gaspare Murtola's 1603 madrigal comparing the woman's trickery to Caravaggio's own art."
+   },
+   "character": {
+    "figure": "a young noble and a fortune teller",
+    "threat": "losing his ring to a deceitful smile",
+    "feeling": "beguiled",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "A handsome young noble enjoying a charming romantic palm reading",
+    "detail": "her finger slipping the ring off his hand",
+    "readings": [
+     "a tender moment of flirtation",
+     "a calculated robbery in broad daylight"
+    ],
+    "question": "So would you have looked into her eyes, or noticed your ring was gone?",
+    "punch": [
+     "STOLEN",
+     "TRICKED",
+     "DUPE"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
    "id": "stanczyk-matejko",
    "kind": "artwork",
    "wikipedia": "Stańczyk (painting)",
@@ -2982,6 +3031,55 @@
    "disqualified": null
   },
   {
+   "id": "the-awakening-conscience-hunt",
+   "kind": "artwork",
+   "wikipedia": "The Awakening Conscience",
+   "person": "William Holman Hunt",
+   "why": "A woman rises from her lover's lap staring directly at the viewer with sudden horror, realizing her comfortable life is a moral trap.",
+   "wikidata": "Q7715071",
+   "picture": "Hunt-AwakeningConscience1853.jpg",
+   "picture_px": 2136,
+   "score": 6,
+   "scores": {
+    "G": 1,
+    "D": 0,
+    "F": 2,
+    "T": 1,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The woman looks wide-eyed out the window in sudden epiphany, but her gaze does not meet the viewer.",
+    "D": "The room is bright, heavily cluttered with complex Victorian patterns, furniture, and text, making it busy at phone size.",
+    "F": "Her clasped hands at the center show rings on every finger except her left ring finger, instantly flipping a cozy couple scene into a hidden mistress arrangement.",
+    "T": "Psychological trap and moral ruin are present, but no physical violence or horror occurs.",
+    "Y": "The viewer can be asked directly if they notice the missing ring or understand her sudden horror.",
+    "S": "Supported by Hunt's recorded intentions, scripture on the frame, and the documented repainting of her painful face expression."
+   },
+   "character": {
+    "figure": "a mistress rising from a lap",
+    "threat": "moral ruin and sudden psychological entrapment",
+    "feeling": "unease",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "a wealthy Victorian couple sharing an intimate musical moment",
+    "detail": "the bare wedding finger on her clasped hands",
+    "readings": [
+     "a woman startled by sudden spiritual awakening",
+     "a mistress realizing the horror of her gilded cage"
+    ],
+    "question": "So would you have realized what she saw before it was too late?",
+    "punch": [
+     "AWAKEN",
+     "TRAPPED",
+     "ESCAPE"
+    ],
+    "form": "emotion"
+   },
+   "disqualified": null
+  },
+  {
    "id": "the-face-of-christ-kramskoi",
    "kind": "artwork",
    "wikipedia": "Fyodor Dostoevsky",
@@ -3472,6 +3570,104 @@
    "disqualified": null
   },
   {
+   "id": "christ-at-the-column-velzquez",
+   "kind": "artwork",
+   "wikipedia": "The Calling of Saint Matthew (Pareja)",
+   "person": "Diego Velázquez",
+   "why": "A bound, exhausted figure looks straight at the viewer in agony while a small child guided by a shadowy angel watches in prayer.",
+   "wikidata": "Q27751206",
+   "picture": "Pareja-vocacion_mateo.jpg",
+   "picture_px": 2952,
+   "score": 5,
+   "scores": {
+    "G": 2,
+    "D": 0,
+    "F": 1,
+    "T": 0,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The figure on the far left looks straight out of the canvas at the viewer.",
+    "D": "The painting is a crowded interior with over ten figures, reducing readability at phone scale.",
+    "F": "A 17th-century man holding a paper breaks the Biblical setting, but his identity as a freed slave requires narrative explanation.",
+    "T": "It shows a standard religious scene of conversion with no threat, uncanny tension, or physical danger.",
+    "Y": "The artist's direct stare invites the viewer directly into the question of his presence.",
+    "S": "Supported by the documented biography of Juan de Pareja, an Afro-Hispanic freedman and former slave of Velázquez."
+   },
+   "character": {
+    "figure": "freed painter Juan de Pareja",
+    "threat": "asserting identity in an oppressive society",
+    "feeling": "defiant pride",
+    "theme": "watcher"
+   },
+   "angle": {
+    "first_impression": "A classic biblical painting of Jesus calling Saint Matthew",
+    "detail": "the man on the left staring directly at you",
+    "readings": [
+     "a quiet bystander in a sacred story",
+     "a freed slave declaring his artist authorship"
+    ],
+    "question": "So why did a former slave paint himself looking straight at you beside Christ?",
+    "punch": [
+     "FREEDOM",
+     "DEFIANT",
+     "SECRET"
+    ],
+    "form": "legend"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "the-prisoners-goya",
+   "kind": "artwork",
+   "wikipedia": "The Prisoners (Goya)",
+   "person": "Francisco Goya",
+   "why": "from List of works by Francisco Goya",
+   "wikidata": "Q21496207",
+   "picture": "Francisco_de_Goya_-_The_Little_Prisoner_-_2005.280_-_Cleveland_Museum_of_Art.jpg",
+   "picture_px": 2690,
+   "score": 5,
+   "scores": {
+    "G": 0,
+    "D": 2,
+    "F": 1,
+    "T": 1,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The prisoner's head is bowed low into shadow, hiding his face completely.",
+    "D": "A single central figure against a stark dark background, clearly readable at phone size.",
+    "F": "The hands clasped in prayer amidst brutal irons require context about Goya's hidden titles to flip the scene.",
+    "T": "Shows the lingering agony of restraint without showing blood, open gore, or active killing.",
+    "Y": "The viewer acts as an outside witness to a solitary scene of confinement.",
+    "S": "Goya created these private etchings with pencil titles to secretly condemn legal torture."
+   },
+   "character": {
+    "figure": "a shackled prisoner",
+    "threat": "endless state torture in total isolation",
+    "feeling": "grim despair",
+    "theme": "innocence in danger"
+   },
+   "angle": {
+    "first_impression": "A helpless man bound in heavy chains inside a dark cell",
+    "detail": "the hands clasped in prayer",
+    "readings": [
+     "a desperate plea for mercy",
+     "a silent protest against legal torture"
+    ],
+    "question": "So was the prisoner the monster, or was the law far worse?",
+    "punch": [
+     "CRIME",
+     "TORTURE",
+     "SILENT"
+    ],
+    "form": "riddle"
+   },
+   "disqualified": null
+  },
+  {
    "id": "death-of-marat-david",
    "kind": "artwork",
    "wikipedia": "The Death of Marat",
@@ -3781,6 +3977,41 @@
     "threat": "Lost masterpiece in Mafia hands",
     "feeling": "Desecration",
     "theme": "false calm"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
+   "id": "oil-painting-caravaggio",
+   "kind": "artwork",
+   "wikipedia": "Oil painting",
+   "person": "Caravaggio",
+   "why": "from List of works by Caravaggio",
+   "wikidata": "Q174705",
+   "picture": "Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg",
+   "picture_px": 7479,
+   "score": 4,
+   "scores": {
+    "G": 2,
+    "D": 1,
+    "F": 0,
+    "T": 0,
+    "Y": 1,
+    "S": 0
+   },
+   "reasons": {
+    "G": "The subject looks straight out at the viewer.",
+    "D": "A single figure readable quickly, but set against a bright landscape rather than a dark ground.",
+    "F": "It is a serene portrait with no visual flip or dark contradiction in the image or facts.",
+    "T": "No threat, violence, or uncanny danger is present; nothing is at stake.",
+    "Y": "Her direct eye contact allows addressing the viewer directly as 'you'.",
+    "S": "The facts consist entirely of generic technical explanations of oil painting methods, lacking any named narrative."
+   },
+   "character": {
+    "figure": "a woman with a subtle smile",
+    "threat": "no threat or stakes present",
+    "feeling": "mild curiosity",
+    "theme": "watcher"
    },
    "angle": null,
    "disqualified": null
@@ -4201,6 +4432,41 @@
     "threat": "the inevitability of sin and judgment",
     "feeling": "overwhelmed and curious",
     "theme": "false calm"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
+   "id": "the-last-judgment-bosch",
+   "kind": "artwork",
+   "wikipedia": "The Last Judgment (Bosch, Vienna)",
+   "person": "Hieronymus Bosch",
+   "why": "from List of paintings by Hieronymus Bosch",
+   "wikidata": "Q1387483",
+   "picture": "Hieronymus_Bosch_-_The_Last_Judgment_(Academy_of_Fine_Arts_Vienna).jpg",
+   "picture_px": 27398,
+   "score": 2,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 1,
+    "T": 0,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The painting is a wide panoramic triptych of tiny figures where no direct eye contact is made with the viewer.",
+    "D": "The composition is an extremely crowded landscape packed with dozens of small figures and complex chaotic scenes.",
+    "F": "The dark cloud of swarming insects at the top left requires explanation to realize they are falling rebel angels.",
+    "T": "Active demonic torture, grotesque monsters, and physical punishment are explicitly displayed rather than implied.",
+    "Y": "The distant bird's-eye perspective leaves the viewer outside as an observer of apocalyptic judgment.",
+    "S": "The narrative is rooted in biblical scripture and Christian tradition regarding the Fall of Angels and the Last Judgment."
+   },
+   "character": {
+    "figure": "damned souls and demons",
+    "threat": "eternal torment in hell",
+    "feeling": "overwhelmed",
+    "theme": "other"
    },
    "angle": null,
    "disqualified": null
@@ -4880,6 +5146,46 @@
    "wikipedia": "List of drawings by Hieronymus Bosch",
    "why": "Wikipedia: 7 fact sentences, picture Infernal-landscape.jpg",
    "on": "2026-12-08"
+  },
+  {
+   "wikipedia": "Saint Francis in Meditation (Zurbarán)",
+   "why": "the picture is only 735 px wide",
+   "on": "2026-12-11"
+  },
+  {
+   "wikipedia": "The Death of the Gravedigger",
+   "why": "the picture is only 880 px wide",
+   "on": "2026-12-11"
+  },
+  {
+   "wikipedia": "Princess Tarakanova (painting)",
+   "why": "the picture is only 1400 px wide",
+   "on": "2026-12-11"
+  },
+  {
+   "wikipedia": "The Caresses",
+   "why": "Wikipedia: 6 fact sentences, picture None",
+   "on": "2026-12-11"
+  },
+  {
+   "wikipedia": "The Incantation (Goya)",
+   "why": "the picture is only 500 px wide",
+   "on": "2026-12-11"
+  },
+  {
+   "wikipedia": "Pope Sylvester II",
+   "why": "the picture is only 489 px wide",
+   "on": "2026-12-11"
+  },
+  {
+   "wikipedia": "The Great Red Dragon and the Woman Clothed with the Sun",
+   "why": "the picture is only 1586 px wide",
+   "on": "2026-12-11"
+  },
+  {
+   "wikipedia": "Still life paintings from the Netherlands, 1550–1720",
+   "why": "Wikipedia: 6 fact sentences, picture A_Meat_Stall_with_the_Holy_Family_Giving_Alms_-_Pieter_Aertsen_-_Google_Cultural_Institute.jpg",
+   "on": "2026-12-11"
   }
  ]
 }
