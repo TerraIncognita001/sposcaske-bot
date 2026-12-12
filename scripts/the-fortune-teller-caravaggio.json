@@ -1,0 +1,362 @@
+{
+ "id": "the-fortune-teller-caravaggio",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "While you ___, ___.",
+ "closer": "either_or",
+ "detail": "hands",
+ "home": "girl_face",
+ "subject": {
+  "title": "The Fortune Teller",
+  "creator": "Caravaggio",
+  "year": 1594,
+  "wikidata": "Q2610675"
+ },
+ "lead": {
+  "commons": "Caravaggio_(Michelangelo_Merisi)_-_Good_Luck_-_Google_Art_Project.jpg",
+  "width_px": 3840,
+  "aspect": 1.3008,
+  "px": 3880,
+  "license": "Public domain",
+  "credit": "Caravaggio (Michelangelo Merisi) - Good Luck - Google Art Project — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Caravaggio",
+  "credit": "Portrait of Caravaggio — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "painting"
+   ]
+  },
+  {
+   "name": "girl_face",
+   "box": [
+    0.19,
+    0.19,
+    0.33,
+    0.37
+   ],
+   "words": [
+    "smile",
+    "girl",
+    "woman"
+   ]
+  },
+  {
+   "name": "boy_face",
+   "box": [
+    0.58,
+    0.18,
+    0.73,
+    0.34
+   ],
+   "words": [
+    "boy",
+    "face"
+   ]
+  },
+  {
+   "name": "hands",
+   "box": [
+    0.29,
+    0.62,
+    0.41,
+    0.75
+   ],
+   "words": [
+    "ring",
+    "fingers",
+    "palm"
+   ]
+  },
+  {
+   "name": "faces",
+   "box": [
+    0.15,
+    0.14,
+    0.77,
+    0.4
+   ],
+   "words": [
+    "eyes",
+    "gaze"
+   ]
+  },
+  {
+   "name": "hat",
+   "box": [
+    0.44,
+    0.06,
+    0.78,
+    0.34
+   ],
+   "words": [
+    "hat",
+    "feather"
+   ]
+  },
+  {
+   "name": "sword",
+   "box": [
+    0.68,
+    0.72,
+    0.87,
+    0.94
+   ],
+   "words": [
+    "sword"
+   ]
+  },
+  {
+   "name": "turban",
+   "box": [
+    0.14,
+    0.1,
+    0.33,
+    0.32
+   ],
+   "words": [
+    "turban"
+   ]
+  }
+ ],
+ "punch": "STOLEN",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "While you watch her smile, his ring is being stolen.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "smile",
+     "to": "girl_face"
+    },
+    {
+     "on": "stolen",
+     "to": "hands"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "Everyone sees a sweet flirt over a palm reading.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "flirt",
+     "to": "faces"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "He wears a feathered hat.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "hat",
+     "to": "hat"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "His hand rests on a sword.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "sword",
+     "to": "sword"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "Her fingers stroke his palm.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "fingers",
+     "to": "hands"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "Caravaggio painted it in Rome around 1594, poor and unknown.",
+   "kind": "FACT",
+   "source": 2
+  },
+  {
+   "slot": "H5",
+   "text": "Poverty made him sell it cheap.",
+   "kind": "FACT",
+   "source": 14,
+   "show": [
+    {
+     "on": "Poverty",
+     "to": "main_action"
+    }
+   ]
+  },
+  {
+   "slot": "H5",
+   "text": "Why hide a crime in a love scene?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "crime",
+     "to": "hands"
+    }
+   ]
+  },
+  {
+   "slot": "H6",
+   "text": "But look at her fingers.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "fingers",
+     "to": "hands"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "She is pulling off his ring while she strokes his hand.",
+   "kind": "FACT",
+   "source": 6,
+   "show": [
+    {
+     "on": "ring",
+     "to": "hands"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "Charmed by her beauty, he never notices.",
+   "kind": "FACT",
+   "source": 8,
+   "show": [
+    {
+     "on": "charmed",
+     "to": "boy_face"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "A poet asked who was the greater sorcerer, her or the painter.",
+   "kind": "FACT",
+   "source": 12,
+   "show": [
+    {
+     "on": "poet",
+     "to": "faces"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "It isn't a flirt.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "H8",
+   "text": "It's a trick, played on you too.",
+   "kind": "FACT",
+   "source": 9,
+   "show": [
+    {
+     "on": "trick",
+     "to": "girl_face"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So did you watch her smile, or his ring?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "smile",
+     "to": "girl_face"
+    },
+    {
+     "on": "ring",
+     "to": "hands"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Caravaggio": "kah-rah-vah-jo"
+ },
+ "meta": {
+  "title": "She takes his ring while he looks at her face",
+  "description": "The Fortune Teller, painted by Caravaggio around 1594, Musei Capitolini, Rome. A young woman reads a youth's palm and slips the ring from his finger while he gazes at her. #history #art",
+  "tags": [
+   "Caravaggio",
+   "The Fortune Teller",
+   "Musei Capitolini",
+   "Baroque",
+   "art history",
+   "palm reading"
+  ],
+  "question": "Did you watch her smile, or his ring?"
+ },
+ "sources": [
+  {
+   "claim": "It exists in two versions, both by Caravaggio, the first from c. 1594 (now in the Musei Capitolini in Rome), the second from c. 1595 (which is in the Louvre museum, Paris).",
+   "url": "https://en.wikipedia.org/wiki/The_Fortune_Teller_(Caravaggio)",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "Second version The 1594 Fortune Teller aroused considerable interest among younger artists and the more avant garde collectors of Rome, but, according to Giulio Mancini, Caravaggio's poverty forced hi",
+   "url": "https://en.wikipedia.org/wiki/The_Fortune_Teller_(Caravaggio)",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "Close inspection of the painting reveals what the young man has failed to notice: the girl appears to be removing his ring as she gently strokes his hand.",
+   "url": "https://en.wikipedia.org/wiki/The_Fortune_Teller_(Caravaggio)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "The wily Romani woman is guilty of deceit, however: her seductive smile is false, and because the young man has been charmed off his feet by her beauty, he does not notice that she has meanwhile slipp",
+   "url": "https://en.wikipedia.org/wiki/The_Fortune_Teller_(Caravaggio)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "Fai, che viva, e spirante altri / la creda.' (I don't know who is the greater sorcerer / The woman you portray / Or you who paint her.",
+   "url": "https://en.wikipedia.org/wiki/The_Fortune_Teller_(Caravaggio)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "In 1603 the poet Gaspare Murtola dedicated a madrigal to Caravaggio's Fortune Teller, in which he compares the deceit of the sensuous Romani woman with the illusionistic manner of Caravaggio, therefor",
+   "url": "https://en.wikipedia.org/wiki/The_Fortune_Teller_(Caravaggio)",
+   "note": "sentence H8"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-12"
+}

@@ -1,0 +1,108 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "painting"
+   ]
+  },
+  {
+   "name": "girl_face",
+   "box": [
+    0.19,
+    0.19,
+    0.33,
+    0.37
+   ],
+   "words": [
+    "smile",
+    "girl",
+    "woman"
+   ]
+  },
+  {
+   "name": "boy_face",
+   "box": [
+    0.58,
+    0.18,
+    0.73,
+    0.34
+   ],
+   "words": [
+    "boy",
+    "face"
+   ]
+  },
+  {
+   "name": "hands",
+   "box": [
+    0.29,
+    0.62,
+    0.41,
+    0.75
+   ],
+   "words": [
+    "ring",
+    "fingers",
+    "palm"
+   ]
+  },
+  {
+   "name": "faces",
+   "box": [
+    0.15,
+    0.14,
+    0.77,
+    0.4
+   ],
+   "words": [
+    "eyes",
+    "gaze"
+   ]
+  },
+  {
+   "name": "hat",
+   "box": [
+    0.44,
+    0.06,
+    0.78,
+    0.34
+   ],
+   "words": [
+    "hat",
+    "feather"
+   ]
+  },
+  {
+   "name": "sword",
+   "box": [
+    0.68,
+    0.72,
+    0.87,
+    0.94
+   ],
+   "words": [
+    "sword"
+   ]
+  },
+  {
+   "name": "turban",
+   "box": [
+    0.14,
+    0.1,
+    0.33,
+    0.32
+   ],
+   "words": [
+    "turban"
+   ]
+  }
+ ],
+ "summary": "A young woman in a white turban smiles as she holds the hand of a well-dressed youth in a black feathered hat and gold doublet; he looks at her pleased, his other hand on his hip by a sword hilt; her fingers rest on his palm near his ring finger."
+}
