@@ -1,0 +1,376 @@
+{
+ "id": "the-awakening-conscience-hunt",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "There's a ___ detail ...",
+ "closer": "either_or",
+ "detail": "hands",
+ "home": "woman_face",
+ "subject": {
+  "title": "The Awakening Conscience",
+  "creator": "William Holman Hunt",
+  "year": 1853,
+  "wikidata": "Q7715071"
+ },
+ "lead": {
+  "commons": "Hunt-AwakeningConscience1853.jpg",
+  "width_px": 3840,
+  "aspect": 0.7292,
+  "px": 2136,
+  "license": "Public domain",
+  "credit": "Hunt-AwakeningConscience1853 — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "William Holman Hunt",
+  "credit": "Portrait of William Holman Hunt — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "painting"
+   ]
+  },
+  {
+   "name": "woman_face",
+   "box": [
+    0.44,
+    0.14,
+    0.64,
+    0.27
+   ],
+   "words": [
+    "woman",
+    "face",
+    "eyes"
+   ]
+  },
+  {
+   "name": "hands",
+   "box": [
+    0.49,
+    0.47,
+    0.63,
+    0.56
+   ],
+   "words": [
+    "hands",
+    "finger",
+    "rings"
+   ]
+  },
+  {
+   "name": "man_face",
+   "box": [
+    0.07,
+    0.34,
+    0.26,
+    0.45
+   ],
+   "words": [
+    "man",
+    "lover",
+    "singing"
+   ]
+  },
+  {
+   "name": "couple",
+   "box": [
+    0.05,
+    0.13,
+    0.72,
+    0.58
+   ],
+   "words": [
+    "couple",
+    "lap"
+   ]
+  },
+  {
+   "name": "window",
+   "box": [
+    0.14,
+    0.13,
+    0.47,
+    0.38
+   ],
+   "words": [
+    "window",
+    "garden",
+    "mirror"
+   ]
+  },
+  {
+   "name": "piano",
+   "box": [
+    0.6,
+    0.3,
+    0.98,
+    0.56
+   ],
+   "words": [
+    "piano",
+    "song"
+   ]
+  },
+  {
+   "name": "cat",
+   "box": [
+    0.0,
+    0.68,
+    0.18,
+    0.81
+   ],
+   "words": [
+    "cat"
+   ]
+  }
+ ],
+ "punch": "TRAPPED",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "There's a small detail on her hands that shows this woman is trapped.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "hands",
+     "to": "hands"
+    },
+    {
+     "on": "woman",
+     "to": "woman_face"
+    },
+    {
+     "on": "trapped",
+     "to": "couple"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is The Awakening Conscience, painted by William Holman Hunt in 1853.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "T3",
+   "text": "Most people first see a husband and wife after a small quarrel.",
+   "kind": "READING",
+   "source": 3,
+   "show": [
+    {
+     "on": "husband",
+     "to": "man_face"
+    },
+    {
+     "on": "wife",
+     "to": "woman_face"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "She rises from his lap and stares toward the window.",
+   "kind": "FACT",
+   "source": 1,
+   "show": [
+    {
+     "on": "lap",
+     "to": "couple"
+    },
+    {
+     "on": "window",
+     "to": "window"
+    }
+   ]
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "A song sits open on the piano, and he is still singing.",
+   "kind": "LOOK",
+   "source": 20,
+   "show": [
+    {
+     "on": "piano",
+     "to": "piano"
+    },
+    {
+     "on": "singing",
+     "to": "man_face"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at her hands.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "hands",
+     "to": "hands"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "There are rings on every finger but one.",
+   "kind": "FACT",
+   "source": 4,
+   "show": [
+    {
+     "on": "rings",
+     "to": "hands"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to John Ruskin, not one object in this room fails to become tragic once it is read rightly.",
+   "kind": "FACT",
+   "source": 33,
+   "show": [
+    {
+     "on": "object",
+     "to": "piano"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "Her wedding finger is bare, so she is his mistress, not his wife.",
+   "kind": "FACT",
+   "source": 3,
+   "show": [
+    {
+     "on": "finger",
+     "to": "hands"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "Hunt even hired a room where men kept their mistresses, to paint it true.",
+   "kind": "FACT",
+   "source": 34,
+   "show": [
+    {
+     "on": "room",
+     "to": "window"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "She isn't a wife after a quarrel.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "wife",
+     "to": "woman_face"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "She's a kept woman, waking up.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "woman",
+     "to": "woman_face"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So is she only startled, or seeing the cage she lives in?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "cage",
+     "to": "couple"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Ruskin": "rus-kin"
+ },
+ "meta": {
+  "title": "Look at the one finger with no ring on it",
+  "description": "The Awakening Conscience, painted by William Holman Hunt in 1853, Tate Britain, London. A woman rises from a man's lap; rings on every finger but the wedding finger. #history #art",
+  "tags": [
+   "William Holman Hunt",
+   "The Awakening Conscience",
+   "Pre-Raphaelite",
+   "Tate Britain",
+   "John Ruskin",
+   "art history",
+   "Victorian"
+  ],
+  "question": "Only startled, or seeing the cage she lives in?"
+ },
+ "sources": [
+  {
+   "claim": "The Awakening Conscience (1853) is an oil-on-canvas painting by the English artist William Holman Hunt, one of the founders of the Pre-Raphaelite Brotherhood, which depicts a woman rising from her pos",
+   "url": "https://en.wikipedia.org/wiki/The_Awakening_Conscience",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "Subject matter Initially, the painting appears to depict a momentary disagreement between husband and wife, but the title and a host of symbols within the painting make it clear that this is a mistres",
+   "url": "https://en.wikipedia.org/wiki/The_Awakening_Conscience",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "The Awakening Conscience (1853) is an oil-on-canvas painting by the English artist William Holman Hunt, one of the founders of the Pre-Raphaelite Brotherhood, which depicts a woman rising from her pos",
+   "url": "https://en.wikipedia.org/wiki/The_Awakening_Conscience",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "He eventually settled on the idea that the girl's companion could be singing a song that suddenly reminded her of her former life and thereby act as the unknowing catalyst for her epiphany.",
+   "url": "https://en.wikipedia.org/wiki/The_Awakening_Conscience",
+   "note": "sentence T4"
+  },
+  {
+   "claim": "The woman's clasped hands provide a focal point and the position of her left hand emphasizes the absence of a wedding ring, although rings are worn on every other finger.",
+   "url": "https://en.wikipedia.org/wiki/The_Awakening_Conscience",
+   "note": "sentence T6"
+  },
+  {
+   "claim": "In an 1854 letter to The Times defending the work, he claimed that there is \"not a single object in all that room...but it becomes tragical if read rightly\".",
+   "url": "https://en.wikipedia.org/wiki/The_Awakening_Conscience",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "Subject matter Initially, the painting appears to depict a momentary disagreement between husband and wife, but the title and a host of symbols within the painting make it clear that this is a mistres",
+   "url": "https://en.wikipedia.org/wiki/The_Awakening_Conscience",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "He was struck by both the stark realism of the room — Hunt had hired a room in a \"maison de convenance\" (where lovers would take their mistresses) in order to capture the feeling — and the symbolic ov",
+   "url": "https://en.wikipedia.org/wiki/The_Awakening_Conscience",
+   "note": "sentence T7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-12"
+}
