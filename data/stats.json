@@ -4667,7 +4667,7 @@
     }
    },
    "hook": "This painting may hide the loneliest feeling ever given to a creature built like a god.",
-   "views": 218,
+   "views": 219,
    "likes": 10,
    "comments": 1,
    "score": 12.32,
@@ -16212,7 +16212,7 @@
     }
    },
    "hook": "He was the prince of art in Munich, and then he was forgotten.",
-   "views": 564,
+   "views": 565,
    "likes": 19,
    "comments": 2,
    "score": 11.85,
@@ -21296,8 +21296,8 @@
    "views": 148,
    "likes": 6,
    "comments": 1,
-   "score": 8.78,
-   "a_views": 150,
+   "score": 8.86,
+   "a_views": 148,
    "a_engagedViews": 59,
    "a_averageViewPercentage": 46.64,
    "a_averageViewDuration": 22,
@@ -21705,7 +21705,7 @@
      0.186
     ]
    ],
-   "stay": 0.393,
+   "stay": 0.399,
    "drops": [
     {
      "t": 3.8,
@@ -21758,14 +21758,14 @@
    "views": 1081,
    "likes": 27,
    "comments": 2,
-   "score": 11.58,
-   "a_views": 1088,
-   "a_engagedViews": 513,
-   "a_averageViewPercentage": 74.65,
+   "score": 11.6,
+   "a_views": 1079,
+   "a_engagedViews": 511,
+   "a_averageViewPercentage": 74.54,
    "a_averageViewDuration": 45,
    "a_shares": 1,
    "a_subscribersGained": 0,
-   "stay": 0.472,
+   "stay": 0.474,
    "curve": [
     [
      0.01,
@@ -22217,7 +22217,7 @@
     }
    },
    "hook": "The detail most people miss is that this glow is urine.",
-   "views": 389,
+   "views": 388,
    "likes": 7,
    "comments": 1,
    "score": 10.04,
@@ -22230,43 +22230,43 @@
    "curve": [
     [
      0.01,
-     1.25
+     1.252
     ],
     [
      0.02,
-     1.19
+     1.192
     ],
     [
      0.03,
-     1.143
+     1.144
     ],
     [
      0.04,
-     1.125
+     1.126
     ],
     [
      0.05,
-     1.107
+     1.108
     ],
     [
      0.06,
-     1.107
+     1.108
     ],
     [
      0.07,
-     1.095
+     1.096
     ],
     [
      0.08,
-     1.089
+     1.09
     ],
     [
      0.09,
-     1.083
+     1.084
     ],
     [
      0.1,
-     1.065
+     1.066
     ],
     [
      0.11,
@@ -22290,356 +22290,356 @@
     ],
     [
      0.16,
-     0.923
+     0.922
     ],
     [
      0.17,
-     0.899
+     0.898
     ],
     [
      0.18,
-     0.863
+     0.868
     ],
     [
      0.19,
-     0.851
+     0.856
     ],
     [
      0.2,
-     0.839
+     0.844
     ],
     [
      0.21,
-     0.839
+     0.844
     ],
     [
      0.22,
-     0.821
+     0.826
     ],
     [
      0.23,
-     0.774
+     0.778
     ],
     [
      0.24,
-     0.738
+     0.743
     ],
     [
      0.25,
-     0.72
+     0.725
     ],
     [
      0.26,
-     0.72
+     0.725
     ],
     [
      0.27,
-     0.714
+     0.719
     ],
     [
      0.28,
-     0.714
+     0.719
     ],
     [
      0.29,
-     0.702
+     0.707
     ],
     [
      0.3,
-     0.702
+     0.707
     ],
     [
      0.31,
-     0.696
+     0.701
     ],
     [
      0.32,
-     0.691
+     0.695
     ],
     [
      0.33,
-     0.684
+     0.689
     ],
     [
      0.34,
-     0.679
+     0.683
     ],
     [
      0.35,
-     0.667
+     0.671
     ],
     [
      0.36,
-     0.649
+     0.653
     ],
     [
      0.37,
-     0.631
+     0.635
     ],
     [
      0.38,
-     0.607
+     0.611
     ],
     [
      0.39,
-     0.595
+     0.599
     ],
     [
      0.4,
-     0.571
+     0.575
     ],
     [
      0.41,
-     0.559
+     0.563
     ],
     [
      0.42,
-     0.548
+     0.551
     ],
     [
      0.43,
-     0.548
+     0.551
     ],
     [
      0.44,
-     0.548
+     0.551
     ],
     [
      0.45,
-     0.548
+     0.551
     ],
     [
      0.46,
-     0.548
+     0.551
     ],
     [
      0.47,
-     0.536
+     0.539
     ],
     [
      0.48,
-     0.512
+     0.515
     ],
     [
      0.49,
-     0.5
+     0.503
     ],
     [
      0.5,
-     0.488
+     0.491
     ],
     [
      0.51,
-     0.482
+     0.485
     ],
     [
      0.52,
-     0.488
+     0.491
     ],
     [
      0.53,
-     0.482
+     0.485
     ],
     [
      0.54,
-     0.482
+     0.485
     ],
     [
      0.55,
-     0.482
+     0.485
     ],
     [
      0.56,
-     0.476
+     0.479
     ],
     [
      0.57,
-     0.476
+     0.479
     ],
     [
      0.58,
-     0.464
+     0.467
     ],
     [
      0.59,
-     0.464
+     0.467
     ],
     [
      0.6,
-     0.452
+     0.455
     ],
     [
      0.61,
-     0.435
+     0.437
     ],
     [
      0.62,
-     0.435
+     0.437
     ],
     [
      0.63,
-     0.435
+     0.437
     ],
     [
      0.64,
-     0.435
+     0.437
     ],
     [
      0.65,
-     0.429
+     0.431
     ],
     [
      0.66,
-     0.405
+     0.407
     ],
     [
      0.67,
-     0.405
+     0.407
     ],
     [
      0.68,
-     0.405
+     0.407
     ],
     [
      0.69,
-     0.405
+     0.407
     ],
     [
      0.7,
-     0.399
+     0.401
     ],
     [
      0.71,
-     0.399
+     0.401
     ],
     [
      0.72,
-     0.393
+     0.395
     ],
     [
      0.73,
-     0.393
+     0.395
     ],
     [
      0.74,
-     0.393
+     0.395
     ],
     [
      0.75,
-     0.393
+     0.395
     ],
     [
      0.76,
-     0.393
+     0.395
     ],
     [
      0.77,
-     0.393
+     0.395
     ],
     [
      0.78,
-     0.393
+     0.395
     ],
     [
      0.79,
-     0.387
+     0.389
     ],
     [
      0.8,
-     0.381
+     0.383
     ],
     [
      0.81,
-     0.369
+     0.371
     ],
     [
      0.82,
-     0.369
+     0.371
     ],
     [
      0.83,
-     0.363
+     0.365
     ],
     [
      0.84,
-     0.363
+     0.365
     ],
     [
      0.85,
-     0.363
+     0.365
     ],
     [
      0.86,
-     0.363
+     0.365
     ],
     [
      0.87,
-     0.357
+     0.359
     ],
     [
      0.88,
-     0.351
+     0.353
     ],
     [
      0.89,
-     0.351
+     0.353
     ],
     [
      0.9,
-     0.345
+     0.347
     ],
     [
      0.91,
-     0.339
+     0.341
     ],
     [
      0.92,
-     0.327
+     0.329
     ],
     [
      0.93,
-     0.327
+     0.329
     ],
     [
      0.94,
-     0.327
+     0.329
     ],
     [
      0.95,
-     0.327
+     0.329
     ],
     [
      0.96,
-     0.309
+     0.311
     ],
     [
      0.97,
-     0.298
+     0.299
     ],
     [
      0.98,
-     0.286
+     0.287
     ],
     [
      0.99,
-     0.28
+     0.281
     ],
     [
      1,
-     0.28
+     0.281
     ]
    ],
    "stay": 0.43,
    "drops": [
     {
-     "t": 7.1,
+     "t": 5.1,
      "lost": 3.6,
-     "beat": "loop",
-     "say": "It looks like a holy man kneeling"
+     "beat": "hook",
+     "say": "is that this glow is urine."
     },
     {
      "t": 8.1,
-     "lost": 6.0,
+     "lost": 5.4,
      "beat": "loop",
      "say": "It looks like a holy man kneeling"
     },
@@ -22756,7 +22756,7 @@
     }
    },
    "hook": "Her eyes are wide open, and she is fast asleep.",
-   "views": 98,
+   "views": 102,
    "likes": 1,
    "comments": 1,
    "score": 8.05,
@@ -22796,10 +22796,10 @@
     }
    },
    "hook": "This man was sure he was dying, and he painted the moment he was saved.",
-   "views": 31,
+   "views": 36,
    "likes": 1,
    "comments": 1,
-   "score": 3.58
+   "score": 3.73
   },
   "X9GSl7LwNbc": {
    "story": "the-denial-of-saint-peter-caravaggio",
@@ -22862,12 +22862,45 @@
     }
    },
    "hook": "Something about this sleeping lamb feels wrong, and it's because its legs are bound.",
-   "views": 8,
+   "views": 11,
    "likes": 0,
    "comments": 1,
-   "score": 2.28
+   "score": 2.57
+  },
+  "a7Hv6W7xa6U": {
+   "story": "la-belle-dame-sans-merci-waterhouse",
+   "slot": "E2026-12-12#2",
+   "title": "The knight who looked up and was lost",
+   "publish_at": "2026-12-12T02:00:00Z",
+   "seconds": 43.5,
+   "f": {
+    "kind": "artwork",
+    "form": "hold",
+    "hook_frame": "he_she",
+    "punch": "TRAP",
+    "closer": "either_or",
+    "title_pattern": "who",
+    "theme": "innocence in danger",
+    "century": "20th",
+    "length": "under 60 s",
+    "writer": "claude",
+    "judge": 7,
+    "judge_scores": {
+     "G": 1,
+     "D": 1,
+     "F": 1,
+     "T": 2,
+     "Y": 1,
+     "S": 1
+    }
+   },
+   "hook": "He looks up at her face, and walks straight into the trap.",
+   "views": 20,
+   "likes": 0,
+   "comments": 1,
+   "score": 3.13
   }
  },
- "read_at": "2026-12-11T21:22:49Z",
+ "read_at": "2026-12-12T05:46:11Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }
