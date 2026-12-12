@@ -1,0 +1,167 @@
+{
+ "total": 58.62857142857144,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.54,
+   "beat": "hook",
+   "say": "There's a small detail on her hands"
+  },
+  {
+   "t0": 3.54,
+   "t1": 5.36,
+   "beat": "hook",
+   "say": "that shows this woman is trapped."
+  },
+  {
+   "t0": 6.01,
+   "t1": 8.03,
+   "beat": "ident",
+   "say": "This is The Awakening Conscience,"
+  },
+  {
+   "t0": 8.25,
+   "t1": 11.49,
+   "beat": "ident",
+   "say": "painted by William Holman Hunt in 1853."
+  },
+  {
+   "t0": 12.09,
+   "t1": 14.17,
+   "beat": "usual",
+   "say": "Most people first see a husband"
+  },
+  {
+   "t0": 14.17,
+   "t1": 15.6,
+   "beat": "usual",
+   "say": "and wife after a small quarrel."
+  },
+  {
+   "t0": 16.2,
+   "t1": 17.79,
+   "beat": "usual",
+   "say": "She rises from his lap"
+  },
+  {
+   "t0": 17.79,
+   "t1": 19.09,
+   "beat": "usual",
+   "say": "and stares toward the window."
+  },
+  {
+   "t0": 19.69,
+   "t1": 21.44,
+   "beat": "seems",
+   "say": "And the picture seems to agree."
+  },
+  {
+   "t0": 22.04,
+   "t1": 24.23,
+   "beat": "seems",
+   "say": "A song sits open on the piano,"
+  },
+  {
+   "t0": 24.45,
+   "t1": 25.83,
+   "beat": "seems",
+   "say": "and he is still singing."
+  },
+  {
+   "t0": 26.43,
+   "t1": 27.74,
+   "beat": "turn",
+   "say": "But look at her hands."
+  },
+  {
+   "t0": 28.34,
+   "t1": 30.69,
+   "beat": "detail",
+   "say": "There are rings on every finger but one."
+  },
+  {
+   "t0": 31.29,
+   "t1": 33.15,
+   "beat": "fact",
+   "say": "According to John Ruskin,"
+  },
+  {
+   "t0": 33.37,
+   "t1": 34.32,
+   "beat": "fact",
+   "say": "not one object"
+  },
+  {
+   "t0": 34.32,
+   "t1": 36.63,
+   "beat": "fact",
+   "say": "in this room fails to become tragic once"
+  },
+  {
+   "t0": 36.63,
+   "t1": 38.14,
+   "beat": "fact",
+   "say": "it is read rightly."
+  },
+  {
+   "t0": 38.74,
+   "t1": 40.49,
+   "beat": "fact",
+   "say": "Her wedding finger is bare,"
+  },
+  {
+   "t0": 40.71,
+   "t1": 42.22,
+   "beat": "fact",
+   "say": "so she is his mistress,"
+  },
+  {
+   "t0": 42.44,
+   "t1": 43.4,
+   "beat": "fact",
+   "say": "not his wife."
+  },
+  {
+   "t0": 44.0,
+   "t1": 45.42,
+   "beat": "fact",
+   "say": "Hunt even hired a room"
+  },
+  {
+   "t0": 45.42,
+   "t1": 47.19,
+   "beat": "fact",
+   "say": "where men kept their mistresses,"
+  },
+  {
+   "t0": 47.41,
+   "t1": 48.69,
+   "beat": "fact",
+   "say": "to paint it true."
+  },
+  {
+   "t0": 49.29,
+   "t1": 51.2,
+   "beat": "flip",
+   "say": "She isn't a wife after a quarrel."
+  },
+  {
+   "t0": 51.8,
+   "t1": 53.66,
+   "beat": "flip",
+   "say": "She's a kept woman, waking up."
+  },
+  {
+   "t0": 54.46,
+   "t1": 56.1,
+   "beat": "question",
+   "say": "So is she only startled,"
+  },
+  {
+   "t0": 56.32,
+   "t1": 58.28,
+   "beat": "question",
+   "say": "or seeing the cage she lives in?"
+  }
+ ]
+}

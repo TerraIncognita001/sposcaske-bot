@@ -513,14 +513,14 @@
    "views": 161,
    "likes": 11,
    "comments": 1,
-   "score": 11.69,
-   "a_views": 160,
-   "a_engagedViews": 90,
-   "a_averageViewPercentage": 55.76,
+   "score": 11.74,
+   "a_views": 161,
+   "a_engagedViews": 91,
+   "a_averageViewPercentage": 56.24,
    "a_averageViewDuration": 34,
    "a_shares": 0,
    "a_subscribersGained": 0,
-   "stay": 0.562,
+   "stay": 0.565,
    "curve": [
     [
      0.01,
@@ -9288,8 +9288,8 @@
    "views": 373,
    "likes": 7,
    "comments": 1,
-   "score": 10.59,
-   "a_views": 372,
+   "score": 10.57,
+   "a_views": 373,
    "a_engagedViews": 174,
    "a_averageViewPercentage": 55.720000000000006,
    "a_averageViewDuration": 29,
@@ -9697,7 +9697,7 @@
      0.286
     ]
    ],
-   "stay": 0.468,
+   "stay": 0.466,
    "drops": [
     {
      "t": 4.7,
@@ -10210,8 +10210,8 @@
    "views": 501,
    "likes": 16,
    "comments": 1,
-   "score": 11.23,
-   "a_views": 500,
+   "score": 11.21,
+   "a_views": 501,
    "a_engagedViews": 251,
    "a_averageViewPercentage": 52.31,
    "a_averageViewDuration": 27,
@@ -10619,7 +10619,7 @@
      0.257
     ]
    ],
-   "stay": 0.502,
+   "stay": 0.501,
    "drops": [
     {
      "t": 4.2,
@@ -13906,10 +13906,10 @@
    "views": 610,
    "likes": 11,
    "comments": 1,
-   "score": 10.69,
-   "a_views": 609,
-   "a_engagedViews": 270,
-   "a_averageViewPercentage": 60.94,
+   "score": 10.7,
+   "a_views": 610,
+   "a_engagedViews": 271,
+   "a_averageViewPercentage": 60.99,
    "a_averageViewDuration": 29,
    "a_shares": 0,
    "a_subscribersGained": 1,
@@ -14315,7 +14315,7 @@
      0.348
     ]
    ],
-   "stay": 0.443,
+   "stay": 0.444,
    "drops": [
     {
      "t": 3.9,
@@ -16215,14 +16215,14 @@
    "views": 565,
    "likes": 19,
    "comments": 2,
-   "score": 11.85,
-   "a_views": 562,
+   "score": 11.82,
+   "a_views": 564,
    "a_engagedViews": 284,
    "a_averageViewPercentage": 49.03,
    "a_averageViewDuration": 28,
    "a_shares": 0,
    "a_subscribersGained": 4,
-   "stay": 0.505,
+   "stay": 0.504,
    "curve": [
     [
      0.01,
@@ -16676,8 +16676,8 @@
    "views": 1010,
    "likes": 22,
    "comments": 2,
-   "score": 10.63,
-   "a_views": 1008,
+   "score": 10.61,
+   "a_views": 1010,
    "a_engagedViews": 418,
    "a_averageViewPercentage": 70.92,
    "a_averageViewDuration": 34,
@@ -17085,7 +17085,7 @@
      0.468
     ]
    ],
-   "stay": 0.415,
+   "stay": 0.414,
    "drops": [
     {
      "t": 4.3,
@@ -18059,8 +18059,8 @@
     }
    },
    "hook": "Why does only one face in this swarm of demons stay calm?",
-   "views": 1033,
-   "likes": 24,
+   "views": 1034,
+   "likes": 25,
    "comments": 1,
    "score": 12.58,
    "a_views": 1033,
@@ -18986,8 +18986,8 @@
    "views": 1089,
    "likes": 39,
    "comments": 2,
-   "score": 10.56,
-   "a_views": 1088,
+   "score": 10.55,
+   "a_views": 1089,
    "a_engagedViews": 479,
    "a_averageViewPercentage": 48.62,
    "a_averageViewDuration": 29,
@@ -19910,8 +19910,8 @@
    "views": 478,
    "likes": 27,
    "comments": 1,
-   "score": 10.13,
-   "a_views": 477,
+   "score": 10.12,
+   "a_views": 478,
    "a_engagedViews": 201,
    "a_averageViewPercentage": 53.53,
    "a_averageViewDuration": 32,
@@ -21758,10 +21758,10 @@
    "views": 1081,
    "likes": 27,
    "comments": 2,
-   "score": 11.6,
-   "a_views": 1079,
-   "a_engagedViews": 511,
-   "a_averageViewPercentage": 74.54,
+   "score": 11.61,
+   "a_views": 1080,
+   "a_engagedViews": 512,
+   "a_averageViewPercentage": 74.56,
    "a_averageViewDuration": 45,
    "a_shares": 1,
    "a_subscribersGained": 0,
@@ -21769,47 +21769,47 @@
    "curve": [
     [
      0.01,
-     1.5
+     1.483
     ],
     [
      0.02,
-     1.464
+     1.448
     ],
     [
      0.03,
-     1.357
+     1.345
     ],
     [
      0.04,
-     1.25
+     1.241
     ],
     [
      0.05,
-     1.214
+     1.207
     ],
     [
      0.06,
-     1.107
+     1.103
     ],
     [
      0.07,
-     1.071
+     1.069
     ],
     [
      0.08,
-     1.071
+     1.069
     ],
     [
      0.09,
-     1.036
+     1.034
     ],
     [
      0.1,
-     1.036
+     1.034
     ],
     [
      0.11,
-     1.036
+     1.034
     ],
     [
      0.12,
@@ -21817,375 +21817,375 @@
     ],
     [
      0.13,
-     0.964
+     0.966
     ],
     [
      0.14,
-     0.964
+     0.966
     ],
     [
      0.15,
-     0.964
+     0.966
     ],
     [
      0.16,
-     0.929
+     0.931
     ],
     [
      0.17,
-     0.929
+     0.931
     ],
     [
      0.18,
-     0.929
+     0.931
     ],
     [
      0.19,
-     0.929
+     0.931
     ],
     [
      0.2,
-     0.857
+     0.862
     ],
     [
      0.21,
-     0.857
+     0.862
     ],
     [
      0.22,
-     0.821
+     0.828
     ],
     [
      0.23,
-     0.821
+     0.828
     ],
     [
      0.24,
-     0.786
+     0.793
     ],
     [
      0.25,
-     0.786
+     0.793
     ],
     [
      0.26,
-     0.786
+     0.793
     ],
     [
      0.27,
-     0.786
+     0.793
     ],
     [
      0.28,
-     0.75
+     0.759
     ],
     [
      0.29,
-     0.75
+     0.759
     ],
     [
      0.3,
-     0.75
+     0.759
     ],
     [
      0.31,
-     0.75
+     0.759
     ],
     [
      0.32,
-     0.75
+     0.759
     ],
     [
      0.33,
-     0.75
+     0.759
     ],
     [
      0.34,
-     0.75
+     0.759
     ],
     [
      0.35,
-     0.75
+     0.759
     ],
     [
      0.36,
-     0.75
+     0.759
     ],
     [
      0.37,
-     0.75
+     0.759
     ],
     [
      0.38,
-     0.75
+     0.759
     ],
     [
      0.39,
-     0.75
+     0.759
     ],
     [
      0.4,
-     0.75
+     0.759
     ],
     [
      0.41,
-     0.75
+     0.759
     ],
     [
      0.42,
-     0.75
+     0.759
     ],
     [
      0.43,
-     0.75
+     0.759
     ],
     [
      0.44,
-     0.75
+     0.759
     ],
     [
      0.45,
-     0.75
+     0.759
     ],
     [
      0.46,
-     0.75
+     0.759
     ],
     [
      0.47,
-     0.75
+     0.759
     ],
     [
      0.48,
-     0.75
+     0.759
     ],
     [
      0.49,
-     0.75
+     0.759
     ],
     [
      0.5,
-     0.75
+     0.759
     ],
     [
      0.51,
-     0.75
+     0.759
     ],
     [
      0.52,
-     0.75
+     0.759
     ],
     [
      0.53,
-     0.75
+     0.759
     ],
     [
      0.54,
-     0.75
+     0.759
     ],
     [
      0.55,
-     0.75
+     0.759
     ],
     [
      0.56,
-     0.75
+     0.759
     ],
     [
      0.57,
-     0.75
+     0.759
     ],
     [
      0.58,
-     0.75
+     0.759
     ],
     [
      0.59,
-     0.75
+     0.759
     ],
     [
      0.6,
-     0.75
+     0.759
     ],
     [
      0.61,
-     0.75
+     0.759
     ],
     [
      0.62,
-     0.75
+     0.759
     ],
     [
      0.63,
-     0.75
+     0.759
     ],
     [
      0.64,
-     0.75
+     0.759
     ],
     [
      0.65,
-     0.75
+     0.759
     ],
     [
      0.66,
-     0.75
+     0.759
     ],
     [
      0.67,
-     0.75
+     0.759
     ],
     [
      0.68,
-     0.75
+     0.759
     ],
     [
      0.69,
-     0.75
+     0.759
     ],
     [
      0.7,
-     0.75
+     0.759
     ],
     [
      0.71,
-     0.75
+     0.759
     ],
     [
      0.72,
-     0.75
+     0.759
     ],
     [
      0.73,
-     0.75
+     0.759
     ],
     [
      0.74,
-     0.75
+     0.759
     ],
     [
      0.75,
-     0.714
+     0.724
     ],
     [
      0.76,
-     0.714
+     0.724
     ],
     [
      0.77,
-     0.714
+     0.724
     ],
     [
      0.78,
-     0.714
+     0.724
     ],
     [
      0.79,
-     0.714
+     0.724
     ],
     [
      0.8,
-     0.714
+     0.724
     ],
     [
      0.81,
-     0.714
+     0.69
     ],
     [
      0.82,
-     0.714
+     0.69
     ],
     [
      0.83,
-     0.714
+     0.69
     ],
     [
      0.84,
-     0.679
+     0.655
     ],
     [
      0.85,
-     0.679
+     0.655
     ],
     [
      0.86,
-     0.679
+     0.655
     ],
     [
      0.87,
-     0.679
+     0.655
     ],
     [
      0.88,
-     0.643
+     0.621
     ],
     [
      0.89,
-     0.643
+     0.621
     ],
     [
      0.9,
-     0.643
+     0.621
     ],
     [
      0.91,
-     0.643
+     0.621
     ],
     [
      0.92,
-     0.643
+     0.621
     ],
     [
      0.93,
-     0.643
+     0.621
     ],
     [
      0.94,
-     0.643
+     0.621
     ],
     [
      0.95,
-     0.643
+     0.621
     ],
     [
      0.96,
-     0.607
+     0.586
     ],
     [
      0.97,
-     0.607
+     0.586
     ],
     [
      0.98,
-     0.571
+     0.552
     ],
     [
      0.99,
-     0.571
+     0.552
     ],
     [
      1,
-     0.536
+     0.517
     ]
    ],
    "drops": [
     {
+     "t": 4.8,
+     "lost": 3.5,
+     "beat": "hook",
+     "say": "and it is aimed at the pope."
+    },
+    {
      "t": 6.6,
-     "lost": 7.2,
+     "lost": 6.8,
      "beat": "ident",
      "say": "This is Christ Crowned with Thorns,"
     },
     {
      "t": 11.4,
-     "lost": 7.2,
+     "lost": 6.9,
      "beat": "ident",
      "say": "painted by Hieronymus Bosch around 1510."
-    },
-    {
-     "t": 12.6,
-     "lost": 3.6,
-     "beat": "usual",
-     "say": "Most people see Christ, calm,"
     }
    ]
   },
@@ -22759,14 +22759,436 @@
    "views": 102,
    "likes": 1,
    "comments": 1,
-   "score": 8.05,
-   "a_views": 62,
-   "a_engagedViews": 24,
-   "a_averageViewPercentage": 35.69,
-   "a_averageViewDuration": 17,
+   "score": 8.07,
+   "a_views": 98,
+   "a_engagedViews": 36,
+   "a_averageViewPercentage": 42.35,
+   "a_averageViewDuration": 20,
    "a_shares": 0,
    "a_subscribersGained": 0,
-   "stay": 0.387
+   "stay": 0.367,
+   "curve": [
+    [
+     0.01,
+     1.25
+    ],
+    [
+     0.02,
+     1.25
+    ],
+    [
+     0.03,
+     1.167
+    ],
+    [
+     0.04,
+     1.083
+    ],
+    [
+     0.05,
+     1
+    ],
+    [
+     0.06,
+     1
+    ],
+    [
+     0.07,
+     1
+    ],
+    [
+     0.08,
+     1
+    ],
+    [
+     0.09,
+     1
+    ],
+    [
+     0.1,
+     1
+    ],
+    [
+     0.11,
+     1
+    ],
+    [
+     0.12,
+     1
+    ],
+    [
+     0.13,
+     0.917
+    ],
+    [
+     0.14,
+     0.833
+    ],
+    [
+     0.15,
+     0.833
+    ],
+    [
+     0.16,
+     0.833
+    ],
+    [
+     0.17,
+     0.833
+    ],
+    [
+     0.18,
+     0.833
+    ],
+    [
+     0.19,
+     0.667
+    ],
+    [
+     0.2,
+     0.667
+    ],
+    [
+     0.21,
+     0.667
+    ],
+    [
+     0.22,
+     0.583
+    ],
+    [
+     0.23,
+     0.583
+    ],
+    [
+     0.24,
+     0.583
+    ],
+    [
+     0.25,
+     0.583
+    ],
+    [
+     0.26,
+     0.583
+    ],
+    [
+     0.27,
+     0.583
+    ],
+    [
+     0.28,
+     0.583
+    ],
+    [
+     0.29,
+     0.583
+    ],
+    [
+     0.3,
+     0.583
+    ],
+    [
+     0.31,
+     0.583
+    ],
+    [
+     0.32,
+     0.583
+    ],
+    [
+     0.33,
+     0.583
+    ],
+    [
+     0.34,
+     0.583
+    ],
+    [
+     0.35,
+     0.583
+    ],
+    [
+     0.36,
+     0.583
+    ],
+    [
+     0.37,
+     0.583
+    ],
+    [
+     0.38,
+     0.583
+    ],
+    [
+     0.39,
+     0.583
+    ],
+    [
+     0.4,
+     0.583
+    ],
+    [
+     0.41,
+     0.583
+    ],
+    [
+     0.42,
+     0.583
+    ],
+    [
+     0.43,
+     0.583
+    ],
+    [
+     0.44,
+     0.583
+    ],
+    [
+     0.45,
+     0.583
+    ],
+    [
+     0.46,
+     0.583
+    ],
+    [
+     0.47,
+     0.583
+    ],
+    [
+     0.48,
+     0.583
+    ],
+    [
+     0.49,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.51,
+     0.5
+    ],
+    [
+     0.52,
+     0.5
+    ],
+    [
+     0.53,
+     0.5
+    ],
+    [
+     0.54,
+     0.5
+    ],
+    [
+     0.55,
+     0.5
+    ],
+    [
+     0.56,
+     0.5
+    ],
+    [
+     0.57,
+     0.5
+    ],
+    [
+     0.58,
+     0.5
+    ],
+    [
+     0.59,
+     0.5
+    ],
+    [
+     0.6,
+     0.5
+    ],
+    [
+     0.61,
+     0.5
+    ],
+    [
+     0.62,
+     0.5
+    ],
+    [
+     0.63,
+     0.5
+    ],
+    [
+     0.64,
+     0.5
+    ],
+    [
+     0.65,
+     0.5
+    ],
+    [
+     0.66,
+     0.5
+    ],
+    [
+     0.67,
+     0.5
+    ],
+    [
+     0.68,
+     0.5
+    ],
+    [
+     0.69,
+     0.5
+    ],
+    [
+     0.7,
+     0.5
+    ],
+    [
+     0.71,
+     0.5
+    ],
+    [
+     0.72,
+     0.5
+    ],
+    [
+     0.73,
+     0.5
+    ],
+    [
+     0.74,
+     0.5
+    ],
+    [
+     0.75,
+     0.5
+    ],
+    [
+     0.76,
+     0.5
+    ],
+    [
+     0.77,
+     0.417
+    ],
+    [
+     0.78,
+     0.417
+    ],
+    [
+     0.79,
+     0.417
+    ],
+    [
+     0.8,
+     0.417
+    ],
+    [
+     0.81,
+     0.417
+    ],
+    [
+     0.82,
+     0.417
+    ],
+    [
+     0.83,
+     0.333
+    ],
+    [
+     0.84,
+     0.333
+    ],
+    [
+     0.85,
+     0.333
+    ],
+    [
+     0.86,
+     0.25
+    ],
+    [
+     0.87,
+     0.25
+    ],
+    [
+     0.88,
+     0.25
+    ],
+    [
+     0.89,
+     0.25
+    ],
+    [
+     0.9,
+     0.25
+    ],
+    [
+     0.91,
+     0.25
+    ],
+    [
+     0.92,
+     0.25
+    ],
+    [
+     0.93,
+     0.25
+    ],
+    [
+     0.94,
+     0.25
+    ],
+    [
+     0.95,
+     0.25
+    ],
+    [
+     0.96,
+     0.25
+    ],
+    [
+     0.97,
+     0.25
+    ],
+    [
+     0.98,
+     0.25
+    ],
+    [
+     0.99,
+     0.25
+    ],
+    [
+     1,
+     0.25
+    ]
+   ],
+   "drops": [
+    {
+     "t": 5.7,
+     "lost": 16.7,
+     "beat": "hook",
+     "say": "and she is fast asleep."
+    },
+    {
+     "t": 8.5,
+     "lost": 16.6,
+     "beat": "loop",
+     "say": "from something in the dark."
+    },
+    {
+     "t": 10.0,
+     "lost": 8.4,
+     "beat": "tour",
+     "say": "A burning candle."
+    }
+   ]
   },
   "g-KmR6skaTo": {
    "story": "self-portrait-with-dr-arrieta-goya",
@@ -22796,10 +23218,16 @@
     }
    },
    "hook": "This man was sure he was dying, and he painted the moment he was saved.",
-   "views": 36,
+   "views": 48,
    "likes": 1,
    "comments": 1,
-   "score": 3.73
+   "score": 4.01,
+   "a_views": 15,
+   "a_engagedViews": 6,
+   "a_averageViewPercentage": 29.99,
+   "a_averageViewDuration": 17,
+   "a_shares": 0,
+   "a_subscribersGained": 0
   },
   "X9GSl7LwNbc": {
    "story": "the-denial-of-saint-peter-caravaggio",
@@ -22829,10 +23257,17 @@
     }
    },
    "hook": "Just look at his fingers, pressed to his chest in denial.",
-   "views": 119,
+   "views": 122,
    "likes": 3,
    "comments": 1,
-   "score": 4.97
+   "score": 8.38,
+   "a_views": 62,
+   "a_engagedViews": 25,
+   "a_averageViewPercentage": 39.5,
+   "a_averageViewDuration": 19,
+   "a_shares": 0,
+   "a_subscribersGained": 0,
+   "stay": 0.403
   },
   "ttLQ9Bqj59k": {
    "story": "agnus-dei-zurbarn",
@@ -22862,10 +23297,10 @@
     }
    },
    "hook": "Something about this sleeping lamb feels wrong, and it's because its legs are bound.",
-   "views": 11,
+   "views": 13,
    "likes": 0,
    "comments": 1,
-   "score": 2.57
+   "score": 2.72
   },
   "a7Hv6W7xa6U": {
    "story": "la-belle-dame-sans-merci-waterhouse",
@@ -22895,12 +23330,45 @@
     }
    },
    "hook": "He looks up at her face, and walks straight into the trap.",
-   "views": 20,
+   "views": 66,
    "likes": 0,
    "comments": 1,
-   "score": 3.13
+   "score": 4.29
+  },
+  "0v6JzqSmA6g": {
+   "story": "the-wounded-angel-simberg",
+   "slot": "E2026-12-12#1",
+   "title": "The boy carrying this angel stares at you",
+   "publish_at": "2026-12-12T15:00:00Z",
+   "seconds": 58.1,
+   "f": {
+    "kind": "artwork",
+    "form": "twist",
+    "hook_frame": "why",
+    "punch": "STARE",
+    "closer": "either_or",
+    "title_pattern": "other",
+    "theme": "innocence in danger",
+    "century": "20th",
+    "length": "under 60 s",
+    "writer": "claude",
+    "judge": 7,
+    "judge_scores": {
+     "G": 2,
+     "D": 1,
+     "F": 1,
+     "T": 1,
+     "Y": 1,
+     "S": 1
+    }
+   },
+   "hook": "Why does this boy carrying an angel look at you with such a stare?",
+   "views": 119,
+   "likes": 2,
+   "comments": 1,
+   "score": 4.94
   }
  },
- "read_at": "2026-12-12T05:46:11Z",
+ "read_at": "2026-12-12T21:21:28Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }

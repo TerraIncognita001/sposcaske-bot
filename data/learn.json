@@ -1,6 +1,6 @@
 {
  "_about": "written by learn.py (v1.09) from data/stats.json. on = false: the bot ignores this file.",
- "updated": "2026-12-12T05:46Z",
+ "updated": "2026-12-12T21:21Z",
  "on": true,
  "videos_counted": 51,
  "rule": "on at 8 videos public for 3 days; a value needs 3 videos",
@@ -45,12 +45,12 @@
    },
    "detail_most_miss": {
     "n": 2,
-    "mean": 11.41,
+    "mean": 11.44,
     "m": 1.0
    },
    "he_she": {
     "n": 5,
-    "mean": 10.99,
+    "mean": 10.98,
     "m": 1.05
    },
    "this_x": {
@@ -65,7 +65,7 @@
    },
    "other": {
     "n": 11,
-    "mean": 10.5,
+    "mean": 10.49,
     "m": 1.0
    },
    "why": {
@@ -121,7 +121,7 @@
    },
    "watcher": {
     "n": 12,
-    "mean": 11.32,
+    "mean": 11.33,
     "m": 1.08
    },
    "fallen": {
@@ -136,7 +136,7 @@
    },
    "last moment": {
     "n": 4,
-    "mean": 10.58,
+    "mean": 10.57,
     "m": 1.01
    },
    "holy or feared": {
@@ -207,7 +207,7 @@
   "writer": {
    "claude": {
     "n": 49,
-    "mean": 10.59,
+    "mean": 10.58,
     "m": 1.01
    },
    "gemini": {
@@ -239,7 +239,7 @@
    },
    "who": {
     "n": 18,
-    "mean": 10.32,
+    "mean": 10.31,
     "m": 0.98
    }
   }
@@ -250,7 +250,7 @@
   "F": 0.72,
   "T": 0.65,
   "Y": 1.01,
-  "S": 1.05
+  "S": 1.06
  },
  "judge_fit": 0.2,
  "mean_score": 10.48
