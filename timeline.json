@@ -1,0 +1,346 @@
+{
+ "total": 58.68074829931974,
+ "stage": [
+  1080,
+  864
+ ],
+ "y_off": 528,
+ "events": {
+  "voice_start": 1.65,
+  "hook_end": 5.359909297052154,
+  "ident_start": 6.009909297052154,
+  "title_on": 5.259909297052154,
+  "title_off": 6.209909297052154,
+  "burn": 6.199909297052154,
+  "image_shots": [
+   [
+    9.086439642523676,
+    11.286439642523675,
+    "portrait"
+   ]
+  ],
+  "white": [
+   11.286439642523675
+  ]
+ },
+ "focus_audit": [
+  {
+   "t": 3.49,
+   "word": "hands",
+   "line": "There's a small detail on her hands",
+   "ok": true,
+   "shown": "hands:100% in, 28% of frame"
+  },
+  {
+   "t": 4.59,
+   "word": "woman",
+   "line": "that shows this woman is trapped.",
+   "ok": true,
+   "shown": "woman_face:100% in, 58% of frame"
+  },
+  {
+   "t": 5.01,
+   "word": "trapped",
+   "line": "that shows this woman is trapped.",
+   "ok": true,
+   "shown": "couple:82% in, 43% of frame"
+  },
+  {
+   "t": 9.17,
+   "word": "william",
+   "line": "painted by William Holman Hunt in 1853.",
+   "ok": true,
+   "shown": "portrait"
+  },
+  {
+   "t": 9.82,
+   "word": "holman",
+   "line": "painted by William Holman Hunt in 1853.",
+   "ok": true,
+   "shown": "portrait"
+  },
+  {
+   "t": 10.39,
+   "word": "hunt",
+   "line": "painted by William Holman Hunt in 1853.",
+   "ok": true,
+   "shown": "portrait"
+  },
+  {
+   "t": 13.69,
+   "word": "husband",
+   "line": "Most people first see a husband",
+   "ok": true,
+   "shown": "man_face:100% in, 47% of frame"
+  },
+  {
+   "t": 14.39,
+   "word": "wife",
+   "line": "and wife after a small quarrel.",
+   "ok": true,
+   "shown": "woman_face:100% in, 58% of frame"
+  },
+  {
+   "t": 17.56,
+   "word": "lap",
+   "line": "She rises from his lap",
+   "ok": true,
+   "shown": "couple:88% in, 47% of frame"
+  },
+  {
+   "t": 18.83,
+   "word": "window",
+   "line": "and stares toward the window.",
+   "ok": true,
+   "shown": "window:100% in, 19% of frame"
+  },
+  {
+   "t": 22.25,
+   "word": "song",
+   "line": "A song sits open on the piano,",
+   "ok": true,
+   "shown": "piano:100% in, 56% of frame"
+  },
+  {
+   "t": 23.85,
+   "word": "piano",
+   "line": "A song sits open on the piano,",
+   "ok": true,
+   "shown": "piano:100% in, 60% of frame"
+  },
+  {
+   "t": 25.44,
+   "word": "singing",
+   "line": "and he is still singing.",
+   "ok": true,
+   "shown": "man_face:100% in, 47% of frame"
+  },
+  {
+   "t": 27.45,
+   "word": "hands",
+   "line": "But look at her hands.",
+   "ok": true,
+   "shown": "hands:100% in, 28% of frame"
+  },
+  {
+   "t": 28.98,
+   "word": "rings",
+   "line": "There are rings on every finger but one.",
+   "ok": true,
+   "shown": "hands:100% in, 30% of frame"
+  },
+  {
+   "t": 29.86,
+   "word": "finger",
+   "line": "There are rings on every finger but one.",
+   "ok": true,
+   "shown": "hands:100% in, 31% of frame"
+  },
+  {
+   "t": 34.06,
+   "word": "object",
+   "line": "not one object",
+   "ok": true,
+   "shown": "piano:99% in, 22% of frame"
+  },
+  {
+   "t": 39.47,
+   "word": "finger",
+   "line": "Her wedding finger is bare,",
+   "ok": true,
+   "shown": "hands:100% in, 28% of frame"
+  },
+  {
+   "t": 45.16,
+   "word": "room",
+   "line": "Hunt even hired a room",
+   "ok": true,
+   "shown": "window:72% in, 13% of frame"
+  },
+  {
+   "t": 50.01,
+   "word": "wife",
+   "line": "She isn't a wife after a quarrel.",
+   "ok": true,
+   "shown": "woman_face:100% in, 58% of frame"
+  },
+  {
+   "t": 52.62,
+   "word": "woman",
+   "line": "She's a kept woman, waking up.",
+   "ok": true,
+   "shown": "woman_face:100% in, 65% of frame"
+  },
+  {
+   "t": 57.22,
+   "word": "cage",
+   "line": "or seeing the cage she lives in?",
+   "ok": true,
+   "shown": "couple:87% in, 49% of frame"
+  }
+ ],
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.87,
+   "beat": "hook",
+   "say": "There's a small detail on her hands"
+  },
+  {
+   "t0": 3.87,
+   "t1": 5.36,
+   "beat": "hook",
+   "say": "that shows this woman is trapped."
+  },
+  {
+   "t0": 6.01,
+   "t1": 8.03,
+   "beat": "ident",
+   "say": "This is The Awakening Conscience,"
+  },
+  {
+   "t0": 8.25,
+   "t1": 11.49,
+   "beat": "ident",
+   "say": "painted by William Holman Hunt in 1853."
+  },
+  {
+   "t0": 12.09,
+   "t1": 14.2,
+   "beat": "usual",
+   "say": "Most people first see a husband"
+  },
+  {
+   "t0": 14.2,
+   "t1": 15.65,
+   "beat": "usual",
+   "say": "and wife after a small quarrel."
+  },
+  {
+   "t0": 16.25,
+   "t1": 17.84,
+   "beat": "usual",
+   "say": "She rises from his lap"
+  },
+  {
+   "t0": 17.84,
+   "t1": 19.14,
+   "beat": "usual",
+   "say": "and stares toward the window."
+  },
+  {
+   "t0": 19.74,
+   "t1": 21.49,
+   "beat": "seems",
+   "say": "And the picture seems to agree."
+  },
+  {
+   "t0": 22.09,
+   "t1": 24.27,
+   "beat": "seems",
+   "say": "A song sits open on the piano,"
+  },
+  {
+   "t0": 24.49,
+   "t1": 25.89,
+   "beat": "seems",
+   "say": "and he is still singing."
+  },
+  {
+   "t0": 26.49,
+   "t1": 27.79,
+   "beat": "turn",
+   "say": "But look at her hands."
+  },
+  {
+   "t0": 28.39,
+   "t1": 30.74,
+   "beat": "detail",
+   "say": "There are rings on every finger but one."
+  },
+  {
+   "t0": 31.34,
+   "t1": 33.16,
+   "beat": "fact",
+   "say": "According to John Ruskin,"
+  },
+  {
+   "t0": 33.38,
+   "t1": 34.62,
+   "beat": "fact",
+   "say": "not one object"
+  },
+  {
+   "t0": 34.62,
+   "t1": 36.6,
+   "beat": "fact",
+   "say": "in this room fails to become tragic once"
+  },
+  {
+   "t0": 36.6,
+   "t1": 38.1,
+   "beat": "fact",
+   "say": "it is read rightly."
+  },
+  {
+   "t0": 38.7,
+   "t1": 40.45,
+   "beat": "fact",
+   "say": "Her wedding finger is bare,"
+  },
+  {
+   "t0": 40.67,
+   "t1": 42.18,
+   "beat": "fact",
+   "say": "so she is his mistress,"
+  },
+  {
+   "t0": 42.4,
+   "t1": 43.36,
+   "beat": "fact",
+   "say": "not his wife."
+  },
+  {
+   "t0": 43.96,
+   "t1": 45.48,
+   "beat": "fact",
+   "say": "Hunt even hired a room"
+  },
+  {
+   "t0": 45.48,
+   "t1": 47.24,
+   "beat": "fact",
+   "say": "where men kept their mistresses,"
+  },
+  {
+   "t0": 47.46,
+   "t1": 48.74,
+   "beat": "fact",
+   "say": "to paint it true."
+  },
+  {
+   "t0": 49.34,
+   "t1": 51.25,
+   "beat": "flip",
+   "say": "She isn't a wife after a quarrel."
+  },
+  {
+   "t0": 51.85,
+   "t1": 53.71,
+   "beat": "flip",
+   "say": "She's a kept woman, waking up."
+  },
+  {
+   "t0": 54.51,
+   "t1": 56.15,
+   "beat": "question",
+   "say": "So is she only startled,"
+  },
+  {
+   "t0": 56.37,
+   "t1": 58.33,
+   "beat": "question",
+   "say": "or seeing the cage she lives in?"
+  }
+ ]
+}

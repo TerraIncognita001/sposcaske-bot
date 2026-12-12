@@ -1,0 +1,28 @@
+{
+ "story": "the-awakening-conscience-hunt",
+ "found": [
+  "portrait: portrait of William Holman Hunt -> William Holman Hunt - Selfportrait.jpg (Q211763)"
+ ],
+ "pictures": [
+  {
+   "key": "main",
+   "commons": "Hunt-AwakeningConscience1853.jpg",
+   "licence_in_story": "Public domain",
+   "licence_on_commons": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Hunt-AwakeningConscience1853.jpg",
+   "from": "download (200)",
+   "sha1": "1481b5005697134966f126cf48951a144479468a"
+  },
+  {
+   "key": "portrait",
+   "commons": "William Holman Hunt - Selfportrait.jpg",
+   "licence_in_story": "Public domain",
+   "licence_on_commons": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:William_Holman_Hunt_-_Selfportrait.jpg",
+   "from": "download (200)",
+   "sha1": "db3872b66ffed10113b073f0ff302fda9db727fe",
+   "crop": "whole picture (no face found)"
+  }
+ ],
+ "problems": []
+}

@@ -1,0 +1,567 @@
+{
+ "schema": 1,
+ "id": "the-awakening-conscience-hunt",
+ "template": "painting",
+ "kind": "artwork",
+ "form": "twist",
+ "priority": 10,
+ "artwork": {
+  "title": "The Awakening Conscience",
+  "artist": "William Holman Hunt",
+  "year": 1853,
+  "collection": null,
+  "wikidata": "Q7715071"
+ },
+ "images": {
+  "main": {
+   "commons": "Hunt-AwakeningConscience1853.jpg",
+   "width_px": 3840,
+   "aspect": 0.7292,
+   "px": 2136,
+   "license": "Public domain",
+   "credit": "Hunt-AwakeningConscience1853 — Wikimedia Commons"
+  },
+  "portrait": {
+   "credit": "Portrait of William Holman Hunt — Wikimedia Commons",
+   "license": "Public domain",
+   "find": {
+    "portrait_of": "William Holman Hunt",
+    "work": "Q7715071"
+   }
+  }
+ },
+ "focus": {
+  "main_action": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "woman_face": [
+   0.44,
+   0.14,
+   0.64,
+   0.27
+  ],
+  "hands": [
+   0.49,
+   0.47,
+   0.63,
+   0.56
+  ],
+  "man_face": [
+   0.07,
+   0.34,
+   0.26,
+   0.45
+  ],
+  "couple": [
+   0.05,
+   0.13,
+   0.72,
+   0.58
+  ],
+  "window": [
+   0.14,
+   0.13,
+   0.47,
+   0.38
+  ],
+  "piano": [
+   0.6,
+   0.3,
+   0.98,
+   0.56
+  ],
+  "cat": [
+   0.0,
+   0.68,
+   0.18,
+   0.81
+  ]
+ },
+ "names": {
+  "painting": [
+   "main_action",
+   "full",
+   "card"
+  ],
+  "woman": [
+   "woman_face"
+  ],
+  "face": [
+   "woman_face"
+  ],
+  "eyes": [
+   "woman_face"
+  ],
+  "hands": [
+   "hands"
+  ],
+  "finger": [
+   "hands"
+  ],
+  "rings": [
+   "hands"
+  ],
+  "man": [
+   "man_face"
+  ],
+  "lover": [
+   "man_face"
+  ],
+  "singing": [
+   "man_face"
+  ],
+  "couple": [
+   "couple",
+   "main_action",
+   "full",
+   "card"
+  ],
+  "lap": [
+   "couple",
+   "main_action",
+   "full",
+   "card"
+  ],
+  "window": [
+   "window",
+   "couple"
+  ],
+  "garden": [
+   "window",
+   "couple"
+  ],
+  "mirror": [
+   "window",
+   "couple"
+  ],
+  "piano": [
+   "piano"
+  ],
+  "song": [
+   "piano"
+  ],
+  "cat": [
+   "cat"
+  ]
+ },
+ "hook_title": "TRAPPED",
+ "lines": [
+  {
+   "beat": "hook",
+   "say": "There's a small detail on her hands",
+   "names": {
+    "hands": [
+     "hands"
+    ]
+   },
+   "cam": {
+    "to": "hands",
+    "how": "cut",
+    "on": "hands"
+   }
+  },
+  {
+   "beat": "hook",
+   "say": "that shows this woman is trapped.",
+   "names": {
+    "woman": [
+     "woman_face"
+    ],
+    "trapped": [
+     "couple"
+    ]
+   },
+   "cam": [
+    {
+     "to": "woman_face",
+     "how": "cut",
+     "on": "woman"
+    },
+    {
+     "to": "couple",
+     "how": "cut",
+     "on": "trapped"
+    },
+    {
+     "to": "full",
+     "on": "is"
+    }
+   ]
+  },
+  {
+   "beat": "ident",
+   "say": "This is The Awakening Conscience,",
+   "cam": [
+    {
+     "to": "full",
+     "how": "cut",
+     "at": 0.14
+    },
+    {
+     "to": "card",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "beat": "ident",
+   "say": "painted by William Holman Hunt in 1853.",
+   "names": {
+    "william": [
+     "portrait"
+    ],
+    "holman": [
+     "portrait"
+    ],
+    "hunt": [
+     "portrait"
+    ]
+   },
+   "cam": {
+    "image": "portrait",
+    "on": "william"
+   }
+  },
+  {
+   "beat": "usual",
+   "say": "Most people first see a husband",
+   "names": {
+    "husband": [
+     "man_face"
+    ]
+   },
+   "cam": [
+    {
+     "scene": "main",
+     "to": "full",
+     "push": true
+    },
+    {
+     "to": "man_face",
+     "on": "husband"
+    }
+   ]
+  },
+  {
+   "beat": "usual",
+   "say": "and wife after a small quarrel.",
+   "names": {
+    "wife": [
+     "woman_face"
+    ]
+   },
+   "cam": {
+    "to": "woman_face",
+    "on": "wife"
+   }
+  },
+  {
+   "beat": "usual",
+   "say": "She rises from his lap",
+   "names": {
+    "lap": [
+     "couple"
+    ]
+   },
+   "cam": [
+    {
+     "to": "full",
+     "how": "cut",
+     "push": true
+    },
+    {
+     "to": "couple",
+     "on": "lap"
+    }
+   ]
+  },
+  {
+   "beat": "usual",
+   "say": "and stares toward the window.",
+   "names": {
+    "window": [
+     "window"
+    ]
+   },
+   "cam": {
+    "to": "window",
+    "on": "window"
+   }
+  },
+  {
+   "beat": "seems",
+   "say": "And the picture seems to agree.",
+   "cam": {
+    "to": "full",
+    "how": "cut",
+    "push": true
+   }
+  },
+  {
+   "beat": "seems",
+   "say": "A song sits open on the piano,",
+   "names": {
+    "piano": [
+     "piano"
+    ]
+   },
+   "cam": {
+    "to": "piano",
+    "how": "cut"
+   }
+  },
+  {
+   "beat": "seems",
+   "say": "and he is still singing.",
+   "names": {
+    "singing": [
+     "man_face"
+    ]
+   },
+   "cam": {
+    "to": "man_face",
+    "on": "singing"
+   }
+  },
+  {
+   "beat": "turn",
+   "say": "But look at her hands.",
+   "names": {
+    "hands": [
+     "hands"
+    ]
+   },
+   "accent": true,
+   "cam": {
+    "to": "hands",
+    "on": "hands"
+   }
+  },
+  {
+   "beat": "detail",
+   "say": "There are rings on every finger but one.",
+   "names": {
+    "rings": [
+     "hands"
+    ]
+   }
+  },
+  {
+   "beat": "fact",
+   "say": "According to John Ruskin,",
+   "cam": {
+    "to": "full",
+    "how": "cut",
+    "push": true
+   }
+  },
+  {
+   "beat": "fact",
+   "say": "not one object",
+   "names": {
+    "object": [
+     "piano"
+    ]
+   },
+   "cam": {
+    "to": "piano",
+    "on": "object"
+   }
+  },
+  {
+   "beat": "fact",
+   "say": "in this room fails to become tragic once"
+  },
+  {
+   "beat": "fact",
+   "say": "it is read rightly."
+  },
+  {
+   "beat": "fact",
+   "say": "Her wedding finger is bare,",
+   "names": {
+    "finger": [
+     "hands"
+    ]
+   },
+   "cam": [
+    {
+     "to": "full",
+     "how": "cut",
+     "push": true
+    },
+    {
+     "to": "hands",
+     "on": "finger"
+    }
+   ]
+  },
+  {
+   "beat": "fact",
+   "say": "so she is his mistress,"
+  },
+  {
+   "beat": "fact",
+   "say": "not his wife."
+  },
+  {
+   "beat": "fact",
+   "say": "Hunt even hired a room",
+   "names": {
+    "room": [
+     "window"
+    ]
+   },
+   "cam": [
+    {
+     "to": "full",
+     "how": "cut",
+     "push": true
+    },
+    {
+     "to": "window",
+     "on": "room"
+    }
+   ]
+  },
+  {
+   "beat": "fact",
+   "say": "where men kept their mistresses,"
+  },
+  {
+   "beat": "fact",
+   "say": "to paint it true."
+  },
+  {
+   "beat": "flip",
+   "say": "She isn't a wife after a quarrel.",
+   "names": {
+    "wife": [
+     "woman_face"
+    ]
+   },
+   "cam": {
+    "to": "woman_face",
+    "how": "cut",
+    "on": "wife"
+   }
+  },
+  {
+   "beat": "flip",
+   "say": "She's a kept woman, waking up.",
+   "names": {
+    "woman": [
+     "woman_face"
+    ]
+   }
+  },
+  {
+   "beat": "question",
+   "say": "So is she only startled,",
+   "pause_before": 0.2,
+   "cam": {
+    "to": "full"
+   }
+  },
+  {
+   "beat": "question",
+   "say": "or seeing the cage she lives in?",
+   "names": {
+    "cage": [
+     "couple"
+    ]
+   },
+   "cam": {
+    "to": "couple",
+    "on": "cage"
+   }
+  }
+ ],
+ "sentences": [
+  "There's a small detail on her hands that shows this woman is trapped.",
+  "This is The Awakening Conscience, painted by William Holman Hunt in 1853.",
+  "Most people first see a husband and wife after a small quarrel.",
+  "She rises from his lap and stares toward the window.",
+  "And the picture seems to agree.",
+  "A song sits open on the piano, and he is still singing.",
+  "But look at her hands.",
+  "There are rings on every finger but one.",
+  "According to John Ruskin, not one object in this room fails to become tragic once it is read rightly.",
+  "Her wedding finger is bare, so she is his mistress, not his wife.",
+  "Hunt even hired a room where men kept their mistresses, to paint it true.",
+  "She isn't a wife after a quarrel.",
+  "She's a kept woman, waking up.",
+  "So is she only startled, or seeing the cage she lives in?"
+ ],
+ "pronounce": {
+  "Ruskin": "rus-kin"
+ },
+ "music": {
+  "mood": [
+   "dark",
+   "ambient",
+   "humming"
+  ],
+  "file": null
+ },
+ "meta": {
+  "title": "Look at the one finger with no ring on it",
+  "description": "The Awakening Conscience, painted by William Holman Hunt in 1853, Tate Britain, London. A woman rises from a man's lap; rings on every finger but the wedding finger. #history #art",
+  "tags": [
+   "William Holman Hunt",
+   "The Awakening Conscience",
+   "Pre-Raphaelite",
+   "Tate Britain",
+   "John Ruskin",
+   "art history",
+   "Victorian"
+  ],
+  "question": "Only startled, or seeing the cage she lives in?"
+ },
+ "sources": [
+  {
+   "claim": "The Awakening Conscience (1853) is an oil-on-canvas painting by the English artist William Holman Hunt, one of the founders of the Pre-Raphaelite Brotherhood, which depicts a woman rising from her pos",
+   "url": "https://en.wikipedia.org/wiki/The_Awakening_Conscience",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "Subject matter Initially, the painting appears to depict a momentary disagreement between husband and wife, but the title and a host of symbols within the painting make it clear that this is a mistres",
+   "url": "https://en.wikipedia.org/wiki/The_Awakening_Conscience",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "The Awakening Conscience (1853) is an oil-on-canvas painting by the English artist William Holman Hunt, one of the founders of the Pre-Raphaelite Brotherhood, which depicts a woman rising from her pos",
+   "url": "https://en.wikipedia.org/wiki/The_Awakening_Conscience",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "He eventually settled on the idea that the girl's companion could be singing a song that suddenly reminded her of her former life and thereby act as the unknowing catalyst for her epiphany.",
+   "url": "https://en.wikipedia.org/wiki/The_Awakening_Conscience",
+   "note": "sentence T4"
+  },
+  {
+   "claim": "The woman's clasped hands provide a focal point and the position of her left hand emphasizes the absence of a wedding ring, although rings are worn on every other finger.",
+   "url": "https://en.wikipedia.org/wiki/The_Awakening_Conscience",
+   "note": "sentence T6"
+  },
+  {
+   "claim": "In an 1854 letter to The Times defending the work, he claimed that there is \"not a single object in all that room...but it becomes tragical if read rightly\".",
+   "url": "https://en.wikipedia.org/wiki/The_Awakening_Conscience",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "Subject matter Initially, the painting appears to depict a momentary disagreement between husband and wife, but the title and a host of symbols within the painting make it clear that this is a mistres",
+   "url": "https://en.wikipedia.org/wiki/The_Awakening_Conscience",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "He was struck by both the stark realism of the room — Hunt had hired a room in a \"maison de convenance\" (where lovers would take their mistresses) in order to capture the feeling — and the symbolic ov",
+   "url": "https://en.wikipedia.org/wiki/The_Awakening_Conscience",
+   "note": "sentence T7"
+  }
+ ],
+ "open": "woman_face"
+}
