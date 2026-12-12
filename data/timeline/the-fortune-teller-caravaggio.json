@@ -1,0 +1,137 @@
+{
+ "total": 49.25619047619049,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.16,
+   "beat": "hook",
+   "say": "While you watch her smile,"
+  },
+  {
+   "t0": 3.38,
+   "t1": 5.12,
+   "beat": "hook",
+   "say": "his ring is being stolen."
+  },
+  {
+   "t0": 5.77,
+   "t1": 8.69,
+   "beat": "loop",
+   "say": "Everyone sees a sweet flirt over a palm reading."
+  },
+  {
+   "t0": 9.29,
+   "t1": 10.68,
+   "beat": "tour",
+   "say": "He wears a feathered hat."
+  },
+  {
+   "t0": 11.28,
+   "t1": 13.14,
+   "beat": "tour",
+   "say": "His hand rests on a sword."
+  },
+  {
+   "t0": 13.74,
+   "t1": 15.59,
+   "beat": "tour",
+   "say": "Her fingers stroke his palm."
+  },
+  {
+   "t0": 16.19,
+   "t1": 19.78,
+   "beat": "who",
+   "say": "Caravaggio painted it in Rome around 1594,"
+  },
+  {
+   "t0": 20.0,
+   "t1": 21.42,
+   "beat": "who",
+   "say": "poor and unknown."
+  },
+  {
+   "t0": 22.02,
+   "t1": 23.82,
+   "beat": "stakes",
+   "say": "Poverty made him sell it cheap."
+  },
+  {
+   "t0": 24.42,
+   "t1": 26.44,
+   "beat": "stakes",
+   "say": "Why hide a crime in a love scene?"
+  },
+  {
+   "t0": 27.44,
+   "t1": 28.81,
+   "beat": "rehook",
+   "say": "But look at her fingers."
+  },
+  {
+   "t0": 29.41,
+   "t1": 30.97,
+   "beat": "fact",
+   "say": "She is pulling off his ring"
+  },
+  {
+   "t0": 30.97,
+   "t1": 32.08,
+   "beat": "fact",
+   "say": "while she strokes his hand."
+  },
+  {
+   "t0": 32.68,
+   "t1": 34.18,
+   "beat": "fact",
+   "say": "Charmed by her beauty,"
+  },
+  {
+   "t0": 34.4,
+   "t1": 35.78,
+   "beat": "fact",
+   "say": "he never notices."
+  },
+  {
+   "t0": 36.38,
+   "t1": 38.75,
+   "beat": "fact",
+   "say": "A poet asked who was the greater sorcerer,"
+  },
+  {
+   "t0": 38.97,
+   "t1": 40.44,
+   "beat": "fact",
+   "say": "her or the painter."
+  },
+  {
+   "t0": 41.04,
+   "t1": 42.22,
+   "beat": "flip",
+   "say": "It isn't a flirt."
+  },
+  {
+   "t0": 42.82,
+   "t1": 43.69,
+   "beat": "flip",
+   "say": "It's a trick,"
+  },
+  {
+   "t0": 43.91,
+   "t1": 45.17,
+   "beat": "flip",
+   "say": "played on you too."
+  },
+  {
+   "t0": 45.97,
+   "t1": 47.59,
+   "beat": "question",
+   "say": "So did you watch her smile,"
+  },
+  {
+   "t0": 47.81,
+   "t1": 48.91,
+   "beat": "question",
+   "say": "or his ring?"
+  }
+ ]
+}

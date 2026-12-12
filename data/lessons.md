@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-12T21:21Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-12T21:24Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 51 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -25,7 +25,7 @@ Learning is **ON**: 51 videos counted (on at 8 videos public for 3 days; a value
 | 2026-11-30 02:00 | 228 | 0.417 | 44.85 | 9.6 | Why does this clown's party end in blood? | 4.3 s −56.3 % [hook: Why does this clown's party end in blood?]; 16.0 s −7.4 % [usual: A grey winter morning, bare trees,]; 23.5 s −5.0 % [seems: A harlequin, a doge,] |
 | 2026-11-30 15:00 | 816 | 0.564 | 44.29 | 12.4 | He is watching a trick, and his purse is being stolen. | 3.9 s −65.6 % [hook: and his purse is being stolen.]; 18.4 s −3.8 % [who: Hieronymus Bosch or his workshop painted it around 1502.]; 20.3 s −2.6 % [who: Hieronymus Bosch or his workshop painted it around 1502.] |
 | 2026-12-01 02:00 | 757 | 0.511 | 64.74 | 12.01 | Something about this painting feels wrong, and it's his stare. | 4.4 s −20.8 % [hook: Something about this painting feels wrong,]; 8.8 s −21.8 % [ident: painted by Parmigianino around 1527.]; 18.8 s −3.8 % [usual: She sits in a burst] |
-| 2026-12-01 15:00 | 561 | 0.469 | 69.93 | 11.32 | This painting may hide a tired old man under all that glory. | 4.2 s −34.4 % [hook: a tired old man under all that glory.]; 9.8 s −5.3 % [tour: Feathers on top.]; 12.1 s −1.9 % [tour: Light pours over the metal.] |
+| 2026-12-01 15:00 | 562 | 0.469 | 69.93 | 11.32 | This painting may hide a tired old man under all that glory. | 4.2 s −34.4 % [hook: a tired old man under all that glory.]; 9.8 s −5.3 % [tour: Feathers on top.]; 12.1 s −1.9 % [tour: Light pours over the metal.] |
 | 2026-12-02 02:00 | 565 | 0.504 | 49.03 | 11.82 | He was the prince of art in Munich, and then he was forgotten. | 4.6 s −7.0 % [hook: and then he was forgotten.]; 5.8 s −40.2 % [hook: and then he was forgotten.]; 16.1 s −8.4 % [usual: He taught painting at the Munich Academy for decades.] |
 | 2026-12-02 15:00 | 1010 | 0.414 | 70.92 | 10.61 | She is looking back at you, and Rome called her guilty. | 4.3 s −34.5 % [hook: and Rome called her guilty.]; 10.0 s −4.5 % [tour: Soft white robes.]; 17.5 s −1.7 % [who: It was long credited to Guido Reni.] |
 | 2026-12-03 02:00 | 255 | 0.506 | 42.92 | 10.79 | What if this whole painting is one giant eye, and it's watching? | 4.2 s −57.0 % [hook: What if this whole painting is one giant eye,]; 16.8 s −2.0 % [usual: Most people see a round chart of sins,]; 18.0 s −13.0 % [usual: like a lesson for children.] |
@@ -44,10 +44,10 @@ Learning is **ON**: 51 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-09 15:00 | 0 | — | 0 | — | What if the sweetest child portrait ever painted is really about prey? | — |
 | 2026-12-10 02:00 | 102 | 0.367 | 42.35 | 8.07 | Her eyes are wide open, and she is fast asleep. | 5.7 s −16.7 % [hook: and she is fast asleep.]; 8.5 s −16.6 % [loop: from something in the dark.]; 10.0 s −8.4 % [tour: A burning candle.] |
 | 2026-12-10 15:00 | 48 | — | 29.99 | 4.01 | This man was sure he was dying, and he painted the moment he was saved. | — |
-| 2026-12-11 02:00 | 122 | 0.403 | 39.5 | 8.38 | Just look at his fingers, pressed to his chest in denial. | — |
-| 2026-12-11 15:00 | 13 | — | — | 2.72 | Something about this sleeping lamb feels wrong, and it's because its legs are bound. | — |
+| 2026-12-11 02:00 | 120 | 0.403 | 39.5 | 8.38 | Just look at his fingers, pressed to his chest in denial. | — |
+| 2026-12-11 15:00 | 12 | — | — | 2.65 | Something about this sleeping lamb feels wrong, and it's because its legs are bound. | — |
 | 2026-12-12 02:00 | 66 | — | — | 4.29 | He looks up at her face, and walks straight into the trap. | — |
-| 2026-12-12 15:00 | 119 | — | — | 4.94 | Why does this boy carrying an angel look at you with such a stare? | — |
+| 2026-12-12 15:00 | 120 | — | — | 4.95 | Why does this boy carrying an angel look at you with such a stare? | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
