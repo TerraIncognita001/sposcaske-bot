@@ -1859,6 +1859,55 @@
    "disqualified": null
   },
   {
+   "id": "the-martyrdom-of-saint-ursula-caravaggio",
+   "kind": "artwork",
+   "wikipedia": "The Martyrdom of Saint Ursula (Caravaggio)",
+   "person": "Caravaggio",
+   "why": "from List of works by Caravaggio",
+   "wikidata": "Q1132486",
+   "picture": "Caravaggio_-_Martyrdom_of_Saint_Ursula.jpg",
+   "picture_px": 13615,
+   "score": 8,
+   "scores": {
+    "G": 2,
+    "D": 1,
+    "F": 2,
+    "T": 1,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Saint Ursula is watched at point-blank range by the king and soldiers, while Caravaggio's self-portrait stares at the striking arrow in shock.",
+    "D": "Five figures emerge from Caravaggio's signature deep chiaroscuro darkness.",
+    "F": "Saint Ursula looks down at the arrow lodged in her chest with serene, placid calm rather than pain or panic.",
+    "T": "Captures the immediate aftermath of the bow string release: the arrow has struck, but no blood or violent gore is shown.",
+    "Y": "A direct question easily brings the viewer inside: 'How would you look if you were shot at point-blank range?'",
+    "S": "Based on the legend of Saint Ursula refusing the King of the Huns, documented as Caravaggio's final painting."
+   },
+   "character": {
+    "figure": "Saint Ursula and the king",
+    "threat": "a fatal arrow at point-blank range",
+    "feeling": "haunting calm",
+    "theme": "last moment"
+   },
+   "angle": {
+    "first_impression": "a dark dramatic scene of an execution in deep shadows",
+    "detail": "the calm face looking down at the arrow in her chest",
+    "readings": [
+     "a martyr accepting her fate with divine peace",
+     "a victim in quiet shock before feeling the pain"
+    ],
+    "question": "So would you face your last moment with terror or with quiet acceptance?",
+    "punch": [
+     "CALM",
+     "SHOCK",
+     "ARROW"
+    ],
+    "form": "emotion"
+   },
+   "disqualified": null
+  },
+  {
    "id": "stanczyk-matejko",
    "kind": "artwork",
    "wikipedia": "Stańczyk (painting)",
@@ -2636,6 +2685,202 @@
      "DOOM"
     ],
     "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "the-fortune-teller-tour",
+   "kind": "artwork",
+   "wikipedia": "The Fortune Teller (La Tour)",
+   "person": "Georges de La Tour",
+   "why": "A young nobleman looks at the old fortune teller while a woman in shadow quietly clips his gold purse chain.",
+   "wikidata": "Q379906",
+   "picture": "Georges_de_La_Tour_016.jpg",
+   "picture_px": 3805,
+   "score": 7,
+   "scores": {
+    "G": 1,
+    "D": 1,
+    "F": 2,
+    "T": 2,
+    "Y": 1,
+    "S": 0
+   },
+   "reasons": {
+    "G": "The pale girl's shifty side glance links the thieves, but no figure looks straight out at the viewer.",
+    "D": "Five tightly grouped figures are shown in daylight against a simple plain background.",
+    "F": "While the boy is distracted by the fortune teller, stealthy hands are cutting his gold chain and picking his pocket.",
+    "T": "A quiet criminal trap unfolds in broad daylight with zero physical violence.",
+    "Y": "The video can ask if the viewer would have spotted the subtle theft or been taken in by the distraction.",
+    "S": "The scene is a general moralizing genre painting rather than a legend about a named individual."
+   },
+   "character": {
+    "figure": "wealthy youth and thieves",
+    "threat": "being quietly robbed blind while distracted",
+    "feeling": "suspicious distrust",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "A wealthy young man listening intently to an old fortune teller.",
+    "detail": "the hand secretly cutting the gold chain",
+    "readings": [
+     "a naive youth seeking his future",
+     "a coordinated trap taking everything he owns"
+    ],
+    "question": "So would you have noticed the secret hands before he lost everything?",
+    "punch": [
+     "TRAPPED",
+     "STOLEN",
+     "BLIND"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "lady-lilith-rossetti",
+   "kind": "artwork",
+   "wikipedia": "Lady Lilith",
+   "person": "Dante Gabriel Rossetti",
+   "why": "A beautiful woman calmly combs her hair in shadow, staring past the viewer while concealing her true identity as a deadly soul-snatching demon.",
+   "wikidata": "Q6470337",
+   "picture": "Dante_Gabriel_Rossetti_-_Lady_Lilith.jpg",
+   "picture_px": 2293,
+   "score": 7,
+   "scores": {
+    "G": 0,
+    "D": 2,
+    "F": 1,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "She stares directly down into her hand mirror, so her eyes never meet the viewer.",
+    "D": "A single prominent figure fills the frame, easily readable at phone screen size.",
+    "F": "She looks like a calm woman doing her hair, but she is actually the deadly mythic demon Lilith.",
+    "T": "Ancient demonic danger and fatal seduction are present while nothing violent is shown happening.",
+    "Y": "The viewer can be directly asked if they would fall for her deadly entrapment.",
+    "S": "The story rests on ancient Judaic folklore about Lilith, Adam's first wife."
+   },
+   "character": {
+    "figure": "Lady Lilith combing her hair",
+    "threat": "deadly seduction by a demonic first wife",
+    "feeling": "uncanny allure",
+    "theme": "innocence in danger"
+   },
+   "angle": {
+    "first_impression": "A gorgeous Victorian woman peacefully combing her golden hair",
+    "detail": "the hand mirror reflecting her cold gaze",
+    "readings": [
+     "a lady admiring her own body",
+     "a demon weaving a trap for men"
+    ],
+    "question": "So would you recognize Adam's first wife before she trapped you?",
+    "punch": [
+     "LILITH",
+     "TRAP",
+     "DEMON"
+    ],
+    "form": "riddle"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "jealousy-munch",
+   "kind": "artwork",
+   "wikipedia": "Jealousy (Munch)",
+   "person": "Edvard Munch",
+   "why": "A pale man staring directly out of blackness at the viewer is consumed by vision as a figure behind him reaches for a woman.",
+   "wikidata": "Q16939042",
+   "picture": "Edvard_Munch_-_Jealousy_1895.jpg",
+   "picture_px": 2959,
+   "score": 7,
+   "scores": {
+    "G": 2,
+    "D": 1,
+    "F": 1,
+    "T": 2,
+    "Y": 1,
+    "S": 0
+   },
+   "reasons": {
+    "G": "The foreground man stares straight out of the canvas with wide, unblinking eyes.",
+    "D": "There are three figures in total, but the large foreground head is immediately readable on a phone screen.",
+    "F": "The garden scene behind him mirrors the temptation of Eve, contrasting his frozen, haunted expression.",
+    "T": "No physical violence is shown, only the quiet psychological agony of obsession and betrayal.",
+    "Y": "His direct gaze allows the video to address the viewer about what he sees when looking straight at you.",
+    "S": "The provided facts contain only catalog dates, museum locations, and painting versions without story details."
+   },
+   "character": {
+    "figure": "a torment-ridden man",
+    "threat": "silent psychological obsession and betrayal",
+    "feeling": "haunted",
+    "theme": "watcher"
+   },
+   "angle": {
+    "first_impression": "a haunted man staring forward while lovers meet behind him",
+    "detail": "his hollow unblinking gaze",
+    "readings": [
+     "a man watching his own betrayal",
+     "the terror of an obsessed mind visualising doubt"
+    ],
+    "question": "So is he looking at a real moment, or his own imagination?",
+    "punch": [
+     "STARE",
+     "ENVY",
+     "HAUNT"
+    ],
+    "form": "emotion"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "la-leocadia-goya",
+   "kind": "artwork",
+   "wikipedia": "La Leocadia",
+   "person": "Francisco Goya",
+   "why": "from List of works by Francisco Goya",
+   "wikidata": "Q4901871",
+   "picture": "La_Leocadia_(Goya).jpg",
+   "picture_px": 2319,
+   "score": 7,
+   "scores": {
+    "G": 2,
+    "D": 1,
+    "F": 1,
+    "T": 1,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Leocadia looks directly out at the viewer with a thoughtful, sorrowful gaze.",
+    "D": "A single figure in a black dress against a light sky, simple and readable on a phone screen.",
+    "F": "The mound she leans on is topped with a grave rail, shifting a quiet portrait into a scene of mourning.",
+    "T": "The mood is filled with grief and presentiment of death, though nothing violent is depicted.",
+    "Y": "Her direct gaze invites the viewer into the private space of Goya's villa.",
+    "S": "Goya's recorded life at Quinta del Sordo with his younger maid and lover Leocadia Weiss."
+   },
+   "character": {
+    "figure": "Goya's lover Leocadia Weiss",
+    "threat": "mourning at an early grave",
+    "feeling": "melancholy",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "A woman in black resting peacefully under an open sky",
+    "detail": "the cemetery railing above the mound",
+    "readings": [
+     "a devoted lover mourning Goya before he died",
+     "a widow standing beside her own future grave"
+    ],
+    "question": "So is she looking back at Goya, or waiting for him at the grave?",
+    "punch": [
+     "GRAVE",
+     "MOURN",
+     "GHOST"
+    ],
+    "form": "emotion"
    },
    "disqualified": null
   },
@@ -4297,6 +4542,41 @@
    "disqualified": null
   },
   {
+   "id": "baroque-painting-caravaggio",
+   "kind": "artwork",
+   "wikipedia": "Baroque painting",
+   "person": "Caravaggio",
+   "why": "from List of works by Caravaggio",
+   "wikidata": "Q808561",
+   "picture": "Caravaggio_—_The_Calling_of_Saint_Matthew.jpg",
+   "picture_px": 8792,
+   "score": 3,
+   "scores": {
+    "G": 1,
+    "D": 0,
+    "F": 1,
+    "T": 0,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Characters look across the scene at each other, but no eyes meet the viewer directly.",
+    "D": "There are seven figures in a dark tavern room, making the visual composition too crowded for a instant phone read.",
+    "F": "Matthew pointing to his own chest in disbelief is a key detail, but it requires narrative explanation to register as a flip.",
+    "T": "This is a quiet moment of divine revelation without physical threat, danger, or uncanny tension.",
+    "Y": " The drama unfolds entirely among the figures in the room, placing the viewer as a distant observer.",
+    "S": "The scene illustrates the Biblical account of the Calling of Saint Matthew."
+   },
+   "character": {
+    "figure": "Saint Matthew and Jesus",
+    "threat": "answering a sudden divine call",
+    "feeling": "contemplative drama",
+    "theme": "holy or feared"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
    "id": "the-entombment-of-christ-caravaggio",
    "kind": "artwork",
    "wikipedia": "The Entombment of Christ (Caravaggio)",
@@ -4467,6 +4747,76 @@
     "threat": "eternal torment in hell",
     "feeling": "overwhelmed",
     "theme": "other"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
+   "id": "the-third-of-may-1808-goya",
+   "kind": "artwork",
+   "wikipedia": "The Third of May 1808",
+   "person": "Francisco Goya",
+   "why": "from List of works by Francisco Goya",
+   "wikidata": "Q1091086",
+   "picture": "El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_thin_black_margin.jpg",
+   "picture_px": 29294,
+   "score": 2,
+   "scores": {
+    "G": 1,
+    "D": 0,
+    "F": 0,
+    "T": 0,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The central victim's eyes are wide with terror, but they do not make direct eye contact with the viewer.",
+    "D": "The painting contains a large crowd, including a line of soldiers, multiple victims, and corpses.",
+    "F": "There is no hidden detail that flips the meaning; the violent execution is immediately obvious.",
+    "T": "Explicit bloody corpses and an active firing squad are shown directly in the scene.",
+    "Y": "The composition positions the viewer as an external witness to a historical execution.",
+    "S": "Based on documented historical events of the 1808 Madrid uprising against Napoleon."
+   },
+   "character": {
+    "figure": "Spanish rebels facing firing squad",
+    "threat": "imminent execution by French soldiers",
+    "feeling": "despair and horror",
+    "theme": "last moment"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
+   "id": "the-haywain-triptych-bosch",
+   "kind": "artwork",
+   "wikipedia": "The Haywain Triptych",
+   "person": "Hieronymus Bosch",
+   "why": "from List of paintings by Hieronymus Bosch",
+   "wikidata": "Q2213811",
+   "picture": "Bosch_-_Haywain_Triptych_(1512-1515).jpg",
+   "picture_px": 22359,
+   "score": 2,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 1,
+    "T": 0,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The painting is a vast panoramic composition with dozens of tiny figures; no single figure makes direct eye contact with the viewer.",
+    "D": "It is an extremely busy, multi-panel crowd scene with small figures and dense detail that cannot be read at phone size in one second.",
+    "F": "A hidden contrast exists—such as Christ watching unnoticed from the sky or the demonic creatures pulling the cart—but it requires explicit zoom and explanation to be understood.",
+    "T": "Active violence, grotesque monsters, and demonic torture are directly depicted on the right panel rather than subtly implied.",
+    "Y": "The grand moralizing panorama keeps the viewer strictly as an outside observer looking at a chaotic spectacle.",
+    "S": "The facts reference biblical scripture (Genesis, Fall of Angels, Hell) and famous Netherlandish moral folklore attached to Bosch."
+   },
+   "character": {
+    "figure": "a crowd of sinners",
+    "threat": "inevitable damnation pulling everyone",
+    "feeling": "chaotic horror",
+    "theme": "false calm"
    },
    "angle": null,
    "disqualified": null
@@ -5186,6 +5536,41 @@
    "wikipedia": "Still life paintings from the Netherlands, 1550–1720",
    "why": "Wikipedia: 6 fact sentences, picture A_Meat_Stall_with_the_Holy_Family_Giving_Alms_-_Pieter_Aertsen_-_Google_Cultural_Institute.jpg",
    "on": "2026-12-11"
+  },
+  {
+   "wikipedia": "Youth with a Ram",
+   "why": "the picture is not free (CC BY 3.0)",
+   "on": "2026-12-13"
+  },
+  {
+   "wikipedia": "The Apparition (Moreau)",
+   "why": "the picture is only 1684 px wide",
+   "on": "2026-12-13"
+  },
+  {
+   "wikipedia": "Satan Exulting over Eve",
+   "why": "the picture is only 794 px wide",
+   "on": "2026-12-13"
+  },
+  {
+   "wikipedia": "The Ghost of Samuel Appearing to Saul",
+   "why": "the picture is only 357 px wide",
+   "on": "2026-12-13"
+  },
+  {
+   "wikipedia": "Judas Returning the Thirty Pieces of Silver",
+   "why": "the picture is only 1175 px wide",
+   "on": "2026-12-13"
+  },
+  {
+   "wikipedia": "Pandora (Waterhouse painting)",
+   "why": "Wikipedia: 7 fact sentences, picture John_William_Waterhouse_-_Pandora,_1896.jpg",
+   "on": "2026-12-13"
+  },
+  {
+   "wikipedia": "Saint Francis in Meditation (Caravaggio)",
+   "why": "Wikipedia: 7 fact sentences, picture CaravaggioFrancisContemplation.jpg",
+   "on": "2026-12-13"
   }
  ]
 }

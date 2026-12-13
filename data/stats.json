@@ -5591,7 +5591,7 @@
     }
    },
    "hook": "Something about this girl sleeping on the dark water feels completely wrong.",
-   "views": 266,
+   "views": 267,
    "likes": 3,
    "comments": 1,
    "score": 9.83,
@@ -8823,7 +8823,7 @@
     }
    },
    "hook": "This woman is about to win, and she has it completely wrong.",
-   "views": 197,
+   "views": 198,
    "likes": 5,
    "comments": 1,
    "score": 10.91,
@@ -13441,7 +13441,7 @@
     }
    },
    "hook": "What if this famous vampire is really just a kiss?",
-   "views": 279,
+   "views": 280,
    "likes": 6,
    "comments": 3,
    "score": 10.21,
@@ -18983,7 +18983,7 @@
     }
    },
    "hook": "They were not expecting him, because he came back from exile.",
-   "views": 1091,
+   "views": 1092,
    "likes": 39,
    "comments": 2,
    "score": 10.55,
@@ -22220,9 +22220,9 @@
    "views": 389,
    "likes": 7,
    "comments": 1,
-   "score": 10.04,
-   "a_views": 391,
-   "a_engagedViews": 168,
+   "score": 10.05,
+   "a_views": 388,
+   "a_engagedViews": 167,
    "a_averageViewPercentage": 57.86,
    "a_averageViewDuration": 29,
    "a_shares": 0,
@@ -23298,10 +23298,10 @@
     }
    },
    "hook": "Something about this sleeping lamb feels wrong, and it's because its legs are bound.",
-   "views": 15,
-   "likes": 1,
+   "views": 41,
+   "likes": 2,
    "comments": 1,
-   "score": 2.89
+   "score": 3.89
   },
   "a7Hv6W7xa6U": {
    "story": "la-belle-dame-sans-merci-waterhouse",
@@ -23331,10 +23331,10 @@
     }
    },
    "hook": "He looks up at her face, and walks straight into the trap.",
-   "views": 80,
+   "views": 123,
    "likes": 0,
    "comments": 1,
-   "score": 4.48
+   "score": 4.9
   },
   "0v6JzqSmA6g": {
    "story": "the-wounded-angel-simberg",
@@ -23364,10 +23364,10 @@
     }
    },
    "hook": "Why does this boy carrying an angel look at you with such a stare?",
-   "views": 413,
-   "likes": 19,
+   "views": 931,
+   "likes": 30,
    "comments": 1,
-   "score": 6.55
+   "score": 7.19
   },
   "PnV5qA4L5Nw": {
    "story": "the-calling-of-saint-matthew-caravaggio",
@@ -23400,8 +23400,41 @@
    "views": 0,
    "likes": 0,
    "comments": 1
+  },
+  "kBclhDeMeuI": {
+   "story": "the-awakening-conscience-hunt",
+   "slot": "E2026-12-13#1",
+   "title": "Look at the one finger with no ring on it",
+   "publish_at": "2026-12-13T15:00:00Z",
+   "seconds": 58.6,
+   "f": {
+    "kind": "artwork",
+    "form": "twist",
+    "hook_frame": "detail_most_miss",
+    "punch": "TRAPPED",
+    "closer": "either_or",
+    "title_pattern": "other",
+    "theme": "false calm",
+    "century": "19th",
+    "length": "under 60 s",
+    "writer": "claude",
+    "judge": 6,
+    "judge_scores": {
+     "G": 1,
+     "D": 0,
+     "F": 2,
+     "T": 1,
+     "Y": 1,
+     "S": 1
+    }
+   },
+   "hook": "There's a small detail on her hands that shows this woman is trapped.",
+   "views": 926,
+   "likes": 15,
+   "comments": 1,
+   "score": 7.02
   }
  },
- "read_at": "2026-12-13T04:17:53Z",
+ "read_at": "2026-12-13T19:58:48Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }
