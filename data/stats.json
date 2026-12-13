@@ -972,7 +972,7 @@
     }
    },
    "hook": "Something about this peaceful sleeping woman feels completely wrong, filled with hidden dread.",
-   "views": 68,
+   "views": 69,
    "likes": 0,
    "comments": 1,
    "score": 9.46,
@@ -16673,7 +16673,7 @@
     }
    },
    "hook": "She is looking back at you, and Rome called her guilty.",
-   "views": 1010,
+   "views": 1011,
    "likes": 22,
    "comments": 2,
    "score": 10.61,
@@ -17597,7 +17597,7 @@
     }
    },
    "hook": "Just look at that eye, made by a man sliding into madness.",
-   "views": 1007,
+   "views": 1008,
    "likes": 19,
    "comments": 1,
    "score": 10.16,
@@ -18983,7 +18983,7 @@
     }
    },
    "hook": "They were not expecting him, because he came back from exile.",
-   "views": 1089,
+   "views": 1091,
    "likes": 39,
    "comments": 2,
    "score": 10.55,
@@ -21293,7 +21293,7 @@
     }
    },
    "hook": "Why does the man raising the dead look so drained?",
-   "views": 148,
+   "views": 149,
    "likes": 6,
    "comments": 1,
    "score": 8.86,
@@ -21755,7 +21755,7 @@
     }
    },
    "hook": "There's a hidden insult in this picture, and it is aimed at the pope.",
-   "views": 1081,
+   "views": 1082,
    "likes": 27,
    "comments": 2,
    "score": 11.61,
@@ -22217,7 +22217,7 @@
     }
    },
    "hook": "The detail most people miss is that this glow is urine.",
-   "views": 388,
+   "views": 389,
    "likes": 7,
    "comments": 1,
    "score": 10.04,
@@ -22679,10 +22679,10 @@
     }
    },
    "hook": "What if a child on a galloping horse saw the king who came for him, and was taken?",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 1,
-   "score": 1.18,
+   "score": 1.47,
    "a_views": 2,
    "a_engagedViews": 2,
    "a_averageViewPercentage": 54.85,
@@ -22718,7 +22718,7 @@
     }
    },
    "hook": "What if the sweetest child portrait ever painted is really about prey?",
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "comments": 1,
    "a_views": 0,
@@ -22726,7 +22726,8 @@
    "a_averageViewPercentage": 0,
    "a_averageViewDuration": 0,
    "a_shares": 0,
-   "a_subscribersGained": 0
+   "a_subscribersGained": 0,
+   "score": 1.18
   },
   "WBcm8f1BjLs": {
    "story": "lady-macbeth-sleepwalking-fuseli",
@@ -22756,7 +22757,7 @@
     }
    },
    "hook": "Her eyes are wide open, and she is fast asleep.",
-   "views": 102,
+   "views": 103,
    "likes": 1,
    "comments": 1,
    "score": 8.07,
@@ -23218,10 +23219,10 @@
     }
    },
    "hook": "This man was sure he was dying, and he painted the moment he was saved.",
-   "views": 48,
+   "views": 49,
    "likes": 1,
    "comments": 1,
-   "score": 4.01,
+   "score": 4.03,
    "a_views": 15,
    "a_engagedViews": 6,
    "a_averageViewPercentage": 29.99,
@@ -23257,7 +23258,7 @@
     }
    },
    "hook": "Just look at his fingers, pressed to his chest in denial.",
-   "views": 120,
+   "views": 127,
    "likes": 3,
    "comments": 1,
    "score": 8.38,
@@ -23297,10 +23298,10 @@
     }
    },
    "hook": "Something about this sleeping lamb feels wrong, and it's because its legs are bound.",
-   "views": 12,
-   "likes": 0,
+   "views": 15,
+   "likes": 1,
    "comments": 1,
-   "score": 2.65
+   "score": 2.89
   },
   "a7Hv6W7xa6U": {
    "story": "la-belle-dame-sans-merci-waterhouse",
@@ -23330,10 +23331,10 @@
     }
    },
    "hook": "He looks up at her face, and walks straight into the trap.",
-   "views": 66,
+   "views": 80,
    "likes": 0,
    "comments": 1,
-   "score": 4.29
+   "score": 4.48
   },
   "0v6JzqSmA6g": {
    "story": "the-wounded-angel-simberg",
@@ -23363,12 +23364,44 @@
     }
    },
    "hook": "Why does this boy carrying an angel look at you with such a stare?",
-   "views": 120,
-   "likes": 2,
+   "views": 413,
+   "likes": 19,
    "comments": 1,
-   "score": 4.95
+   "score": 6.55
+  },
+  "PnV5qA4L5Nw": {
+   "story": "the-calling-of-saint-matthew-caravaggio",
+   "slot": "E2026-12-13#2",
+   "title": "One finger in this room means me, or him",
+   "publish_at": "2026-12-13T02:00:00Z",
+   "seconds": 46.9,
+   "f": {
+    "kind": "artwork",
+    "form": "hold",
+    "hook_frame": "he_she",
+    "punch": "CHOSEN",
+    "closer": "either_or",
+    "title_pattern": "other",
+    "theme": "false calm",
+    "century": "16th",
+    "length": "under 60 s",
+    "writer": "claude",
+    "judge": 6,
+    "judge_scores": {
+     "G": 1,
+     "D": 1,
+     "F": 1,
+     "T": 1,
+     "Y": 1,
+     "S": 1
+    }
+   },
+   "hook": "They are counting money, and one of them has just been chosen.",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
   }
  },
- "read_at": "2026-12-12T21:24:20Z",
+ "read_at": "2026-12-13T04:17:53Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }
