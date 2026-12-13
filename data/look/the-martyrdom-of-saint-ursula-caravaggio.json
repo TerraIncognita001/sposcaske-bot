@@ -1,0 +1,143 @@
+{
+ "summary": "A man in armor shoots an arrow into a woman's chest at point-blank range. Figures around them watch the act unfold in dark shadows.",
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0.05,
+    0.21,
+    0.98,
+    1.0
+   ],
+   "words": [
+    "man",
+    "woman",
+    "arrow"
+   ]
+  },
+  {
+   "name": "archer",
+   "box": [
+    0.05,
+    0.22,
+    0.5,
+    1.0
+   ],
+   "words": [
+    "man"
+   ]
+  },
+  {
+   "name": "archer_top",
+   "box": [
+    0.05,
+    0.22,
+    0.5,
+    0.88
+   ],
+   "words": [
+    "man"
+   ]
+  },
+  {
+   "name": "archer_face",
+   "box": [
+    0.18,
+    0.33,
+    0.32,
+    0.48
+   ],
+   "words": [
+    "man",
+    "face"
+   ]
+  },
+  {
+   "name": "woman",
+   "box": [
+    0.53,
+    0.3,
+    0.85,
+    1.0
+   ],
+   "words": [
+    "woman"
+   ]
+  },
+  {
+   "name": "woman_top",
+   "box": [
+    0.54,
+    0.3,
+    0.84,
+    0.76
+   ],
+   "words": [
+    "woman"
+   ]
+  },
+  {
+   "name": "woman_face",
+   "box": [
+    0.61,
+    0.36,
+    0.74,
+    0.53
+   ],
+   "words": [
+    "woman",
+    "face"
+   ]
+  },
+  {
+   "name": "woman_hands",
+   "box": [
+    0.59,
+    0.6,
+    0.74,
+    0.73
+   ],
+   "words": [
+    "woman",
+    "hands"
+   ]
+  },
+  {
+   "name": "bow",
+   "box": [
+    0.24,
+    0.56,
+    0.67,
+    0.76
+   ],
+   "words": [
+    "bow"
+   ]
+  },
+  {
+   "name": "background_man",
+   "box": [
+    0.47,
+    0.3,
+    0.62,
+    0.59
+   ],
+   "words": [
+    "man"
+   ]
+  },
+  {
+   "name": "soldier_right",
+   "box": [
+    0.8,
+    0.34,
+    1.0,
+    0.99
+   ],
+   "words": [
+    "man",
+    "soldier"
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-13T21:19Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-13T21:23Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 54 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -44,7 +44,7 @@ Learning is **ON**: 54 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-10 15:00 | 49 | 0.421 | 31.86 | 8.3 | This man was sure he was dying, and he painted the moment he was saved. | 5.1 s −12.5 % [hook: and he painted the moment he was saved.]; 9.0 s −18.7 % [ident: This is Self-Portrait with Dr Arrieta,]; 13.5 s −12.6 % [usual: Most people see a sick old man] |
 | 2026-12-11 02:00 | 127 | 0.355 | 41.63 | 7.97 | Just look at his fingers, pressed to his chest in denial. | 3.9 s −11.2 % [hook: pressed to his chest in denial.]; 5.3 s −11.1 % [hook: pressed to his chest in denial.]; 8.7 s −11.1 % [loop: in a dark room.] |
 | 2026-12-11 15:00 | 41 | — | 19.61 | 3.89 | Something about this sleeping lamb feels wrong, and it's because its legs are bound. | — |
-| 2026-12-12 02:00 | 125 | 0.206 | 44.05 | 4.91 | He looks up at her face, and walks straight into the trap. | — |
+| 2026-12-12 02:00 | 126 | 0.206 | 44.05 | 4.91 | He looks up at her face, and walks straight into the trap. | — |
 | 2026-12-12 15:00 | 935 | — | — | 7.19 | Why does this boy carrying an angel look at you with such a stare? | — |
 | 2026-12-13 02:00 | 0 | — | — | — | They are counting money, and one of them has just been chosen. | — |
 | 2026-12-13 15:00 | 932 | — | — | 7.03 | There's a small detail on her hands that shows this woman is trapped. | — |

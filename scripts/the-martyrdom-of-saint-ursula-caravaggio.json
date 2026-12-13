@@ -1,0 +1,336 @@
+{
+ "id": "the-martyrdom-of-saint-ursula-caravaggio",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "For four centuries, this dying woman has remained completely calm.",
+ "closer": "either_or",
+ "detail": "woman_face",
+ "home": "woman_face",
+ "subject": {
+  "title": "The Martyrdom of Saint Ursula",
+  "creator": "Caravaggio",
+  "year": 1610,
+  "wikidata": "Q1132486"
+ },
+ "lead": {
+  "commons": "Caravaggio_-_Martyrdom_of_Saint_Ursula.jpg",
+  "width_px": 3840,
+  "aspect": 1.1801,
+  "px": 13615,
+  "license": "Public domain",
+  "credit": "Caravaggio - Martyrdom of Saint Ursula — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Caravaggio",
+  "credit": "Portrait of Caravaggio — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [
+  {
+   "key": "doria_letter",
+   "query": "Lanfranco Massa letter Doria 1610 Caravaggio",
+   "words": [
+    "records"
+   ],
+   "license": "Public domain",
+   "credit": "Lanfranco Massa letter Doria 1610 Caravaggio — Wikimedia Commons"
+  }
+ ],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.05,
+    0.21,
+    0.98,
+    1.0
+   ],
+   "words": [
+    "man",
+    "woman",
+    "arrow"
+   ]
+  },
+  {
+   "name": "archer",
+   "box": [
+    0.05,
+    0.22,
+    0.5,
+    1.0
+   ],
+   "words": [
+    "man"
+   ]
+  },
+  {
+   "name": "archer_top",
+   "box": [
+    0.05,
+    0.22,
+    0.5,
+    0.88
+   ],
+   "words": [
+    "man"
+   ]
+  },
+  {
+   "name": "archer_face",
+   "box": [
+    0.18,
+    0.33,
+    0.32,
+    0.48
+   ],
+   "words": [
+    "man",
+    "face"
+   ]
+  },
+  {
+   "name": "woman",
+   "box": [
+    0.53,
+    0.3,
+    0.85,
+    1.0
+   ],
+   "words": [
+    "woman"
+   ]
+  },
+  {
+   "name": "woman_top",
+   "box": [
+    0.54,
+    0.3,
+    0.84,
+    0.76
+   ],
+   "words": [
+    "woman"
+   ]
+  },
+  {
+   "name": "woman_face",
+   "box": [
+    0.61,
+    0.36,
+    0.74,
+    0.53
+   ],
+   "words": [
+    "woman",
+    "face"
+   ]
+  },
+  {
+   "name": "woman_hands",
+   "box": [
+    0.59,
+    0.6,
+    0.74,
+    0.73
+   ],
+   "words": [
+    "woman",
+    "hands"
+   ]
+  },
+  {
+   "name": "bow",
+   "box": [
+    0.24,
+    0.56,
+    0.67,
+    0.76
+   ],
+   "words": [
+    "bow"
+   ]
+  },
+  {
+   "name": "background_man",
+   "box": [
+    0.47,
+    0.3,
+    0.62,
+    0.59
+   ],
+   "words": [
+    "man"
+   ]
+  },
+  {
+   "name": "soldier_right",
+   "box": [
+    0.8,
+    0.34,
+    1.0,
+    0.99
+   ],
+   "words": [
+    "man",
+    "soldier"
+   ]
+  }
+ ],
+ "punch": "CALM",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "For four centuries, this dying woman has remained completely calm.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "calm",
+     "to": "woman_face"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "Everyone sees a holy martyr accepting her death.",
+   "kind": "READING",
+   "source": 3
+  },
+  {
+   "slot": "H3",
+   "text": "An archer shoots an arrow into her chest.",
+   "kind": "LOOK",
+   "source": 5
+  },
+  {
+   "slot": "H3",
+   "text": "Dark shadows wrap around the silent onlookers.",
+   "kind": "LOOK",
+   "source": 21
+  },
+  {
+   "slot": "H3",
+   "text": "Her face shows no terror at all.",
+   "kind": "LOOK",
+   "source": null
+  },
+  {
+   "slot": "H4",
+   "text": "Caravaggio painted her in 1610 just before he died.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "H5",
+   "text": "He put his own face behind her in the shadows.",
+   "kind": "FACT",
+   "source": 21
+  },
+  {
+   "slot": "H5",
+   "text": "Why paint himself beside a dying martyr?",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "H6",
+   "text": "The answer is in her eyes.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "H7",
+   "text": "According to records, Caravaggio was fleeing a fatal duel when he painted this scene.",
+   "kind": "FACT",
+   "source": 25,
+   "show": [
+    {
+     "on": "records",
+     "to": "doria_letter:full"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "He died weeks later on the coast.",
+   "kind": "FACT",
+   "source": 26
+  },
+  {
+   "slot": "H8",
+   "text": "She isn't accepting peace.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "H8",
+   "text": "She's in silent shock.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "H9",
+   "text": "Is she a peaceful saint, or a dying victim frozen in calm?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "calm",
+     "to": "woman_face"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Caravaggio": "kah-rah-vah-jo",
+  "Ursula": "er-soo-lah"
+ },
+ "meta": {
+  "title": "The quiet face of a dying saint",
+  "description": "The Martyrdom of Saint Ursula is believed to be Caravaggio's final painting. Created in 1610 shortly before his death, it depicts Saint Ursula struck by an arrow at close range while the painter places his own face in the background.",
+  "tags": [
+   "art history",
+   "Caravaggio",
+   "baroque art",
+   "dark history"
+  ],
+  "question": "Is she a peaceful saint, or a victim frozen in calm?"
+ },
+ "sources": [
+  {
+   "claim": "History According to one version of the legend of Saint Ursula, she and her eleven thousand virgin companions were captured by the Huns.",
+   "url": "https://en.wikipedia.org/wiki/The_Martyrdom_of_Saint_Ursula_(Caravaggio)",
+   "note": "sentence H2"
+  },
+  {
+   "claim": "Ursula replied that she would not, upon which the king shot her with an arrow.",
+   "url": "https://en.wikipedia.org/wiki/The_Martyrdom_of_Saint_Ursula_(Caravaggio)",
+   "note": "sentence H3"
+  },
+  {
+   "claim": "To the right and rear a few onlookers stare in shock, one of them, the upturned face behind Ursula, apparently Caravaggio himself.",
+   "url": "https://en.wikipedia.org/wiki/The_Martyrdom_of_Saint_Ursula_(Caravaggio)",
+   "note": "sentence H3"
+  },
+  {
+   "claim": "The Martyrdom of Saint Ursula (1610) is a painting by the Italian artist Caravaggio (1571–1610) and thought to be his last painting.",
+   "url": "https://en.wikipedia.org/wiki/The_Martyrdom_of_Saint_Ursula_(Caravaggio)",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "To the right and rear a few onlookers stare in shock, one of them, the upturned face behind Ursula, apparently Caravaggio himself.",
+   "url": "https://en.wikipedia.org/wiki/The_Martyrdom_of_Saint_Ursula_(Caravaggio)",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "In July he set off by boat to receive a pardon from the Pope for his part in the death of a young man in a duel in 1606.",
+   "url": "https://en.wikipedia.org/wiki/The_Martyrdom_of_Saint_Ursula_(Caravaggio)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "But instead of the pardon, he died; exactly how is unclear, although a fever is most frequently quoted as the cause, at Porto Ercole, on the coast north of Rome.",
+   "url": "https://en.wikipedia.org/wiki/The_Martyrdom_of_Saint_Ursula_(Caravaggio)",
+   "note": "sentence H7"
+  }
+ ]
+}
