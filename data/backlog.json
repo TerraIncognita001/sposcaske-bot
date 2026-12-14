@@ -1908,6 +1908,55 @@
    "disqualified": null
   },
   {
+   "id": "asmodea-goya",
+   "kind": "artwork",
+   "wikipedia": "Asmodea",
+   "person": "Francisco Goya",
+   "why": "Two dark figures float ominously against a black sky while a distant soldier below aims a rifle straight up at them.",
+   "wikidata": "Q959628",
+   "picture": "Atropos_o_Las_Parcas.jpg",
+   "picture_px": 3051,
+   "score": 8,
+   "scores": {
+    "G": 2,
+    "D": 1,
+    "F": 1,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The central dark figure in a headscarf stares directly out at the viewer with wide, unblinking eyes.",
+    "D": "Four figures hover together in a dark sky over a distant landscape, fitting the three to six figures category.",
+    "F": "The monstrous floating figures hold delicate instruments of fate—scissors and a bound tiny human figure—which requires brief explanation to fully grasp.",
+    "T": "An uncanny, oppressive sense of impending doom hangs in the air without any active violence or blood shown.",
+    "Y": "The direct, accusatory stare allows the viewer to be asked if their own thread of fate is about to be cut.",
+    "S": "Goya's Black Paintings, painted directly onto his home walls in isolated despair, carry a famous historical lore."
+   },
+   "character": {
+    "figure": "Goya's dark Fates",
+    "threat": "having your thread of life cut short",
+    "feeling": "dread",
+    "theme": "watcher"
+   },
+   "angle": {
+    "first_impression": "Grotesque mythic figures float silently over a dark, murky landscape",
+    "detail": "the tiny bound figure in their hands",
+    "readings": [
+     "the cold inevitability of human fate",
+     "a dying artist's horror of helplessness"
+    ],
+    "question": "So if she is staring straight at you, whose life thread is next?",
+    "punch": [
+     "FATE",
+     "BOUND",
+     "DOOM"
+    ],
+    "form": "emotion"
+   },
+   "disqualified": null
+  },
+  {
    "id": "stanczyk-matejko",
    "kind": "artwork",
    "wikipedia": "Stańczyk (painting)",
@@ -2885,6 +2934,55 @@
    "disqualified": null
   },
   {
+   "id": "sacrifice-of-isaac-caravaggio",
+   "kind": "artwork",
+   "wikipedia": "Sacrifice of Isaac (Caravaggio)",
+   "person": "Caravaggio",
+   "why": "from List of works by Caravaggio",
+   "wikidata": "Q125171573",
+   "picture": "Sacrifice_of_Isaac-Caravaggio_(Uffizi).jpg",
+   "picture_px": 7972,
+   "score": 7,
+   "scores": {
+    "G": 1,
+    "D": 1,
+    "F": 1,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Isaac's eyes scream in horror towards the viewer's direction, though they do not lock directly into the lens.",
+    "D": "Three human figures and a ram crowd the left half of the frame against a partial landscape background.",
+    "F": "X-ray analysis reveals the angel stopping the slaughter and the boy facing the knife share the exact same face.",
+    "T": "The blade is unsheathed and Isaac's neck is pinned down under heavy pressure, but no blood is drawn.",
+    "Y": "The viewer is confronted with the horrifying question of ultimate obedience versus slaughtering your own child.",
+    "S": "Backed by the Biblical book of Genesis and documented studio records of Caravaggio and his model Cecco Boneri."
+   },
+   "character": {
+    "figure": "Abraham, Isaac, and the angel",
+    "threat": "a father forced to slay his son",
+    "feeling": "terrifying tension",
+    "theme": "innocence in danger"
+   },
+   "angle": {
+    "first_impression": "A divine angel stops a devout father from sacrificing his son",
+    "detail": "the matching face of the angel and victim",
+    "readings": [
+     "a miraculous heavenly rescue at the last second",
+     "a victim saved only by an alter ego of himself"
+    ],
+    "question": "So would you stay your hand if a voice called out from the dark?",
+    "punch": [
+     "SACRIFICE",
+     "BLADE",
+     "DIVINE"
+    ],
+    "form": "riddle"
+   },
+   "disqualified": null
+  },
+  {
    "id": "the-raising-of-lazarus-rembrandt",
    "kind": "artwork",
    "wikipedia": "The Raising of Lazarus (Rembrandt)",
@@ -3319,6 +3417,55 @@
      "AWAKEN",
      "TRAPPED",
      "ESCAPE"
+    ],
+    "form": "emotion"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "the-water-bearer-goya",
+   "kind": "artwork",
+   "wikipedia": "The Water Bearer (Goya)",
+   "person": "Francisco Goya",
+   "why": "from List of works by Francisco Goya",
+   "wikidata": "Q11793036",
+   "picture": "Francisco_de_Goya_y_Lucientes_-_The_Water_Carrier_-_Google_Art_Project.jpg",
+   "picture_px": 4005,
+   "score": 6,
+   "scores": {
+    "G": 2,
+    "D": 2,
+    "F": 1,
+    "T": 0,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The woman looks straight down at the viewer from a low, direct angle.",
+    "D": "A single figure isolated against a dark, featureless ground, easily read at phone scale.",
+    "F": "Her monumental, defiant pose contrasts with her humble job, though the war context must be explained.",
+    "T": "No threat or uncanny element is shown in the image.",
+    "Y": "The composition keeps the viewer as an outside observer.",
+    "S": "Goya created it during the Peninsular War as a emblem of popular Spanish resistance."
+   },
+   "character": {
+    "figure": "a young Spanish water seller",
+    "threat": "foreign occupation during wartime",
+    "feeling": "quiet defiance",
+    "theme": "innocence in danger"
+   },
+   "angle": {
+    "first_impression": "a simple peasant girl carrying water on a dark day",
+    "detail": "her proud, monumental stance from below",
+    "readings": [
+     "a humble street vendor carrying pitchers",
+     "a quiet symbol of popular resistance in wartime"
+    ],
+    "question": "So was she just a water seller, or Goya's monument to defiance?",
+    "punch": [
+     "HEROIC",
+     "RESIST",
+     "SILENT"
     ],
     "form": "emotion"
    },
@@ -3909,6 +4056,104 @@
      "SILENT"
     ],
     "form": "riddle"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "saint-jerome-in-meditation-caravaggio",
+   "kind": "artwork",
+   "wikipedia": "Saint Jerome in Meditation (Caravaggio)",
+   "person": "Caravaggio",
+   "why": "An old scholar sits in dark isolation staring at a skull, his expression torn between holy devotion and despair.",
+   "wikidata": "Q626791",
+   "picture": "Sant_Jeroni_penitent,_Montserrat.jpg",
+   "picture_px": 6060,
+   "score": 5,
+   "scores": {
+    "G": 1,
+    "D": 2,
+    "F": 1,
+    "T": 1,
+    "Y": 0,
+    "S": 0
+   },
+   "reasons": {
+    "G": "Jerome's shadowed eyes are fixed intently downward onto the skull rather than engaging the viewer.",
+    "D": "A single half-draped figure and a skull emerge sharply from absolute pitch-black darkness.",
+    "F": "His smooth, bare cranium closely mirrors the dome of the bone skull resting before him.",
+    "T": "The silent confrontation with mortality carries a heavy existential weight without any gore or violence.",
+    "Y": "The saint is entirely lost in solitary contemplation, leaving the viewer strictly on the outside.",
+    "S": "The provided facts supply only art history provenance and catalog details without a dramatic narrative payoff."
+   },
+   "character": {
+    "figure": "Saint Jerome and a skull",
+    "threat": "the inescapable arrival of his own death",
+    "feeling": "somber dread",
+    "theme": "last moment"
+   },
+   "angle": {
+    "first_impression": "an elderly holy man quietly deep in private prayer",
+    "detail": "his bare head echoing the bone skull",
+    "readings": [
+     "a holy hermit contemplating the vanity of worldly life",
+     "an aging man realizing he is already nearly bone"
+    ],
+    "question": "So does he see eternal life ahead, or only the dark waiting for him?",
+    "punch": [
+     "VANITY",
+     "MORTAL",
+     "HOLLOW"
+    ],
+    "form": "emotion"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "the-white-duchess-goya",
+   "kind": "artwork",
+   "wikipedia": "The White Duchess",
+   "person": "Francisco Goya",
+   "why": "from List of works by Francisco Goya",
+   "wikidata": "Q3937445",
+   "picture": "Goya_Alba1.jpg",
+   "picture_px": 3369,
+   "score": 5,
+   "scores": {
+    "G": 2,
+    "D": 1,
+    "F": 1,
+    "T": 0,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The Duchess looks directly out at the viewer with an unblinking, penetrating gaze.",
+    "D": "A single full-length figure and lapdog in an open, pale daylight landscape rather than dark space.",
+    "F": "She imperiously points to the dirt, but the faint inscription bearing Goya's name must be pointed out and explained.",
+    "T": "A tranquil, high-status court portrait with no danger, uncanny element, or threat present.",
+    "Y": "The formal aristocratic pose keeps the viewer strictly as an outside observer.",
+    "S": "The Duchess of Alba and the persistent legend of her secret affair with Francisco Goya."
+   },
+   "character": {
+    "figure": "the Duchess of Alba",
+    "threat": "a hidden scandalous romance",
+    "feeling": "patronizing intrigue",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "a proud noblewoman posing peacefully with her small white dog",
+    "detail": "the inscription traced at her feet",
+    "readings": [
+     "a patron commanding respect for her painter",
+     "a clandestine confession of mutual obsession"
+    ],
+    "question": "So was she marking her territory, or honoring a secret lover?",
+    "punch": [
+     "SECRET",
+     "DEVOTION",
+     "COMMAND"
+    ],
+    "form": "scene"
    },
    "disqualified": null
   },
@@ -4822,6 +5067,41 @@
    "disqualified": null
   },
   {
+   "id": "the-vision-to-the-youth-bartholomew-nesterov",
+   "kind": "artwork",
+   "wikipedia": "The Vision to the Youth Bartholomew",
+   "person": "Mikhail Nesterov",
+   "why": "A young boy stares at a silent, faceless monk standing under a tree, who offers him a holy relic with unknown consequences.",
+   "wikidata": "Q4110588",
+   "picture": "Mikhail_Nesterov_001.jpg",
+   "picture_px": 2048,
+   "score": 2,
+   "scores": {
+    "G": 1,
+    "D": 0,
+    "F": 0,
+    "T": 0,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The young boy and the mysterious monk look at each other in profile, but neither figure engages or looks out at the viewer.",
+    "D": "The painting is a vast, detailed daylight landscape with small figures set against rolling Russian countryside.",
+    "F": "There is no hidden horror or disturbing contradiction; it is a straightforward, serene depiction of a divine encounter.",
+    "T": "The scene is entirely peaceful and holy without any sense of danger, uncanny threat, or psychological tension.",
+    "Y": "The expansive landscape format leaves the viewer strictly as an outside observer looking at a distant scene.",
+    "S": "The facts provide a specific named legend from Epiphanius the Wise's 'The Life of St. Sergius' regarding young Bartholomew."
+   },
+   "character": {
+    "figure": "a boy and hooded monk",
+    "threat": "none, peaceful divine encounter",
+    "feeling": "reverent",
+    "theme": "holy or feared"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
    "id": "water-lilies-caravaggio",
    "kind": "artwork",
    "wikipedia": "Water Lilies (Monet series)",
@@ -5369,6 +5649,36 @@
    },
    "angle": null,
    "disqualified": "The central panel is too detailed and cluttered to be readable on a phone-sized screen, and the narrative lacks a singular, punchy hook."
+  },
+  {
+   "id": "amor-vincit-omnia-caravaggio",
+   "kind": "artwork",
+   "wikipedia": "Amor Vincit Omnia (Caravaggio)",
+   "person": "Caravaggio",
+   "why": "from List of works by Caravaggio",
+   "wikidata": "Q474024",
+   "picture": "Caravaggio_-_Cupid_as_Victor_-_Google_Art_Project.jpg",
+   "picture_px": 7120,
+   "score": 0,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 0,
+    "T": 0,
+    "Y": 0,
+    "S": 0
+   },
+   "reasons": {
+    "G": "Disqualified due to platform restriction policies.",
+    "D": "Disqualified due to platform restriction policies.",
+    "F": "Disqualified due to platform restriction policies.",
+    "T": "Disqualified due to platform restriction policies.",
+    "Y": "Disqualified due to platform restriction policies.",
+    "S": "Disqualified due to platform restriction policies."
+   },
+   "character": null,
+   "angle": null,
+   "disqualified": "The subject is an entirely naked adolescent boy with prominent full-frontal genitalia, which short-form mobile video platforms strictly restrict or ban under minor nudity and community guideline policies."
   }
  ],
  "rejected": [
@@ -5571,6 +5881,41 @@
    "wikipedia": "Saint Francis in Meditation (Caravaggio)",
    "why": "Wikipedia: 7 fact sentences, picture CaravaggioFrancisContemplation.jpg",
    "on": "2026-12-13"
+  },
+  {
+   "wikipedia": "Nebuchadnezzar (Blake)",
+   "why": "the picture is only 1536 px wide",
+   "on": "2026-12-14"
+  },
+  {
+   "wikipedia": "Judith and her Maidservant (Gentileschi, Florence)",
+   "why": "the picture is only 1400 px wide",
+   "on": "2026-12-14"
+  },
+  {
+   "wikipedia": "Thanatos (painting)",
+   "why": "Wikipedia: 6 fact sentences, picture Waterhouse-sleep_and_his_half-brother_death-1874.jpg",
+   "on": "2026-12-14"
+  },
+  {
+   "wikipedia": "The Procuress (Honthorst)",
+   "why": "Wikipedia: 1 fact sentences, picture None",
+   "on": "2026-12-14"
+  },
+  {
+   "wikipedia": "The Sorceress (Waterhouse)",
+   "why": "Wikipedia: 6 fact sentences, picture Waterhouse,_JW_-_The_Sorceress_(1913).jpg",
+   "on": "2026-12-14"
+  },
+  {
+   "wikipedia": "Pan Twardowski",
+   "why": "the picture is only 618 px wide",
+   "on": "2026-12-14"
+  },
+  {
+   "wikipedia": "Witch of Endor",
+   "why": "the picture is only 593 px wide",
+   "on": "2026-12-14"
   }
  ]
 }
