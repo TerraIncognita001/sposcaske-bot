@@ -1,0 +1,109 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "painting"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.23,
+    0.08,
+    0.38,
+    0.22
+   ],
+   "words": [
+    "face",
+    "eyes"
+   ]
+  },
+  {
+   "name": "woman",
+   "box": [
+    0.08,
+    0.02,
+    0.55,
+    0.4
+   ],
+   "words": [
+    "woman",
+    "Leocadia",
+    "lover"
+   ]
+  },
+  {
+   "name": "veil",
+   "box": [
+    0.18,
+    0.02,
+    0.5,
+    0.24
+   ],
+   "words": [
+    "veil"
+   ]
+  },
+  {
+   "name": "arm",
+   "box": [
+    0.28,
+    0.1,
+    0.52,
+    0.3
+   ],
+   "words": [
+    "arm",
+    "head"
+   ]
+  },
+  {
+   "name": "railing",
+   "box": [
+    0.54,
+    0.19,
+    1.0,
+    0.33
+   ],
+   "words": [
+    "railing",
+    "rails"
+   ]
+  },
+  {
+   "name": "mound",
+   "box": [
+    0.32,
+    0.28,
+    1.0,
+    0.7
+   ],
+   "words": [
+    "mound",
+    "grave",
+    "rock",
+    "fireplace"
+   ]
+  },
+  {
+   "name": "dress",
+   "box": [
+    0.1,
+    0.17,
+    0.5,
+    0.4
+   ],
+   "words": [
+    "dress"
+   ]
+  }
+ ],
+ "summary": "A woman in a black dress and dark lace veil leans with her elbow on a large earthen mound, head on her hand, looking out sadly; the mound is topped by a small iron railing; behind is a pale sky."
+}

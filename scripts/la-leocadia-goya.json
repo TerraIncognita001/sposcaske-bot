@@ -1,0 +1,370 @@
+{
+ "id": "la-leocadia-goya",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "This painting may hide ___.",
+ "closer": "either_or",
+ "detail": "railing",
+ "home": "face",
+ "subject": {
+  "title": "La Leocadia",
+  "creator": "Francisco Goya",
+  "year": null,
+  "wikidata": "Q4901871"
+ },
+ "lead": {
+  "commons": "La_Leocadia_(Goya).jpg",
+  "width_px": 3840,
+  "aspect": 0.8807,
+  "px": 2319,
+  "license": "Public domain",
+  "credit": "La Leocadia (Goya) — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Francisco Goya",
+  "credit": "Portrait of Francisco Goya — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "painting"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.23,
+    0.08,
+    0.38,
+    0.22
+   ],
+   "words": [
+    "face",
+    "eyes"
+   ]
+  },
+  {
+   "name": "woman",
+   "box": [
+    0.08,
+    0.02,
+    0.55,
+    0.4
+   ],
+   "words": [
+    "woman",
+    "leocadia",
+    "lover"
+   ]
+  },
+  {
+   "name": "veil",
+   "box": [
+    0.18,
+    0.02,
+    0.5,
+    0.24
+   ],
+   "words": [
+    "veil"
+   ]
+  },
+  {
+   "name": "arm",
+   "box": [
+    0.28,
+    0.1,
+    0.52,
+    0.3
+   ],
+   "words": [
+    "arm",
+    "head"
+   ]
+  },
+  {
+   "name": "railing",
+   "box": [
+    0.54,
+    0.19,
+    1.0,
+    0.33
+   ],
+   "words": [
+    "railing",
+    "rails"
+   ]
+  },
+  {
+   "name": "mound",
+   "box": [
+    0.32,
+    0.28,
+    1.0,
+    0.7
+   ],
+   "words": [
+    "mound",
+    "grave",
+    "rock",
+    "fireplace"
+   ]
+  },
+  {
+   "name": "dress",
+   "box": [
+    0.1,
+    0.17,
+    0.5,
+    0.4
+   ],
+   "words": [
+    "dress"
+   ]
+  }
+ ],
+ "punch": "GRAVE",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "This painting may hide a woman leaning on her lover's grave.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "woman",
+     "to": "face"
+    },
+    {
+     "on": "grave",
+     "to": "mound"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is La Leocadia, painted by Francisco Goya on a wall of his own house.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see a sad woman resting on a mantelpiece.",
+   "kind": "READING",
+   "source": 3,
+   "show": [
+    {
+     "on": "woman",
+     "to": "woman"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "She is Leocadia Weiss, his maid and likely his lover.",
+   "kind": "FACT",
+   "source": 2,
+   "show": [
+    {
+     "on": "Leocadia",
+     "to": "woman"
+    }
+   ]
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "Her head rests on her arm, and a yellow light falls on her face.",
+   "kind": "FACT",
+   "source": 12,
+   "show": [
+    {
+     "on": "arm",
+     "to": "arm"
+    },
+    {
+     "on": "face",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at the railing.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "railing",
+     "to": "railing"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "Small iron rails stand on top of the mound.",
+   "kind": "FACT",
+   "source": 9,
+   "show": [
+    {
+     "on": "rails",
+     "to": "railing"
+    },
+    {
+     "on": "mound",
+     "to": "mound"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to writer Juan José Junquera, it may show the fire of love and home, and a feeling of coming death.",
+   "kind": "FACT",
+   "source": 15,
+   "show": [
+    {
+     "on": "death",
+     "to": "mound"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "An X-ray shows the mound began as a fireplace, and the black veil came later.",
+   "kind": "FACT",
+   "source": 10,
+   "show": [
+    {
+     "on": "veil",
+     "to": "veil"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "When Goya died, she was left nothing in his will.",
+   "kind": "FACT",
+   "source": 33,
+   "show": [
+    {
+     "on": "nothing",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "This isn't a woman by the fire.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "fire",
+     "to": "mound"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "It's a mistress already mourning him.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "mistress",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So is she resting by the fire, or waiting at his grave?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "grave",
+     "to": "railing"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Leocadia": "lay-oh-kah-dee-ah",
+  "Junquera": "hoon-keh-rah",
+  "José": "ho-seh",
+  "Juan": "hwan",
+  "Goya": "goy-ah"
+ },
+ "meta": {
+  "title": "She leans on a mound with a railing on top",
+  "description": "La Leocadia, one of the Black Paintings Francisco Goya painted on the walls of his house, Museo del Prado, Madrid. Leocadia Weiss leans on what may be a fireplace or a burial mound. #history #art",
+  "tags": [
+   "Francisco Goya",
+   "La Leocadia",
+   "Black Paintings",
+   "Leocadia Weiss",
+   "Museo del Prado",
+   "art history",
+   "Romanticism"
+  ],
+  "question": "Resting by the fire, or waiting at his grave?"
+ },
+ "sources": [
+  {
+   "claim": "La Leocadia (Spanish: Doña Leocadia) or  The Seductress (Spanish: Una Manola) are names given to a mural by the Spanish artist Francisco Goya, completed sometime between 1819–1823, as one of his serie",
+   "url": "https://en.wikipedia.org/wiki/La_Leocadia",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "She is dressed in a dark, almost funereal maja dress and leans against what is either a mantelpiece or burial mound as she looks outward at the viewer with a sorrowful expression.",
+   "url": "https://en.wikipedia.org/wiki/La_Leocadia",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "It shows Leocadia Weiss, his maid and likely his lover.",
+   "url": "https://en.wikipedia.org/wiki/La_Leocadia",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "The work is illuminated by a yellow light falling on her face, arm and chest.",
+   "url": "https://en.wikipedia.org/wiki/La_Leocadia",
+   "note": "sentence T4"
+  },
+  {
+   "claim": "The mound is topped by a row of small wrought iron rails; some critics have suggested it may represent a burial mound.",
+   "url": "https://en.wikipedia.org/wiki/La_Leocadia",
+   "note": "sentence T6"
+  },
+  {
+   "claim": "Writer Juan José Junquera wrote that the work may represent a personification of Melancholy, or given the relationship between artist and model, \"the symbol of the fire of love and of the home and the",
+   "url": "https://en.wikipedia.org/wiki/La_Leocadia",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "X-ray shows that the mound may originally have been painted as an open fireplace and the veil a later addition.",
+   "url": "https://en.wikipedia.org/wiki/La_Leocadia",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "Despite the sentiment expressed in a letter in which Goya sent her \"a thousand kisses and a thousand things\", Leocadia was left nothing in his will.",
+   "url": "https://en.wikipedia.org/wiki/La_Leocadia",
+   "note": "sentence T7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-14"
+}
