@@ -1,0 +1,382 @@
+{
+ "id": "the-fortune-teller-tour",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "There's something ___ that ___.",
+ "closer": "either_or",
+ "detail": "signature",
+ "home": "boy_face",
+ "subject": {
+  "title": "The Fortune Teller",
+  "creator": "Georges de La Tour",
+  "year": 1630,
+  "wikidata": "Q379906"
+ },
+ "lead": {
+  "commons": "Georges_de_La_Tour_016.jpg",
+  "width_px": 3840,
+  "aspect": 1.2091,
+  "px": 3805,
+  "license": "Public domain",
+  "credit": "Georges de La Tour 016 — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Georges de La Tour",
+  "credit": "Portrait of Georges de La Tour — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "boy_face",
+   "box": [
+    0.33,
+    0.11,
+    0.47,
+    0.3
+   ],
+   "words": [
+    "boy",
+    "face"
+   ]
+  },
+  {
+   "name": "old_woman",
+   "box": [
+    0.68,
+    0.14,
+    0.92,
+    0.42
+   ],
+   "words": [
+    "old",
+    "teller"
+   ]
+  },
+  {
+   "name": "coin",
+   "box": [
+    0.51,
+    0.47,
+    0.68,
+    0.65
+   ],
+   "words": [
+    "coin",
+    "palm"
+   ]
+  },
+  {
+   "name": "chain",
+   "box": [
+    0.5,
+    0.68,
+    0.66,
+    0.86
+   ],
+   "words": [
+    "medal",
+    "chain"
+   ]
+  },
+  {
+   "name": "girl",
+   "box": [
+    0.52,
+    0.12,
+    0.66,
+    0.31
+   ],
+   "words": [
+    "girl",
+    "pale"
+   ]
+  },
+  {
+   "name": "purse",
+   "box": [
+    0.15,
+    0.7,
+    0.3,
+    0.88
+   ],
+   "words": [
+    "purse",
+    "pocket"
+   ]
+  },
+  {
+   "name": "women",
+   "box": [
+    0.0,
+    0.07,
+    0.24,
+    0.33
+   ],
+   "words": [
+    "women",
+    "thieves"
+   ]
+  },
+  {
+   "name": "signature",
+   "box": [
+    0.83,
+    0.04,
+    0.995,
+    0.11
+   ],
+   "words": [
+    "signature"
+   ]
+  }
+ ],
+ "punch": "FOOLED",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "There's something in this robbery that may have left the art world fooled.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "robbery",
+     "to": "coin"
+    },
+    {
+     "on": "fooled",
+     "to": "boy_face"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is The Fortune Teller, painted by Georges de La Tour around 1630.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see a rich young man robbed by Romani thieves.",
+   "kind": "READING",
+   "source": 6,
+   "show": [
+    {
+     "on": "man",
+     "to": "boy_face"
+    },
+    {
+     "on": "thieves",
+     "to": "women"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "The old teller takes his coin, while a woman lifts his purse.",
+   "kind": "FACT",
+   "source": 7,
+   "show": [
+    {
+     "on": "coin",
+     "to": "coin"
+    },
+    {
+     "on": "purse",
+     "to": "purse"
+    }
+   ]
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "A pale girl even cuts the medal from his chain.",
+   "kind": "FACT",
+   "source": 8,
+   "show": [
+    {
+     "on": "girl",
+     "to": "girl"
+    },
+    {
+     "on": "medal",
+     "to": "chain"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at the signature.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "signature",
+     "to": "signature"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "It names La Tour and his town in neat letters.",
+   "kind": "FACT",
+   "source": 3,
+   "show": [
+    {
+     "on": "letters",
+     "to": "signature"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to art historian Christopher Wright, the painting may not be by La Tour at all.",
+   "kind": "FACT",
+   "source": 4,
+   "show": [
+    {
+     "on": "painting",
+     "to": "boy_face"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "It surfaced only in the last century, and a dealer outbid the Louvre for it.",
+   "kind": "FACT",
+   "source": 12,
+   "show": [
+    {
+     "on": "dealer",
+     "to": "old_woman"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "Wright suspects the Louvre's own expert let it leave France because he doubted it.",
+   "kind": "FACT",
+   "source": 15,
+   "show": [
+    {
+     "on": "expert",
+     "to": "signature"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "It isn't only the boy being robbed.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "boy",
+     "to": "boy_face"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "It's the buyers who may be fooled too.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "buyers",
+     "to": "old_woman"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So is this a painting of a con, or a con itself?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "con",
+     "to": "signature"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "La Tour": "lah toor",
+  "Louvre": "loo-vruh",
+  "Romani": "roh-mah-nee"
+ },
+ "meta": {
+  "title": "Three thieves rob him, and maybe us as well",
+  "description": "The Fortune Teller, attributed to Georges de La Tour, around 1630, Metropolitan Museum of Art, New York. Its authenticity has been questioned, notably by the art historian Christopher Wright. #history #art",
+  "tags": [
+   "Georges de La Tour",
+   "The Fortune Teller",
+   "Metropolitan Museum of Art",
+   "Baroque",
+   "art history",
+   "forgery"
+  ],
+  "question": "A painting of a con, or a con itself?"
+ },
+ "sources": [
+  {
+   "claim": "The Fortune Teller is an oil painting of circa 1630 by the French artist Georges de La Tour.",
+   "url": "https://en.wikipedia.org/wiki/The_Fortune_Teller_(La_Tour)",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "Most or all of the women portrayed are Romani people, and, furthering the stereotype of the time, they are depicted as thieves.",
+   "url": "https://en.wikipedia.org/wiki/The_Fortune_Teller_(La_Tour)",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "As the young man is engrossed in the fortune-telling—an act which, if discovered, would have repercussions for both him and the Romani people—the leftmost woman is stealing the coin purse from his poc",
+   "url": "https://en.wikipedia.org/wiki/The_Fortune_Teller_(La_Tour)",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "The pale-faced girl on the boy's left is less clearly Romani, but is also in on the act as she cuts a medal worn by the boy from its chain.",
+   "url": "https://en.wikipedia.org/wiki/The_Fortune_Teller_(La_Tour)",
+   "note": "sentence T4"
+  },
+  {
+   "claim": "François Georges Pariset described the painting in The Metropolitan Museum of Art Bulletin, attributing it to La Tour—a likely choice given the calligraphic signature at top right: \"G. de La Tour Feci",
+   "url": "https://en.wikipedia.org/wiki/The_Fortune_Teller_(La_Tour)",
+   "note": "sentence T6"
+  },
+  {
+   "claim": "Its authenticity has been questioned in the intervening years, notably by the English art historian Christopher Wright, but The Fortune Teller is generally accepted as La Tour's work.",
+   "url": "https://en.wikipedia.org/wiki/The_Fortune_Teller_(La_Tour)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "The art dealer Georges Wildenstein outbid the museum, however, purchasing the painting in 1949 for 7.5 million francs.",
+   "url": "https://en.wikipedia.org/wiki/The_Fortune_Teller_(La_Tour)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "It later emerged that the export licence was signed by the art historian Germain Bazin, who was head of old master paintings at the Louvre; Wright speculates that he had sufficient doubt about the wor",
+   "url": "https://en.wikipedia.org/wiki/The_Fortune_Teller_(La_Tour)",
+   "note": "sentence T7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-14"
+}

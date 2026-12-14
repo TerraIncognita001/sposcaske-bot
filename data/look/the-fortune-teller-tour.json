@@ -1,0 +1,120 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "boy_face",
+   "box": [
+    0.33,
+    0.11,
+    0.47,
+    0.3
+   ],
+   "words": [
+    "boy",
+    "face"
+   ]
+  },
+  {
+   "name": "old_woman",
+   "box": [
+    0.68,
+    0.14,
+    0.92,
+    0.42
+   ],
+   "words": [
+    "old",
+    "teller"
+   ]
+  },
+  {
+   "name": "coin",
+   "box": [
+    0.51,
+    0.47,
+    0.68,
+    0.65
+   ],
+   "words": [
+    "coin",
+    "palm"
+   ]
+  },
+  {
+   "name": "chain",
+   "box": [
+    0.5,
+    0.68,
+    0.66,
+    0.86
+   ],
+   "words": [
+    "medal",
+    "chain"
+   ]
+  },
+  {
+   "name": "girl",
+   "box": [
+    0.52,
+    0.12,
+    0.66,
+    0.31
+   ],
+   "words": [
+    "girl",
+    "pale"
+   ]
+  },
+  {
+   "name": "purse",
+   "box": [
+    0.15,
+    0.7,
+    0.3,
+    0.88
+   ],
+   "words": [
+    "purse",
+    "pocket"
+   ]
+  },
+  {
+   "name": "women",
+   "box": [
+    0.0,
+    0.07,
+    0.24,
+    0.33
+   ],
+   "words": [
+    "women",
+    "thieves"
+   ]
+  },
+  {
+   "name": "signature",
+   "box": [
+    0.83,
+    0.04,
+    0.995,
+    0.11
+   ],
+   "words": [
+    "signature"
+   ]
+  }
+ ],
+ "summary": "A richly dressed young man stands among four women: an old woman at right in a white headscarf takes a coin from his open hand, a pale girl beside him cuts the medal from his gold chain with scissors, and at left two women lift his purse from his pocket; a calligraphic signature runs across the top right."
+}
