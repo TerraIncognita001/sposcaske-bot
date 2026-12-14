@@ -490,8 +490,7 @@
    "story": "the-inquisition-tribunal-goya",
    "title": "The flames on his hat meant one thing",
    "publish_at": "2026-12-14T15:00:00Z",
-   "seconds": 59.9,
-   "comment_pending": "A court, or a crowd watching a man burn? 👇"
+   "seconds": 59.9
   },
   "E2026-12-15#2": {
    "tries": 1,
@@ -501,6 +500,15 @@
    "publish_at": "2026-12-15T02:00:00Z",
    "seconds": 51.0,
    "comment_pending": "Is she a peaceful saint, or a victim frozen in calm? 👇"
+  },
+  "E2026-12-15#1": {
+   "tries": 1,
+   "video": "Ml80bJVQZXI",
+   "story": "la-leocadia-goya",
+   "title": "She leans on a mound with a railing on top",
+   "publish_at": "2026-12-15T15:00:00Z",
+   "seconds": 60.1,
+   "comment_pending": "Resting by the fire, or waiting at his grave? 👇"
   }
  }
 }
