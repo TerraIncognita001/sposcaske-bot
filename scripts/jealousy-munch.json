@@ -36,7 +36,7 @@
     1.0
    ],
    "words": [
-    "painting"
+    "canvas"
    ]
   },
   {
@@ -48,8 +48,7 @@
     0.62
    ],
    "words": [
-    "face",
-    "man"
+    "face"
    ]
   },
   {
@@ -171,6 +170,10 @@
    "source": null,
    "show": [
     {
+     "on": "man",
+     "to": "rival"
+    },
+    {
      "on": "black",
      "to": "rival"
     }
@@ -202,7 +205,7 @@
    "show": [
     {
      "on": "versions",
-     "to": "main_action"
+     "to": "man_face"
     }
    ]
   },
@@ -250,7 +253,7 @@
    "show": [
     {
      "on": "Eight",
-     "to": "main_action"
+     "to": "man_face"
     }
    ]
   },
