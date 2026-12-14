@@ -1,0 +1,95 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "painting"
+   ]
+  },
+  {
+   "name": "man_face",
+   "box": [
+    0.6,
+    0.2,
+    0.87,
+    0.62
+   ],
+   "words": [
+    "face",
+    "man"
+   ]
+  },
+  {
+   "name": "eyes",
+   "box": [
+    0.64,
+    0.35,
+    0.81,
+    0.47
+   ],
+   "words": [
+    "eyes",
+    "gaze"
+   ]
+  },
+  {
+   "name": "couple",
+   "box": [
+    0.15,
+    0.05,
+    0.53,
+    0.5
+   ],
+   "words": [
+    "lovers",
+    "couple",
+    "them"
+   ]
+  },
+  {
+   "name": "woman",
+   "box": [
+    0.28,
+    0.12,
+    0.5,
+    0.45
+   ],
+   "words": [
+    "woman",
+    "robe"
+   ]
+  },
+  {
+   "name": "rival",
+   "box": [
+    0.15,
+    0.09,
+    0.34,
+    0.42
+   ],
+   "words": [
+    "black"
+   ]
+  },
+  {
+   "name": "tree",
+   "box": [
+    0.21,
+    0.0,
+    0.53,
+    0.22
+   ],
+   "words": [
+    "tree",
+    "fruit"
+   ]
+  }
+ ],
+ "summary": "In the foreground right a pale red-haired man with a beard stares straight out with hollow eyes; behind him on the left, under a tree with red fruit, a woman in an open red robe reaches up while a man in black stands close to her."
+}

@@ -1,0 +1,338 @@
+{
+ "id": "jealousy-munch",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "Eleven times, ___.",
+ "closer": "either_or",
+ "detail": "eyes",
+ "home": "man_face",
+ "subject": {
+  "title": "Jealousy",
+  "creator": "Edvard Munch",
+  "year": 1895,
+  "wikidata": "Q16939042"
+ },
+ "lead": {
+  "commons": "Edvard_Munch_-_Jealousy_1895.jpg",
+  "width_px": 3840,
+  "aspect": 1.4895,
+  "px": 2959,
+  "license": "Public domain",
+  "credit": "Edvard Munch - Jealousy 1895 — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Edvard Munch",
+  "credit": "Portrait of Edvard Munch — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "painting"
+   ]
+  },
+  {
+   "name": "man_face",
+   "box": [
+    0.6,
+    0.2,
+    0.87,
+    0.62
+   ],
+   "words": [
+    "face",
+    "man"
+   ]
+  },
+  {
+   "name": "eyes",
+   "box": [
+    0.64,
+    0.35,
+    0.81,
+    0.47
+   ],
+   "words": [
+    "eyes",
+    "gaze"
+   ]
+  },
+  {
+   "name": "couple",
+   "box": [
+    0.15,
+    0.05,
+    0.53,
+    0.5
+   ],
+   "words": [
+    "lovers",
+    "couple",
+    "them"
+   ]
+  },
+  {
+   "name": "woman",
+   "box": [
+    0.28,
+    0.12,
+    0.5,
+    0.45
+   ],
+   "words": [
+    "woman",
+    "robe"
+   ]
+  },
+  {
+   "name": "rival",
+   "box": [
+    0.15,
+    0.09,
+    0.34,
+    0.42
+   ],
+   "words": [
+    "black"
+   ]
+  },
+  {
+   "name": "tree",
+   "box": [
+    0.21,
+    0.0,
+    0.53,
+    0.22
+   ],
+   "words": [
+    "tree",
+    "fruit"
+   ]
+  }
+ ],
+ "punch": "DOUBT",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "Eleven times, this man was painted with the same doubt.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "man",
+     "to": "man_face"
+    },
+    {
+     "on": "doubt",
+     "to": "eyes"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "Everyone sees a man watching his lover betray him.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "lover",
+     "to": "couple"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "Behind him, a woman opens her red robe.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "woman",
+     "to": "woman"
+    },
+    {
+     "on": "robe",
+     "to": "woman"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "A man in black stands close.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "black",
+     "to": "rival"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "His own eyes never turn around.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "eyes",
+     "to": "eyes"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "Edvard Munch painted it in 1895, the first of many.",
+   "kind": "FACT",
+   "source": 3
+  },
+  {
+   "slot": "H5",
+   "text": "He made eleven painted versions, returning to it his whole life.",
+   "kind": "FACT",
+   "source": 2,
+   "show": [
+    {
+     "on": "versions",
+     "to": "main_action"
+    }
+   ]
+  },
+  {
+   "slot": "H5",
+   "text": "Why paint the same scene for decades?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "scene",
+     "to": "couple"
+    }
+   ]
+  },
+  {
+   "slot": "H6",
+   "text": "The answer is in his eyes.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "eyes",
+     "to": "eyes"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "The last version came decades later.",
+   "kind": "FACT",
+   "source": 3,
+   "show": [
+    {
+     "on": "version",
+     "to": "man_face"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "Eight of them are kept in the Munch Museum in Oslo.",
+   "kind": "FACT",
+   "source": 7,
+   "show": [
+    {
+     "on": "Eight",
+     "to": "main_action"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "He isn't watching them.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "them",
+     "to": "couple"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "He's seeing what he fears.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "fears",
+     "to": "man_face"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So is it a real moment, or the doubt in his eyes?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "moment",
+     "to": "couple"
+    },
+    {
+     "on": "eyes",
+     "to": "eyes"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Munch": "moonk"
+ },
+ "meta": {
+  "title": "Behind him, the couple he cannot stop seeing",
+  "description": "Jealousy, painted by Edvard Munch in 1895, Rasmus Meyer Collection, Bergen. Munch made eleven painted versions of this scene over his whole life. #history #art",
+  "tags": [
+   "Edvard Munch",
+   "Jealousy",
+   "expressionism",
+   "Bergen",
+   "Munch Museum",
+   "art history",
+   "Norway"
+  ],
+  "question": "A real moment, or the doubt in his eyes?"
+ },
+ "sources": [
+  {
+   "claim": "The first painting was executed in 1895, and the last was made during the 1930s.",
+   "url": "https://en.wikipedia.org/wiki/Jealousy_(Munch)",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "Munch returned to this image throughout his whole life - he completed no less than 11 painted versions of Jealousy.",
+   "url": "https://en.wikipedia.org/wiki/Jealousy_(Munch)",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "The first painting was executed in 1895, and the last was made during the 1930s.",
+   "url": "https://en.wikipedia.org/wiki/Jealousy_(Munch)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "In addition, eight painted versions are possessed by the Munch Museum in Oslo and one version is located at the Städel Museum in Frankfurt am Main (on loan from a private collection).",
+   "url": "https://en.wikipedia.org/wiki/Jealousy_(Munch)",
+   "note": "sentence H7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-14"
+}
