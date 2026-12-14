@@ -1,0 +1,346 @@
+{
+ "id": "lady-lilith-rossetti",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "She looks like ___, yet ___.",
+ "closer": "either_or",
+ "detail": "hand_mirror",
+ "home": "face",
+ "subject": {
+  "title": "Lady Lilith",
+  "creator": "Dante Gabriel Rossetti",
+  "year": 1866,
+  "wikidata": "Q6470337"
+ },
+ "lead": {
+  "commons": "Dante_Gabriel_Rossetti_-_Lady_Lilith.jpg",
+  "width_px": 3840,
+  "aspect": 0.8633,
+  "px": 2293,
+  "license": "Public domain",
+  "credit": "Dante Gabriel Rossetti - Lady Lilith — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Dante Gabriel Rossetti",
+  "credit": "Portrait of Dante Gabriel Rossetti — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.54,
+    0.12,
+    0.74,
+    0.3
+   ],
+   "words": [
+    "face",
+    "beauty"
+   ]
+  },
+  {
+   "name": "hand_mirror",
+   "box": [
+    0.23,
+    0.36,
+    0.43,
+    0.52
+   ],
+   "words": [
+    "mirror"
+   ]
+  },
+  {
+   "name": "comb",
+   "box": [
+    0.25,
+    0.15,
+    0.45,
+    0.34
+   ],
+   "words": [
+    "comb",
+    "combs"
+   ]
+  },
+  {
+   "name": "hair",
+   "box": [
+    0.2,
+    0.08,
+    0.75,
+    0.45
+   ],
+   "words": [
+    "hair"
+   ]
+  },
+  {
+   "name": "candles",
+   "box": [
+    0.0,
+    0.02,
+    0.3,
+    0.3
+   ],
+   "words": [
+    "candles"
+   ]
+  },
+  {
+   "name": "roses",
+   "box": [
+    0.68,
+    0.0,
+    1.0,
+    0.25
+   ],
+   "words": [
+    "roses"
+   ]
+  },
+  {
+   "name": "poppy",
+   "box": [
+    0.85,
+    0.76,
+    1.0,
+    0.87
+   ],
+   "words": [
+    "poppy"
+   ]
+  }
+ ],
+ "punch": "DEMON",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "She looks like a gentle beauty, yet myth made her a demon.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "beauty",
+     "to": "face"
+    },
+    {
+     "on": "demon",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "Everyone sees a lady admiring herself in a mirror.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "lady",
+     "to": "hair"
+    },
+    {
+     "on": "mirror",
+     "to": "hand_mirror"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "She combs her long golden hair.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "combs",
+     "to": "comb"
+    },
+    {
+     "on": "hair",
+     "to": "hair"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "Her hand mirror is turned away from us.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "mirror",
+     "to": "hand_mirror"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "Dante Gabriel Rossetti painted her in 1866, then changed her face.",
+   "kind": "FACT",
+   "source": 1,
+   "show": [
+    {
+     "on": "face",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H5",
+   "text": "Her first face was his mistress, Fanny Cornforth.",
+   "kind": "FACT",
+   "source": 1,
+   "show": [
+    {
+     "on": "face",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H5",
+   "text": "Why would he give a demon his lover's face?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "demon",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H6",
+   "text": "The answer is in her name.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "name",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "She is Lilith, Adam's first wife in Jewish myth.",
+   "kind": "FACT",
+   "source": 2,
+   "show": [
+    {
+     "on": "Lilith",
+     "to": "hair"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "Myth links her to seducing men and killing children.",
+   "kind": "FACT",
+   "source": 2,
+   "show": [
+    {
+     "on": "men",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "She isn't admiring herself.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "herself",
+     "to": "hand_mirror"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "She's the trap men walk into.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "trap",
+     "to": "hair"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So is she a lady at her mirror, or the demon from the myth?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "mirror",
+     "to": "hand_mirror"
+    },
+    {
+     "on": "myth",
+     "to": "face"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Rossetti": "roh-zet-ee",
+  "Cornforth": "korn-forth",
+  "Lilith": "lil-ith"
+ },
+ "meta": {
+  "title": "Myth calls this calm beauty a demon",
+  "description": "Lady Lilith, painted by Dante Gabriel Rossetti from 1866, then repainted with a new face, Delaware Art Museum. Lilith, Adam's first wife in Jewish myth, combs her hair before a hand mirror. #history #art",
+  "tags": [
+   "Dante Gabriel Rossetti",
+   "Lady Lilith",
+   "Lilith",
+   "Pre-Raphaelite",
+   "Delaware Art Museum",
+   "art history",
+   "Victorian"
+  ],
+  "question": "A lady at her mirror, or the demon from the myth?"
+ },
+ "sources": [
+  {
+   "claim": "Lady Lilith is an oil painting by Dante Gabriel Rossetti first painted in 1866–1868 using his mistress Fanny Cornforth as the model, then altered in 1872–73 to show the face of Alexa Wilding.",
+   "url": "https://en.wikipedia.org/wiki/Lady_Lilith",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "Lady Lilith is an oil painting by Dante Gabriel Rossetti first painted in 1866–1868 using his mistress Fanny Cornforth as the model, then altered in 1872–73 to show the face of Alexa Wilding.",
+   "url": "https://en.wikipedia.org/wiki/Lady_Lilith",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "The subject is Lilith, who was, according to ancient Judaic myth, \"the first wife of Adam\" and is associated with the seduction of men and the murder of children.",
+   "url": "https://en.wikipedia.org/wiki/Lady_Lilith",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "The subject is Lilith, who was, according to ancient Judaic myth, \"the first wife of Adam\" and is associated with the seduction of men and the murder of children.",
+   "url": "https://en.wikipedia.org/wiki/Lady_Lilith",
+   "note": "sentence H7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-14"
+}

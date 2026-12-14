@@ -1,0 +1,103 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.54,
+    0.12,
+    0.74,
+    0.3
+   ],
+   "words": [
+    "face",
+    "beauty"
+   ]
+  },
+  {
+   "name": "hand_mirror",
+   "box": [
+    0.23,
+    0.36,
+    0.43,
+    0.52
+   ],
+   "words": [
+    "mirror"
+   ]
+  },
+  {
+   "name": "comb",
+   "box": [
+    0.25,
+    0.15,
+    0.45,
+    0.34
+   ],
+   "words": [
+    "comb",
+    "combs"
+   ]
+  },
+  {
+   "name": "hair",
+   "box": [
+    0.2,
+    0.08,
+    0.75,
+    0.45
+   ],
+   "words": [
+    "hair"
+   ]
+  },
+  {
+   "name": "candles",
+   "box": [
+    0.0,
+    0.02,
+    0.3,
+    0.3
+   ],
+   "words": [
+    "candles"
+   ]
+  },
+  {
+   "name": "roses",
+   "box": [
+    0.68,
+    0.0,
+    1.0,
+    0.25
+   ],
+   "words": [
+    "roses"
+   ]
+  },
+  {
+   "name": "poppy",
+   "box": [
+    0.85,
+    0.76,
+    1.0,
+    0.87
+   ],
+   "words": [
+    "poppy"
+   ]
+  }
+ ],
+ "summary": "A pale woman with a mass of golden-red hair sits in a white gown slipping off her shoulder, combing her hair while holding a dark hand mirror; behind her white roses, at left a dressing table with candles before a mirror showing a green landscape; a red poppy in a glass at lower right."
+}
