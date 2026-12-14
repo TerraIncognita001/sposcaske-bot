@@ -1,0 +1,119 @@
+{
+ "total": 48.25324263038548,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 2.8,
+   "beat": "hook",
+   "say": "Eleven times,"
+  },
+  {
+   "t0": 3.02,
+   "t1": 5.32,
+   "beat": "hook",
+   "say": "this man was painted with the same doubt."
+  },
+  {
+   "t0": 5.97,
+   "t1": 9.24,
+   "beat": "loop",
+   "say": "Everyone sees a man watching his lover betray him."
+  },
+  {
+   "t0": 9.84,
+   "t1": 12.56,
+   "beat": "tour",
+   "say": "Behind him, a woman opens her red robe."
+  },
+  {
+   "t0": 13.16,
+   "t1": 15.07,
+   "beat": "tour",
+   "say": "A man in black stands close."
+  },
+  {
+   "t0": 15.67,
+   "t1": 17.93,
+   "beat": "tour",
+   "say": "His own eyes never turn around."
+  },
+  {
+   "t0": 18.53,
+   "t1": 21.23,
+   "beat": "who",
+   "say": "Edvard Munch painted it in 1895,"
+  },
+  {
+   "t0": 21.45,
+   "t1": 22.83,
+   "beat": "who",
+   "say": "the first of many."
+  },
+  {
+   "t0": 23.43,
+   "t1": 25.42,
+   "beat": "stakes",
+   "say": "He made eleven painted versions,"
+  },
+  {
+   "t0": 25.64,
+   "t1": 27.46,
+   "beat": "stakes",
+   "say": "returning to it his whole life."
+  },
+  {
+   "t0": 28.06,
+   "t1": 30.25,
+   "beat": "stakes",
+   "say": "Why paint the same scene for decades?"
+  },
+  {
+   "t0": 31.25,
+   "t1": 33.01,
+   "beat": "rehook",
+   "say": "The answer is in his eyes."
+  },
+  {
+   "t0": 33.61,
+   "t1": 35.83,
+   "beat": "fact",
+   "say": "The last version came decades later."
+  },
+  {
+   "t0": 36.43,
+   "t1": 38.1,
+   "beat": "fact",
+   "say": "Eight of them are kept"
+  },
+  {
+   "t0": 38.1,
+   "t1": 39.45,
+   "beat": "fact",
+   "say": "in the Munch Museum in Oslo."
+  },
+  {
+   "t0": 40.05,
+   "t1": 41.45,
+   "beat": "flip",
+   "say": "He isn't watching them."
+  },
+  {
+   "t0": 42.05,
+   "t1": 43.52,
+   "beat": "flip",
+   "say": "He's seeing what he fears."
+  },
+  {
+   "t0": 44.32,
+   "t1": 46.05,
+   "beat": "question",
+   "say": "So is it a real moment,"
+  },
+  {
+   "t0": 46.27,
+   "t1": 47.9,
+   "beat": "question",
+   "say": "or the doubt in his eyes?"
+  }
+ ]
+}

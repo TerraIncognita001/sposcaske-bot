@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-14T21:21Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-14T21:23Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 56 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -43,10 +43,10 @@ Learning is **ON**: 56 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-11 02:00 | 127 | 0.372 | 42.17 | 8.28 | Just look at his fingers, pressed to his chest in denial. | 3.4 s −26.0 % [hook: Just look at his fingers,]; 7.8 s −8.7 % [loop: It looks like an old man cornered]; 8.7 s −8.7 % [loop: in a dark room.] |
 | 2026-12-11 15:00 | 41 | — | 29.21 | 3.89 | Something about this sleeping lamb feels wrong, and it's because its legs are bound. | 4.2 s −20.0 % [hook: Something about this sleeping lamb feels wrong,]; 7.1 s −10.0 % [hook: and it's because its legs are bound.]; 10.7 s −10.0 % [ident: painted by Francisco de Zurbarán around 1635.] |
 | 2026-12-12 02:00 | 144 | 0.273 | 43.2 | 6.47 | He looks up at her face, and walks straight into the trap. | 4.4 s −23.5 % [hook: and walks straight into the trap.]; 5.2 s −11.8 % [hook: and walks straight into the trap.]; 14.4 s −11.7 % [tour: And his eyes locked on hers.] |
-| 2026-12-12 15:00 | 989 | 0.461 | 56.07 | 11.02 | Why does this boy carrying an angel look at you with such a stare? | 4.1 s −19.7 % [hook: Why does this boy carrying an angel look]; 7.6 s −17.6 % [ident: This is The Wounded Angel,]; 56.9 s −9.7 % [question: or asking who hurt her?] |
+| 2026-12-12 15:00 | 990 | 0.461 | 56.07 | 11.02 | Why does this boy carrying an angel look at you with such a stare? | 4.1 s −19.7 % [hook: Why does this boy carrying an angel look]; 7.6 s −17.6 % [ident: This is The Wounded Angel,]; 56.9 s −9.7 % [question: or asking who hurt her?] |
 | 2026-12-13 02:00 | 0 | — | — | — | They are counting money, and one of them has just been chosen. | — |
-| 2026-12-13 15:00 | 951 | — | — | 7.04 | There's a small detail on her hands that shows this woman is trapped. | — |
-| 2026-12-14 02:00 | 221 | — | — | 5.55 | While you watch her smile, his ring is being stolen. | — |
+| 2026-12-13 15:00 | 949 | — | — | 7.04 | There's a small detail on her hands that shows this woman is trapped. | — |
+| 2026-12-14 02:00 | 211 | — | — | 5.51 | While you watch her smile, his ring is being stolen. | — |
 | 2026-12-14 15:00 | 18 | — | — | 3.03 | There's a reason nobody in this crowded church speaks up for the man who is doomed. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
