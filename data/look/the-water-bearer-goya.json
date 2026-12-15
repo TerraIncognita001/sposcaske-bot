@@ -1,0 +1,94 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.4,
+    0.11,
+    0.61,
+    0.25
+   ],
+   "words": [
+    "eyes",
+    "face"
+   ]
+  },
+  {
+   "name": "woman",
+   "box": [
+    0.15,
+    0.09,
+    0.78,
+    0.47
+   ],
+   "words": [
+    "girl",
+    "woman",
+    "carrier"
+   ]
+  },
+  {
+   "name": "jug",
+   "box": [
+    0.18,
+    0.24,
+    0.43,
+    0.42
+   ],
+   "words": [
+    "jug",
+    "pitcher"
+   ]
+  },
+  {
+   "name": "basket",
+   "box": [
+    0.6,
+    0.58,
+    0.77,
+    0.72
+   ],
+   "words": [
+    "basket"
+   ]
+  },
+  {
+   "name": "sash",
+   "box": [
+    0.25,
+    0.34,
+    0.65,
+    0.49
+   ],
+   "words": [
+    "sash"
+   ]
+  },
+  {
+   "name": "feet",
+   "box": [
+    0.24,
+    0.83,
+    0.71,
+    0.96
+   ],
+   "words": [
+    "feet",
+    "shoes"
+   ]
+  }
+ ],
+ "summary": "A young working woman stands seen from below against a grey sky, a clay jug on her hip under one arm and a small basket in her other hand; she wears a white shawl, yellow sash and brown skirt, and looks down calmly at the viewer; dark trees on the low horizon."
+}
