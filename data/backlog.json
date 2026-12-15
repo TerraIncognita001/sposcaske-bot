@@ -342,6 +342,55 @@
    "disqualified": null
   },
   {
+   "id": "christ-before-the-high-priest-honthorst",
+   "kind": "artwork",
+   "wikipedia": "Christ Before the High Priest",
+   "person": "Gerrit van Honthorst",
+   "why": "Illuminated by a single candle in darkness, Christ stands completely calm while his judge points a threatening finger.",
+   "wikidata": "Q11690349",
+   "picture": "Gerard_van_Honthorst_-_Christ_before_the_High_Priest_-_WGA11650.jpg",
+   "picture_px": 2466,
+   "score": 10,
+   "scores": {
+    "G": 2,
+    "D": 2,
+    "F": 2,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Caiaphas and the shadow-draped onlookers all watch Jesus intently under the single candle flame.",
+    "D": "Two primary figures stand out vividly against deep black shadows, perfectly readable at phone scale.",
+    "F": "The prisoner standing trial looks entirely serene, while his judge frantically points an accusing finger.",
+    "T": "Execution is imminent, yet no physical violence is shown—only high-stakes quiet tension.",
+    "Y": "The viewer is easily drawn in with a question about how they would react under extreme accusation.",
+    "S": "Gospel history records the trial of Jesus before High Priest Caiaphas."
+   },
+   "character": {
+    "figure": "Jesus before High Priest Caiaphas",
+    "threat": "condemnation to immediate execution",
+    "feeling": "unsettling calm",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "A tense nocturnal trial lit by a single candle flame",
+    "detail": "the serene face of the prisoner",
+    "readings": [
+     "a doomed prisoner accepting his fate",
+     "a sovereign judge looking down on his accuser"
+    ],
+    "question": "So who is truly on trial in this room?",
+    "punch": [
+     "JUDGE",
+     "SILENCE",
+     "SERENE"
+    ],
+    "form": "emotion"
+   },
+   "disqualified": null
+  },
+  {
    "id": "lucifer-von-stuck",
    "kind": "artwork",
    "wikipedia": "Lucifer (Stuck)",
@@ -825,6 +874,104 @@
      "JUDGMENT"
     ],
     "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "the-princes-in-the-tower-delaroche",
+   "kind": "artwork",
+   "wikipedia": "The Princes in the Tower (painting)",
+   "person": "Paul Delaroche",
+   "why": "Two young boys huddle in pitch darkness, watching in terror as the shadow of an unseen murderer slips under the door.",
+   "wikidata": "Q2413587",
+   "picture": "The_Princes_in_the_Tower_by_John_Everett_Millais_(1878).png",
+   "picture_px": 1830,
+   "score": 9,
+   "scores": {
+    "G": 1,
+    "D": 2,
+    "F": 2,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Both boys look off-side with wide, tense eyes toward an unseen approaching figure rather than at the viewer.",
+    "D": "Two children dressed in solid black stand isolated against a dark, shadowy stone background, perfectly readable on a phone.",
+    "F": "A dark shadow cast on the stone steps behind them reveals someone descending toward them in secret.",
+    "T": "The murder of the young princes is imminent, but no violence is shown—only intense dread of what is about to happen.",
+    "Y": "The viewer is placed right in the tense quiet before the assault, asked if they would hear the approaching steps.",
+    "S": "The tragedy of King Edward V and the Duke of York under Richard III is a well-documented royal historical mystery."
+   },
+   "character": {
+    "figure": "the two doomed princes",
+    "threat": "approaching assassination in the dark",
+    "feeling": "dreadful anticipation",
+    "theme": "innocence in danger"
+   },
+   "angle": {
+    "first_impression": "Two young boys in black standing together in a dark room",
+    "detail": "the shadow on the stone stairs",
+    "readings": [
+     "two royal children listening nervously to footsteps in the dark",
+     "the exact moment they realize their killer has arrived"
+    ],
+    "question": "So would you have looked back at the shadow creeping down those stairs?",
+    "punch": [
+     "SHADOW",
+     "DOOMED",
+     "TRAPPED"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "the-garden-of-death-simberg",
+   "kind": "artwork",
+   "wikipedia": "The Garden of Death",
+   "person": "Hugo Simberg",
+   "why": "Skeletal figures of Death gently tend and water delicate plants in a dark void, turning terrifying harvesters into tender guardians.",
+   "wikidata": "Q1659383",
+   "picture": "Hugo_Simberg_Garden_of_Death.jpg",
+   "picture_px": 2048,
+   "score": 9,
+   "scores": {
+    "G": 2,
+    "D": 1,
+    "F": 2,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The central skeleton turns its hollow gaze directly outward at the viewer while cradling blue blossoms.",
+    "D": "Three black-robed skeleton figures populate a simplified, flat garden background.",
+    "F": "The Grim Reaper figure, usually associated with taking life, is tenderly watering and cradling fragile potted plants.",
+    "T": "The uncanny figure of Death is present, but shown in a quiet, non-violent act of nurturing fragile life.",
+    "Y": "Prompts the viewer to reframe their fear of death into a question of how their own soul will be cared for.",
+    "S": "Simberg's handwritten note on a sketch directly recorded his intention: it is where souls go before Heaven."
+   },
+   "character": {
+    "figure": "three Grim Reapers gardening",
+    "threat": "the mystery of post-mortem existence",
+    "feeling": "eerie peace",
+    "theme": " false calm"
+   },
+   "angle": {
+    "first_impression": "Grim Reapers silently tending to rows of delicate potted plants",
+    "detail": "the central skeleton cradling flowers against its chest",
+    "readings": [
+     "a sinister harvester waiting to cut down living things",
+     "a gentle keeper nurturing human souls before they reach heaven"
+    ],
+    "question": "So when your time comes, would you fear the gardener?",
+    "punch": [
+     "GARDEN",
+     "HEAVEN",
+     "SOULS"
+    ],
+    "form": "emotion"
    },
    "disqualified": null
   },
@@ -1957,6 +2104,55 @@
    "disqualified": null
   },
   {
+   "id": "atropos-goya",
+   "kind": "artwork",
+   "wikipedia": "Atropos (Goya)",
+   "person": "Francisco Goya",
+   "why": "Four sinister figures hover in a dark void, with one staring through a lens straight at the viewer to measure their lifespan.",
+   "wikidata": "Q3543882",
+   "picture": "Atropos_o_Las_Parcas.jpg",
+   "picture_px": 3051,
+   "score": 8,
+   "scores": {
+    "G": 2,
+    "D": 1,
+    "F": 1,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The prominent dark figure stares intently straight out at the viewer.",
+    "D": "Four dark figures floating together against a murky landscape.",
+    "F": "The traditional trio of Fates includes a fourth bound captive figure.",
+    "T": "Inescapable doom and destiny presented without explicit gore or violent act.",
+    "Y": "The central watcher confronts the viewer directly about their own mortality.",
+    "S": "Based on classical mythology of the Moirai and Goya's Black Paintings history."
+   },
+   "character": {
+    "figure": "The Fates hovering in air",
+    "threat": "helplessness against an unavoidable fate",
+    "feeling": "dread",
+    "theme": "watcher"
+   },
+   "angle": {
+    "first_impression": "Four grotesque figures floating above a dark landscape",
+    "detail": "the bound hands of the fourth captive figure",
+    "readings": [
+     "a helpless mortal waiting for destiny to be cut",
+     "Prometheus bound for stealing fire from the gods"
+    ],
+    "question": "So when destiny looks straight at you, can you alter what is bound?",
+    "punch": [
+     "FATE",
+     "BOUND",
+     "DOOM"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
    "id": "stanczyk-matejko",
    "kind": "artwork",
    "wikipedia": "Stańczyk (painting)",
@@ -2983,6 +3179,55 @@
    "disqualified": null
   },
   {
+   "id": "josefa-bayeu-goya",
+   "kind": "artwork",
+   "wikipedia": "Josefa Bayeu (painting)",
+   "person": "Francisco Goya",
+   "why": "from List of works by Francisco Goya",
+   "wikidata": "Q6280307",
+   "picture": "Leocadia_Zorrilla.jpg",
+   "picture_px": 2123,
+   "score": 7,
+   "scores": {
+    "G": 2,
+    "D": 2,
+    "F": 1,
+    "T": 0,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The woman looks straight out from the canvas into the viewer's eyes.",
+    "D": "A single illuminated figure clearly defined against a pitch-black background.",
+    "F": "Her post-war French hairstyle proves she cannot be the elderly wife on the museum label.",
+    "T": "It is a quiet, conventional portrait with no visual threat or danger.",
+    "Y": "Directly asks the viewer to question whose eyes they are truly meeting.",
+    "S": "Documented by Prado records, Goya's 1828 estate inventory, and historical fashion studies."
+   },
+   "character": {
+    "figure": "a young woman in shadow",
+    "threat": "a hidden identity buried for centuries",
+    "feeling": "curiosity",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "a conventional portrait of Goya's quiet and respectful wife",
+    "detail": "the modern braided hairstyle",
+    "readings": [
+     "a portrait of his deceased wife",
+     "a secret painting of his young mistress"
+    ],
+    "question": "So who was Goya actually looking at when he painted this face?",
+    "punch": [
+     "SECRET",
+     "MISTRESS",
+     "HIDDEN"
+    ],
+    "form": "riddle"
+   },
+   "disqualified": null
+  },
+  {
    "id": "the-raising-of-lazarus-rembrandt",
    "kind": "artwork",
    "wikipedia": "The Raising of Lazarus (Rembrandt)",
@@ -3468,6 +3713,55 @@
      "SILENT"
     ],
     "form": "emotion"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "boy-with-a-basket-of-fruit-caravaggio",
+   "kind": "artwork",
+   "wikipedia": "Boy with a Basket of Fruit",
+   "person": "Caravaggio",
+   "why": "from List of works by Caravaggio",
+   "wikidata": "Q2610936",
+   "picture": "Boy_with_a_Basket_of_Fruit_by_Caravaggio.jpg",
+   "picture_px": 3721,
+   "score": 6,
+   "scores": {
+    "G": 1,
+    "D": 2,
+    "F": 1,
+    "T": 0,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The boy's soft, inviting gaze looks slightly past the camera rather than making direct eye contact.",
+    "D": "A single figure centered against a simple dark background, perfectly readable in a fraction of a second on a mobile screen.",
+    "F": "The basket appears filled with vibrant fresh fruit at first glance, but a closer crop reveals a rotting, withered leaf hanging off the edge.",
+    "T": "No violence, fear, or impending danger is present; the scene is warm and sensual.",
+    "Y": "The boy holds out the basket toward the camera, inviting the viewer into a personal exchange.",
+    "S": "Backed by historical facts naming the model as 16-year-old Mario Minniti and linking it to Caravaggio's early Roman period."
+   },
+   "character": {
+    "figure": "a young boy with fruit",
+    "threat": "the hidden decay of youth and beauty",
+    "feeling": "uneasy temptation",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "A young boy sweetly offering a basket of fresh market fruit",
+    "detail": "the withered brown leaf hanging from the basket",
+    "readings": [
+     "a portrait of fresh natural beauty offered to a guest",
+     "a memento mori showing that decay has already begun"
+    ],
+    "question": "So is he offering you fresh fruit, or showing you how fast beauty rots?",
+    "punch": [
+     "DECAY",
+     "TRAP",
+     "ROTTING"
+    ],
+    "form": "riddle"
    },
    "disqualified": null
   },
@@ -4158,6 +4452,55 @@
    "disqualified": null
   },
   {
+   "id": "rest-on-the-flight-into-egypt-caravaggio",
+   "kind": "artwork",
+   "wikipedia": "Rest on the Flight into Egypt (Caravaggio)",
+   "person": "Caravaggio",
+   "why": "from List of works by Caravaggio",
+   "wikidata": "Q745098",
+   "picture": "Rest_on_the_Flight_into_Egypt-Caravaggio_(c.1597).jpg",
+   "picture_px": 9494,
+   "score": 5,
+   "scores": {
+    "G": 1,
+    "D": 1,
+    "F": 1,
+    "T": 1,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Joseph stares intensely at the angel and the donkey peers over, but no eyes meet the viewer directly.",
+    "D": "Four figures are arranged across a daylight landscape, lacking stark darkness or single-figure focus.",
+    "F": "The sensual angel central to this divine lullaby is posed after Carracci's personification of Vice, though this requires art historical context to reveal.",
+    "T": "The family is fleeing Herod's deadly massacre of infants, yet the image shows a completely tranquil rest.",
+    "Y": "The viewer remains an external spectator watching an intimate, self-contained moment.",
+    "S": "Grounded in medieval apocryphal legends of the Flight into Egypt and specific music score sources."
+   },
+   "character": {
+    "figure": "the Holy Family and an angel",
+    "threat": "fleeing Herod's soldiers",
+    "feeling": "unsettled calm",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "a serene holy family resting safely during a journey",
+    "detail": "the angel's seductive pose",
+    "readings": [
+     "a divine lullaby protecting a fleeing innocent child",
+     "a figure of worldly vice disguised as a heavenly messenger"
+    ],
+    "question": "So do you see a holy angel playing music, or vice standing in plain sight?",
+    "punch": [
+     "VICE",
+     "ANGEL",
+     "REST"
+    ],
+    "form": "riddle"
+   },
+   "disqualified": null
+  },
+  {
    "id": "death-of-marat-david",
    "kind": "artwork",
    "wikipedia": "The Death of Marat",
@@ -4817,6 +5160,41 @@
     "threat": "answering a sudden divine call",
     "feeling": "contemplative drama",
     "theme": "holy or feared"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
+   "id": "isle-of-the-dead-bcklin",
+   "kind": "artwork",
+   "wikipedia": "Island of the Dead (paintings)",
+   "person": "Arnold Böcklin",
+   "why": "A solitary figure in white stands on a boat facing dark cliffside vaults, guided toward silent oblivion.",
+   "wikidata": "Q669994",
+   "picture": "Arnold_Böcklin_-_Die_Toteninsel_I_(Basel,_Kunstmuseum).jpg",
+   "picture_px": 6784,
+   "score": 3,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 1,
+    "T": 1,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The figures in the boat are tiny and turned completely away from the viewer toward the island.",
+    "D": "This is a wide landscape painting dominated by huge cliffs and cypress trees; the figures are far too small for quick mobile viewing.",
+    "F": "The white figure standing beside a draped coffin hints at a funeral voyage, but requires zooming in and explanation to be understood.",
+    "T": "Conveys grief and uncanny stillness of the underworld journey, but lacks an active visual threat.",
+    "Y": "The distant, framed landscape keeps the viewer strictly on the outside as a passive observer.",
+    "S": "The origin story involves a named grieving widow (Marie Berna) asking for the coffin to be added, along with Böcklin's own documented words."
+   },
+   "character": {
+    "figure": "white draped traveler on boat",
+    "threat": "silent voyage to afterlife",
+    "feeling": "uncanny stillness",
+    "theme": "last moment"
    },
    "angle": null,
    "disqualified": null
@@ -5916,6 +6294,36 @@
    "wikipedia": "Witch of Endor",
    "why": "the picture is only 593 px wide",
    "on": "2026-12-14"
+  },
+  {
+   "wikipedia": "The Shadow of Death",
+   "why": "the picture is only 961 px wide",
+   "on": "2026-12-15"
+  },
+  {
+   "wikipedia": "Jeremiah Lamenting the Destruction of Jerusalem",
+   "why": "Wikipedia: 4 fact sentences, picture Rembrandt_Harmensz._van_Rijn_-_Jeremia_treurend_over_de_verwoesting_van_Jeruzalem_-_Google_Art_Project.jpg",
+   "on": "2026-12-15"
+  },
+  {
+   "wikipedia": "Edward Kelley",
+   "why": "the picture is only 1107 px wide",
+   "on": "2026-12-15"
+  },
+  {
+   "wikipedia": "Dunstan",
+   "why": "the picture is only 211 px wide",
+   "on": "2026-12-15"
+  },
+  {
+   "wikipedia": "Yard with Lunatics",
+   "why": "the picture is only 1498 px wide",
+   "on": "2026-12-15"
+  },
+  {
+   "wikipedia": "Brooklyn Museum",
+   "why": "the picture is not free (CC BY 2.0)",
+   "on": "2026-12-15"
   }
  ]
 }
