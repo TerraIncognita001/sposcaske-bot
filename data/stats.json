@@ -1434,7 +1434,7 @@
     }
    },
    "hook": "This painting may hide something that sits in total darkness, completely awake.",
-   "views": 1257,
+   "views": 1260,
    "likes": 39,
    "comments": 3,
    "score": 12.86,
@@ -10207,7 +10207,7 @@
     }
    },
    "hook": "Her eyes are rimmed with red, and they never stop watching.",
-   "views": 501,
+   "views": 502,
    "likes": 16,
    "comments": 1,
    "score": 11.21,
@@ -17597,7 +17597,7 @@
     }
    },
    "hook": "Just look at that eye, made by a man sliding into madness.",
-   "views": 1008,
+   "views": 1009,
    "likes": 19,
    "comments": 1,
    "score": 10.16,
@@ -20369,7 +20369,7 @@
     }
    },
    "hook": "The detail most people miss is that this man is your judge.",
-   "views": 411,
+   "views": 412,
    "likes": 9,
    "comments": 2,
    "score": 8.25,
@@ -22220,10 +22220,10 @@
    "views": 389,
    "likes": 7,
    "comments": 1,
-   "score": 10.07,
+   "score": 10.08,
    "a_views": 389,
    "a_engagedViews": 168,
-   "a_averageViewPercentage": 57.60999999999999,
+   "a_averageViewPercentage": 57.85,
    "a_averageViewDuration": 29,
    "a_shares": 0,
    "a_subscribersGained": 0,
@@ -23684,14 +23684,14 @@
    "views": 127,
    "likes": 3,
    "comments": 1,
-   "score": 8.28,
-   "a_views": 129,
+   "score": 8.37,
+   "a_views": 127,
    "a_engagedViews": 48,
    "a_averageViewPercentage": 42.17,
    "a_averageViewDuration": 20,
    "a_shares": 0,
    "a_subscribersGained": 0,
-   "stay": 0.372,
+   "stay": 0.378,
    "curve": [
     [
      0.01,
@@ -25066,7 +25066,7 @@
     }
    },
    "hook": "Why does this boy carrying an angel look at you with such a stare?",
-   "views": 990,
+   "views": 991,
    "likes": 31,
    "comments": 1,
    "score": 11.02,
@@ -25560,10 +25560,10 @@
     }
    },
    "hook": "There's a small detail on her hands that shows this woman is trapped.",
-   "views": 949,
-   "likes": 15,
+   "views": 1053,
+   "likes": 18,
    "comments": 1,
-   "score": 7.04
+   "score": 7.16
   },
   "IgrJWLPokio": {
    "story": "the-fortune-teller-caravaggio",
@@ -25593,10 +25593,10 @@
     }
    },
    "hook": "While you watch her smile, his ring is being stolen.",
-   "views": 211,
+   "views": 229,
    "likes": 2,
    "comments": 1,
-   "score": 5.51
+   "score": 5.59
   },
   "I1IWDSbluL4": {
    "story": "the-inquisition-tribunal-goya",
@@ -25626,12 +25626,45 @@
     }
    },
    "hook": "There's a reason nobody in this crowded church speaks up for the man who is doomed.",
-   "views": 18,
+   "views": 24,
    "likes": 0,
    "comments": 1,
-   "score": 3.03
+   "score": 3.3
+  },
+  "nKAjksB9j_w": {
+   "story": "the-martyrdom-of-saint-ursula-caravaggio",
+   "slot": "E2026-12-15#2",
+   "title": "The quiet face of a dying saint",
+   "publish_at": "2026-12-15T02:00:00Z",
+   "seconds": 51.0,
+   "f": {
+    "kind": "artwork",
+    "form": "hold",
+    "hook_frame": "other",
+    "punch": "CALM",
+    "closer": "either_or",
+    "title_pattern": "other",
+    "theme": "last moment",
+    "century": "17th",
+    "length": "under 60 s",
+    "writer": "gemini",
+    "judge": 8,
+    "judge_scores": {
+     "G": 2,
+     "D": 1,
+     "F": 2,
+     "T": 1,
+     "Y": 1,
+     "S": 1
+    }
+   },
+   "hook": "For four centuries, this dying woman has remained completely calm.",
+   "views": 15,
+   "likes": 1,
+   "comments": 1,
+   "score": 2.89
   }
  },
- "read_at": "2026-12-14T21:23:41Z",
+ "read_at": "2026-12-15T10:01:02Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }

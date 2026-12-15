@@ -1,0 +1,167 @@
+{
+ "total": 62.85183673469388,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 2.79,
+   "beat": "hook",
+   "say": "Why is the man"
+  },
+  {
+   "t0": 2.79,
+   "t1": 5.14,
+   "beat": "hook",
+   "say": "in this flying pair pointing away in such fear?"
+  },
+  {
+   "t0": 5.79,
+   "t1": 7.52,
+   "beat": "ident",
+   "say": "This is Asmodea,"
+  },
+  {
+   "t0": 7.74,
+   "t1": 9.55,
+   "beat": "ident",
+   "say": "painted by Francisco Goya on"
+  },
+  {
+   "t0": 9.55,
+   "t1": 11.26,
+   "beat": "ident",
+   "say": "a wall of his own house."
+  },
+  {
+   "t0": 11.86,
+   "t1": 14.09,
+   "beat": "usual",
+   "say": "Most people see a witch and a demon,"
+  },
+  {
+   "t0": 14.31,
+   "t1": 17.01,
+   "beat": "usual",
+   "say": "named after the demon king Asmodeus."
+  },
+  {
+   "t0": 17.61,
+   "t1": 19.09,
+   "beat": "usual",
+   "say": "Goya never named it,"
+  },
+  {
+   "t0": 19.31,
+   "t1": 21.85,
+   "beat": "usual",
+   "say": "and his friend Antonio Brugada did."
+  },
+  {
+   "t0": 22.45,
+   "t1": 24.2,
+   "beat": "seems",
+   "say": "And the picture seems to agree."
+  },
+  {
+   "t0": 24.8,
+   "t1": 27.17,
+   "beat": "seems",
+   "say": "Two figures fly over a huge rock,"
+  },
+  {
+   "t0": 27.39,
+   "t1": 28.87,
+   "beat": "seems",
+   "say": "and the woman hides"
+  },
+  {
+   "t0": 28.87,
+   "t1": 29.96,
+   "beat": "seems",
+   "say": "her face in a red robe."
+  },
+  {
+   "t0": 30.56,
+   "t1": 32.03,
+   "beat": "turn",
+   "say": "But look at the soldiers."
+  },
+  {
+   "t0": 32.63,
+   "t1": 33.72,
+   "beat": "detail",
+   "say": "They are taking aim"
+  },
+  {
+   "t0": 33.72,
+   "t1": 35.24,
+   "beat": "detail",
+   "say": "at a line of people below."
+  },
+  {
+   "t0": 35.84,
+   "t1": 37.83,
+   "beat": "fact",
+   "say": "According to critic Evan Connell,"
+  },
+  {
+   "t0": 38.05,
+   "t1": 39.99,
+   "beat": "fact",
+   "say": "the rock looks like Gibraltar,"
+  },
+  {
+   "t0": 40.21,
+   "t1": 42.96,
+   "beat": "fact",
+   "say": "a refuge for Spanish liberals after the war."
+  },
+  {
+   "t0": 43.56,
+   "t1": 46.46,
+   "beat": "fact",
+   "say": "The soldiers look like the French firing squad"
+  },
+  {
+   "t0": 46.46,
+   "t1": 47.68,
+   "beat": "fact",
+   "say": "of his famous Third of May."
+  },
+  {
+   "t0": 48.28,
+   "t1": 50.78,
+   "beat": "fact",
+   "say": "The people below may be refugees fleeing"
+  },
+  {
+   "t0": 50.78,
+   "t1": 51.9,
+   "beat": "fact",
+   "say": "the war with France."
+  },
+  {
+   "t0": 52.5,
+   "t1": 54.37,
+   "beat": "flip",
+   "say": "This isn't a flight of demons."
+  },
+  {
+   "t0": 54.97,
+   "t1": 57.3,
+   "beat": "flip",
+   "say": "It's an escape to freedom, under fire."
+  },
+  {
+   "t0": 58.1,
+   "t1": 60.04,
+   "beat": "question",
+   "say": "So are they demons in the sky,"
+  },
+  {
+   "t0": 60.26,
+   "t1": 62.5,
+   "beat": "question",
+   "say": "or exiles running for Gibraltar?"
+  }
+ ]
+}
