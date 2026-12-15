@@ -1,0 +1,402 @@
+{
+ "id": "asmodea-goya",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "Why ___?",
+ "closer": "either_or",
+ "detail": "soldiers",
+ "home": "pointing",
+ "subject": {
+  "title": "Asmodea",
+  "creator": "Francisco Goya",
+  "year": null,
+  "wikidata": "Q959628"
+ },
+ "lead": {
+  "commons": "Vision fantástica o Asmodea (Goya).jpg",
+  "width_px": 3840,
+  "aspect": 2.1597,
+  "px": 3051,
+  "license": "Public domain",
+  "credit": "Vision fantástica o Asmodea (Goya) — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Francisco Goya",
+  "credit": "Portrait of Francisco Goya — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "man_face",
+   "box": [
+    0.25,
+    0.19,
+    0.34,
+    0.38
+   ],
+   "words": [
+    "face"
+   ]
+  },
+  {
+   "name": "woman_face",
+   "box": [
+    0.19,
+    0.1,
+    0.3,
+    0.27
+   ],
+   "words": [
+    "woman"
+   ]
+  },
+  {
+   "name": "flyers",
+   "box": [
+    0.05,
+    0.12,
+    0.44,
+    0.7
+   ],
+   "words": [
+    "figures",
+    "pair",
+    "flying"
+   ]
+  },
+  {
+   "name": "pointing",
+   "box": [
+    0.25,
+    0.18,
+    0.43,
+    0.4
+   ],
+   "words": [
+    "man",
+    "points",
+    "pointing"
+   ]
+  },
+  {
+   "name": "robe",
+   "box": [
+    0.08,
+    0.2,
+    0.3,
+    0.6
+   ],
+   "words": [
+    "robe",
+    "red"
+   ]
+  },
+  {
+   "name": "mountain",
+   "box": [
+    0.45,
+    0.15,
+    0.83,
+    0.68
+   ],
+   "words": [
+    "mountain",
+    "rock",
+    "gibraltar"
+   ]
+  },
+  {
+   "name": "town",
+   "box": [
+    0.46,
+    0.16,
+    0.69,
+    0.32
+   ],
+   "words": [
+    "town"
+   ]
+  },
+  {
+   "name": "soldiers",
+   "box": [
+    0.71,
+    0.71,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "soldiers",
+    "aim",
+    "squad"
+   ]
+  },
+  {
+   "name": "refugees",
+   "box": [
+    0.18,
+    0.7,
+    0.55,
+    0.9
+   ],
+   "words": [
+    "people",
+    "refugees",
+    "horses"
+   ]
+  }
+ ],
+ "punch": "FEAR",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "Why is the man in this flying pair pointing away in such fear?",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "man",
+     "to": "man_face"
+    },
+    {
+     "on": "pointing",
+     "to": "pointing"
+    },
+    {
+     "on": "fear",
+     "to": "flyers"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is Asmodea, painted by Francisco Goya on a wall of his own house.",
+   "kind": "FACT",
+   "source": 3
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see a witch and a demon, named after the demon king Asmodeus.",
+   "kind": "READING",
+   "source": 6,
+   "show": [
+    {
+     "on": "witch",
+     "to": "woman_face"
+    },
+    {
+     "on": "demon",
+     "to": "man_face"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "Goya never named it, and his friend Antonio Brugada did.",
+   "kind": "FACT",
+   "source": 5
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "Two figures fly over a huge rock, and the woman hides her face in a red robe.",
+   "kind": "FACT",
+   "source": 10,
+   "show": [
+    {
+     "on": "rock",
+     "to": "mountain"
+    },
+    {
+     "on": "robe",
+     "to": "robe"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at the soldiers.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "soldiers",
+     "to": "soldiers"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "They are taking aim at a line of people below.",
+   "kind": "FACT",
+   "source": 13,
+   "show": [
+    {
+     "on": "aim",
+     "to": "soldiers"
+    },
+    {
+     "on": "people",
+     "to": "refugees"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to critic Evan Connell, the rock looks like Gibraltar, a refuge for Spanish liberals after the war.",
+   "kind": "FACT",
+   "source": 12,
+   "show": [
+    {
+     "on": "Gibraltar",
+     "to": "mountain"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "The soldiers look like the French firing squad of his famous Third of May.",
+   "kind": "FACT",
+   "source": 13,
+   "show": [
+    {
+     "on": "squad",
+     "to": "soldiers"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "The people below may be refugees fleeing the war with France.",
+   "kind": "FACT",
+   "source": 14,
+   "show": [
+    {
+     "on": "refugees",
+     "to": "refugees"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "This isn't a flight of demons.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "flight",
+     "to": "flyers"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "It's an escape to freedom, under fire.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "fire",
+     "to": "soldiers"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So are they demons in the sky, or exiles running for Gibraltar?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "exiles",
+     "to": "flyers"
+    },
+    {
+     "on": "Gibraltar",
+     "to": "town"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Asmodea": "az-mo-day-ah",
+  "Asmodeus": "az-mo-dee-us",
+  "Brugada": "broo-gah-dah",
+  "Goya": "goy-ah"
+ },
+ "meta": {
+  "title": "Why the flying man points at that rock",
+  "description": "Asmodea, one of the Black Paintings Francisco Goya painted on the walls of his house, Museo del Prado, Madrid. Two figures fly toward a rock that may be Gibraltar while soldiers take aim below. #history #art",
+  "tags": [
+   "Francisco Goya",
+   "Asmodea",
+   "Black Paintings",
+   "Museo del Prado",
+   "Gibraltar",
+   "art history",
+   "Romanticism"
+  ],
+  "question": "Demons in the sky, or exiles running for Gibraltar?"
+ },
+ "sources": [
+  {
+   "claim": "Asmodea is one of Goya's 14 Black Paintings—his last major series—which, in mental and physical despair, he painted at the end of his life directly onto the walls of his house, the Quinta del Sordo, o",
+   "url": "https://en.wikipedia.org/wiki/Asmodea",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "The title is likely a feminine naming of the demon king Asmodeus from the Book of Tobias.",
+   "url": "https://en.wikipedia.org/wiki/Asmodea",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "Goya did not name any of the works in the series; the title of Asmodea was later given by his friend, the Spanish painter Antonio Brugada.",
+   "url": "https://en.wikipedia.org/wiki/Asmodea",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "Both seem fearful; she covers the lower half of her face with her robe, and his face is deeply disturbed.",
+   "url": "https://en.wikipedia.org/wiki/Asmodea",
+   "note": "sentence T4"
+  },
+  {
+   "claim": "In the foreground, a row of French soldiers, resembling those from Goya's 1814 The Third of May 1808, take aim at a group of people passing in the lower distance.",
+   "url": "https://en.wikipedia.org/wiki/Asmodea",
+   "note": "sentence T6"
+  },
+  {
+   "claim": "Critic Evan Connell notes that the mountain's shape resembles Gibraltar, a refuge for Spanish liberals during the aftermath of the Peninsular War.",
+   "url": "https://en.wikipedia.org/wiki/Asmodea",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "In the foreground, a row of French soldiers, resembling those from Goya's 1814 The Third of May 1808, take aim at a group of people passing in the lower distance.",
+   "url": "https://en.wikipedia.org/wiki/Asmodea",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "This group is travelling with horses and wagons, and are perhaps refugees fleeing from the earlier war with France, the victims of whom Goya detailed in his The Disasters of War.",
+   "url": "https://en.wikipedia.org/wiki/Asmodea",
+   "note": "sentence T7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-15"
+}

@@ -1,0 +1,136 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "man_face",
+   "box": [
+    0.25,
+    0.19,
+    0.34,
+    0.38
+   ],
+   "words": [
+    "face"
+   ]
+  },
+  {
+   "name": "woman_face",
+   "box": [
+    0.19,
+    0.1,
+    0.3,
+    0.27
+   ],
+   "words": [
+    "woman"
+   ]
+  },
+  {
+   "name": "flyers",
+   "box": [
+    0.05,
+    0.12,
+    0.44,
+    0.7
+   ],
+   "words": [
+    "figures",
+    "pair",
+    "flying"
+   ]
+  },
+  {
+   "name": "pointing",
+   "box": [
+    0.25,
+    0.18,
+    0.43,
+    0.4
+   ],
+   "words": [
+    "man",
+    "points",
+    "pointing"
+   ]
+  },
+  {
+   "name": "robe",
+   "box": [
+    0.08,
+    0.2,
+    0.3,
+    0.6
+   ],
+   "words": [
+    "robe",
+    "red"
+   ]
+  },
+  {
+   "name": "mountain",
+   "box": [
+    0.45,
+    0.15,
+    0.83,
+    0.68
+   ],
+   "words": [
+    "mountain",
+    "rock",
+    "Gibraltar"
+   ]
+  },
+  {
+   "name": "town",
+   "box": [
+    0.46,
+    0.16,
+    0.69,
+    0.32
+   ],
+   "words": [
+    "town"
+   ]
+  },
+  {
+   "name": "soldiers",
+   "box": [
+    0.71,
+    0.71,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "soldiers",
+    "aim",
+    "squad"
+   ]
+  },
+  {
+   "name": "refugees",
+   "box": [
+    0.18,
+    0.7,
+    0.55,
+    0.9
+   ],
+   "words": [
+    "people",
+    "refugees",
+    "horses"
+   ]
+  }
+ ],
+ "summary": "Two figures fly through a yellowish sky: a woman wrapped in a red robe covering her face and a frightened man pointing toward a huge flat-topped rock with a town on top; below, a crowd with horses passes, and at lower right soldiers lie aiming rifles at them."
+}
