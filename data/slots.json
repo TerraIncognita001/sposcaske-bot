@@ -506,8 +506,7 @@
    "story": "la-leocadia-goya",
    "title": "She leans on a mound with a railing on top",
    "publish_at": "2026-12-15T15:00:00Z",
-   "seconds": 60.1,
-   "comment_pending": "Resting by the fire, or waiting at his grave? 👇"
+   "seconds": 60.1
   },
   "E2026-12-16#2": {
    "tries": 1,
@@ -526,6 +525,15 @@
    "publish_at": "2026-12-16T15:00:00Z",
    "seconds": 62.9,
    "comment_pending": "Demons in the sky, or exiles running for Gibraltar? 👇"
+  },
+  "E2026-12-17#2": {
+   "tries": 1,
+   "video": "zrFXKdPvvnw",
+   "story": "the-water-bearer-goya",
+   "title": "You look up at this water girl like a hero",
+   "publish_at": "2026-12-17T02:00:00Z",
+   "seconds": 47.1,
+   "comment_pending": "Selling water, or standing guard over Spain? 👇"
   }
  }
 }

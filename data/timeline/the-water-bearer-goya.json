@@ -1,0 +1,119 @@
+{
+ "total": 47.1395918367347,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.2,
+   "beat": "hook",
+   "say": "You look up at this water carrier"
+  },
+  {
+   "t0": 3.2,
+   "t1": 4.41,
+   "beat": "hook",
+   "say": "as if at a hero."
+  },
+  {
+   "t0": 5.06,
+   "t1": 7.75,
+   "beat": "loop",
+   "say": "Everyone sees a simple girl selling water."
+  },
+  {
+   "t0": 8.35,
+   "t1": 10.2,
+   "beat": "tour",
+   "say": "She holds a clay jug on her hip."
+  },
+  {
+   "t0": 10.8,
+   "t1": 13.0,
+   "beat": "tour",
+   "say": "A basket hangs from her other hand."
+  },
+  {
+   "t0": 13.6,
+   "t1": 15.37,
+   "beat": "tour",
+   "say": "Her eyes look down at you."
+  },
+  {
+   "t0": 15.97,
+   "t1": 19.18,
+   "beat": "who",
+   "say": "Francisco Goya painted her for his house in Madrid,"
+  },
+  {
+   "t0": 19.4,
+   "t1": 20.85,
+   "beat": "who",
+   "say": "around 1812."
+  },
+  {
+   "t0": 21.45,
+   "t1": 23.88,
+   "beat": "stakes",
+   "say": "Why would a court painter honour a water girl?"
+  },
+  {
+   "t0": 24.88,
+   "t1": 26.44,
+   "beat": "rehook",
+   "say": "The answer is the war."
+  },
+  {
+   "t0": 27.04,
+   "t1": 28.42,
+   "beat": "fact",
+   "say": "Goya had left the court style"
+  },
+  {
+   "t0": 28.42,
+   "t1": 30.33,
+   "beat": "fact",
+   "say": "for scenes of working people."
+  },
+  {
+   "t0": 30.93,
+   "t1": 32.27,
+   "beat": "fact",
+   "say": "Such scenes are read"
+  },
+  {
+   "t0": 32.27,
+   "t1": 34.89,
+   "beat": "fact",
+   "say": "as Spanish resistance to the French occupation."
+  },
+  {
+   "t0": 35.49,
+   "t1": 37.8,
+   "beat": "fact",
+   "say": "An Austrian ambassador later bought her."
+  },
+  {
+   "t0": 38.4,
+   "t1": 40.19,
+   "beat": "flip",
+   "say": "She isn't just a water seller."
+  },
+  {
+   "t0": 40.79,
+   "t1": 42.28,
+   "beat": "flip",
+   "say": "She's Spain, standing up."
+  },
+  {
+   "t0": 43.08,
+   "t1": 44.66,
+   "beat": "question",
+   "say": "So is she selling water,"
+  },
+  {
+   "t0": 44.88,
+   "t1": 46.79,
+   "beat": "question",
+   "say": "or standing guard over Spain?"
+  }
+ ]
+}
