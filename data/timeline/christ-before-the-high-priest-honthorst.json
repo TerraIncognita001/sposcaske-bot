@@ -1,0 +1,113 @@
+{
+ "total": 46.35829931972789,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.52,
+   "beat": "hook",
+   "say": "The prisoner in white looks down"
+  },
+  {
+   "t0": 3.52,
+   "t1": 4.38,
+   "beat": "hook",
+   "say": "on his own judge."
+  },
+  {
+   "t0": 5.03,
+   "t1": 8.08,
+   "beat": "loop",
+   "say": "Everyone sees a doomed man facing his accuser."
+  },
+  {
+   "t0": 8.68,
+   "t1": 10.62,
+   "beat": "tour",
+   "say": "A priest points a finger at him."
+  },
+  {
+   "t0": 11.22,
+   "t1": 13.08,
+   "beat": "tour",
+   "say": "One candle is the only light."
+  },
+  {
+   "t0": 13.68,
+   "t1": 15.67,
+   "beat": "tour",
+   "say": "The prisoner's face stays calm."
+  },
+  {
+   "t0": 16.27,
+   "t1": 20.43,
+   "beat": "who",
+   "say": "Gerard van Honthorst painted it in Rome around 1617."
+  },
+  {
+   "t0": 21.03,
+   "t1": 23.51,
+   "beat": "stakes",
+   "say": "A rich marquis ordered it for his palace."
+  },
+  {
+   "t0": 24.11,
+   "t1": 26.56,
+   "beat": "stakes",
+   "say": "Why would the man on trial look so calm?"
+  },
+  {
+   "t0": 27.56,
+   "t1": 29.39,
+   "beat": "rehook",
+   "say": "The answer is in the gospels."
+  },
+  {
+   "t0": 29.99,
+   "t1": 31.54,
+   "beat": "fact",
+   "say": "Caiaphas is asking"
+  },
+  {
+   "t0": 31.54,
+   "t1": 33.21,
+   "beat": "fact",
+   "say": "if he truly claims to be God."
+  },
+  {
+   "t0": 33.81,
+   "t1": 35.4,
+   "beat": "fact",
+   "say": "The gospels say he kept"
+  },
+  {
+   "t0": 35.4,
+   "t1": 36.9,
+   "beat": "fact",
+   "say": "his peace through the whole trial."
+  },
+  {
+   "t0": 37.5,
+   "t1": 39.0,
+   "beat": "flip",
+   "say": "He isn't a doomed man."
+  },
+  {
+   "t0": 39.6,
+   "t1": 41.25,
+   "beat": "flip",
+   "say": "He's the real judge here."
+  },
+  {
+   "t0": 42.05,
+   "t1": 44.05,
+   "beat": "question",
+   "say": "So who is really on trial here,"
+  },
+  {
+   "t0": 44.27,
+   "t1": 46.01,
+   "beat": "question",
+   "say": "the priest or the prisoner?"
+  }
+ ]
+}
