@@ -1,0 +1,121 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "christ_face",
+   "box": [
+    0.73,
+    0.3,
+    0.93,
+    0.44
+   ],
+   "words": [
+    "face",
+    "prisoner",
+    "Jesus"
+   ]
+  },
+  {
+   "name": "hands",
+   "box": [
+    0.67,
+    0.57,
+    0.84,
+    0.66
+   ],
+   "words": [
+    "hands"
+   ]
+  },
+  {
+   "name": "caiaphas",
+   "box": [
+    0.17,
+    0.44,
+    0.35,
+    0.58
+   ],
+   "words": [
+    "Caiaphas",
+    "priest"
+   ]
+  },
+  {
+   "name": "finger",
+   "box": [
+    0.18,
+    0.44,
+    0.43,
+    0.58
+   ],
+   "words": [
+    "finger",
+    "points"
+   ]
+  },
+  {
+   "name": "candle",
+   "box": [
+    0.38,
+    0.49,
+    0.57,
+    0.64
+   ],
+   "words": [
+    "candle",
+    "light",
+    "flame"
+   ]
+  },
+  {
+   "name": "book",
+   "box": [
+    0.25,
+    0.63,
+    0.55,
+    0.71
+   ],
+   "words": [
+    "book",
+    "law"
+   ]
+  },
+  {
+   "name": "priests",
+   "box": [
+    0.5,
+    0.33,
+    0.76,
+    0.47
+   ],
+   "words": [
+    "priests",
+    "darkness"
+   ]
+  },
+  {
+   "name": "men",
+   "box": [
+    0.0,
+    0.32,
+    0.34,
+    0.47
+   ],
+   "words": [
+    "men"
+   ]
+  }
+ ],
+ "summary": "At night a seated old high priest in a red robe and fur cap raises a finger at a standing man in white with bound hands who looks down at him calmly; a single candle on the table between them lights an open book; two men stand behind the priest and dim figures wait in the dark behind the prisoner."
+}

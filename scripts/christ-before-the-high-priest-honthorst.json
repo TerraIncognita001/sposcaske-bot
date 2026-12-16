@@ -1,0 +1,360 @@
+{
+ "id": "christ-before-the-high-priest-honthorst",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "The prisoner ___ looks down on ___.",
+ "closer": "either_or",
+ "detail": "christ_face",
+ "home": "christ_face",
+ "subject": {
+  "title": "Christ Before the High Priest",
+  "creator": "Gerrit van Honthorst",
+  "year": 1617,
+  "wikidata": "Q11690349"
+ },
+ "lead": {
+  "commons": "Gerard_van_Honthorst_-_Christ_before_the_High_Priest_-_WGA11650.jpg",
+  "width_px": 3840,
+  "aspect": 0.6678,
+  "px": 2466,
+  "license": "Public domain",
+  "credit": "Gerard van Honthorst - Christ before the High Priest - WGA11650 — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Gerard van Honthorst",
+  "credit": "Portrait of Gerard van Honthorst — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "christ_face",
+   "box": [
+    0.73,
+    0.3,
+    0.93,
+    0.44
+   ],
+   "words": [
+    "face",
+    "prisoner",
+    "jesus"
+   ]
+  },
+  {
+   "name": "hands",
+   "box": [
+    0.67,
+    0.57,
+    0.84,
+    0.66
+   ],
+   "words": [
+    "hands"
+   ]
+  },
+  {
+   "name": "caiaphas",
+   "box": [
+    0.17,
+    0.44,
+    0.35,
+    0.58
+   ],
+   "words": [
+    "caiaphas",
+    "priest"
+   ]
+  },
+  {
+   "name": "finger",
+   "box": [
+    0.18,
+    0.44,
+    0.43,
+    0.58
+   ],
+   "words": [
+    "finger",
+    "points"
+   ]
+  },
+  {
+   "name": "candle",
+   "box": [
+    0.38,
+    0.49,
+    0.57,
+    0.64
+   ],
+   "words": [
+    "candle",
+    "light",
+    "flame"
+   ]
+  },
+  {
+   "name": "book",
+   "box": [
+    0.25,
+    0.63,
+    0.55,
+    0.71
+   ],
+   "words": [
+    "book",
+    "law"
+   ]
+  },
+  {
+   "name": "priests",
+   "box": [
+    0.5,
+    0.33,
+    0.76,
+    0.47
+   ],
+   "words": [
+    "priests",
+    "darkness"
+   ]
+  },
+  {
+   "name": "men",
+   "box": [
+    0.0,
+    0.32,
+    0.34,
+    0.47
+   ],
+   "words": [
+    "men"
+   ]
+  }
+ ],
+ "punch": "JUDGE",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "The prisoner in white looks down on his own judge.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "prisoner",
+     "to": "christ_face"
+    },
+    {
+     "on": "judge",
+     "to": "christ_face"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "Everyone sees a doomed man facing his accuser.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "accuser",
+     "to": "caiaphas"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "A priest points a finger at him.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "finger",
+     "to": "finger"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "One candle is the only light.",
+   "kind": "FACT",
+   "source": 10,
+   "show": [
+    {
+     "on": "candle",
+     "to": "candle"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "The prisoner's face stays calm.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "face",
+     "to": "christ_face"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "Gerard van Honthorst painted it in Rome around 1617.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "H5",
+   "text": "A rich marquis ordered it for his palace.",
+   "kind": "FACT",
+   "source": 5,
+   "show": [
+    {
+     "on": "palace",
+     "to": "men"
+    }
+   ]
+  },
+  {
+   "slot": "H5",
+   "text": "Why would the man on trial look so calm?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "calm",
+     "to": "christ_face"
+    }
+   ]
+  },
+  {
+   "slot": "H6",
+   "text": "The answer is in the gospels.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "gospels",
+     "to": "book"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "Caiaphas is asking if he truly claims to be God.",
+   "kind": "FACT",
+   "source": 8,
+   "show": [
+    {
+     "on": "Caiaphas",
+     "to": "caiaphas"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "The gospels say he kept his peace through the whole trial.",
+   "kind": "FACT",
+   "source": 14,
+   "show": [
+    {
+     "on": "peace",
+     "to": "hands"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "He isn't a doomed man.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "H8",
+   "text": "He's the real judge here.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "judge",
+     "to": "christ_face"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So who is really on trial here, the priest or the prisoner?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "priest",
+     "to": "caiaphas"
+    },
+    {
+     "on": "prisoner",
+     "to": "christ_face"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Honthorst": "hont-horst",
+  "Caiaphas": "kai-uh-fus"
+ },
+ "meta": {
+  "title": "The prisoner looks down on his own judge",
+  "description": "Christ Before the High Priest, painted by Gerard van Honthorst around 1617, National Gallery, London. Caiaphas points at Jesus by the light of one candle; Jesus looks down at him with calm. #history #art",
+  "tags": [
+   "Gerard van Honthorst",
+   "Christ Before the High Priest",
+   "National Gallery",
+   "Caiaphas",
+   "Caravaggisti",
+   "art history",
+   "Baroque"
+  ],
+  "question": "Who is really on trial, the priest or the prisoner?"
+ },
+ "sources": [
+  {
+   "claim": "Jesus and Caiaphas are separated by a table upon which a candle provides the only light.",
+   "url": "https://en.wikipedia.org/wiki/Christ_Before_the_High_Priest",
+   "note": "sentence H3"
+  },
+  {
+   "claim": "Christ Before the High Priest is an oil on canvas painting by Dutch artist Gerard van Honthorst, created around 1617.",
+   "url": "https://en.wikipedia.org/wiki/Christ_Before_the_High_Priest",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "During this time the Marquis Vincenzo Giustiniani commissioned this painting from Honthorst for his palace's collection.",
+   "url": "https://en.wikipedia.org/wiki/Christ_Before_the_High_Priest",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "Honthorst depicts the moment that Caiaphas asks Jesus if he truly claims to be God.",
+   "url": "https://en.wikipedia.org/wiki/Christ_Before_the_High_Priest",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "His face and body language express the peace and self-control that, according to Gospel testimony, he maintained throughout the interrogation process.",
+   "url": "https://en.wikipedia.org/wiki/Christ_Before_the_High_Priest",
+   "note": "sentence H7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-16"
+}
