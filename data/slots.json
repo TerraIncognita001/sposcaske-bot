@@ -522,8 +522,7 @@
    "story": "asmodea-goya",
    "title": "Why the flying man points at that rock",
    "publish_at": "2026-12-16T15:00:00Z",
-   "seconds": 62.9,
-   "comment_pending": "Demons in the sky, or exiles running for Gibraltar? 👇"
+   "seconds": 62.9
   },
   "E2026-12-17#2": {
    "tries": 1,
@@ -533,6 +532,15 @@
    "publish_at": "2026-12-17T02:00:00Z",
    "seconds": 47.1,
    "comment_pending": "Selling water, or standing guard over Spain? 👇"
+  },
+  "E2026-12-17#1": {
+   "tries": 1,
+   "video": "gtuxQWCPj4w",
+   "story": "the-garden-of-death-simberg",
+   "title": "Why these skeletons are watering flowers",
+   "publish_at": "2026-12-17T15:00:00Z",
+   "seconds": 56.4,
+   "comment_pending": "Cutting these flowers, or keeping them safe for Heaven? 👇"
   }
  }
 }
