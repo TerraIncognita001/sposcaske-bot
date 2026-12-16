@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-15T21:20Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-16T05:52Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 58 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -8,7 +8,6 @@ Learning is **ON**: 58 videos counted (on at 8 videos public for 3 days; a value
 
 | public (UTC) | views | stayed | avg % viewed | score | hook | where viewers left |
 |---|---|---|---|---|---|---|
-| 2026-11-26 02:00 | 68 | 0.441 | 89.21 | 10.73 | This man is looking at his own son, and searching for mercy. | 3.5 s −12.5 % [hook: This man is looking at his own son,]; 6.4 s −8.3 % [ident: This is Peter the Great Interrogating the Tsarevich Alexei,]; 7.6 s −8.4 % [ident: This is Peter the Great Interrogating the Tsarevich Alexei,] |
 | 2026-11-26 15:00 | 129 | 0.411 | 266.59 | 12.92 | The severed head in this boy's hand wears the painter's face. | 3.8 s −29.2 % [hook: in this boy's hand wears the painter's face.]; 8.0 s −10.4 % [loop: Everyone sees a hero with his trophy.]; 16.6 s −4.2 % [who: Caravaggio painted his own face on Goliath.] |
 | 2026-11-27 02:00 | 186 | 0.505 | 44.9 | 11.51 | What if the witch pouring this poison is secretly sorry? | 5.1 s −26.7 % [hook: this poison is secretly sorry?]; 8.4 s −26.8 % [ident: painted by John William Waterhouse in 1892.]; 43.9 s −7.0 % [fact: who cannot help what she is doing.] |
 | 2026-11-27 15:00 | 232 | 0.379 | 53.92 | 8.9 | The angel in this room has no face, only light. | 3.2 s −38.4 % [hook: The angel in this room has no face,]; 7.4 s −15.1 % [loop: Everyone sees a gentle holy scene.]; 12.1 s −14.0 % [tour: Her hands are clenched together.] |
@@ -40,20 +39,21 @@ Learning is **ON**: 58 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-10 15:00 | 49 | 0.429 | 32.73 | 8.56 | This man was sure he was dying, and he painted the moment he was saved. | 5.1 s −9.5 % [hook: and he painted the moment he was saved.]; 6.8 s −9.6 % [ident: This is Self-Portrait with Dr Arrieta,]; 7.9 s −33.3 % [ident: This is Self-Portrait with Dr Arrieta,] |
 | 2026-12-11 02:00 | 127 | 0.378 | 42.17 | 8.37 | Just look at his fingers, pressed to his chest in denial. | 3.4 s −26.0 % [hook: Just look at his fingers,]; 7.8 s −8.7 % [loop: It looks like an old man cornered]; 8.7 s −8.7 % [loop: in a dark room.] |
 | 2026-12-11 15:00 | 41 | 0.537 | 33.7 | 10.22 | Something about this sleeping lamb feels wrong, and it's because its legs are bound. | 4.2 s −30.0 % [hook: Something about this sleeping lamb feels wrong,]; 10.1 s −15.0 % [ident: painted by Francisco de Zurbarán around 1635.]; 14.2 s −10.0 % [usual: Most people see] |
-| 2026-12-12 02:00 | 144 | 0.303 | 46.53 | 7.29 | He looks up at her face, and walks straight into the trap. | 4.4 s −21.6 % [hook: and walks straight into the trap.]; 10.4 s −10.9 % [tour: Her hand on the reins.]; 14.4 s −8.2 % [tour: And his eyes locked on hers.] |
-| 2026-12-12 15:00 | 991 | 0.46 | 55.95 | 11.04 | Why does this boy carrying an angel look at you with such a stare? | 4.1 s −26.6 % [hook: Why does this boy carrying an angel look]; 9.3 s −12.2 % [ident: painted by Hugo Simberg in 1903.]; 56.9 s −9.5 % [question: or asking who hurt her?] |
+| 2026-12-12 02:00 | 144 | 0.306 | 46.53 | 7.32 | He looks up at her face, and walks straight into the trap. | 4.4 s −21.6 % [hook: and walks straight into the trap.]; 10.4 s −10.9 % [tour: Her hand on the reins.]; 14.4 s −8.2 % [tour: And his eyes locked on hers.] |
+| 2026-12-12 15:00 | 991 | 0.46 | 55.95 | 11.04 | Why does this boy carrying an angel look at you with such a stare? | 4.1 s −40.4 % [hook: Why does this boy carrying an angel look]; 12.2 s −1.8 % [usual: Most people see two boys carrying]; 56.9 s −9.6 % [question: or asking who hurt her?] |
 | 2026-12-13 02:00 | 0 | — | — | — | They are counting money, and one of them has just been chosen. | — |
-| 2026-12-13 15:00 | 1056 | 0.348 | 51.09 | 9.16 | There's a small detail on her hands that shows this woman is trapped. | 15.2 s −1.2 % [usual: and wife after a small quarrel.] |
-| 2026-12-14 02:00 | 238 | 0.48 | 39.98 | 9.72 | While you watch her smile, his ring is being stolen. | — |
-| 2026-12-14 15:00 | 37 | — | — | 3.72 | There's a reason nobody in this crowded church speaks up for the man who is doomed. | — |
-| 2026-12-15 02:00 | 36 | — | — | 3.73 | For four centuries, this dying woman has remained completely calm. | — |
-| 2026-12-15 15:00 | 12 | — | — | 2.65 | This painting may hide a woman leaning on her lover's grave. | — |
+| 2026-12-13 15:00 | 1058 | 0.348 | 51.09 | 9.16 | There's a small detail on her hands that shows this woman is trapped. | 15.2 s −1.2 % [usual: and wife after a small quarrel.] |
+| 2026-12-14 02:00 | 244 | 0.48 | 39.98 | 9.72 | While you watch her smile, his ring is being stolen. | — |
+| 2026-12-14 15:00 | 39 | — | — | 3.77 | There's a reason nobody in this crowded church speaks up for the man who is doomed. | — |
+| 2026-12-15 02:00 | 45 | — | — | 3.95 | For four centuries, this dying woman has remained completely calm. | — |
+| 2026-12-15 15:00 | 23 | — | — | 3.26 | This painting may hide a woman leaning on her lover's grave. | — |
+| 2026-12-16 02:00 | 82 | — | — | 4.54 | Eleven times, this man was painted with the same doubt. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
 **form**: emotion ×1.22 (n=4, mean 12.42); twist ×1.01 (n=24, mean 10.31); hold ×0.99 (n=20, mean 10.06); riddle ×0.98 (n=9, mean 9.97); legend ×1.0 (n=1, mean 1.47)
 
-**hook_frame**: reason ×1.0 (n=1, mean 12.1); may_hide ×1.15 (n=4, mean 11.74); detail_most_miss ×1.0 (n=2, mean 11.46); this_x ×1.04 (n=8, mean 10.61); something_about ×1.04 (n=7, mean 10.57); why ×1.02 (n=5, mean 10.36); he_she ×1.02 (n=6, mean 10.35); other ×1.0 (n=13, mean 10.14); about_to ×1.0 (n=2, mean 8.61); what_if ×0.84 (n=10, mean 8.58)
+**hook_frame**: reason ×1.0 (n=1, mean 12.1); may_hide ×1.15 (n=4, mean 11.74); detail_most_miss ×1.0 (n=2, mean 11.46); this_x ×1.04 (n=8, mean 10.61); something_about ×1.04 (n=7, mean 10.57); he_she ×1.02 (n=6, mean 10.36); why ×1.02 (n=5, mean 10.36); other ×1.0 (n=13, mean 10.14); about_to ×1.0 (n=2, mean 8.61); what_if ×0.84 (n=10, mean 8.58)
 
 **closer**: open ×1.06 (n=7, mean 10.75); either_or ×1.0 (n=50, mean 10.16)
 
@@ -61,7 +61,7 @@ Learning is **ON**: 58 videos counted (on at 8 videos public for 3 days; a value
 
 **theme**:  holy or feared ×1.0 (n=1, mean 12.1); pact ×1.0 (n=1, mean 11.98); fallen ×1.1 (n=4, mean 11.18); watcher ×1.09 (n=13, mean 11.06); false calm ×1.06 (n=19, mean 10.78); last moment ×1.0 (n=5, mean 10.13); holy or feared ×0.92 (n=6, mean 9.39); innocence in danger ×0.72 (n=8, mean 7.36)
 
-**century**: 15th ×1.0 (n=1, mean 12.58); 16th ×1.11 (n=11, mean 11.24); 13th ×1.0 (n=1, mean 10.61); 19th ×1.01 (n=17, mean 10.31); 17th ×1.0 (n=9, mean 10.17); 20th ×0.98 (n=4, mean 9.95); 18th ×0.71 (n=8, mean 7.17)
+**century**: 15th ×1.0 (n=1, mean 12.58); 16th ×1.11 (n=11, mean 11.24); 13th ×1.0 (n=1, mean 10.61); 19th ×1.01 (n=17, mean 10.31); 17th ×1.0 (n=9, mean 10.17); 20th ×0.98 (n=4, mean 9.96); 18th ×0.71 (n=8, mean 7.17)
 
 **length**: over 75 s ×1.01 (n=5, mean 10.23); under 60 s ×1.0 (n=44, mean 10.18); 60-75 s ×0.99 (n=9, mean 10.03)
 
