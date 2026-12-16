@@ -1,0 +1,135 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "skull",
+   "box": [
+    0.59,
+    0.14,
+    0.69,
+    0.27
+   ],
+   "words": [
+    "face",
+    "skull"
+   ]
+  },
+  {
+   "name": "center",
+   "box": [
+    0.54,
+    0.13,
+    0.77,
+    0.44
+   ],
+   "words": [
+    "skeleton",
+    "middle",
+    "chest"
+   ]
+  },
+  {
+   "name": "flowers",
+   "box": [
+    0.62,
+    0.19,
+    0.73,
+    0.34
+   ],
+   "words": [
+    "flowers",
+    "blue"
+   ]
+  },
+  {
+   "name": "left",
+   "box": [
+    0.13,
+    0.07,
+    0.43,
+    0.45
+   ],
+   "words": [
+    "robe"
+   ]
+  },
+  {
+   "name": "can",
+   "box": [
+    0.12,
+    0.37,
+    0.27,
+    0.53
+   ],
+   "words": [
+    "watering",
+    "can"
+   ]
+  },
+  {
+   "name": "left_skull",
+   "box": [
+    0.17,
+    0.07,
+    0.29,
+    0.23
+   ],
+   "words": [
+    "bends"
+   ]
+  },
+  {
+   "name": "third",
+   "box": [
+    0.78,
+    0.1,
+    0.96,
+    0.31
+   ],
+   "words": [
+    "third",
+    "back"
+   ]
+  },
+  {
+   "name": "foot",
+   "box": [
+    0.33,
+    0.73,
+    0.44,
+    0.88
+   ],
+   "words": [
+    "bones",
+    "foot",
+    "barefoot"
+   ]
+  },
+  {
+   "name": "pots",
+   "box": [
+    0.43,
+    0.53,
+    1.0,
+    0.76
+   ],
+   "words": [
+    "pots",
+    "plants",
+    "garden"
+   ]
+  }
+ ],
+ "summary": "In a naive ochre garden, three skeletons in black robes tend plants: one at left bends with a watering can, one in the middle holds small blue flowers tenderly to its chest, a third works at the back; rows of flower pots and seedlings fill wooden beds; a bony bare foot shows under a robe."
+}

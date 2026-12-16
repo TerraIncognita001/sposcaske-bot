@@ -1,0 +1,390 @@
+{
+ "id": "the-garden-of-death-simberg",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "Something about ___ feels completely wrong.",
+ "closer": "either_or",
+ "detail": "flowers",
+ "home": "center",
+ "subject": {
+  "title": "The Garden of Death",
+  "creator": "Hugo Simberg",
+  "year": 1896,
+  "wikidata": "Q1659383"
+ },
+ "lead": {
+  "commons": "Hugo_Simberg_Garden_of_Death.jpg",
+  "width_px": 3840,
+  "aspect": 1.2098,
+  "px": 2048,
+  "license": "Public domain",
+  "credit": "Hugo Simberg Garden of Death — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Hugo Simberg",
+  "credit": "Portrait of Hugo Simberg — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "skull",
+   "box": [
+    0.59,
+    0.14,
+    0.69,
+    0.27
+   ],
+   "words": [
+    "face",
+    "skull"
+   ]
+  },
+  {
+   "name": "center",
+   "box": [
+    0.54,
+    0.13,
+    0.77,
+    0.44
+   ],
+   "words": [
+    "skeleton",
+    "middle",
+    "chest"
+   ]
+  },
+  {
+   "name": "flowers",
+   "box": [
+    0.62,
+    0.19,
+    0.73,
+    0.34
+   ],
+   "words": [
+    "flowers",
+    "blue"
+   ]
+  },
+  {
+   "name": "left",
+   "box": [
+    0.13,
+    0.07,
+    0.43,
+    0.45
+   ],
+   "words": [
+    "robe"
+   ]
+  },
+  {
+   "name": "can",
+   "box": [
+    0.12,
+    0.37,
+    0.27,
+    0.53
+   ],
+   "words": [
+    "watering",
+    "can"
+   ]
+  },
+  {
+   "name": "left_skull",
+   "box": [
+    0.17,
+    0.07,
+    0.29,
+    0.23
+   ],
+   "words": [
+    "bends"
+   ]
+  },
+  {
+   "name": "third",
+   "box": [
+    0.78,
+    0.1,
+    0.96,
+    0.31
+   ],
+   "words": [
+    "third",
+    "back"
+   ]
+  },
+  {
+   "name": "foot",
+   "box": [
+    0.33,
+    0.73,
+    0.44,
+    0.88
+   ],
+   "words": [
+    "bones",
+    "foot",
+    "barefoot"
+   ]
+  },
+  {
+   "name": "pots",
+   "box": [
+    0.43,
+    0.53,
+    1.0,
+    0.76
+   ],
+   "words": [
+    "pots",
+    "plants",
+    "garden"
+   ]
+  }
+ ],
+ "punch": "WRONG",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "Something about the way these skeletons tend their garden feels wrong.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "skeletons",
+     "to": "center"
+    },
+    {
+     "on": "garden",
+     "to": "pots"
+    },
+    {
+     "on": "wrong",
+     "to": "center"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is The Garden of Death, painted by Hugo Simberg in 1896.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see three Grim Reapers in black robes.",
+   "kind": "READING",
+   "source": 3,
+   "show": [
+    {
+     "on": "Reapers",
+     "to": "left"
+    },
+    {
+     "on": "robes",
+     "to": "left"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "Death should cut life down, not plant it.",
+   "kind": "READING",
+   "source": 3,
+   "show": [
+    {
+     "on": "plant",
+     "to": "pots"
+    }
+   ]
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "A skull bends over a watering can, and bare bones walk the path.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "skull",
+     "to": "left_skull"
+    },
+    {
+     "on": "can",
+     "to": "can"
+    },
+    {
+     "on": "bones",
+     "to": "foot"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at the skeleton in the middle.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "skeleton",
+     "to": "center"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "It holds tiny blue flowers to its chest.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "flowers",
+     "to": "flowers"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to Simberg's own note on a sketch, the garden is the place where the dead end up before going to Heaven.",
+   "kind": "FACT",
+   "source": 20,
+   "show": [
+    {
+     "on": "Heaven",
+     "to": "center"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "It is one of the few paintings he ever explained.",
+   "kind": "FACT",
+   "source": 19,
+   "show": [
+    {
+     "on": "explained",
+     "to": "skull"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "His skeletons are read as friends, doing simple chores at home.",
+   "kind": "FACT",
+   "source": 22,
+   "show": [
+    {
+     "on": "friends",
+     "to": "third"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "This isn't the Grim Reaper.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "Reaper",
+     "to": "skull"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "It's a gardener of souls.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "gardener",
+     "to": "flowers"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So is death cutting these flowers, or keeping them safe for Heaven?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "flowers",
+     "to": "flowers"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Simberg": "sim-berg"
+ },
+ "meta": {
+  "title": "Why these skeletons are watering flowers",
+  "description": "The Garden of Death, painted by Hugo Simberg in 1896. Skeletons in black robes tend a garden; Simberg wrote that it is where the dead go before Heaven. #history #art",
+  "tags": [
+   "Hugo Simberg",
+   "The Garden of Death",
+   "symbolism",
+   "Finland",
+   "Ateneum",
+   "art history",
+   "skeleton"
+  ],
+  "question": "Cutting these flowers, or keeping them safe for Heaven?"
+ },
+ "sources": [
+  {
+   "claim": "The Garden of Death (Finnish: Kuoleman puutarha; 1896) is a painting by Finnish symbolist painter Hugo Simberg.",
+   "url": "https://en.wikipedia.org/wiki/The_Garden_of_Death",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "The central figures are reminiscent of the classic black-clad Grim Reaper, but paradoxically are tending to gardens; traditionally symbols of birth or renewal.",
+   "url": "https://en.wikipedia.org/wiki/The_Garden_of_Death",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "The central figures are reminiscent of the classic black-clad Grim Reaper, but paradoxically are tending to gardens; traditionally symbols of birth or renewal.",
+   "url": "https://en.wikipedia.org/wiki/The_Garden_of_Death",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "In a note on one sketch he described the garden as \"the place where the dead end up before going to Heaven\".",
+   "url": "https://en.wikipedia.org/wiki/The_Garden_of_Death",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "However, The Garden of Death is one of the few paintings whose symbolism Simberg explained; typically he preferred to let viewers come to their own conclusions.",
+   "url": "https://en.wikipedia.org/wiki/The_Garden_of_Death",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "Furthering this interpretation, the work is described as having the skeletons symbolize being a friend and performing typical home rituals.",
+   "url": "https://en.wikipedia.org/wiki/The_Garden_of_Death",
+   "note": "sentence T7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-16"
+}
