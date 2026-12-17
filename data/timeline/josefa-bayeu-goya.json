@@ -1,0 +1,119 @@
+{
+ "total": 48.43462585034013,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 4.43,
+   "beat": "hook",
+   "say": "This face hung for decades under the wrong name."
+  },
+  {
+   "t0": 5.08,
+   "t1": 7.88,
+   "beat": "loop",
+   "say": "Everyone saw the painter's wife in her silk shawl."
+  },
+  {
+   "t0": 8.48,
+   "t1": 10.49,
+   "beat": "tour",
+   "say": "Her hands rest in white gloves."
+  },
+  {
+   "t0": 11.09,
+   "t1": 12.98,
+   "beat": "tour",
+   "say": "Her hair is pinned up in braids."
+  },
+  {
+   "t0": 13.58,
+   "t1": 16.89,
+   "beat": "who",
+   "say": "Francisco Goya painted her around 1815,"
+  },
+  {
+   "t0": 17.11,
+   "t1": 18.36,
+   "beat": "who",
+   "say": "late in his life."
+  },
+  {
+   "t0": 18.96,
+   "t1": 21.17,
+   "beat": "stakes",
+   "say": "But his wife was over fifty by then."
+  },
+  {
+   "t0": 21.77,
+   "t1": 23.96,
+   "beat": "stakes",
+   "say": "So who is the young woman he kept?"
+  },
+  {
+   "t0": 24.96,
+   "t1": 26.63,
+   "beat": "rehook",
+   "say": "The answer is in her hair."
+  },
+  {
+   "t0": 27.23,
+   "t1": 29.04,
+   "beat": "fact",
+   "say": "Wigs and powder were the fashion"
+  },
+  {
+   "t0": 29.04,
+   "t1": 30.15,
+   "beat": "fact",
+   "say": "of his wife's youth."
+  },
+  {
+   "t0": 30.75,
+   "t1": 32.73,
+   "beat": "fact",
+   "say": "Simple braids like these came back"
+  },
+  {
+   "t0": 32.73,
+   "t1": 34.49,
+   "beat": "fact",
+   "say": "after the war with Napoleon."
+  },
+  {
+   "t0": 35.09,
+   "t1": 37.87,
+   "beat": "fact",
+   "say": "The Prado now believes she is Leocadia,"
+  },
+  {
+   "t0": 38.09,
+   "t1": 40.27,
+   "beat": "fact",
+   "say": "his companion after his wife died."
+  },
+  {
+   "t0": 40.87,
+   "t1": 42.03,
+   "beat": "flip",
+   "say": "She isn't his wife."
+  },
+  {
+   "t0": 42.63,
+   "t1": 44.06,
+   "beat": "flip",
+   "say": "She's his companion."
+  },
+  {
+   "t0": 44.86,
+   "t1": 46.12,
+   "beat": "question",
+   "say": "So is she his wife,"
+  },
+  {
+   "t0": 46.34,
+   "t1": 48.08,
+   "beat": "question",
+   "say": "or the companion in his house?"
+  }
+ ]
+}
