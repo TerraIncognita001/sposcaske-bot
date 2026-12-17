@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-16T21:21Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-17T01:45Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 59 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -39,15 +39,15 @@ Learning is **ON**: 59 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-11 02:00 | 127 | 0.378 | 42.17 | 8.37 | Just look at his fingers, pressed to his chest in denial. | 3.4 s −26.0 % [hook: Just look at his fingers,]; 7.8 s −8.7 % [loop: It looks like an old man cornered]; 8.7 s −8.7 % [loop: in a dark room.] |
 | 2026-12-11 15:00 | 41 | 0.537 | 33.7 | 10.22 | Something about this sleeping lamb feels wrong, and it's because its legs are bound. | 4.2 s −30.0 % [hook: Something about this sleeping lamb feels wrong,]; 10.1 s −15.0 % [ident: painted by Francisco de Zurbarán around 1635.]; 14.2 s −10.0 % [usual: Most people see] |
 | 2026-12-12 02:00 | 144 | 0.306 | 46.53 | 7.32 | He looks up at her face, and walks straight into the trap. | 4.4 s −21.6 % [hook: and walks straight into the trap.]; 10.4 s −10.9 % [tour: Her hand on the reins.]; 14.4 s −8.2 % [tour: And his eyes locked on hers.] |
-| 2026-12-12 15:00 | 993 | 0.462 | 56.279999999999994 | 11.09 | Why does this boy carrying an angel look at you with such a stare? | 4.1 s −26.4 % [hook: Why does this boy carrying an angel look]; 9.3 s −12.0 % [ident: painted by Hugo Simberg in 1903.]; 56.9 s −9.6 % [question: or asking who hurt her?] |
+| 2026-12-12 15:00 | 993 | 0.462 | 56.32 | 11.09 | Why does this boy carrying an angel look at you with such a stare? | 4.1 s −26.4 % [hook: Why does this boy carrying an angel look]; 9.3 s −12.0 % [ident: painted by Hugo Simberg in 1903.]; 56.9 s −9.6 % [question: or asking who hurt her?] |
 | 2026-12-13 02:00 | 0 | — | 0 | — | They are counting money, and one of them has just been chosen. | — |
-| 2026-12-13 15:00 | 1060 | 0.356 | 51.9 | 9.34 | There's a small detail on her hands that shows this woman is trapped. | 15.2 s −1.1 % [usual: and wife after a small quarrel.]; 36.3 s −1.0 % [fact: in this room fails to become tragic once]; 56.3 s −2.1 % [question: So is she only startled,] |
+| 2026-12-13 15:00 | 1061 | 0.356 | 51.9 | 9.34 | There's a small detail on her hands that shows this woman is trapped. | 15.2 s −1.1 % [usual: and wife after a small quarrel.]; 36.3 s −1.0 % [fact: in this room fails to become tragic once]; 56.3 s −2.1 % [question: So is she only startled,] |
 | 2026-12-14 02:00 | 244 | 0.374 | 41.27 | 8.58 | While you watch her smile, his ring is being stolen. | 3.9 s −22.0 % [hook: his ring is being stolen.]; 10.8 s −24.0 % [tour: He wears a feathered hat.]; 16.3 s −12.0 % [who: Caravaggio painted it in Rome around 1594,] |
 | 2026-12-14 15:00 | 39 | — | 68.65 | 3.77 | There's a reason nobody in this crowded church speaks up for the man who is doomed. | 4.8 s −40.0 % [hook: in this crowded church speaks up for the man]; 7.2 s −30.0 % [ident: This is The Inquisition Tribunal,]; 11.4 s −10.0 % [ident: painted by Francisco Goya after 1812.] |
-| 2026-12-15 02:00 | 63 | — | 73.35 | 4.28 | For four centuries, this dying woman has remained completely calm. | — |
-| 2026-12-15 15:00 | 33 | — | — | 3.61 | This painting may hide a woman leaning on her lover's grave. | — |
-| 2026-12-16 02:00 | 178 | — | — | 5.44 | Eleven times, this man was painted with the same doubt. | — |
-| 2026-12-16 15:00 | 179 | — | — | 5.38 | Why is the man in this flying pair pointing away in such fear? | — |
+| 2026-12-15 02:00 | 67 | — | 73.35 | 4.34 | For four centuries, this dying woman has remained completely calm. | — |
+| 2026-12-15 15:00 | 38 | — | — | 3.75 | This painting may hide a woman leaning on her lover's grave. | — |
+| 2026-12-16 02:00 | 202 | — | — | 5.6 | Eleven times, this man was painted with the same doubt. | — |
+| 2026-12-16 15:00 | 189 | — | — | 5.46 | Why is the man in this flying pair pointing away in such fear? | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 

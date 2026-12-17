@@ -25073,7 +25073,7 @@
    "score": 11.09,
    "a_views": 993,
    "a_engagedViews": 459,
-   "a_averageViewPercentage": 56.279999999999994,
+   "a_averageViewPercentage": 56.32,
    "a_averageViewDuration": 33,
    "a_shares": 0,
    "a_subscribersGained": 1,
@@ -25567,7 +25567,7 @@
     }
    },
    "hook": "There's a small detail on her hands that shows this woman is trapped.",
-   "views": 1060,
+   "views": 1061,
    "likes": 18,
    "comments": 1,
    "score": 9.34,
@@ -26952,10 +26952,10 @@
     }
    },
    "hook": "For four centuries, this dying woman has remained completely calm.",
-   "views": 63,
+   "views": 67,
    "likes": 1,
    "comments": 1,
-   "score": 4.28,
+   "score": 4.34,
    "a_views": 15,
    "a_engagedViews": 6,
    "a_averageViewPercentage": 73.35,
@@ -26990,10 +26990,10 @@
     }
    },
    "hook": "This painting may hide a woman leaning on her lover's grave.",
-   "views": 33,
+   "views": 38,
    "likes": 0,
    "comments": 1,
-   "score": 3.61
+   "score": 3.75
   },
   "eBYjN5tBjbc": {
    "story": "jealousy-munch",
@@ -27023,10 +27023,10 @@
     }
    },
    "hook": "Eleven times, this man was painted with the same doubt.",
-   "views": 178,
-   "likes": 5,
+   "views": 202,
+   "likes": 6,
    "comments": 1,
-   "score": 5.44
+   "score": 5.6
   },
   "1Im2danQYuw": {
    "story": "asmodea-goya",
@@ -27055,12 +27055,12 @@
     }
    },
    "hook": "Why is the man in this flying pair pointing away in such fear?",
-   "views": 179,
-   "likes": 3,
+   "views": 189,
+   "likes": 4,
    "comments": 1,
-   "score": 5.38
+   "score": 5.46
   }
  },
- "read_at": "2026-12-16T21:21:43Z",
+ "read_at": "2026-12-17T01:45:23Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }
