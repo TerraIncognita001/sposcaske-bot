@@ -1,0 +1,348 @@
+{
+ "id": "josefa-bayeu-goya",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "This face hung for ___ under ___.",
+ "closer": "either_or",
+ "detail": "hair",
+ "home": "face",
+ "subject": {
+  "title": "Josefa Bayeu",
+  "creator": "Francisco Goya",
+  "year": 1815,
+  "wikidata": "Q6280307"
+ },
+ "lead": {
+  "commons": "Leocadia_Zorrilla.jpg",
+  "width_px": 3840,
+  "aspect": 0.6959,
+  "px": 2123,
+  "license": "Public domain",
+  "credit": "Leocadia Zorrilla — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Francisco Goya",
+  "credit": "Portrait of Francisco Goya — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.32,
+    0.18,
+    0.62,
+    0.41
+   ],
+   "words": [
+    "face",
+    "smile",
+    "eyes"
+   ]
+  },
+  {
+   "name": "hair",
+   "box": [
+    0.2,
+    0.08,
+    0.63,
+    0.3
+   ],
+   "words": [
+    "hair",
+    "braids"
+   ]
+  },
+  {
+   "name": "shawl",
+   "box": [
+    0.2,
+    0.38,
+    0.85,
+    0.75
+   ],
+   "words": [
+    "shawl",
+    "silk"
+   ]
+  },
+  {
+   "name": "gloves",
+   "box": [
+    0.66,
+    0.77,
+    0.96,
+    0.93
+   ],
+   "words": [
+    "gloves",
+    "hands"
+   ]
+  },
+  {
+   "name": "sleeve",
+   "box": [
+    0.33,
+    0.76,
+    0.73,
+    0.88
+   ],
+   "words": [
+    "gold",
+    "sleeve"
+   ]
+  },
+  {
+   "name": "woman",
+   "box": [
+    0.15,
+    0.07,
+    0.75,
+    0.5
+   ],
+   "words": [
+    "woman",
+    "wife",
+    "companion"
+   ]
+  }
+ ],
+ "punch": "NAME",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "This face hung for decades under the wrong name.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "face",
+     "to": "face"
+    },
+    {
+     "on": "name",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "Everyone saw the painter's wife in her silk shawl.",
+   "kind": "READING",
+   "source": 4,
+   "show": [
+    {
+     "on": "wife",
+     "to": "woman"
+    },
+    {
+     "on": "shawl",
+     "to": "shawl"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "Her hands rest in white gloves.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "gloves",
+     "to": "gloves"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "Her hair is pinned up in braids.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "braids",
+     "to": "hair"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "Francisco Goya painted her around 1815, late in his life.",
+   "kind": "FACT",
+   "source": 17
+  },
+  {
+   "slot": "H5",
+   "text": "But his wife was over fifty by then.",
+   "kind": "FACT",
+   "source": 19,
+   "show": [
+    {
+     "on": "wife",
+     "to": "woman"
+    }
+   ]
+  },
+  {
+   "slot": "H5",
+   "text": "So who is the young woman he kept?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "woman",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H6",
+   "text": "The answer is in her hair.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "hair",
+     "to": "hair"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "Wigs and powder were the fashion of his wife's youth.",
+   "kind": "FACT",
+   "source": 21,
+   "show": [
+    {
+     "on": "powder",
+     "to": "hair"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "Simple braids like these came back after the war with Napoleon.",
+   "kind": "FACT",
+   "source": 23,
+   "show": [
+    {
+     "on": "braids",
+     "to": "hair"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "The Prado now believes she is Leocadia, his companion after his wife died.",
+   "kind": "FACT",
+   "source": 7,
+   "show": [
+    {
+     "on": "Leocadia",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "She isn't his wife.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "wife",
+     "to": "woman"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "She's his companion.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "companion",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So is she his wife, or the companion in his house?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "house",
+     "to": "hair"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Leocadia": "lay-oh-kah-dee-ah",
+  "Prado": "prah-doh",
+  "Goya": "goy-ah"
+ },
+ "meta": {
+  "title": "Her portrait hung under the wrong name",
+  "description": "Portrait of Josefa Bayeu or Leocadia Zorrilla by Francisco Goya, Museo del Prado, Madrid. Long catalogued as the painter's wife, it is now thought by the Prado to show Leocadia, his companion in his last years. #history #art",
+  "tags": [
+   "Francisco Goya",
+   "Josefa Bayeu",
+   "Leocadia Zorrilla",
+   "Museo del Prado",
+   "portrait",
+   "art history",
+   "Romanticism"
+  ],
+  "question": "His wife, or the companion in his house?"
+ },
+ "sources": [
+  {
+   "claim": "Traditionally, it was believed to be a likeness of Josefa Bayeu, the artist's only wife, as it was described this way in one of the inventories conducted at Goya's home and later in museum catalogues.",
+   "url": "https://en.wikipedia.org/wiki/Josefa_Bayeu_(painting)",
+   "note": "sentence H2"
+  },
+  {
+   "claim": "Based on research, art historians at the Museo del Prado now believe the most likely date of creation to be between 1814 and 1816.",
+   "url": "https://en.wikipedia.org/wiki/Josefa_Bayeu_(painting)",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "Josefa would have been over 50 years old at the time, while the woman portrayed is much younger, no older than 30.",
+   "url": "https://en.wikipedia.org/wiki/Josefa_Bayeu_(painting)",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "In the late 18th century, Spanish nobility typically wore French-style wigs or heavily powdered hair.",
+   "url": "https://en.wikipedia.org/wiki/Josefa_Bayeu_(painting)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "The fashion for natural hairstyles returned after the Peninsular War, fought between 1807 and 1814 against Napoleon.",
+   "url": "https://en.wikipedia.org/wiki/Josefa_Bayeu_(painting)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "According to art historians from the Museo del Prado, it is most likely a portrait of Leocadia Zorrilla de Weiss, a young noblewoman and Goya's companion after his wife's death.",
+   "url": "https://en.wikipedia.org/wiki/Josefa_Bayeu_(painting)",
+   "note": "sentence H7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-17"
+}

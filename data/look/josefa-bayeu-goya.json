@@ -1,0 +1,97 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.32,
+    0.18,
+    0.62,
+    0.41
+   ],
+   "words": [
+    "face",
+    "smile",
+    "eyes"
+   ]
+  },
+  {
+   "name": "hair",
+   "box": [
+    0.2,
+    0.08,
+    0.63,
+    0.3
+   ],
+   "words": [
+    "hair",
+    "braids"
+   ]
+  },
+  {
+   "name": "shawl",
+   "box": [
+    0.2,
+    0.38,
+    0.85,
+    0.75
+   ],
+   "words": [
+    "shawl",
+    "silk"
+   ]
+  },
+  {
+   "name": "gloves",
+   "box": [
+    0.66,
+    0.77,
+    0.96,
+    0.93
+   ],
+   "words": [
+    "gloves",
+    "hands"
+   ]
+  },
+  {
+   "name": "sleeve",
+   "box": [
+    0.33,
+    0.76,
+    0.73,
+    0.88
+   ],
+   "words": [
+    "gold",
+    "sleeve"
+   ]
+  },
+  {
+   "name": "woman",
+   "box": [
+    0.15,
+    0.07,
+    0.75,
+    0.5
+   ],
+   "words": [
+    "woman",
+    "wife",
+    "companion"
+   ]
+  }
+ ],
+ "summary": "Half-length portrait of a young woman against a dark ground, her fair hair pinned up in braids, a faint smile, a sheer white silk shawl over her shoulders, gold embroidery on a black sleeve, white-gloved hands folded, seated on a carved chair."
+}
