@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-17T21:22Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-17T21:58Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 61 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -44,10 +44,10 @@ Learning is **ON**: 61 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-14 15:00 | 39 | 0.359 | 71.12 | 8.01 | There's a reason nobody in this crowded church speaks up for the man who is doomed. | 4.8 s −28.6 % [hook: in this crowded church speaks up for the man]; 7.2 s −28.5 % [ident: This is The Inquisition Tribunal,]; 11.4 s −14.3 % [ident: painted by Francisco Goya after 1812.] |
 | 2026-12-15 02:00 | 68 | 0.396 | 450.23999999999995 | 16.28 | For four centuries, this dying woman has remained completely calm. | 4.1 s −23.1 % [hook: this dying woman has remained completely calm.]; 9.2 s −23.0 % [loop: Everyone sees a holy martyr accepting her death.]; 50.0 s −569.2 % [question: or a dying victim frozen in calm?] |
 | 2026-12-15 15:00 | 52 | — | 55.84 | 4.05 | This painting may hide a woman leaning on her lover's grave. | 4.2 s −20.0 % [hook: a woman leaning on her lover's grave.]; 5.4 s −10.0 % [hook: a woman leaning on her lover's grave.]; 9.6 s −10.0 % [ident: painted by Francisco Goya on] |
-| 2026-12-16 02:00 | 274 | 0.37 | 45.1 | 8.25 | Eleven times, this man was painted with the same doubt. | — |
-| 2026-12-16 15:00 | 264 | — | — | 5.83 | Why is the man in this flying pair pointing away in such fear? | — |
+| 2026-12-16 02:00 | 267 | 0.37 | 45.1 | 8.25 | Eleven times, this man was painted with the same doubt. | — |
+| 2026-12-16 15:00 | 269 | — | — | 5.85 | Why is the man in this flying pair pointing away in such fear? | — |
 | 2026-12-17 02:00 | 293 | — | — | 6.03 | You look up at this water carrier as if at a hero. | — |
-| 2026-12-17 15:00 | 239 | — | — | 5.96 | Something about the way these skeletons tend their garden feels wrong. | — |
+| 2026-12-17 15:00 | 275 | — | — | 6.14 | Something about the way these skeletons tend their garden feels wrong. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
