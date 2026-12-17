@@ -530,8 +530,7 @@
    "story": "the-water-bearer-goya",
    "title": "You look up at this water girl like a hero",
    "publish_at": "2026-12-17T02:00:00Z",
-   "seconds": 47.1,
-   "comment_pending": "Selling water, or standing guard over Spain? 👇"
+   "seconds": 47.1
   },
   "E2026-12-17#1": {
    "tries": 1,
@@ -539,8 +538,7 @@
    "story": "the-garden-of-death-simberg",
    "title": "Why these skeletons are watering flowers",
    "publish_at": "2026-12-17T15:00:00Z",
-   "seconds": 56.4,
-   "comment_pending": "Cutting these flowers, or keeping them safe for Heaven? 👇"
+   "seconds": 56.4
   },
   "E2026-12-18#2": {
    "tries": 1,
@@ -550,6 +548,15 @@
    "publish_at": "2026-12-18T02:00:00Z",
    "seconds": 46.3,
    "comment_pending": "Who is really on trial, the priest or the prisoner? 👇"
+  },
+  "E2026-12-18#1": {
+   "tries": 1,
+   "video": "MvaWnhoEZog",
+   "story": "the-fortune-teller-tour",
+   "title": "Three thieves rob him, and maybe us as well",
+   "publish_at": "2026-12-18T15:00:00Z",
+   "seconds": 58.1,
+   "comment_pending": "A painting of a con, or a con itself? 👇"
   }
  }
 }
