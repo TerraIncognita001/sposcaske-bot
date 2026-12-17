@@ -1,0 +1,119 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "man_face",
+   "box": [
+    0.61,
+    0.18,
+    0.71,
+    0.35
+   ],
+   "words": [
+    "face",
+    "eyes"
+   ]
+  },
+  {
+   "name": "man",
+   "box": [
+    0.6,
+    0.24,
+    0.75,
+    0.56
+   ],
+   "words": [
+    "man",
+    "captive",
+    "hands",
+    "figure"
+   ]
+  },
+  {
+   "name": "doll_fate",
+   "box": [
+    0.4,
+    0.3,
+    0.48,
+    0.49
+   ],
+   "words": [
+    "old"
+   ]
+  },
+  {
+   "name": "doll",
+   "box": [
+    0.31,
+    0.32,
+    0.41,
+    0.55
+   ],
+   "words": [
+    "doll"
+   ]
+  },
+  {
+   "name": "lens",
+   "box": [
+    0.52,
+    0.29,
+    0.61,
+    0.48
+   ],
+   "words": [
+    "lens"
+   ]
+  },
+  {
+   "name": "scissors_fate",
+   "box": [
+    0.76,
+    0.27,
+    0.92,
+    0.55
+   ],
+   "words": [
+    "back"
+   ]
+  },
+  {
+   "name": "scissors",
+   "box": [
+    0.75,
+    0.33,
+    0.83,
+    0.48
+   ],
+   "words": [
+    "scissors"
+   ]
+  },
+  {
+   "name": "group",
+   "box": [
+    0.3,
+    0.15,
+    0.93,
+    0.75
+   ],
+   "words": [
+    "Fates",
+    "women",
+    "group"
+   ]
+  }
+ ],
+ "summary": "Four dark figures float over a dim landscape: at left an old woman holds a tiny doll, next to her another raises a magnifying lens, in the centre a figure stares straight out with arms behind its back, and at right a figure seen from behind holds up scissors."
+}
