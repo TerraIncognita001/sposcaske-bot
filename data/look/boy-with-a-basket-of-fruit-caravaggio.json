@@ -1,0 +1,118 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.3,
+    0.16,
+    0.57,
+    0.42
+   ],
+   "words": [
+    "face",
+    "cheeks",
+    "boy"
+   ]
+  },
+  {
+   "name": "leaf",
+   "box": [
+    0.74,
+    0.76,
+    0.93,
+    0.89
+   ],
+   "words": [
+    "leaf",
+    "yellow"
+   ]
+  },
+  {
+   "name": "basket",
+   "box": [
+    0.28,
+    0.74,
+    0.76,
+    0.9
+   ],
+   "words": [
+    "basket"
+   ]
+  },
+  {
+   "name": "fruit",
+   "box": [
+    0.2,
+    0.55,
+    0.79,
+    0.77
+   ],
+   "words": [
+    "fruit",
+    "peaches"
+   ]
+  },
+  {
+   "name": "leaves",
+   "box": [
+    0.59,
+    0.44,
+    0.79,
+    0.62
+   ],
+   "words": [
+    "leaves",
+    "spots"
+   ]
+  },
+  {
+   "name": "grapes",
+   "box": [
+    0.63,
+    0.63,
+    0.77,
+    0.74
+   ],
+   "words": [
+    "grapes"
+   ]
+  },
+  {
+   "name": "shoulder",
+   "box": [
+    0.16,
+    0.43,
+    0.36,
+    0.58
+   ],
+   "words": [
+    "shoulder"
+   ]
+  },
+  {
+   "name": "hand",
+   "box": [
+    0.35,
+    0.83,
+    0.62,
+    0.94
+   ],
+   "words": [
+    "hand"
+   ]
+  }
+ ],
+ "summary": "A dark-haired youth with flushed cheeks and parted lips, one shoulder bare under a loose white shirt, holds against his chest a wicker basket heaped with peaches, figs, grapes and apples; green grape leaves rise from it, and a yellowing spotted leaf hangs down outside the basket at right."
+}

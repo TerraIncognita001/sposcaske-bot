@@ -1,0 +1,382 @@
+{
+ "id": "boy-with-a-basket-of-fruit-caravaggio",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "There's a ___ in this ___ that ___.",
+ "closer": "either_or",
+ "detail": "leaf",
+ "home": "face",
+ "subject": {
+  "title": "Boy with a Basket of Fruit",
+  "creator": "Caravaggio",
+  "year": 1593,
+  "wikidata": "Q2610936"
+ },
+ "lead": {
+  "commons": "Boy_with_a_Basket_of_Fruit_by_Caravaggio.jpg",
+  "width_px": 3840,
+  "aspect": 0.9104,
+  "px": 3721,
+  "license": "Public domain",
+  "credit": "Boy with a Basket of Fruit by Caravaggio — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Caravaggio",
+  "credit": "Portrait of Caravaggio — Wikimedia Commons",
+  "license": "Public domain",
+  "commons": "Bild-Ottavio Leoni, Caravaggio.jpg"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.3,
+    0.16,
+    0.57,
+    0.42
+   ],
+   "words": [
+    "face",
+    "cheeks",
+    "boy"
+   ]
+  },
+  {
+   "name": "leaf",
+   "box": [
+    0.74,
+    0.76,
+    0.93,
+    0.89
+   ],
+   "words": [
+    "leaf",
+    "yellow"
+   ]
+  },
+  {
+   "name": "basket",
+   "box": [
+    0.28,
+    0.74,
+    0.76,
+    0.9
+   ],
+   "words": [
+    "basket"
+   ]
+  },
+  {
+   "name": "fruit",
+   "box": [
+    0.2,
+    0.55,
+    0.79,
+    0.77
+   ],
+   "words": [
+    "fruit",
+    "peaches"
+   ]
+  },
+  {
+   "name": "leaves",
+   "box": [
+    0.59,
+    0.44,
+    0.79,
+    0.62
+   ],
+   "words": [
+    "leaves",
+    "spots"
+   ]
+  },
+  {
+   "name": "grapes",
+   "box": [
+    0.63,
+    0.63,
+    0.77,
+    0.74
+   ],
+   "words": [
+    "grapes"
+   ]
+  },
+  {
+   "name": "shoulder",
+   "box": [
+    0.16,
+    0.43,
+    0.36,
+    0.58
+   ],
+   "words": [
+    "shoulder"
+   ]
+  },
+  {
+   "name": "hand",
+   "box": [
+    0.35,
+    0.83,
+    0.62,
+    0.94
+   ],
+   "words": [
+    "hand"
+   ]
+  }
+ ],
+ "punch": "DECAY",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "There's a single leaf in this basket that hints at decay.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "leaf",
+     "to": "leaf"
+    },
+    {
+     "on": "decay",
+     "to": "fruit"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is Boy with a Basket of Fruit, painted by Caravaggio around 1593.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see a fresh young seller offering ripe fruit.",
+   "kind": "READING",
+   "source": 10,
+   "show": [
+    {
+     "on": "seller",
+     "to": "face"
+    },
+    {
+     "on": "fruit",
+     "to": "fruit"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "The model was his friend Mario Minniti, about sixteen years old.",
+   "kind": "FACT",
+   "source": 4,
+   "show": [
+    {
+     "on": "friend",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "His cheeks are flushed, and the basket overflows with grapes and peaches.",
+   "kind": "FACT",
+   "source": 34,
+   "show": [
+    {
+     "on": "cheeks",
+     "to": "face"
+    },
+    {
+     "on": "grapes",
+     "to": "grapes"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at the leaf.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "leaf",
+     "to": "leaf"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "It hangs outside the basket, yellow and bending down.",
+   "kind": "FACT",
+   "source": 38,
+   "show": [
+    {
+     "on": "yellow",
+     "to": "leaf"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to horticulturist Jules Janick, the grape leaves carry fungal spots and insect eggs.",
+   "kind": "FACT",
+   "source": 42,
+   "show": [
+    {
+     "on": "spots",
+     "to": "leaves"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "The fruit is flawed, and the harsh light marks his youth as fleeting.",
+   "kind": "FACT",
+   "source": 32,
+   "show": [
+    {
+     "on": "youth",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "Like that leaf, the boy himself is a gift that will not last.",
+   "kind": "FACT",
+   "source": 38,
+   "show": [
+    {
+     "on": "leaf",
+     "to": "leaf"
+    },
+    {
+     "on": "boy",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "This isn't a picture of fresh fruit.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "fruit",
+     "to": "fruit"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "It's beauty already starting to rot.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "rot",
+     "to": "leaf"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So is he offering you ripe fruit, or showing how fast it fades?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "fades",
+     "to": "leaf"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Caravaggio": "kah-rah-vah-jo",
+  "Minniti": "min-nee-tee",
+  "Janick": "jan-ick"
+ },
+ "meta": {
+  "title": "One yellow leaf hangs from his perfect basket",
+  "description": "Boy with a Basket of Fruit, painted by Caravaggio around 1593, Galleria Borghese, Rome. The model was his friend Mario Minniti; a yellowing leaf hangs outside the basket. #history #art",
+  "tags": [
+   "Caravaggio",
+   "Boy with a Basket of Fruit",
+   "Galleria Borghese",
+   "Mario Minniti",
+   "still life",
+   "art history",
+   "Baroque"
+  ],
+  "question": "Offering you ripe fruit, or showing how fast it fades?"
+ },
+ "sources": [
+  {
+   "claim": "Boy with a Basket of Fruit is an oil on canvas painting generally ascribed to Italian Baroque master Michelangelo Merisi da Caravaggio, created c. 1593.",
+   "url": "https://en.wikipedia.org/wiki/Boy_with_a_Basket_of_Fruit",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "The artwork's essential theme is therefore the showing of the tactile experience of \"natural things.\" According to Gregori, \"the artwork's subject is exactly that which appears to the viewer's eye: a ",
+   "url": "https://en.wikipedia.org/wiki/Boy_with_a_Basket_of_Fruit",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "The model was his friend and companion, the Sicilian painter Mario Minniti, at about 16 years old.",
+   "url": "https://en.wikipedia.org/wiki/Boy_with_a_Basket_of_Fruit",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "The young man has a languid and feminine expression, his mouth half open, red lips, his face tilted to the left, flushed cheeks, the shoulder bare and exposed.",
+   "url": "https://en.wikipedia.org/wiki/Boy_with_a_Basket_of_Fruit",
+   "note": "sentence T4"
+  },
+  {
+   "claim": "But here too, the sign of time, of transience, is equally present; the fruits offered as gifts (and in this sense the young man himself) are transient, destined to end, like the yellowing leaf that be",
+   "url": "https://en.wikipedia.org/wiki/Boy_with_a_Basket_of_Fruit",
+   "note": "sentence T6"
+  },
+  {
+   "claim": "There are also leaves showing various disorders: a prominent virescent grape leaf with fungal spots and another with a white insect egg mass resembling that of the oblique banded leaf roller (Choristo",
+   "url": "https://en.wikipedia.org/wiki/Boy_with_a_Basket_of_Fruit",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "Indeed, analysts have noticed that the fruits in the boy's basket bear disorders and imperfections; the sombre atmosphere and harsh lighting underlines the fleeting youthfulness of the subject.",
+   "url": "https://en.wikipedia.org/wiki/Boy_with_a_Basket_of_Fruit",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "But here too, the sign of time, of transience, is equally present; the fruits offered as gifts (and in this sense the young man himself) are transient, destined to end, like the yellowing leaf that be",
+   "url": "https://en.wikipedia.org/wiki/Boy_with_a_Basket_of_Fruit",
+   "note": "sentence T7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-18"
+}
