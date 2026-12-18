@@ -510,7 +510,7 @@
     }
    },
    "hook": "There's a terrifying detail on this violin, and it explains why the painter stopped to listen.",
-   "views": 162,
+   "views": 163,
    "likes": 11,
    "comments": 1,
    "score": 11.78,
@@ -6515,7 +6515,7 @@
     }
    },
    "hook": "This painting may hide the quietest pain ever given to a saint.",
-   "views": 132,
+   "views": 134,
    "likes": 12,
    "comments": 1,
    "score": 10.44,
@@ -10207,7 +10207,7 @@
     }
    },
    "hook": "Her eyes are rimmed with red, and they never stop watching.",
-   "views": 502,
+   "views": 504,
    "likes": 16,
    "comments": 1,
    "score": 11.2,
@@ -25070,10 +25070,10 @@
    "views": 993,
    "likes": 31,
    "comments": 1,
-   "score": 11.08,
-   "a_views": 995,
-   "a_engagedViews": 459,
-   "a_averageViewPercentage": 56.32,
+   "score": 11.07,
+   "a_views": 992,
+   "a_engagedViews": 457,
+   "a_averageViewPercentage": 56.44,
    "a_averageViewDuration": 33,
    "a_shares": 0,
    "a_subscribersGained": 1,
@@ -25571,9 +25571,9 @@
    "likes": 18,
    "comments": 1,
    "score": 9.35,
-   "a_views": 1061,
-   "a_engagedViews": 379,
-   "a_averageViewPercentage": 51.56,
+   "a_views": 1058,
+   "a_engagedViews": 378,
+   "a_averageViewPercentage": 51.44,
    "a_averageViewDuration": 30,
    "a_shares": 0,
    "a_subscribersGained": 1,
@@ -26032,14 +26032,14 @@
    "views": 244,
    "likes": 2,
    "comments": 1,
-   "score": 8.85,
-   "a_views": 246,
+   "score": 8.87,
+   "a_views": 245,
    "a_engagedViews": 95,
-   "a_averageViewPercentage": 43.13,
+   "a_averageViewPercentage": 43.14,
    "a_averageViewDuration": 21,
    "a_shares": 0,
    "a_subscribersGained": 0,
-   "stay": 0.386,
+   "stay": 0.388,
    "curve": [
     [
      0.01,
@@ -27875,7 +27875,7 @@
     }
    },
    "hook": "Eleven times, this man was painted with the same doubt.",
-   "views": 292,
+   "views": 301,
    "likes": 6,
    "comments": 1,
    "score": 8.25,
@@ -27914,10 +27914,10 @@
     }
    },
    "hook": "Why is the man in this flying pair pointing away in such fear?",
-   "views": 272,
-   "likes": 7,
+   "views": 306,
+   "likes": 10,
    "comments": 1,
-   "score": 5.93
+   "score": 6.14
   },
   "zrFXKdPvvnw": {
    "story": "the-water-bearer-goya",
@@ -27947,10 +27947,10 @@
     }
    },
    "hook": "You look up at this water carrier as if at a hero.",
-   "views": 339,
+   "views": 428,
    "likes": 10,
    "comments": 1,
-   "score": 6.2
+   "score": 6.35
   },
   "gtuxQWCPj4w": {
    "story": "the-garden-of-death-simberg",
@@ -27980,12 +27980,78 @@
     }
    },
    "hook": "Something about the way these skeletons tend their garden feels wrong.",
-   "views": 693,
-   "likes": 28,
+   "views": 937,
+   "likes": 29,
    "comments": 1,
-   "score": 6.98
+   "score": 7.18
+  },
+  "92h5GOruk-U": {
+   "story": "christ-before-the-high-priest-honthorst",
+   "slot": "E2026-12-18#2",
+   "title": "The prisoner looks down on his own judge",
+   "publish_at": "2026-12-18T02:00:00Z",
+   "seconds": 46.3,
+   "f": {
+    "kind": "artwork",
+    "form": "hold",
+    "hook_frame": "other",
+    "punch": "JUDGE",
+    "closer": "either_or",
+    "title_pattern": "other",
+    "theme": "false calm",
+    "century": "17th",
+    "length": "under 60 s",
+    "writer": "claude",
+    "judge": 10,
+    "judge_scores": {
+     "G": 2,
+     "D": 2,
+     "F": 2,
+     "T": 2,
+     "Y": 1,
+     "S": 1
+    }
+   },
+   "hook": "The prisoner in white looks down on his own judge.",
+   "views": 68,
+   "likes": 4,
+   "comments": 1,
+   "score": 4.45
+  },
+  "MvaWnhoEZog": {
+   "story": "the-fortune-teller-tour",
+   "slot": "E2026-12-18#1",
+   "title": "Three thieves rob him, and maybe us as well",
+   "publish_at": "2026-12-18T15:00:00Z",
+   "seconds": 58.1,
+   "f": {
+    "kind": "artwork",
+    "form": "twist",
+    "hook_frame": "something_about",
+    "punch": "FOOLED",
+    "closer": "either_or",
+    "title_pattern": "other",
+    "theme": "false calm",
+    "century": "17th",
+    "length": "under 60 s",
+    "writer": "claude",
+    "judge": 7,
+    "judge_scores": {
+     "G": 1,
+     "D": 1,
+     "F": 2,
+     "T": 2,
+     "Y": 1,
+     "S": 0
+    }
+   },
+   "hook": "There's something in this robbery that may have left the art world fooled.",
+   "views": 46,
+   "likes": 3,
+   "comments": 1,
+   "score": 4.03
   }
  },
- "read_at": "2026-12-18T01:24:33Z",
+ "read_at": "2026-12-18T17:42:02Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }
