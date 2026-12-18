@@ -13441,7 +13441,7 @@
     }
    },
    "hook": "What if this famous vampire is really just a kiss?",
-   "views": 280,
+   "views": 281,
    "likes": 6,
    "comments": 3,
    "score": 10.18,
@@ -27875,7 +27875,7 @@
     }
    },
    "hook": "Eleven times, this man was painted with the same doubt.",
-   "views": 267,
+   "views": 292,
    "likes": 6,
    "comments": 1,
    "score": 8.25,
@@ -27914,10 +27914,10 @@
     }
    },
    "hook": "Why is the man in this flying pair pointing away in such fear?",
-   "views": 269,
-   "likes": 5,
+   "views": 272,
+   "likes": 7,
    "comments": 1,
-   "score": 5.85
+   "score": 5.93
   },
   "zrFXKdPvvnw": {
    "story": "the-water-bearer-goya",
@@ -27947,10 +27947,10 @@
     }
    },
    "hook": "You look up at this water carrier as if at a hero.",
-   "views": 293,
-   "likes": 8,
+   "views": 339,
+   "likes": 10,
    "comments": 1,
-   "score": 6.03
+   "score": 6.2
   },
   "gtuxQWCPj4w": {
    "story": "the-garden-of-death-simberg",
@@ -27980,12 +27980,12 @@
     }
    },
    "hook": "Something about the way these skeletons tend their garden feels wrong.",
-   "views": 275,
-   "likes": 13,
+   "views": 693,
+   "likes": 28,
    "comments": 1,
-   "score": 6.14
+   "score": 6.98
   }
  },
- "read_at": "2026-12-17T21:58:13Z",
+ "read_at": "2026-12-18T01:24:33Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }
