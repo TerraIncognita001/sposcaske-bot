@@ -1,0 +1,379 @@
+{
+ "id": "atropos-goya",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "The detail most people miss ___.",
+ "closer": "either_or",
+ "detail": "man",
+ "home": "man_face",
+ "subject": {
+  "title": "Atropos",
+  "creator": "Francisco Goya",
+  "year": null,
+  "wikidata": "Q3543882"
+ },
+ "lead": {
+  "commons": "Atropos_o_Las_Parcas.jpg",
+  "width_px": 3840,
+  "aspect": 2.0802,
+  "px": 3051,
+  "license": "Public domain",
+  "credit": "Atropos o Las Parcas — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Francisco Goya",
+  "credit": "Portrait of Francisco Goya — Wikimedia Commons",
+  "license": "Public domain",
+  "commons": "Vicente López Portaña - el pintor Francisco de Goya.jpg"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "man_face",
+   "box": [
+    0.61,
+    0.18,
+    0.71,
+    0.35
+   ],
+   "words": [
+    "face",
+    "eyes"
+   ]
+  },
+  {
+   "name": "man",
+   "box": [
+    0.6,
+    0.24,
+    0.75,
+    0.56
+   ],
+   "words": [
+    "man",
+    "captive",
+    "hands",
+    "figure"
+   ]
+  },
+  {
+   "name": "doll_fate",
+   "box": [
+    0.4,
+    0.3,
+    0.48,
+    0.49
+   ],
+   "words": [
+    "old"
+   ]
+  },
+  {
+   "name": "doll",
+   "box": [
+    0.31,
+    0.32,
+    0.41,
+    0.55
+   ],
+   "words": [
+    "doll"
+   ]
+  },
+  {
+   "name": "lens",
+   "box": [
+    0.52,
+    0.29,
+    0.61,
+    0.48
+   ],
+   "words": [
+    "lens"
+   ]
+  },
+  {
+   "name": "scissors_fate",
+   "box": [
+    0.76,
+    0.27,
+    0.92,
+    0.55
+   ],
+   "words": [
+    "back"
+   ]
+  },
+  {
+   "name": "scissors",
+   "box": [
+    0.75,
+    0.33,
+    0.83,
+    0.48
+   ],
+   "words": [
+    "scissors"
+   ]
+  },
+  {
+   "name": "group",
+   "box": [
+    0.3,
+    0.15,
+    0.93,
+    0.75
+   ],
+   "words": [
+    "fates",
+    "women",
+    "group"
+   ]
+  }
+ ],
+ "punch": "BOUND",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "The detail most people miss here is a pair of hands that are bound.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "hands",
+     "to": "man"
+    },
+    {
+     "on": "bound",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is Atropos, painted by Francisco Goya on a wall of his own house.",
+   "kind": "FACT",
+   "source": 2
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see the Fates of Greek myth, deciding every human life.",
+   "kind": "READING",
+   "source": 6,
+   "show": [
+    {
+     "on": "Fates",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "One holds a tiny doll, one a lens, and one a pair of scissors.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "doll",
+     "to": "doll"
+    },
+    {
+     "on": "lens",
+     "to": "lens"
+    },
+    {
+     "on": "scissors",
+     "to": "scissors"
+    }
+   ]
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "The old women float through the night, and the scissors are open.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "women",
+     "to": "doll_fate"
+    },
+    {
+     "on": "scissors",
+     "to": "scissors_fate"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at the figure in the middle.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "figure",
+     "to": "man"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "His hands are tied behind his back.",
+   "kind": "FACT",
+   "source": 8,
+   "show": [
+    {
+     "on": "hands",
+     "to": "man"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to Homer, Hesiod and Virgil, the Fates were goddesses of destiny, and there were three, not four.",
+   "kind": "FACT",
+   "source": 6,
+   "show": [
+    {
+     "on": "three",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "Goya added a fourth figure, possibly a man, held captive.",
+   "kind": "FACT",
+   "source": 7,
+   "show": [
+    {
+     "on": "man",
+     "to": "man_face"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "Some think he is Prometheus, punished for stealing fire from the gods.",
+   "kind": "FACT",
+   "source": 10,
+   "show": [
+    {
+     "on": "Prometheus",
+     "to": "man_face"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "This isn't a scene of three Fates at work.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "Fates",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "It's a bound man who cannot fight his fate.",
+   "kind": "FACT",
+   "source": 9,
+   "show": [
+    {
+     "on": "fate",
+     "to": "man_face"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So is he any man before his fate, or Prometheus in chains?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "chains",
+     "to": "man"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Atropos": "at-roh-pos",
+  "Hesiod": "hee-see-od",
+  "Prometheus": "pro-mee-thee-us",
+  "Goya": "goy-ah"
+ },
+ "meta": {
+  "title": "Three Fates, and a fourth one with tied hands",
+  "description": "Atropos, or The Fates, one of the Black Paintings Francisco Goya painted on the walls of his house, Museo del Prado, Madrid. Beside the three goddesses of destiny floats a fourth figure whose hands are bound. #history #art",
+  "tags": [
+   "Francisco Goya",
+   "Atropos",
+   "The Fates",
+   "Black Paintings",
+   "Museo del Prado",
+   "Prometheus",
+   "art history"
+  ],
+  "question": "Any man before his fate, or Prometheus in chains?"
+ },
+ "sources": [
+  {
+   "claim": "Goya, then 75 and in mental and physical despair, created the series directly onto the interior walls of the house known as the Quinta del Sordo (\"House of the Deaf Man\"), purchased in 1819.",
+   "url": "https://en.wikipedia.org/wiki/Atropos_(Goya)",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "The painting is a reinterpretation of the mythological subject of the goddesses of destiny—the Moirai or fates as recounted in Homer, Hesiod, Virgil and other classical writers.",
+   "url": "https://en.wikipedia.org/wiki/Atropos_(Goya)",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "Possibly male, this figure's hands are bound behind him as if he is captive.",
+   "url": "https://en.wikipedia.org/wiki/Atropos_(Goya)",
+   "note": "sentence T6"
+  },
+  {
+   "claim": "The painting is a reinterpretation of the mythological subject of the goddesses of destiny—the Moirai or fates as recounted in Homer, Hesiod, Virgil and other classical writers.",
+   "url": "https://en.wikipedia.org/wiki/Atropos_(Goya)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "To the three female figures suspended in the air a fourth figure is added in the foreground.",
+   "url": "https://en.wikipedia.org/wiki/Atropos_(Goya)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "It has been speculated that he may represent Prometheus, who was bound on a mountain and left to be savaged by an eagle as punishment for stealing fire from Mount Olympus.",
+   "url": "https://en.wikipedia.org/wiki/Atropos_(Goya)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "If this interpretation is true, the fates would be deciding the destiny of the man whose bound hands cannot be opposed to his fate.",
+   "url": "https://en.wikipedia.org/wiki/Atropos_(Goya)",
+   "note": "sentence T8"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-18"
+}
