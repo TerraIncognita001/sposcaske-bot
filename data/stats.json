@@ -28799,7 +28799,7 @@
     }
    },
    "hook": "You look up at this water carrier as if at a hero.",
-   "views": 432,
+   "views": 431,
    "likes": 10,
    "comments": 1,
    "score": 7.17,
@@ -28872,10 +28872,10 @@
     }
    },
    "hook": "The prisoner in white looks down on his own judge.",
-   "views": 68,
+   "views": 69,
    "likes": 4,
    "comments": 1,
-   "score": 4.45
+   "score": 4.47
   },
   "MvaWnhoEZog": {
    "story": "the-fortune-teller-tour",
@@ -28905,12 +28905,12 @@
     }
    },
    "hook": "There's something in this robbery that may have left the art world fooled.",
-   "views": 93,
-   "likes": 5,
+   "views": 119,
+   "likes": 6,
    "comments": 1,
-   "score": 4.79
+   "score": 5.07
   }
  },
- "read_at": "2026-12-18T21:21:44Z",
+ "read_at": "2026-12-18T21:51:41Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }

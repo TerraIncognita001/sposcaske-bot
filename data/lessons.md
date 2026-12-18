@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-18T21:21Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-18T21:51Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 63 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -44,10 +44,10 @@ Learning is **ON**: 63 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-15 15:00 | 52 | 0.48 | 54.620000000000005 | 10.28 | This painting may hide a woman leaning on her lover's grave. | 4.2 s −8.3 % [hook: a woman leaning on her lover's grave.]; 5.4 s −12.5 % [hook: a woman leaning on her lover's grave.]; 9.0 s −16.7 % [ident: painted by Francisco Goya on] |
 | 2026-12-16 02:00 | 301 | 0.338 | 42.61 | 8.52 | Eleven times, this man was painted with the same doubt. | 5.8 s −31.4 % [hook: this man was painted with the same doubt.]; 9.7 s −25.7 % [loop: Everyone sees a man watching his lover betray him.]; 16.4 s −5.7 % [tour: His own eyes never turn around.] |
 | 2026-12-16 15:00 | 319 | 0.469 | 60.699999999999996 | 10.84 | Why is the man in this flying pair pointing away in such fear? | 4.4 s −20.3 % [hook: in this flying pair pointing away in such fear?]; 8.2 s −9.8 % [ident: painted by Francisco Goya on]; 14.5 s −6.2 % [usual: Most people see a witch and a demon,] |
-| 2026-12-17 02:00 | 432 | 0.3 | 48.46 | 7.17 | You look up at this water carrier as if at a hero. | — |
+| 2026-12-17 02:00 | 431 | 0.3 | 48.46 | 7.17 | You look up at this water carrier as if at a hero. | — |
 | 2026-12-17 15:00 | 935 | — | — | 7.17 | Something about the way these skeletons tend their garden feels wrong. | — |
-| 2026-12-18 02:00 | 68 | — | — | 4.45 | The prisoner in white looks down on his own judge. | — |
-| 2026-12-18 15:00 | 93 | — | — | 4.79 | There's something in this robbery that may have left the art world fooled. | — |
+| 2026-12-18 02:00 | 69 | — | — | 4.47 | The prisoner in white looks down on his own judge. | — |
+| 2026-12-18 15:00 | 119 | — | — | 5.07 | There's something in this robbery that may have left the art world fooled. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
