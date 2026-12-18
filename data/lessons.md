@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-18T17:42Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-18T21:21Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 63 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -35,41 +35,41 @@ Learning is **ON**: 63 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-11 02:00 | 127 | 0.378 | 42.17 | 8.37 | Just look at his fingers, pressed to his chest in denial. | 3.4 s −26.0 % [hook: Just look at his fingers,]; 7.8 s −8.7 % [loop: It looks like an old man cornered]; 8.7 s −8.7 % [loop: in a dark room.] |
 | 2026-12-11 15:00 | 41 | 0.537 | 33.7 | 10.22 | Something about this sleeping lamb feels wrong, and it's because its legs are bound. | 4.2 s −30.0 % [hook: Something about this sleeping lamb feels wrong,]; 10.1 s −15.0 % [ident: painted by Francisco de Zurbarán around 1635.]; 14.2 s −10.0 % [usual: Most people see] |
 | 2026-12-12 02:00 | 144 | 0.306 | 46.53 | 7.32 | He looks up at her face, and walks straight into the trap. | 4.4 s −21.6 % [hook: and walks straight into the trap.]; 10.4 s −10.9 % [tour: Her hand on the reins.]; 14.4 s −8.2 % [tour: And his eyes locked on hers.] |
-| 2026-12-12 15:00 | 993 | 0.461 | 56.44 | 11.07 | Why does this boy carrying an angel look at you with such a stare? | 4.1 s −26.5 % [hook: Why does this boy carrying an angel look]; 9.3 s −11.8 % [ident: painted by Hugo Simberg in 1903.]; 56.9 s −9.6 % [question: or asking who hurt her?] |
+| 2026-12-12 15:00 | 993 | 0.461 | 56.36 | 11.08 | Why does this boy carrying an angel look at you with such a stare? | 4.1 s −26.4 % [hook: Why does this boy carrying an angel look]; 9.3 s −11.8 % [ident: painted by Hugo Simberg in 1903.]; 56.9 s −9.6 % [question: or asking who hurt her?] |
 | 2026-12-13 02:00 | 0 | — | 0 | — | They are counting money, and one of them has just been chosen. | — |
-| 2026-12-13 15:00 | 1066 | 0.357 | 51.44 | 9.35 | There's a small detail on her hands that shows this woman is trapped. | 15.2 s −1.1 % [usual: and wife after a small quarrel.]; 36.3 s −1.0 % [fact: in this room fails to become tragic once]; 56.3 s −2.1 % [question: So is she only startled,] |
+| 2026-12-13 15:00 | 1066 | 0.359 | 51.44 | 9.38 | There's a small detail on her hands that shows this woman is trapped. | 15.2 s −1.0 % [usual: and wife after a small quarrel.]; 36.3 s −1.1 % [fact: in this room fails to become tragic once]; 56.3 s −2.1 % [question: So is she only startled,] |
 | 2026-12-14 02:00 | 244 | 0.388 | 43.14 | 8.87 | While you watch her smile, his ring is being stolen. | 3.5 s −22.0 % [hook: While you watch her smile,]; 10.8 s −22.1 % [tour: He wears a feathered hat.]; 16.3 s −11.9 % [who: Caravaggio painted it in Rome around 1594,] |
 | 2026-12-14 15:00 | 39 | 0.359 | 71.12 | 8.01 | There's a reason nobody in this crowded church speaks up for the man who is doomed. | 4.8 s −28.6 % [hook: in this crowded church speaks up for the man]; 7.2 s −28.5 % [ident: This is The Inquisition Tribunal,]; 11.4 s −14.3 % [ident: painted by Francisco Goya after 1812.] |
-| 2026-12-15 02:00 | 68 | 0.396 | 450.23999999999995 | 16.28 | For four centuries, this dying woman has remained completely calm. | 4.1 s −23.1 % [hook: this dying woman has remained completely calm.]; 9.2 s −23.0 % [loop: Everyone sees a holy martyr accepting her death.]; 50.0 s −569.2 % [question: or a dying victim frozen in calm?] |
-| 2026-12-15 15:00 | 52 | — | 55.84 | 4.05 | This painting may hide a woman leaning on her lover's grave. | 4.2 s −20.0 % [hook: a woman leaning on her lover's grave.]; 5.4 s −10.0 % [hook: a woman leaning on her lover's grave.]; 9.6 s −10.0 % [ident: painted by Francisco Goya on] |
-| 2026-12-16 02:00 | 301 | 0.37 | 45.1 | 8.25 | Eleven times, this man was painted with the same doubt. | — |
-| 2026-12-16 15:00 | 306 | — | — | 6.14 | Why is the man in this flying pair pointing away in such fear? | — |
-| 2026-12-17 02:00 | 428 | — | — | 6.35 | You look up at this water carrier as if at a hero. | — |
-| 2026-12-17 15:00 | 937 | — | — | 7.18 | Something about the way these skeletons tend their garden feels wrong. | — |
+| 2026-12-15 02:00 | 68 | 0.353 | 360.18 | 14.14 | For four centuries, this dying woman has remained completely calm. | 4.1 s −16.7 % [hook: this dying woman has remained completely calm.]; 9.2 s −22.2 % [loop: Everyone sees a holy martyr accepting her death.]; 50.0 s −411.1 % [question: or a dying victim frozen in calm?] |
+| 2026-12-15 15:00 | 52 | 0.48 | 54.620000000000005 | 10.28 | This painting may hide a woman leaning on her lover's grave. | 4.2 s −8.3 % [hook: a woman leaning on her lover's grave.]; 5.4 s −12.5 % [hook: a woman leaning on her lover's grave.]; 9.0 s −16.7 % [ident: painted by Francisco Goya on] |
+| 2026-12-16 02:00 | 301 | 0.338 | 42.61 | 8.52 | Eleven times, this man was painted with the same doubt. | 5.8 s −31.4 % [hook: this man was painted with the same doubt.]; 9.7 s −25.7 % [loop: Everyone sees a man watching his lover betray him.]; 16.4 s −5.7 % [tour: His own eyes never turn around.] |
+| 2026-12-16 15:00 | 319 | 0.469 | 60.699999999999996 | 10.84 | Why is the man in this flying pair pointing away in such fear? | 4.4 s −20.3 % [hook: in this flying pair pointing away in such fear?]; 8.2 s −9.8 % [ident: painted by Francisco Goya on]; 14.5 s −6.2 % [usual: Most people see a witch and a demon,] |
+| 2026-12-17 02:00 | 432 | 0.3 | 48.46 | 7.17 | You look up at this water carrier as if at a hero. | — |
+| 2026-12-17 15:00 | 935 | — | — | 7.17 | Something about the way these skeletons tend their garden feels wrong. | — |
 | 2026-12-18 02:00 | 68 | — | — | 4.45 | The prisoner in white looks down on his own judge. | — |
-| 2026-12-18 15:00 | 46 | — | — | 4.03 | There's something in this robbery that may have left the art world fooled. | — |
+| 2026-12-18 15:00 | 93 | — | — | 4.79 | There's something in this robbery that may have left the art world fooled. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
-**form**: emotion ×1.23 (n=4, mean 12.42); hold ×1.02 (n=22, mean 10.29); riddle ×0.99 (n=9, mean 9.98); twist ×0.99 (n=27, mean 9.96); legend ×1.0 (n=1, mean 1.47)
+**form**: emotion ×1.22 (n=4, mean 12.42); hold ×1.0 (n=22, mean 10.19); twist ×1.0 (n=27, mean 10.19); riddle ×0.98 (n=9, mean 9.98); legend ×1.0 (n=1, mean 1.47)
 
-**hook_frame**: detail_most_miss ×1.06 (n=3, mean 10.75); this_x ×1.05 (n=8, mean 10.61); something_about ×1.05 (n=7, mean 10.57); other ×1.04 (n=15, mean 10.47); why ×1.03 (n=5, mean 10.36); he_she ×1.03 (n=6, mean 10.36); may_hide ×1.01 (n=5, mean 10.2); reason ×1.0 (n=2, mean 10.05); about_to ×1.0 (n=2, mean 8.61); what_if ×0.85 (n=10, mean 8.58)
+**hook_frame**: may_hide ×1.13 (n=5, mean 11.45); detail_most_miss ×1.06 (n=3, mean 10.76); this_x ×1.04 (n=8, mean 10.61); something_about ×1.04 (n=7, mean 10.57); why ×1.02 (n=5, mean 10.37); he_she ×1.02 (n=6, mean 10.36); other ×1.02 (n=15, mean 10.32); reason ×1.0 (n=2, mean 10.05); about_to ×1.0 (n=2, mean 8.61); what_if ×0.84 (n=10, mean 8.58)
 
-**closer**: open ×1.07 (n=7, mean 10.76); either_or ×1.0 (n=55, mean 10.08)
+**closer**: open ×1.06 (n=7, mean 10.76); either_or ×1.0 (n=55, mean 10.16)
 
-**kind**: artwork ×1.02 (n=61, mean 10.3); story ×1.0 (n=1, mean 1.47)
+**kind**: artwork ×1.02 (n=61, mean 10.37); story ×1.0 (n=1, mean 1.47)
 
-**theme**:  holy or feared ×1.0 (n=1, mean 12.1); pact ×1.0 (n=1, mean 11.98); fallen ×1.11 (n=4, mean 11.18); last moment ×1.1 (n=6, mean 11.16); watcher ×1.1 (n=13, mean 11.06); false calm ×1.02 (n=22, mean 10.32); holy or feared ×0.93 (n=6, mean 9.39); innocence in danger ×0.74 (n=9, mean 7.43)
+**theme**:  holy or feared ×1.0 (n=1, mean 12.1); pact ×1.0 (n=1, mean 11.98); fallen ×1.1 (n=4, mean 11.18); watcher ×1.09 (n=13, mean 11.06); last moment ×1.06 (n=6, mean 10.8); false calm ×1.04 (n=22, mean 10.6); holy or feared ×0.92 (n=6, mean 9.39); innocence in danger ×0.73 (n=9, mean 7.44)
 
-**century**: 15th ×1.0 (n=1, mean 12.58); 16th ×1.09 (n=12, mean 11.04); 17th ×1.07 (n=10, mean 10.78); 13th ×1.0 (n=1, mean 10.61); 19th ×1.0 (n=19, mean 10.14); 20th ×0.99 (n=4, mean 9.96); 18th ×0.71 (n=8, mean 7.18)
+**century**: 15th ×1.0 (n=1, mean 12.58); 16th ×1.09 (n=12, mean 11.04); 13th ×1.0 (n=1, mean 10.61); 17th ×1.04 (n=10, mean 10.56); 19th ×1.0 (n=19, mean 10.15); 20th ×0.98 (n=4, mean 9.96); 18th ×0.71 (n=8, mean 7.18)
 
-**length**: over 75 s ×1.01 (n=5, mean 10.23); under 60 s ×1.01 (n=48, mean 10.22); 60-75 s ×0.93 (n=10, mean 9.43)
+**length**: over 75 s ×1.01 (n=5, mean 10.23); under 60 s ×1.0 (n=48, mean 10.18); 60-75 s ×0.99 (n=10, mean 10.06)
 
-**writer**: gemini ×1.0 (n=2, mean 12.82); claude ×1.0 (n=60, mean 10.07); hand ×1.0 (n=1, mean 6.33)
+**writer**: gemini ×1.0 (n=2, mean 11.75); claude ×1.0 (n=60, mean 10.18); hand ×1.0 (n=1, mean 6.33)
 
-**title_pattern**: action ×1.08 (n=7, mean 10.91); why ×1.0 (n=2, mean 10.61); who ×1.01 (n=19, mean 10.19); other ×0.99 (n=34, mean 9.96)
+**title_pattern**: action ×1.07 (n=7, mean 10.91); why ×1.0 (n=2, mean 10.61); who ×1.0 (n=19, mean 10.19); other ×0.99 (n=34, mean 10.09)
 
 ## The judge's scale on our numbers
 
-Weights of the six marks (1.0 = as the judge gives them): G 1.15, D 1.29, F 0.89, T 0.7, Y 0.96, S 1.01.
-Correlation of the judge's total with our score: 0.07.
+Weights of the six marks (1.0 = as the judge gives them): G 1.19, D 1.3, F 0.82, T 0.64, Y 0.97, S 1.02.
+Correlation of the judge's total with our score: 0.04.
