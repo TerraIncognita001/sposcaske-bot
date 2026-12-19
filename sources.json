@@ -1,0 +1,26 @@
+{
+ "story": "martha-and-mary-magdalene-caravaggio",
+ "found": [],
+ "pictures": [
+  {
+   "key": "main",
+   "commons": "Caravaggio_(1571–1610),_Martha_and_Mary_Magdalene_(The_Conversion_of_the_Magdalen),_c._1598.jpg",
+   "licence_in_story": "Public domain",
+   "licence_on_commons": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Caravaggio_(1571%E2%80%931610),_Martha_and_Mary_Magdalene_(The_Conversion_of_the_Magdalen),_c._1598.jpg",
+   "from": "download (200)",
+   "sha1": "1e7dda3573503645e6668ba98225a4251742da9a"
+  },
+  {
+   "key": "portrait",
+   "commons": "Bild-Ottavio Leoni, Caravaggio.jpg",
+   "licence_in_story": "Public domain",
+   "licence_on_commons": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Bild-Ottavio_Leoni,_Caravaggio.jpg",
+   "from": "download (200)",
+   "sha1": "c1507d4378bc562d7bfe2b2db3037f1f05a70ecc",
+   "crop": "whole picture (no face found)"
+  }
+ ],
+ "problems": []
+}

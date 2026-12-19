@@ -1,0 +1,554 @@
+{
+ "schema": 1,
+ "id": "martha-and-mary-magdalene-caravaggio",
+ "template": "painting",
+ "kind": "artwork",
+ "form": "twist",
+ "priority": 10,
+ "artwork": {
+  "title": "Martha and Mary Magdalene",
+  "artist": "Caravaggio",
+  "year": 1598,
+  "collection": null,
+  "wikidata": "Q2734679"
+ },
+ "images": {
+  "main": {
+   "commons": "Caravaggio_(1571–1610),_Martha_and_Mary_Magdalene_(The_Conversion_of_the_Magdalen),_c._1598.jpg",
+   "width_px": 3840,
+   "aspect": 1.355,
+   "px": 1937,
+   "license": "Public domain",
+   "credit": "Caravaggio (1571–1610), Martha and Mary Magdalene (The Conversion of the Magdalen), c. 1598 — Wikimedia Commons"
+  },
+  "portrait": {
+   "credit": "Portrait of Caravaggio — Wikimedia Commons",
+   "license": "Public domain",
+   "commons": "Bild-Ottavio Leoni, Caravaggio.jpg"
+  }
+ },
+ "focus": {
+  "main_action": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "mary_face": [
+   0.46,
+   0.05,
+   0.64,
+   0.33
+  ],
+  "martha": [
+   0.06,
+   0.23,
+   0.3,
+   0.48
+  ],
+  "hands": [
+   0.3,
+   0.6,
+   0.45,
+   0.8
+  ],
+  "blossom": [
+   0.58,
+   0.45,
+   0.69,
+   0.58
+  ],
+  "mirror": [
+   0.77,
+   0.26,
+   1.0,
+   0.55
+  ],
+  "reflection": [
+   0.85,
+   0.37,
+   0.97,
+   0.5
+  ],
+  "table": [
+   0.43,
+   0.79,
+   0.69,
+   0.93
+  ],
+  "dress": [
+   0.35,
+   0.3,
+   0.76,
+   0.76
+  ]
+ },
+ "names": {
+  "canvas": [
+   "main_action",
+   "full",
+   "card"
+  ],
+  "face": [
+   "mary_face"
+  ],
+  "mary": [
+   "mary_face"
+  ],
+  "martha": [
+   "martha"
+  ],
+  "sister": [
+   "martha"
+  ],
+  "fingers": [
+   "hands"
+  ],
+  "hands": [
+   "hands"
+  ],
+  "blossom": [
+   "blossom"
+  ],
+  "flower": [
+   "blossom"
+  ],
+  "mirror": [
+   "mirror"
+  ],
+  "window": [
+   "reflection",
+   "mirror"
+  ],
+  "reflection": [
+   "reflection",
+   "mirror"
+  ],
+  "comb": [
+   "table"
+  ],
+  "sponge": [
+   "table"
+  ],
+  "dish": [
+   "table"
+  ],
+  "red": [
+   "dress",
+   "full",
+   "card"
+  ],
+  "dress": [
+   "dress",
+   "full",
+   "card"
+  ]
+ },
+ "hook_title": "SAINTS",
+ "lines": [
+  {
+   "beat": "hook",
+   "say": "This painting may hide two women Rome knew well,",
+   "names": {
+    "women": [
+     "mary_face"
+    ]
+   },
+   "cam": {
+    "to": "mary_face",
+    "how": "cut",
+    "on": "women"
+   }
+  },
+  {
+   "beat": "hook",
+   "say": "and not as saints.",
+   "names": {
+    "saints": [
+     "dress"
+    ]
+   },
+   "cam": [
+    {
+     "to": "dress",
+     "how": "cut",
+     "on": "saints"
+    },
+    {
+     "to": "full",
+     "on": "as"
+    }
+   ]
+  },
+  {
+   "beat": "ident",
+   "say": "This is Martha and Mary Magdalene,",
+   "names": {
+    "martha": [
+     "full",
+     "card"
+    ],
+    "mary": [
+     "full",
+     "card"
+    ]
+   },
+   "cam": [
+    {
+     "to": "full",
+     "how": "cut",
+     "at": 0.14
+    },
+    {
+     "to": "card",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "beat": "ident",
+   "say": "painted by Caravaggio around 1598.",
+   "names": {
+    "caravaggio": [
+     "portrait"
+    ]
+   },
+   "cam": {
+    "image": "portrait",
+    "on": "caravaggio"
+   }
+  },
+  {
+   "beat": "usual",
+   "say": "Most people see a saint turning",
+   "names": {
+    "saint": [
+     "martha"
+    ]
+   },
+   "cam": [
+    {
+     "scene": "main",
+     "to": "full",
+     "push": true
+    },
+    {
+     "to": "martha",
+     "on": "saint"
+    }
+   ]
+  },
+  {
+   "beat": "usual",
+   "say": "her sister away from a life of pleasure.",
+   "names": {
+    "sister": [
+     "mary_face"
+    ]
+   },
+   "cam": {
+    "to": "mary_face",
+    "on": "sister"
+   }
+  },
+  {
+   "beat": "usual",
+   "say": "Martha leans forward from the shadow, arguing hard.",
+   "names": {
+    "martha": [
+     "martha"
+    ]
+   },
+   "cam": {
+    "to": "martha",
+    "how": "cut"
+   }
+  },
+  {
+   "beat": "seems",
+   "say": "And the picture seems to agree.",
+   "cam": {
+    "to": "full",
+    "how": "cut",
+    "push": true
+   }
+  },
+  {
+   "beat": "seems",
+   "say": "Mary holds a mirror and an orange blossom,",
+   "names": {
+    "mirror": [
+     "mirror"
+    ],
+    "blossom": [
+     "blossom"
+    ]
+   },
+   "cam": [
+    {
+     "to": "mary_face",
+     "how": "cut"
+    },
+    {
+     "to": "mirror",
+     "on": "mirror"
+    },
+    {
+     "to": "blossom",
+     "on": "blossom"
+    }
+   ]
+  },
+  {
+   "beat": "seems",
+   "say": "signs of the vanity she will give up."
+  },
+  {
+   "beat": "turn",
+   "say": "But look at her face.",
+   "names": {
+    "face": [
+     "mary_face"
+    ]
+   },
+   "accent": true,
+   "cam": {
+    "to": "mary_face",
+    "on": "face"
+   }
+  },
+  {
+   "beat": "detail",
+   "say": "It is caught at the moment her conversion begins.",
+   "names": {
+    "moment": [
+     "mary_face"
+    ]
+   }
+  },
+  {
+   "beat": "fact",
+   "say": "According to art historians,",
+   "cam": {
+    "to": "full",
+    "how": "cut",
+    "push": true
+   }
+  },
+  {
+   "beat": "fact",
+   "say": "the models were two famous courtesans of Rome,",
+   "names": {
+    "courtesans": [
+     "dress"
+    ]
+   },
+   "cam": {
+    "to": "dress",
+    "on": "courtesans"
+   }
+  },
+  {
+   "beat": "fact",
+   "say": "Fillide Melandroni and Anna Bianchini."
+  },
+  {
+   "beat": "fact",
+   "say": "Fillide plays Mary,",
+   "names": {
+    "fillide": [
+     "mary_face"
+    ]
+   },
+   "cam": {
+    "to": "mary_face",
+    "how": "cut"
+   }
+  },
+  {
+   "beat": "fact",
+   "say": "and Anna plays her sister Martha.",
+   "names": {
+    "anna": [
+     "martha"
+    ]
+   },
+   "cam": {
+    "to": "martha",
+    "on": "anna"
+   }
+  },
+  {
+   "beat": "fact",
+   "say": "The same two women posed",
+   "names": {
+    "women": [
+     "dress"
+    ]
+   },
+   "cam": [
+    {
+     "to": "full",
+     "how": "cut",
+     "push": true
+    },
+    {
+     "to": "dress",
+     "on": "women"
+    }
+   ]
+  },
+  {
+   "beat": "fact",
+   "say": "for four of his religious paintings."
+  },
+  {
+   "beat": "flip",
+   "say": "This isn't a sinner saved by her sister.",
+   "names": {
+    "sinner": [
+     "mary_face"
+    ]
+   },
+   "cam": [
+    {
+     "to": "mary_face",
+     "how": "cut",
+     "on": "sinner"
+    },
+    {
+     "to": "martha",
+     "how": "cut",
+     "on": "sister"
+    }
+   ]
+  },
+  {
+   "beat": "flip",
+   "say": "It's two courtesans playing saints.",
+   "names": {
+    "courtesans": [
+     "dress"
+    ]
+   },
+   "cam": {
+    "to": "dress",
+    "how": "cut",
+    "on": "courtesans"
+   }
+  },
+  {
+   "beat": "question",
+   "say": "So is she finding God,",
+   "pause_before": 0.2,
+   "cam": {
+    "to": "full"
+   }
+  },
+  {
+   "beat": "question",
+   "say": "or just playing the part?",
+   "names": {
+    "part": [
+     "mary_face"
+    ]
+   },
+   "cam": {
+    "to": "mary_face",
+    "on": "part"
+   }
+  }
+ ],
+ "sentences": [
+  "This painting may hide two women Rome knew well, and not as saints.",
+  "This is Martha and Mary Magdalene, painted by Caravaggio around 1598.",
+  "Most people see a saint turning her sister away from a life of pleasure.",
+  "Martha leans forward from the shadow, arguing hard.",
+  "And the picture seems to agree.",
+  "Mary holds a mirror and an orange blossom, signs of the vanity she will give up.",
+  "But look at her face.",
+  "It is caught at the moment her conversion begins.",
+  "According to art historians, the models were two famous courtesans of Rome, Fillide Melandroni and Anna Bianchini.",
+  "Fillide plays Mary, and Anna plays her sister Martha.",
+  "The same two women posed for four of his religious paintings.",
+  "This isn't a sinner saved by her sister.",
+  "It's two courtesans playing saints.",
+  "So is she finding God, or just playing the part?"
+ ],
+ "pronounce": {
+  "Caravaggio": "kah-rah-vah-jo",
+  "Fillide": "fee-lee-deh",
+  "Melandroni": "meh-lan-droh-nee",
+  "Bianchini": "bee-an-kee-nee"
+ },
+ "music": {
+  "mood": [
+   "dark",
+   "ambient",
+   "humming"
+  ],
+  "file": null
+ },
+ "meta": {
+  "title": "The saints in this painting were courtesans",
+  "description": "Martha and Mary Magdalene, painted by Caravaggio around 1598, Detroit Institute of Arts. The models were two well-known courtesans of Rome, Fillide Melandroni and Anna Bianchini. #history #art",
+  "tags": [
+   "Caravaggio",
+   "Martha and Mary Magdalene",
+   "Detroit Institute of Arts",
+   "Fillide Melandroni",
+   "Anna Bianchini",
+   "art history",
+   "Baroque"
+  ],
+  "question": "Finding God, or just playing the part?"
+ },
+ "sources": [
+  {
+   "claim": "Martha and Mary Magdalene (c. 1598) is a painting by the Italian Baroque master Michelangelo Merisi da Caravaggio.",
+   "url": "https://en.wikipedia.org/wiki/Martha_and_Mary_Magdalene_(Caravaggio)",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "Martha is in the act of converting Mary from her life of pleasure to the life of virtue in Christ.",
+   "url": "https://en.wikipedia.org/wiki/Martha_and_Mary_Magdalene_(Caravaggio)",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "Martha, her face shadowed, leans forward, passionately arguing with Mary, who twirls an orange blossom between her fingers as she holds a mirror, symbolising the vanity she is about to give up.",
+   "url": "https://en.wikipedia.org/wiki/Martha_and_Mary_Magdalene_(Caravaggio)",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "Martha, her face shadowed, leans forward, passionately arguing with Mary, who twirls an orange blossom between her fingers as she holds a mirror, symbolising the vanity she is about to give up.",
+   "url": "https://en.wikipedia.org/wiki/Martha_and_Mary_Magdalene_(Caravaggio)",
+   "note": "sentence T4"
+  },
+  {
+   "claim": "The power of the image lies in Mary's face, caught at the moment when conversion begins.",
+   "url": "https://en.wikipedia.org/wiki/Martha_and_Mary_Magdalene_(Caravaggio)",
+   "note": "sentence T6"
+  },
+  {
+   "claim": "The models were two well-known courtesans who frequented the palazzi of del Monte and other wealthy and powerful art patrons, and their names were Anna Bianchini and Fillide Melandroni.",
+   "url": "https://en.wikipedia.org/wiki/Martha_and_Mary_Magdalene_(Caravaggio)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "In Martha and Mary the two are shown together, Fillide perfectly fitted to the role of Mary, Anna to the mousier but insistent presence as Martha.",
+   "url": "https://en.wikipedia.org/wiki/Martha_and_Mary_Magdalene_(Caravaggio)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "Among the religious paintings was a group of four works featuring the same two female models, together or singly.",
+   "url": "https://en.wikipedia.org/wiki/Martha_and_Mary_Magdalene_(Caravaggio)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "In Martha and Mary the two are shown together, Fillide perfectly fitted to the role of Mary, Anna to the mousier but insistent presence as Martha.",
+   "url": "https://en.wikipedia.org/wiki/Martha_and_Mary_Magdalene_(Caravaggio)",
+   "note": "sentence T8"
+  }
+ ],
+ "open": "mary_face"
+}

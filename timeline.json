@@ -1,0 +1,336 @@
+{
+ "total": 60.58526077097507,
+ "stage": [
+  1080,
+  798
+ ],
+ "y_off": 561,
+ "events": {
+  "voice_start": 1.65,
+  "hook_end": 5.684693877551021,
+  "ident_start": 6.334693877551022,
+  "title_on": 5.584693877551022,
+  "title_off": 6.534693877551022,
+  "burn": 6.524693877551022,
+  "image_shots": [
+   [
+    9.969708632311374,
+    12.169708632311373,
+    "portrait"
+   ]
+  ],
+  "white": [
+   12.169708632311373
+  ]
+ },
+ "focus_audit": [
+  {
+   "t": 3.15,
+   "word": "women",
+   "line": "This painting may hide two women Rome knew well,",
+   "ok": true,
+   "shown": "mary_face:100% in, 48% of frame"
+  },
+  {
+   "t": 5.25,
+   "word": "saints",
+   "line": "and not as saints.",
+   "ok": true,
+   "shown": "dress:100% in, 19% of frame"
+  },
+  {
+   "t": 6.93,
+   "word": "martha",
+   "line": "This is Martha and Mary Magdalene,",
+   "ok": true,
+   "shown": "main, zoom 1.00"
+  },
+  {
+   "t": 7.72,
+   "word": "mary",
+   "line": "This is Martha and Mary Magdalene,",
+   "ok": true,
+   "shown": "main, zoom 1.01"
+  },
+  {
+   "t": 10.05,
+   "word": "caravaggio",
+   "line": "painted by Caravaggio around 1598.",
+   "ok": true,
+   "shown": "portrait"
+  },
+  {
+   "t": 13.59,
+   "word": "saint",
+   "line": "Most people see a saint turning",
+   "ok": true,
+   "shown": "martha:100% in, 63% of frame"
+  },
+  {
+   "t": 14.42,
+   "word": "sister",
+   "line": "her sister away from a life of pleasure.",
+   "ok": true,
+   "shown": "mary_face:100% in, 42% of frame"
+  },
+  {
+   "t": 17.16,
+   "word": "martha",
+   "line": "Martha leans forward from the shadow, arguing hard.",
+   "ok": true,
+   "shown": "martha:100% in, 63% of frame"
+  },
+  {
+   "t": 23.1,
+   "word": "mary",
+   "line": "Mary holds a mirror and an orange blossom,",
+   "ok": true,
+   "shown": "mary_face:100% in, 42% of frame"
+  },
+  {
+   "t": 23.94,
+   "word": "mirror",
+   "line": "Mary holds a mirror and an orange blossom,",
+   "ok": true,
+   "shown": "mirror:82% in, 43% of frame"
+  },
+  {
+   "t": 25.27,
+   "word": "blossom",
+   "line": "Mary holds a mirror and an orange blossom,",
+   "ok": true,
+   "shown": "blossom:96% in, 13% of frame"
+  },
+  {
+   "t": 29.8,
+   "word": "face",
+   "line": "But look at her face.",
+   "ok": true,
+   "shown": "mary_face:100% in, 42% of frame"
+  },
+  {
+   "t": 31.94,
+   "word": "moment",
+   "line": "It is caught at the moment her conversion begins.",
+   "ok": true,
+   "shown": "mary_face:100% in, 46% of frame"
+  },
+  {
+   "t": 38.01,
+   "word": "courtesans",
+   "line": "the models were two famous courtesans of Rome,",
+   "ok": true,
+   "shown": "dress:100% in, 25% of frame"
+  },
+  {
+   "t": 42.83,
+   "word": "fillide",
+   "line": "Fillide plays Mary,",
+   "ok": true,
+   "shown": "mary_face:100% in, 42% of frame"
+  },
+  {
+   "t": 43.93,
+   "word": "mary",
+   "line": "Fillide plays Mary,",
+   "ok": true,
+   "shown": "mary_face:100% in, 44% of frame"
+  },
+  {
+   "t": 44.81,
+   "word": "anna",
+   "line": "and Anna plays her sister Martha.",
+   "ok": true,
+   "shown": "martha:100% in, 63% of frame"
+  },
+  {
+   "t": 45.74,
+   "word": "sister",
+   "line": "and Anna plays her sister Martha.",
+   "ok": true,
+   "shown": "martha:100% in, 65% of frame"
+  },
+  {
+   "t": 46.17,
+   "word": "martha",
+   "line": "and Anna plays her sister Martha.",
+   "ok": true,
+   "shown": "martha:100% in, 67% of frame"
+  },
+  {
+   "t": 48.11,
+   "word": "women",
+   "line": "The same two women posed",
+   "ok": true,
+   "shown": "dress:100% in, 23% of frame"
+  },
+  {
+   "t": 52.01,
+   "word": "sinner",
+   "line": "This isn't a sinner saved by her sister.",
+   "ok": true,
+   "shown": "mary_face:100% in, 42% of frame"
+  },
+  {
+   "t": 53.24,
+   "word": "sister",
+   "line": "This isn't a sinner saved by her sister.",
+   "ok": true,
+   "shown": "martha:100% in, 63% of frame"
+  },
+  {
+   "t": 54.73,
+   "word": "courtesans",
+   "line": "It's two courtesans playing saints.",
+   "ok": true,
+   "shown": "dress:100% in, 58% of frame"
+  },
+  {
+   "t": 59.96,
+   "word": "part",
+   "line": "or just playing the part?",
+   "ok": true,
+   "shown": "mary_face:99% in, 12% of frame"
+  }
+ ],
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 4.31,
+   "beat": "hook",
+   "say": "This painting may hide two women Rome knew well,"
+  },
+  {
+   "t0": 4.53,
+   "t1": 5.68,
+   "beat": "hook",
+   "say": "and not as saints."
+  },
+  {
+   "t0": 6.33,
+   "t1": 8.77,
+   "beat": "ident",
+   "say": "This is Martha and Mary Magdalene,"
+  },
+  {
+   "t0": 8.99,
+   "t1": 12.21,
+   "beat": "ident",
+   "say": "painted by Caravaggio around 1598."
+  },
+  {
+   "t0": 12.81,
+   "t1": 14.17,
+   "beat": "usual",
+   "say": "Most people see a saint turning"
+  },
+  {
+   "t0": 14.17,
+   "t1": 16.56,
+   "beat": "usual",
+   "say": "her sister away from a life of pleasure."
+  },
+  {
+   "t0": 17.16,
+   "t1": 20.15,
+   "beat": "usual",
+   "say": "Martha leans forward from the shadow, arguing hard."
+  },
+  {
+   "t0": 20.75,
+   "t1": 22.5,
+   "beat": "seems",
+   "say": "And the picture seems to agree."
+  },
+  {
+   "t0": 23.1,
+   "t1": 25.76,
+   "beat": "seems",
+   "say": "Mary holds a mirror and an orange blossom,"
+  },
+  {
+   "t0": 25.98,
+   "t1": 28.22,
+   "beat": "seems",
+   "say": "signs of the vanity she will give up."
+  },
+  {
+   "t0": 28.82,
+   "t1": 30.1,
+   "beat": "turn",
+   "say": "But look at her face."
+  },
+  {
+   "t0": 30.7,
+   "t1": 33.65,
+   "beat": "detail",
+   "say": "It is caught at the moment her conversion begins."
+  },
+  {
+   "t0": 34.25,
+   "t1": 36.16,
+   "beat": "fact",
+   "say": "According to art historians,"
+  },
+  {
+   "t0": 36.38,
+   "t1": 39.14,
+   "beat": "fact",
+   "say": "the models were two famous courtesans of Rome,"
+  },
+  {
+   "t0": 39.36,
+   "t1": 42.23,
+   "beat": "fact",
+   "say": "Fillide Melandroni and Anna Bianchini."
+  },
+  {
+   "t0": 42.83,
+   "t1": 44.34,
+   "beat": "fact",
+   "say": "Fillide plays Mary,"
+  },
+  {
+   "t0": 44.56,
+   "t1": 46.59,
+   "beat": "fact",
+   "say": "and Anna plays her sister Martha."
+  },
+  {
+   "t0": 47.19,
+   "t1": 48.93,
+   "beat": "fact",
+   "say": "The same two women posed"
+  },
+  {
+   "t0": 48.93,
+   "t1": 50.66,
+   "beat": "fact",
+   "say": "for four of his religious paintings."
+  },
+  {
+   "t0": 51.26,
+   "t1": 53.65,
+   "beat": "flip",
+   "say": "This isn't a sinner saved by her sister."
+  },
+  {
+   "t0": 54.25,
+   "t1": 56.2,
+   "beat": "flip",
+   "say": "It's two courtesans playing saints."
+  },
+  {
+   "t0": 57.0,
+   "t1": 58.66,
+   "beat": "question",
+   "say": "So is she finding God,"
+  },
+  {
+   "t0": 58.88,
+   "t1": 60.24,
+   "beat": "question",
+   "say": "or just playing the part?"
+  }
+ ]
+}
