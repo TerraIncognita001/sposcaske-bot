@@ -1,0 +1,318 @@
+{
+ "id": "self-portrait-at-69-years-goya",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "At sixty-nine, with ___, he stays ___.",
+ "closer": "either_or",
+ "detail": "eyes",
+ "home": "face",
+ "subject": {
+  "title": "Self-Portrait at 69 years",
+  "creator": "Francisco Goya",
+  "year": 1815,
+  "wikidata": "Q8209964"
+ },
+ "lead": {
+  "commons": "Self-portrait_at_69_Years_by_Francisco_de_Goya.jpg",
+  "width_px": 3840,
+  "aspect": 0.8711,
+  "px": 2309,
+  "license": "Public domain",
+  "credit": "Self-portrait at 69 Years by Francisco de Goya — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Francisco Goya",
+  "credit": "Portrait of Francisco Goya — Wikimedia Commons",
+  "license": "Public domain",
+  "commons": "Vicente López Portaña - el pintor Francisco de Goya.jpg"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.22,
+    0.15,
+    0.68,
+    0.56
+   ],
+   "words": [
+    "face",
+    "man"
+   ]
+  },
+  {
+   "name": "eyes",
+   "box": [
+    0.35,
+    0.27,
+    0.62,
+    0.38
+   ],
+   "words": [
+    "eyes",
+    "gaze"
+   ]
+  },
+  {
+   "name": "hair",
+   "box": [
+    0.15,
+    0.1,
+    0.68,
+    0.42
+   ],
+   "words": [
+    "hair",
+    "forehead"
+   ]
+  },
+  {
+   "name": "collar",
+   "box": [
+    0.33,
+    0.48,
+    0.86,
+    0.78
+   ],
+   "words": [
+    "shirt",
+    "collar",
+    "neck"
+   ]
+  },
+  {
+   "name": "inscription",
+   "box": [
+    0.0,
+    0.7,
+    0.22,
+    0.79
+   ],
+   "words": [
+    "inscription",
+    "signature"
+   ]
+  }
+ ],
+ "punch": "DEFIANT",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "At sixty-nine, with the Inquisition after him, he stays defiant.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "sixty-nine",
+     "to": "face"
+    },
+    {
+     "on": "defiant",
+     "to": "eyes"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "Everyone sees a tired old man in the dark.",
+   "kind": "READING",
+   "source": 60,
+   "show": [
+    {
+     "on": "man",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "His shirt hangs open at the neck.",
+   "kind": "FACT",
+   "source": 47,
+   "show": [
+    {
+     "on": "shirt",
+     "to": "collar"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "His heavy eyes hold yours.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "eyes",
+     "to": "eyes"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "Francisco Goya painted himself in 1815, after the war with France.",
+   "kind": "FACT",
+   "source": 12
+  },
+  {
+   "slot": "H5",
+   "text": "That year the Inquisition tried him for his Naked Maja.",
+   "kind": "FACT",
+   "source": 18,
+   "show": [
+    {
+     "on": "Maja",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H5",
+   "text": "Why would a man on trial paint himself so plainly?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "plainly",
+     "to": "collar"
+    }
+   ]
+  },
+  {
+   "slot": "H6",
+   "text": "The answer is what he left out.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "answer",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "He painted no brushes and no fine clothes, only his face.",
+   "kind": "FACT",
+   "source": 52,
+   "show": [
+    {
+     "on": "face",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "His wild hair was a sign of creative genius.",
+   "kind": "FACT",
+   "source": 51,
+   "show": [
+    {
+     "on": "hair",
+     "to": "hair"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "He isn't a broken old man.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "man",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "He's an artist still standing.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "artist",
+     "to": "inscription"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So is he tired of it all, or daring you to look away?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "away",
+     "to": "eyes"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Maja": "mah-hah",
+  "Goya": "goy-ah"
+ },
+ "meta": {
+  "title": "Goya painted himself the year he faced trial",
+  "description": "Self-Portrait at 69 Years, painted by Francisco Goya in 1815, Real Academia de Bellas Artes de San Fernando, Madrid. The same year the Inquisition tried him over the Naked Maja. #history #art",
+  "tags": [
+   "Francisco Goya",
+   "Self-Portrait at 69 Years",
+   "self-portrait",
+   "Real Academia de San Fernando",
+   "Inquisition",
+   "art history",
+   "Romanticism"
+  ],
+  "question": "Tired of it all, or daring you to look away?"
+ },
+ "sources": [
+  {
+   "claim": "Goya appears tired, sickly, and somewhat nostalgic.",
+   "url": "https://en.wikipedia.org/wiki/Self-Portrait_at_69_years",
+   "note": "sentence H2"
+  },
+  {
+   "claim": "His appearance is unkempt, and beneath the robe, a loosely buttoned white shirt is visible.",
+   "url": "https://en.wikipedia.org/wiki/Self-Portrait_at_69_years",
+   "note": "sentence H3"
+  },
+  {
+   "claim": "Circumstances of creation The year 1815, in which these self-portraits were created, falls into a difficult post-war period following the end of the Peninsular War fought against the French.",
+   "url": "https://en.wikipedia.org/wiki/Self-Portrait_at_69_years",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "In 1815, Goya stood before its tribunal accused of creating \"obscene works\" (the portrait of The Naked Maja), however, he faced no consequences.",
+   "url": "https://en.wikipedia.org/wiki/Self-Portrait_at_69_years",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "Goya did not paint typical attributes of his profession for this self-portrait, nor did he emphasize his status with luxurious clothing, making his figure more human and accessible to the viewer.",
+   "url": "https://en.wikipedia.org/wiki/Self-Portrait_at_69_years",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "According to the iconographic guidelines of Cesare Ripa, disheveled hair symbolizes the creative genius and imagination of the artist.",
+   "url": "https://en.wikipedia.org/wiki/Self-Portrait_at_69_years",
+   "note": "sentence H7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-19"
+}

@@ -1,0 +1,83 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.22,
+    0.15,
+    0.68,
+    0.56
+   ],
+   "words": [
+    "face",
+    "man"
+   ]
+  },
+  {
+   "name": "eyes",
+   "box": [
+    0.35,
+    0.27,
+    0.62,
+    0.38
+   ],
+   "words": [
+    "eyes",
+    "gaze"
+   ]
+  },
+  {
+   "name": "hair",
+   "box": [
+    0.15,
+    0.1,
+    0.68,
+    0.42
+   ],
+   "words": [
+    "hair",
+    "forehead"
+   ]
+  },
+  {
+   "name": "collar",
+   "box": [
+    0.33,
+    0.48,
+    0.86,
+    0.78
+   ],
+   "words": [
+    "shirt",
+    "collar",
+    "neck"
+   ]
+  },
+  {
+   "name": "inscription",
+   "box": [
+    0.0,
+    0.7,
+    0.22,
+    0.79
+   ],
+   "words": [
+    "inscription",
+    "signature"
+   ]
+  }
+ ],
+ "summary": "Bust of an elderly man against a dark brown ground, head tilted, tousled greying hair and high forehead, heavy-lidded eyes looking at the viewer, an open white shirt collar under a dark reddish robe; a small signature and date at left."
+}
