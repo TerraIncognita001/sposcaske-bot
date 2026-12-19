@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-19T20:14Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-19T23:49Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 65 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -16,7 +16,7 @@ Learning is **ON**: 65 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-02 15:00 | 1012 | 0.414 | 70.91 | 10.62 | She is looking back at you, and Rome called her guilty. | 4.3 s −34.5 % [hook: and Rome called her guilty.]; 10.0 s −4.5 % [tour: Soft white robes.]; 17.5 s −1.7 % [who: It was long credited to Guido Reni.] |
 | 2026-12-03 02:00 | 255 | 0.506 | 42.92 | 10.79 | What if this whole painting is one giant eye, and it's watching? | 4.2 s −57.0 % [hook: What if this whole painting is one giant eye,]; 16.8 s −2.0 % [usual: Most people see a round chart of sins,]; 18.0 s −13.0 % [usual: like a lesson for children.] |
 | 2026-12-03 15:00 | 1009 | 0.415 | 50.47999999999999 | 10.15 | Just look at that eye, made by a man sliding into madness. | 4.5 s −29.0 % [hook: made by a man sliding into madness.]; 8.5 s −12.0 % [loop: a fallen angel crushed among the mountains.]; 12.9 s −8.4 % [tour: A crown of red stones.] |
-| 2026-12-04 02:00 | 1036 | 0.528 | 75.54 | 12.58 | Why does only one face in this swarm of demons stay calm? | 7.3 s −8.1 % [ident: This is The Temptation of Saint Anthony,]; 9.1 s −14.9 % [ident: engraved by Martin Schongauer around 1470.]; 17.6 s −8.1 % [usual: Grotesque demons swarm around him,] |
+| 2026-12-04 02:00 | 1037 | 0.528 | 75.54 | 12.58 | Why does only one face in this swarm of demons stay calm? | 7.3 s −8.1 % [ident: This is The Temptation of Saint Anthony,]; 9.1 s −14.9 % [ident: engraved by Martin Schongauer around 1470.]; 17.6 s −8.1 % [usual: Grotesque demons swarm around him,] |
 | 2026-12-04 15:00 | 1136 | 0.428 | 52.04 | 10.61 | This man raises his hands to the light, and gets pierced. | 4.3 s −34.9 % [hook: This man raises his hands to the light,]; 14.2 s −2.7 % [tour: Golden lines run from it.]; 18.5 s −2.5 % [who: Giotto painted it around 1295,] |
 | 2026-12-05 02:00 | 1092 | 0.44 | 48.63 | 10.56 | They were not expecting him, because he came back from exile. | 4.2 s −21.4 % [hook: because he came back from exile.]; 7.2 s −21.4 % [ident: This is They Did Not Expect Him,]; 10.8 s −14.3 % [ident: painted by Ilya Repin in 1884.] |
 | 2026-12-05 15:00 | 542 | 0.304 | 43.09 | 7.89 | Something about the man behind him looks almost like pity. | 4.2 s −33.4 % [hook: behind him looks almost like pity.]; 8.0 s −11.5 % [loop: It looks like a prisoner shown to a crowd.]; 9.9 s −9.1 % [tour: A crown of thorns.] |
@@ -41,13 +41,13 @@ Learning is **ON**: 65 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-15 02:00 | 68 | 0.353 | 360.18 | 14.14 | For four centuries, this dying woman has remained completely calm. | 4.1 s −16.7 % [hook: this dying woman has remained completely calm.]; 9.2 s −22.2 % [loop: Everyone sees a holy martyr accepting her death.]; 50.0 s −411.1 % [question: or a dying victim frozen in calm?] |
 | 2026-12-15 15:00 | 52 | 0.481 | 55.39000000000001 | 10.33 | This painting may hide a woman leaning on her lover's grave. | 4.2 s −8.0 % [hook: a woman leaning on her lover's grave.]; 5.4 s −12.0 % [hook: a woman leaning on her lover's grave.]; 9.0 s −16.0 % [ident: painted by Francisco Goya on] |
 | 2026-12-16 02:00 | 303 | 0.337 | 44.31 | 8.55 | Eleven times, this man was painted with the same doubt. | 5.3 s −28.8 % [hook: this man was painted with the same doubt.]; 9.7 s −22.1 % [loop: Everyone sees a man watching his lover betray him.]; 16.4 s −5.1 % [tour: His own eyes never turn around.] |
-| 2026-12-16 15:00 | 319 | 0.488 | 55.37 | 11.09 | Why is the man in this flying pair pointing away in such fear? | 4.4 s −21.0 % [hook: in this flying pair pointing away in such fear?]; 8.2 s −9.5 % [ident: painted by Francisco Goya on]; 11.3 s −3.4 % [ident: a wall of his own house.] |
+| 2026-12-16 15:00 | 318 | 0.488 | 55.37 | 11.09 | Why is the man in this flying pair pointing away in such fear? | 4.4 s −21.0 % [hook: in this flying pair pointing away in such fear?]; 8.2 s −9.5 % [ident: painted by Francisco Goya on]; 11.3 s −3.4 % [ident: a wall of his own house.] |
 | 2026-12-17 02:00 | 452 | 0.34 | 47.71 | 8.7 | You look up at this water carrier as if at a hero. | 3.3 s −26.0 % [hook: You look up at this water carrier]; 6.1 s −27.1 % [loop: Everyone sees a simple girl selling water.]; 11.8 s −4.2 % [tour: A basket hangs from her other hand.] |
 | 2026-12-17 15:00 | 1004 | 0.456 | 60.199999999999996 | 11.0 | Something about the way these skeletons tend their garden feels wrong. | 4.5 s −38.6 % [hook: these skeletons tend their garden feels wrong.]; 10.2 s −3.3 % [ident: painted by Hugo Simberg in 1896.]; 12.4 s −2.4 % [usual: Most people see three Grim Reapers in black robes.] |
 | 2026-12-18 02:00 | 91 | 0.327 | 57.11999999999999 | 7.33 | The prisoner in white looks down on his own judge. | — |
-| 2026-12-18 15:00 | 352 | — | — | 6.16 | There's something in this robbery that may have left the art world fooled. | — |
-| 2026-12-19 02:00 | 457 | — | — | 6.53 | This face hung for decades under the wrong name. | — |
-| 2026-12-19 15:00 | 44 | — | — | 3.92 | The detail most people miss here is a pair of hands that are bound. | — |
+| 2026-12-18 15:00 | 369 | — | — | 6.2 | There's something in this robbery that may have left the art world fooled. | — |
+| 2026-12-19 02:00 | 582 | — | — | 6.7 | This face hung for decades under the wrong name. | — |
+| 2026-12-19 15:00 | 65 | — | — | 4.34 | The detail most people miss here is a pair of hands that are bound. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
