@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-18T21:51Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-19T01:11Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 63 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -37,29 +37,29 @@ Learning is **ON**: 63 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-12 02:00 | 144 | 0.306 | 46.53 | 7.32 | He looks up at her face, and walks straight into the trap. | 4.4 s −21.6 % [hook: and walks straight into the trap.]; 10.4 s −10.9 % [tour: Her hand on the reins.]; 14.4 s −8.2 % [tour: And his eyes locked on hers.] |
 | 2026-12-12 15:00 | 993 | 0.461 | 56.36 | 11.08 | Why does this boy carrying an angel look at you with such a stare? | 4.1 s −26.4 % [hook: Why does this boy carrying an angel look]; 9.3 s −11.8 % [ident: painted by Hugo Simberg in 1903.]; 56.9 s −9.6 % [question: or asking who hurt her?] |
 | 2026-12-13 02:00 | 0 | — | 0 | — | They are counting money, and one of them has just been chosen. | — |
-| 2026-12-13 15:00 | 1066 | 0.359 | 51.44 | 9.38 | There's a small detail on her hands that shows this woman is trapped. | 15.2 s −1.0 % [usual: and wife after a small quarrel.]; 36.3 s −1.1 % [fact: in this room fails to become tragic once]; 56.3 s −2.1 % [question: So is she only startled,] |
-| 2026-12-14 02:00 | 244 | 0.388 | 43.14 | 8.87 | While you watch her smile, his ring is being stolen. | 3.5 s −22.0 % [hook: While you watch her smile,]; 10.8 s −22.1 % [tour: He wears a feathered hat.]; 16.3 s −11.9 % [who: Caravaggio painted it in Rome around 1594,] |
+| 2026-12-13 15:00 | 1065 | 0.359 | 51.44 | 9.38 | There's a small detail on her hands that shows this woman is trapped. | 15.2 s −1.0 % [usual: and wife after a small quarrel.]; 36.3 s −1.1 % [fact: in this room fails to become tragic once]; 56.3 s −2.1 % [question: So is she only startled,] |
+| 2026-12-14 02:00 | 244 | 0.389 | 43.14 | 8.89 | While you watch her smile, his ring is being stolen. | 3.5 s −22.0 % [hook: While you watch her smile,]; 10.8 s −22.1 % [tour: He wears a feathered hat.]; 16.3 s −11.9 % [who: Caravaggio painted it in Rome around 1594,] |
 | 2026-12-14 15:00 | 39 | 0.359 | 71.12 | 8.01 | There's a reason nobody in this crowded church speaks up for the man who is doomed. | 4.8 s −28.6 % [hook: in this crowded church speaks up for the man]; 7.2 s −28.5 % [ident: This is The Inquisition Tribunal,]; 11.4 s −14.3 % [ident: painted by Francisco Goya after 1812.] |
 | 2026-12-15 02:00 | 68 | 0.353 | 360.18 | 14.14 | For four centuries, this dying woman has remained completely calm. | 4.1 s −16.7 % [hook: this dying woman has remained completely calm.]; 9.2 s −22.2 % [loop: Everyone sees a holy martyr accepting her death.]; 50.0 s −411.1 % [question: or a dying victim frozen in calm?] |
 | 2026-12-15 15:00 | 52 | 0.48 | 54.620000000000005 | 10.28 | This painting may hide a woman leaning on her lover's grave. | 4.2 s −8.3 % [hook: a woman leaning on her lover's grave.]; 5.4 s −12.5 % [hook: a woman leaning on her lover's grave.]; 9.0 s −16.7 % [ident: painted by Francisco Goya on] |
 | 2026-12-16 02:00 | 301 | 0.338 | 42.61 | 8.52 | Eleven times, this man was painted with the same doubt. | 5.8 s −31.4 % [hook: this man was painted with the same doubt.]; 9.7 s −25.7 % [loop: Everyone sees a man watching his lover betray him.]; 16.4 s −5.7 % [tour: His own eyes never turn around.] |
 | 2026-12-16 15:00 | 319 | 0.469 | 60.699999999999996 | 10.84 | Why is the man in this flying pair pointing away in such fear? | 4.4 s −20.3 % [hook: in this flying pair pointing away in such fear?]; 8.2 s −9.8 % [ident: painted by Francisco Goya on]; 14.5 s −6.2 % [usual: Most people see a witch and a demon,] |
-| 2026-12-17 02:00 | 431 | 0.3 | 48.46 | 7.17 | You look up at this water carrier as if at a hero. | — |
+| 2026-12-17 02:00 | 439 | 0.3 | 48.46 | 7.17 | You look up at this water carrier as if at a hero. | — |
 | 2026-12-17 15:00 | 935 | — | — | 7.17 | Something about the way these skeletons tend their garden feels wrong. | — |
-| 2026-12-18 02:00 | 69 | — | — | 4.47 | The prisoner in white looks down on his own judge. | — |
-| 2026-12-18 15:00 | 119 | — | — | 5.07 | There's something in this robbery that may have left the art world fooled. | — |
+| 2026-12-18 02:00 | 71 | — | — | 4.49 | The prisoner in white looks down on his own judge. | — |
+| 2026-12-18 15:00 | 140 | — | — | 5.27 | There's something in this robbery that may have left the art world fooled. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
 **form**: emotion ×1.22 (n=4, mean 12.42); hold ×1.0 (n=22, mean 10.19); twist ×1.0 (n=27, mean 10.19); riddle ×0.98 (n=9, mean 9.98); legend ×1.0 (n=1, mean 1.47)
 
-**hook_frame**: may_hide ×1.13 (n=5, mean 11.45); detail_most_miss ×1.06 (n=3, mean 10.76); this_x ×1.04 (n=8, mean 10.61); something_about ×1.04 (n=7, mean 10.57); why ×1.02 (n=5, mean 10.37); he_she ×1.02 (n=6, mean 10.36); other ×1.02 (n=15, mean 10.32); reason ×1.0 (n=2, mean 10.05); about_to ×1.0 (n=2, mean 8.61); what_if ×0.84 (n=10, mean 8.58)
+**hook_frame**: may_hide ×1.13 (n=5, mean 11.45); detail_most_miss ×1.06 (n=3, mean 10.76); this_x ×1.04 (n=8, mean 10.61); something_about ×1.04 (n=7, mean 10.57); why ×1.02 (n=5, mean 10.37); he_she ×1.02 (n=6, mean 10.36); other ×1.02 (n=15, mean 10.33); reason ×1.0 (n=2, mean 10.05); about_to ×1.0 (n=2, mean 8.61); what_if ×0.84 (n=10, mean 8.58)
 
 **closer**: open ×1.06 (n=7, mean 10.76); either_or ×1.0 (n=55, mean 10.16)
 
 **kind**: artwork ×1.02 (n=61, mean 10.37); story ×1.0 (n=1, mean 1.47)
 
-**theme**:  holy or feared ×1.0 (n=1, mean 12.1); pact ×1.0 (n=1, mean 11.98); fallen ×1.1 (n=4, mean 11.18); watcher ×1.09 (n=13, mean 11.06); last moment ×1.06 (n=6, mean 10.8); false calm ×1.04 (n=22, mean 10.6); holy or feared ×0.92 (n=6, mean 9.39); innocence in danger ×0.73 (n=9, mean 7.44)
+**theme**:  holy or feared ×1.0 (n=1, mean 12.1); pact ×1.0 (n=1, mean 11.98); fallen ×1.1 (n=4, mean 11.18); watcher ×1.09 (n=13, mean 11.06); last moment ×1.06 (n=6, mean 10.8); false calm ×1.04 (n=22, mean 10.61); holy or feared ×0.92 (n=6, mean 9.39); innocence in danger ×0.73 (n=9, mean 7.44)
 
 **century**: 15th ×1.0 (n=1, mean 12.58); 16th ×1.09 (n=12, mean 11.04); 13th ×1.0 (n=1, mean 10.61); 17th ×1.04 (n=10, mean 10.56); 19th ×1.0 (n=19, mean 10.15); 20th ×0.98 (n=4, mean 9.96); 18th ×0.71 (n=8, mean 7.18)
 
