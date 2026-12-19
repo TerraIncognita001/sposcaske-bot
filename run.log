@@ -1,0 +1,136 @@
+== script by Claude (night writer), 2026-12-19
+== directed: 19 caption lines, 17 with camera cues
+== story self-portrait-at-69-years-goya: Self-Portrait at 69 years (Francisco Goya, 1815)
+== script gate: 113 words, 13 sentences, 0 hard failures
+picture main       download (200)         licence: Public domain
+picture portrait   download (200)         licence: Public domain
+[0;93m2026-12-19 20:12:24.458569944 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+true peak was 1.5 dBFS: 0.2 s around 17.30 s lowered by 2.5 dB, now -1.2 dBFS
+/home/runner/work/sposcaske-bot/sposcaske-bot/work/final.mp4: 48.5 s, 113 words, 146 wpm, stage 1080x864, voice from 1.65 s, title 5.95-6.85, ident 6.65, portrait [(15.11, 17.31)], focus audit 17/17 named things in frame
+OK   frame 1080x1920: 1080x1920
+OK   30 frames a second: 30/1
+OK   length 30-150 s: 48.5 s
+OK   loudness -16 LUFS +-1: -16.0 LUFS
+OK   true peak under 0 dBFS: -1.2 dBFS
+OK   stereo sound (the opening sound is wide): 2 ch
+OK   voice starts after the opening sound: 1.65 s
+OK   opens with the owner's sound, in stereo, untouched: correlation 0.998
+OK   the red punch word is on screen after the hook: DEFIANT
+OK   the portrait card of the person named in the ident: 1 shot
+OK   every named thing is in the frame: 17 of 17
+OK   file under 95 MB (the preview branch takes 100): 30.5 MB
+== done in 94 s: work/final.mp4, {'seconds': 48.5, 'lufs': -16.0, 'peak_dbfs': -1.2, 'mb': 30.5}
+uploaded: https://youtube.com/shorts/3i3hDbPkBnU  (private, public at 2026-12-21T02:00:00Z UTC)
+stats: views of 72 videos
+stats: analytics of 69 videos (YouTube Analytics lags 2-3 days)
+public (UTC)      views  stay  avg% shares subs end% score  hook frame / writer / title
+2026-12-05T02:00   1092  0.44 48.63      0    0    7 10.56  he_she / claude / Repin could not stop repainting this face  https://youtube.com/shorts/JklV2Mrs4mU
+                 left at   4.2 s: -21.4 % of viewers  [hook] because he came back from exile.
+                 left at   7.2 s: -21.4 % of viewers  [ident] This is They Did Not Expect Him,
+                 left at  10.8 s: -14.3 % of viewers  [ident] painted by Ilya Repin in 1884.
+2026-12-05T15:00    542 0.304 43.09      0    0   21  7.89  something_about / claude / Caravaggio's torturer who almost looks sorry  https://youtube.com/shorts/_YeyNS1FdYU
+                 left at   4.2 s: -33.4 % of viewers  [hook] behind him looks almost like pity.
+                 left at   8.0 s: -11.5 % of viewers  [loop] It looks like a prisoner shown to a crowd.
+                 left at   9.9 s: -9.1 % of viewers  [tour] A crown of thorns.
+2026-12-06T02:00    479  0.42 53.53      0    1   29  10.1  other / claude / The candle that caught Saint Peter lying  https://youtube.com/shorts/-hYBFzk1IBs
+                 left at   3.6 s: -35.1 % of viewers  [hook] There's a candle in this dark room,
+                 left at  10.9 s: -13.1 % of viewers  [ident] painted by Rembrandt in 1660.
+                 left at  57.8 s: -9.7 % of viewers  [question] So is that light making him holy,
+2026-12-06T15:00    414 0.324 52.78      0    0   26  8.25  other / claude / The calm cardinal who ran the inquisition  https://youtube.com/shorts/rbJVlUZnKPI
+                 left at   4.3 s: -5.3 % of viewers  [hook] is that this man is your judge.
+                 left at   6.2 s: -24.9 % of viewers  [loop] It looks like a calm cardinal in red silk.
+                 left at  10.5 s: -6.8 % of viewers  [tour] Rings on his fingers.
+2026-12-07T02:00    153 0.425 55.58      0    0   31  9.46  he_she / claude / Two cheats and one boy who never sees it  https://youtube.com/shorts/v_gvqqH9flw
+                 left at   4.2 s: -8.5 % of viewers  [hook] He is playing cards with new friends,
+                 left at   6.3 s: -40.0 % of viewers  [ident] This is The Cardsharps,
+                 left at  48.5 s: -8.6 % of viewers  [question] So who are you in this game, the boy,
+2026-12-07T15:00    149 0.403 46.12      0    0   19  8.92  why / claude / Rembrandt's weary christ at the open tomb  https://youtube.com/shorts/hYo4rB-HTDE
+                 left at   3.8 s: -37.3 % of viewers  [hook] the dead look so drained?
+                 left at   8.5 s: -11.9 % of viewers  [loop] in a dark tomb.
+                 left at  44.7 s: -6.8 % of viewers  [question] So is this a triumph,
+2026-12-08T02:00   1082 0.475 74.29      1    0   48 11.62  other / claude / Bosch hid a pope among christ's tormentors  https://youtube.com/shorts/T7uycWxF3C4
+                 left at   4.8 s: -9.7 % of viewers  [hook] and it is aimed at the pope.
+                 left at   6.6 s: -6.5 % of viewers  [ident] This is Christ Crowned with Thorns,
+                 left at  11.4 s: -6.4 % of viewers  [ident] painted by Hieronymus Bosch around 1510.
+2026-12-08T15:00    389 0.432 57.85      0    0   28 10.08  other / claude / This holy glow is boiling urine  https://youtube.com/shorts/_4Gx8VY90P0
+                 left at   7.1 s: -3.6 % of viewers  [loop] It looks like a holy man kneeling
+                 left at   8.1 s: -6.0 % of viewers  [loop] It looks like a holy man kneeling
+                 left at  11.2 s: -8.3 % of viewers  [tour] Gothic arches above.
+2026-12-09T02:00      3     -  38.8      0    0    -  1.47  what_if / claude / The boy who saw the king that took him  https://youtube.com/shorts/4r_n-f2gyn8
+2026-12-09T15:00      2     -   100      0    0    -  1.18  what_if / claude / Goya's boy in red and the cats behind him  https://youtube.com/shorts/_IMcW_hy9u8
+2026-12-10T02:00    104 0.365 41.14      0    0   23  8.05  other / claude / She is wide awake, and she is asleep  https://youtube.com/shorts/WBcm8f1BjLs
+                 left at   5.7 s: -15.4 % of viewers  [hook] and she is fast asleep.
+                 left at   8.5 s: -15.4 % of viewers  [loop] from something in the dark.
+                 left at  10.0 s: -7.7 % of viewers  [tour] A burning candle.
+2026-12-10T15:00     49 0.429 32.73      0    0    5  8.56  this_x / claude / Goya painted the doctor who saved his life  https://youtube.com/shorts/g-KmR6skaTo
+                 left at   5.1 s: -9.5 % of viewers  [hook] and he painted the moment he was saved.
+                 left at   6.8 s: -9.6 % of viewers  [ident] This is Self-Portrait with Dr Arrieta,
+                 left at   7.9 s: -33.3 % of viewers  [ident] This is Self-Portrait with Dr Arrieta,
+2026-12-11T02:00    127 0.378 42.17      0    0   26  8.37  other / claude / Peter's hands give away his lie  https://youtube.com/shorts/X9GSl7LwNbc
+                 left at   3.4 s: -26.0 % of viewers  [hook] Just look at his fingers,
+                 left at   7.8 s: -8.7 % of viewers  [loop] It looks like an old man cornered
+                 left at   8.7 s: -8.7 % of viewers  [loop] in a dark room.
+2026-12-11T15:00     41 0.537  33.7      0    0   25 10.22  something_about / claude / This sleeping lamb has its legs tied  https://youtube.com/shorts/ttLQ9Bqj59k
+                 left at   4.2 s: -30.0 % of viewers  [hook] Something about this sleeping lamb feels wrong,
+                 left at  10.1 s: -15.0 % of viewers  [ident] painted by Francisco de Zurbarán around 1635.
+                 left at  14.2 s: -10.0 % of viewers  [usual] Most people see
+2026-12-12T02:00    144 0.306 46.53      0    0   24  7.32  he_she / claude / The knight who looked up and was lost  https://youtube.com/shorts/a7Hv6W7xa6U
+                 left at   4.4 s: -21.6 % of viewers  [hook] and walks straight into the trap.
+                 left at  10.4 s: -10.9 % of viewers  [tour] Her hand on the reins.
+                 left at  14.4 s: -8.2 % of viewers  [tour] And his eyes locked on hers.
+2026-12-12T15:00    994 0.461 56.36      0    1   24 11.08  why / claude / The boy carrying this angel stares at you  https://youtube.com/shorts/0v6JzqSmA6g
+                 left at   4.1 s: -26.4 % of viewers  [hook] Why does this boy carrying an angel look
+                 left at   9.3 s: -11.8 % of viewers  [ident] painted by Hugo Simberg in 1903.
+                 left at  56.9 s: -9.6 % of viewers  [question] or asking who hurt her?
+2026-12-13T02:00      0     -     0      0    0    -     -  he_she / claude / One finger in this room means me, or him  https://youtube.com/shorts/PnV5qA4L5Nw
+2026-12-13T15:00   1065 0.358 51.44      0    1   30  9.37  detail_most_miss / claude / Look at the one finger with no ring on it  https://youtube.com/shorts/kBclhDeMeuI
+                 left at  15.2 s: -1.0 % of viewers  [usual] and wife after a small quarrel.
+                 left at  36.3 s: -1.1 % of viewers  [fact] in this room fails to become tragic once
+                 left at  56.3 s: -2.1 % of viewers  [question] So is she only startled,
+2026-12-14T02:00    244 0.389 43.14      0    0   17  8.89  other / claude / She takes his ring while he looks at her face  https://youtube.com/shorts/IgrJWLPokio
+                 left at   3.5 s: -22.0 % of viewers  [hook] While you watch her smile,
+                 left at  10.8 s: -22.1 % of viewers  [tour] He wears a feathered hat.
+                 left at  16.3 s: -11.9 % of viewers  [who] Caravaggio painted it in Rome around 1594,
+2026-12-14T15:00     39 0.359 71.12      0    0   50  8.01  reason / claude / The flames on his hat meant one thing  https://youtube.com/shorts/I1IWDSbluL4
+                 left at   4.8 s: -28.6 % of viewers  [hook] in this crowded church speaks up for the man
+                 left at   7.2 s: -28.5 % of viewers  [ident] This is The Inquisition Tribunal,
+                 left at  11.4 s: -14.3 % of viewers  [ident] painted by Francisco Goya after 1812.
+2026-12-15T02:00     68 0.353 360.18      0    1   17 14.14  other / gemini / The quiet face of a dying saint  https://youtube.com/shorts/nKAjksB9j_w
+                 left at   4.1 s: -16.7 % of viewers  [hook] this dying woman has remained completely calm.
+                 left at   9.2 s: -22.2 % of viewers  [loop] Everyone sees a holy martyr accepting her death.
+                 left at  50.0 s: -411.1 % of viewers  [question] or a dying victim frozen in calm?
+2026-12-15T15:00     52 0.481 55.39000000000001      1    0   24 10.33  may_hide / claude / She leans on a mound with a railing on top  https://youtube.com/shorts/Ml80bJVQZXI
+                 left at   4.2 s: -8.0 % of viewers  [hook] a woman leaning on her lover's grave.
+                 left at   5.4 s: -12.0 % of viewers  [hook] a woman leaning on her lover's grave.
+                 left at   9.0 s: -16.0 % of viewers  [ident] painted by Francisco Goya on
+2026-12-16T02:00    303 0.337 44.31      0    1   15  8.55  other / claude / Behind him, the couple he cannot stop seeing  https://youtube.com/shorts/eBYjN5tBjbc
+                 left at   5.3 s: -28.8 % of viewers  [hook] this man was painted with the same doubt.
+                 left at   9.7 s: -22.1 % of viewers  [loop] Everyone sees a man watching his lover betray him.
+                 left at  16.4 s: -5.1 % of viewers  [tour] His own eyes never turn around.
+2026-12-16T15:00    319 0.488 55.37      0    1   31 11.09  why / claude / Why the flying man points at that rock  https://youtube.com/shorts/1Im2danQYuw
+                 left at   4.4 s: -21.0 % of viewers  [hook] in this flying pair pointing away in such fear?
+                 left at   8.2 s: -9.5 % of viewers  [ident] painted by Francisco Goya on
+                 left at  11.3 s: -3.4 % of viewers  [ident] a wall of his own house.
+2026-12-17T02:00    452  0.34 47.71      0    1   22   8.7  other / claude / You look up at this water girl like a hero  https://youtube.com/shorts/zrFXKdPvvnw
+                 left at   3.3 s: -26.0 % of viewers  [hook] You look up at this water carrier
+                 left at   6.1 s: -27.1 % of viewers  [loop] Everyone sees a simple girl selling water.
+                 left at  11.8 s: -4.2 % of viewers  [tour] A basket hangs from her other hand.
+2026-12-17T15:00   1004 0.456 60.199999999999996      1    0   36  11.0  something_about / claude / Why these skeletons are watering flowers  https://youtube.com/shorts/gtuxQWCPj4w
+                 left at   4.5 s: -38.6 % of viewers  [hook] these skeletons tend their garden feels wrong.
+                 left at  10.2 s: -3.3 % of viewers  [ident] painted by Hugo Simberg in 1896.
+                 left at  12.4 s: -2.4 % of viewers  [usual] Most people see three Grim Reapers in black robes.
+2026-12-18T02:00     91 0.327 57.11999999999999      0    0    -  7.33  other / claude / The prisoner looks down on his own judge  https://youtube.com/shorts/92h5GOruk-U
+2026-12-18T15:00    352     -     -      -    -    -  6.16  something_about / claude / Three thieves rob him, and maybe us as well  https://youtube.com/shorts/MvaWnhoEZog
+2026-12-19T02:00    457     -     -      -    -    -  6.53  this_x / claude / Her portrait hung under the wrong name  https://youtube.com/shorts/f15VlP_pIOQ
+2026-12-19T15:00     44     -     -      -    -    -  3.92  other / claude / Three Fates, and a fourth one with tied hands  https://youtube.com/shorts/orhUtW21Yn8
+learn: ON, 65 videos counted (on at 8 videos public for 3 days; a value needs 3 videos)
+  form: emotion x1.22 (n=4), twist x1.01 (n=28), hold x1.0 (n=23), riddle x0.98 (n=9), legend x1.0 (n=1)
+  hook_frame: may_hide x1.13 (n=5), detail_most_miss x1.06 (n=3), this_x x1.04 (n=8), something_about x1.04 (n=7), why x1.03 (n=6), he_she x1.02 (n=6), other x1.01 (n=16), reason x1.0 (n=2), about_to x1.0 (n=2), what_if x0.84 (n=10)
+  closer: open x1.06 (n=7), either_or x1.0 (n=57)
+  kind: artwork x1.02 (n=63), story x1.0 (n=1)
+  theme:  holy or feared x1.0 (n=1), pact x1.0 (n=1), fallen x1.1 (n=4), watcher x1.07 (n=15), last moment x1.06 (n=6), false calm x1.04 (n=22), holy or feared x0.93 (n=6), innocence in danger x0.73 (n=9)
+  century: 15th x1.0 (n=1), 16th x1.09 (n=12), 13th x1.0 (n=1), 17th x1.04 (n=10), 19th x0.99 (n=20), 20th x0.98 (n=4), 18th x0.71 (n=8)
+  length: over 75 s x1.01 (n=5), 60-75 s x1.0 (n=11), under 60 s x1.0 (n=49)
+  writer: gemini x1.0 (n=2), claude x1.0 (n=62), hand x1.0 (n=1)
+  title_pattern: action x1.07 (n=7), why x1.06 (n=3), who x1.0 (n=19), other x0.99 (n=35)
+  judge weights: {'G': 1.18, 'D': 1.3, 'F': 0.83, 'T': 0.64, 'Y': 0.97, 'S': 1.07} | fit 0.05
