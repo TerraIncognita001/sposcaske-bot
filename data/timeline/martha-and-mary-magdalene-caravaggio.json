@@ -1,0 +1,143 @@
+{
+ "total": 60.58526077097507,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 4.31,
+   "beat": "hook",
+   "say": "This painting may hide two women Rome knew well,"
+  },
+  {
+   "t0": 4.53,
+   "t1": 5.68,
+   "beat": "hook",
+   "say": "and not as saints."
+  },
+  {
+   "t0": 6.33,
+   "t1": 8.77,
+   "beat": "ident",
+   "say": "This is Martha and Mary Magdalene,"
+  },
+  {
+   "t0": 8.99,
+   "t1": 12.21,
+   "beat": "ident",
+   "say": "painted by Caravaggio around 1598."
+  },
+  {
+   "t0": 12.81,
+   "t1": 14.17,
+   "beat": "usual",
+   "say": "Most people see a saint turning"
+  },
+  {
+   "t0": 14.17,
+   "t1": 16.56,
+   "beat": "usual",
+   "say": "her sister away from a life of pleasure."
+  },
+  {
+   "t0": 17.16,
+   "t1": 20.15,
+   "beat": "usual",
+   "say": "Martha leans forward from the shadow, arguing hard."
+  },
+  {
+   "t0": 20.75,
+   "t1": 22.5,
+   "beat": "seems",
+   "say": "And the picture seems to agree."
+  },
+  {
+   "t0": 23.1,
+   "t1": 25.76,
+   "beat": "seems",
+   "say": "Mary holds a mirror and an orange blossom,"
+  },
+  {
+   "t0": 25.98,
+   "t1": 28.22,
+   "beat": "seems",
+   "say": "signs of the vanity she will give up."
+  },
+  {
+   "t0": 28.82,
+   "t1": 30.1,
+   "beat": "turn",
+   "say": "But look at her face."
+  },
+  {
+   "t0": 30.7,
+   "t1": 33.65,
+   "beat": "detail",
+   "say": "It is caught at the moment her conversion begins."
+  },
+  {
+   "t0": 34.25,
+   "t1": 36.16,
+   "beat": "fact",
+   "say": "According to art historians,"
+  },
+  {
+   "t0": 36.38,
+   "t1": 39.14,
+   "beat": "fact",
+   "say": "the models were two famous courtesans of Rome,"
+  },
+  {
+   "t0": 39.36,
+   "t1": 42.23,
+   "beat": "fact",
+   "say": "Fillide Melandroni and Anna Bianchini."
+  },
+  {
+   "t0": 42.83,
+   "t1": 44.34,
+   "beat": "fact",
+   "say": "Fillide plays Mary,"
+  },
+  {
+   "t0": 44.56,
+   "t1": 46.59,
+   "beat": "fact",
+   "say": "and Anna plays her sister Martha."
+  },
+  {
+   "t0": 47.19,
+   "t1": 48.93,
+   "beat": "fact",
+   "say": "The same two women posed"
+  },
+  {
+   "t0": 48.93,
+   "t1": 50.66,
+   "beat": "fact",
+   "say": "for four of his religious paintings."
+  },
+  {
+   "t0": 51.26,
+   "t1": 53.65,
+   "beat": "flip",
+   "say": "This isn't a sinner saved by her sister."
+  },
+  {
+   "t0": 54.25,
+   "t1": 56.2,
+   "beat": "flip",
+   "say": "It's two courtesans playing saints."
+  },
+  {
+   "t0": 57.0,
+   "t1": 58.66,
+   "beat": "question",
+   "say": "So is she finding God,"
+  },
+  {
+   "t0": 58.88,
+   "t1": 60.24,
+   "beat": "question",
+   "say": "or just playing the part?"
+  }
+ ]
+}

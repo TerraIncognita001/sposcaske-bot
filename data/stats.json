@@ -2358,7 +2358,7 @@
     }
    },
    "hook": "There's something colder than anger about the way this old man looks back at you.",
-   "views": 726,
+   "views": 725,
    "likes": 33,
    "comments": 4,
    "score": 13.31,
@@ -28799,7 +28799,7 @@
     }
    },
    "hook": "You look up at this water carrier as if at a hero.",
-   "views": 439,
+   "views": 453,
    "likes": 10,
    "comments": 1,
    "score": 7.17,
@@ -28839,10 +28839,10 @@
     }
    },
    "hook": "Something about the way these skeletons tend their garden feels wrong.",
-   "views": 935,
-   "likes": 28,
+   "views": 1003,
+   "likes": 33,
    "comments": 1,
-   "score": 7.17
+   "score": 7.27
   },
   "92h5GOruk-U": {
    "story": "christ-before-the-high-priest-honthorst",
@@ -28872,10 +28872,10 @@
     }
    },
    "hook": "The prisoner in white looks down on his own judge.",
-   "views": 71,
+   "views": 87,
    "likes": 4,
    "comments": 1,
-   "score": 4.49
+   "score": 4.69
   },
   "MvaWnhoEZog": {
    "story": "the-fortune-teller-tour",
@@ -28905,12 +28905,77 @@
     }
    },
    "hook": "There's something in this robbery that may have left the art world fooled.",
-   "views": 140,
-   "likes": 7,
+   "views": 315,
+   "likes": 8,
    "comments": 1,
-   "score": 5.27
+   "score": 6.09
+  },
+  "f15VlP_pIOQ": {
+   "story": "josefa-bayeu-goya",
+   "slot": "E2026-12-19#2",
+   "title": "Her portrait hung under the wrong name",
+   "publish_at": "2026-12-19T02:00:00Z",
+   "seconds": 48.4,
+   "f": {
+    "kind": "artwork",
+    "form": "hold",
+    "hook_frame": "this_x",
+    "punch": "NAME",
+    "closer": "either_or",
+    "title_pattern": "other",
+    "theme": "false calm",
+    "century": "19th",
+    "length": "under 60 s",
+    "writer": "claude",
+    "judge": 7,
+    "judge_scores": {
+     "G": 2,
+     "D": 2,
+     "F": 1,
+     "T": 0,
+     "Y": 1,
+     "S": 1
+    }
+   },
+   "hook": "This face hung for decades under the wrong name.",
+   "views": 446,
+   "likes": 15,
+   "comments": 1,
+   "score": 6.49
+  },
+  "orhUtW21Yn8": {
+   "story": "atropos-goya",
+   "slot": "E2026-12-19#1",
+   "title": "Three Fates, and a fourth one with tied hands",
+   "publish_at": "2026-12-19T15:00:00Z",
+   "seconds": 62.5,
+   "f": {
+    "kind": "artwork",
+    "form": "twist",
+    "hook_frame": "other",
+    "punch": "BOUND",
+    "closer": "either_or",
+    "title_pattern": "other",
+    "theme": "watcher",
+    "length": "60-75 s",
+    "writer": "claude",
+    "judge": 8,
+    "judge_scores": {
+     "G": 2,
+     "D": 1,
+     "F": 1,
+     "T": 2,
+     "Y": 1,
+     "S": 1
+    }
+   },
+   "hook": "The detail most people miss here is a pair of hands that are bound.",
+   "views": 22,
+   "likes": 1,
+   "comments": 1,
+   "score": 3.25
   }
  },
- "read_at": "2026-12-19T01:11:32Z",
+ "read_at": "2026-12-19T16:57:27Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }

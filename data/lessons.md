@@ -1,15 +1,13 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-19T01:11Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-19T16:57Z from `data/stats.json`. Do not edit by hand.
 
-Learning is **ON**: 63 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
+Learning is **ON**: 65 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
 ## Videos
 
 | public (UTC) | views | stayed | avg % viewed | score | hook | where viewers left |
 |---|---|---|---|---|---|---|
-| 2026-11-29 02:00 | 281 | 0.468 | 40.42 | 10.18 | What if this famous vampire is really just a kiss? | 3.8 s −56.0 % [hook: What if this famous vampire]; 13.1 s −3.0 % [usual: Everyone knows it by another name, Vampire.]; 23.5 s −5.0 % [seems: Her red hair pours over him,] |
-| 2026-11-29 15:00 | 610 | 0.444 | 60.99 | 10.7 | This man stands in front of everyone, and he is alone. | 3.9 s −40.4 % [hook: This man stands in front of everyone,]; 11.1 s −3.0 % [tour: His sleeves are too long.]; 46.8 s −3.4 % [question: or the only one missing the joke?] |
 | 2026-11-30 02:00 | 228 | 0.417 | 44.85 | 9.6 | Why does this clown's party end in blood? | 4.3 s −56.3 % [hook: Why does this clown's party end in blood?]; 16.0 s −7.4 % [usual: A grey winter morning, bare trees,]; 23.5 s −5.0 % [seems: A harlequin, a doge,] |
 | 2026-11-30 15:00 | 816 | 0.564 | 44.29 | 12.4 | He is watching a trick, and his purse is being stolen. | 3.9 s −65.6 % [hook: and his purse is being stolen.]; 18.4 s −3.8 % [who: Hieronymus Bosch or his workshop painted it around 1502.]; 20.3 s −2.6 % [who: Hieronymus Bosch or his workshop painted it around 1502.] |
 | 2026-12-01 02:00 | 757 | 0.511 | 64.74 | 12.01 | Something about this painting feels wrong, and it's his stare. | 4.4 s −20.8 % [hook: Something about this painting feels wrong,]; 8.8 s −21.8 % [ident: painted by Parmigianino around 1527.]; 18.8 s −3.8 % [usual: She sits in a burst] |
@@ -44,32 +42,34 @@ Learning is **ON**: 63 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-15 15:00 | 52 | 0.48 | 54.620000000000005 | 10.28 | This painting may hide a woman leaning on her lover's grave. | 4.2 s −8.3 % [hook: a woman leaning on her lover's grave.]; 5.4 s −12.5 % [hook: a woman leaning on her lover's grave.]; 9.0 s −16.7 % [ident: painted by Francisco Goya on] |
 | 2026-12-16 02:00 | 301 | 0.338 | 42.61 | 8.52 | Eleven times, this man was painted with the same doubt. | 5.8 s −31.4 % [hook: this man was painted with the same doubt.]; 9.7 s −25.7 % [loop: Everyone sees a man watching his lover betray him.]; 16.4 s −5.7 % [tour: His own eyes never turn around.] |
 | 2026-12-16 15:00 | 319 | 0.469 | 60.699999999999996 | 10.84 | Why is the man in this flying pair pointing away in such fear? | 4.4 s −20.3 % [hook: in this flying pair pointing away in such fear?]; 8.2 s −9.8 % [ident: painted by Francisco Goya on]; 14.5 s −6.2 % [usual: Most people see a witch and a demon,] |
-| 2026-12-17 02:00 | 439 | 0.3 | 48.46 | 7.17 | You look up at this water carrier as if at a hero. | — |
-| 2026-12-17 15:00 | 935 | — | — | 7.17 | Something about the way these skeletons tend their garden feels wrong. | — |
-| 2026-12-18 02:00 | 71 | — | — | 4.49 | The prisoner in white looks down on his own judge. | — |
-| 2026-12-18 15:00 | 140 | — | — | 5.27 | There's something in this robbery that may have left the art world fooled. | — |
+| 2026-12-17 02:00 | 453 | 0.3 | 48.46 | 7.17 | You look up at this water carrier as if at a hero. | — |
+| 2026-12-17 15:00 | 1003 | — | — | 7.27 | Something about the way these skeletons tend their garden feels wrong. | — |
+| 2026-12-18 02:00 | 87 | — | — | 4.69 | The prisoner in white looks down on his own judge. | — |
+| 2026-12-18 15:00 | 315 | — | — | 6.09 | There's something in this robbery that may have left the art world fooled. | — |
+| 2026-12-19 02:00 | 446 | — | — | 6.49 | This face hung for decades under the wrong name. | — |
+| 2026-12-19 15:00 | 22 | — | — | 3.25 | The detail most people miss here is a pair of hands that are bound. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
-**form**: emotion ×1.22 (n=4, mean 12.42); hold ×1.0 (n=22, mean 10.19); twist ×1.0 (n=27, mean 10.19); riddle ×0.98 (n=9, mean 9.98); legend ×1.0 (n=1, mean 1.47)
+**form**: emotion ×1.22 (n=4, mean 12.42); twist ×1.01 (n=28, mean 10.21); hold ×1.0 (n=23, mean 10.12); riddle ×0.98 (n=9, mean 9.98); legend ×1.0 (n=1, mean 1.47)
 
-**hook_frame**: may_hide ×1.13 (n=5, mean 11.45); detail_most_miss ×1.06 (n=3, mean 10.76); this_x ×1.04 (n=8, mean 10.61); something_about ×1.04 (n=7, mean 10.57); why ×1.02 (n=5, mean 10.37); he_she ×1.02 (n=6, mean 10.36); other ×1.02 (n=15, mean 10.33); reason ×1.0 (n=2, mean 10.05); about_to ×1.0 (n=2, mean 8.61); what_if ×0.84 (n=10, mean 8.58)
+**hook_frame**: may_hide ×1.13 (n=5, mean 11.45); detail_most_miss ×1.06 (n=3, mean 10.76); this_x ×1.05 (n=8, mean 10.61); something_about ×1.04 (n=7, mean 10.57); why ×1.03 (n=6, mean 10.45); he_she ×1.02 (n=6, mean 10.36); other ×1.01 (n=16, mean 10.21); reason ×1.0 (n=2, mean 10.05); about_to ×1.0 (n=2, mean 8.61); what_if ×0.84 (n=10, mean 8.58)
 
-**closer**: open ×1.06 (n=7, mean 10.76); either_or ×1.0 (n=55, mean 10.16)
+**closer**: open ×1.06 (n=7, mean 10.76); either_or ×1.0 (n=57, mean 10.14)
 
-**kind**: artwork ×1.02 (n=61, mean 10.37); story ×1.0 (n=1, mean 1.47)
+**kind**: artwork ×1.02 (n=63, mean 10.35); story ×1.0 (n=1, mean 1.47)
 
-**theme**:  holy or feared ×1.0 (n=1, mean 12.1); pact ×1.0 (n=1, mean 11.98); fallen ×1.1 (n=4, mean 11.18); watcher ×1.09 (n=13, mean 11.06); last moment ×1.06 (n=6, mean 10.8); false calm ×1.04 (n=22, mean 10.61); holy or feared ×0.92 (n=6, mean 9.39); innocence in danger ×0.73 (n=9, mean 7.44)
+**theme**:  holy or feared ×1.0 (n=1, mean 12.1); pact ×1.0 (n=1, mean 11.98); fallen ×1.1 (n=4, mean 11.18); watcher ×1.07 (n=15, mean 10.88); last moment ×1.06 (n=6, mean 10.8); false calm ×1.04 (n=22, mean 10.61); holy or feared ×0.93 (n=6, mean 9.39); innocence in danger ×0.73 (n=9, mean 7.44)
 
-**century**: 15th ×1.0 (n=1, mean 12.58); 16th ×1.09 (n=12, mean 11.04); 13th ×1.0 (n=1, mean 10.61); 17th ×1.04 (n=10, mean 10.56); 19th ×1.0 (n=19, mean 10.15); 20th ×0.98 (n=4, mean 9.96); 18th ×0.71 (n=8, mean 7.18)
+**century**: 15th ×1.0 (n=1, mean 12.58); 16th ×1.09 (n=12, mean 11.04); 13th ×1.0 (n=1, mean 10.61); 17th ×1.04 (n=10, mean 10.56); 19th ×0.99 (n=20, mean 10.06); 20th ×0.98 (n=4, mean 9.96); 18th ×0.71 (n=8, mean 7.18)
 
-**length**: over 75 s ×1.01 (n=5, mean 10.23); under 60 s ×1.0 (n=48, mean 10.18); 60-75 s ×0.99 (n=10, mean 10.06)
+**length**: over 75 s ×1.01 (n=5, mean 10.23); under 60 s ×1.0 (n=49, mean 10.15); 60-75 s ×1.0 (n=11, mean 10.13)
 
-**writer**: gemini ×1.0 (n=2, mean 11.75); claude ×1.0 (n=60, mean 10.18); hand ×1.0 (n=1, mean 6.33)
+**writer**: gemini ×1.0 (n=2, mean 11.75); claude ×1.0 (n=62, mean 10.16); hand ×1.0 (n=1, mean 6.33)
 
-**title_pattern**: action ×1.07 (n=7, mean 10.91); why ×1.0 (n=2, mean 10.61); who ×1.0 (n=19, mean 10.19); other ×0.99 (n=34, mean 10.09)
+**title_pattern**: action ×1.07 (n=7, mean 10.91); why ×1.05 (n=3, mean 10.69); who ×1.0 (n=19, mean 10.19); other ×0.99 (n=35, mean 10.04)
 
 ## The judge's scale on our numbers
 
-Weights of the six marks (1.0 = as the judge gives them): G 1.19, D 1.3, F 0.82, T 0.64, Y 0.97, S 1.02.
-Correlation of the judge's total with our score: 0.04.
+Weights of the six marks (1.0 = as the judge gives them): G 1.18, D 1.3, F 0.83, T 0.64, Y 0.97, S 1.07.
+Correlation of the judge's total with our score: 0.05.
