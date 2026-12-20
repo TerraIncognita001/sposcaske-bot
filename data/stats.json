@@ -3744,7 +3744,7 @@
     }
    },
    "hook": "Why does one of these terrifying night creatures act almost like a friend?",
-   "views": 190,
+   "views": 192,
    "likes": 4,
    "comments": 2,
    "score": 9.65,
@@ -9285,7 +9285,7 @@
     }
    },
    "hook": "One tiny bite just turned this boy's face to pure shock.",
-   "views": 373,
+   "views": 374,
    "likes": 7,
    "comments": 1,
    "score": 10.57,
@@ -10207,7 +10207,7 @@
     }
    },
    "hook": "Her eyes are rimmed with red, and they never stop watching.",
-   "views": 504,
+   "views": 507,
    "likes": 16,
    "comments": 1,
    "score": 11.2,
@@ -14828,7 +14828,7 @@
    },
    "hook": "He is watching a trick, and his purse is being stolen.",
    "views": 816,
-   "likes": 18,
+   "likes": 19,
    "comments": 1,
    "score": 12.4,
    "a_views": 816,
@@ -21755,7 +21755,7 @@
     }
    },
    "hook": "There's a hidden insult in this picture, and it is aimed at the pope.",
-   "views": 1082,
+   "views": 1086,
    "likes": 27,
    "comments": 2,
    "score": 11.62,
@@ -25570,8 +25570,8 @@
    "views": 1065,
    "likes": 18,
    "comments": 1,
-   "score": 9.37,
-   "a_views": 1066,
+   "score": 9.38,
+   "a_views": 1065,
    "a_engagedViews": 382,
    "a_averageViewPercentage": 51.44,
    "a_averageViewDuration": 30,
@@ -25979,7 +25979,7 @@
      0.301
     ]
    ],
-   "stay": 0.358,
+   "stay": 0.359,
    "drops": [
     {
      "t": 15.2,
@@ -27879,14 +27879,14 @@
    "views": 303,
    "likes": 6,
    "comments": 1,
-   "score": 8.55,
-   "a_views": 306,
+   "score": 8.62,
+   "a_views": 302,
    "a_engagedViews": 103,
-   "a_averageViewPercentage": 44.31,
+   "a_averageViewPercentage": 44.71,
    "a_averageViewDuration": 21,
    "a_shares": 0,
    "a_subscribersGained": 1,
-   "stay": 0.337,
+   "stay": 0.341,
    "curve": [
     [
      0.01,
@@ -28350,35 +28350,35 @@
    "curve": [
     [
      0.01,
-     1.245
+     1.247
     ],
     [
      0.02,
-     1.204
+     1.206
     ],
     [
      0.03,
-     1.15
+     1.151
     ],
     [
      0.04,
-     1.129
+     1.13
     ],
     [
      0.05,
-     1.102
+     1.103
     ],
     [
      0.06,
-     1.088
+     1.089
     ],
     [
      0.07,
-     1.088
+     1.089
     ],
     [
      0.08,
-     1.068
+     1.069
     ],
     [
      0.09,
@@ -28386,380 +28386,380 @@
     ],
     [
      0.1,
-     0.946
+     0.945
     ],
     [
      0.11,
-     0.878
+     0.877
     ],
     [
      0.12,
-     0.864
+     0.87
     ],
     [
      0.13,
-     0.857
+     0.863
     ],
     [
      0.14,
-     0.809
+     0.815
     ],
     [
      0.15,
-     0.789
+     0.794
     ],
     [
      0.16,
-     0.762
+     0.767
     ],
     [
      0.17,
-     0.748
+     0.753
     ],
     [
      0.18,
-     0.735
+     0.74
     ],
     [
      0.19,
-     0.701
+     0.706
     ],
     [
      0.2,
-     0.701
+     0.706
     ],
     [
      0.21,
-     0.701
+     0.706
     ],
     [
      0.22,
-     0.68
+     0.685
     ],
     [
      0.23,
-     0.673
+     0.678
     ],
     [
      0.24,
-     0.667
+     0.671
     ],
     [
      0.25,
-     0.646
+     0.651
     ],
     [
      0.26,
-     0.64
+     0.644
     ],
     [
      0.27,
-     0.626
+     0.63
     ],
     [
      0.28,
-     0.626
+     0.63
     ],
     [
      0.29,
-     0.612
+     0.616
     ],
     [
      0.3,
-     0.599
+     0.603
     ],
     [
      0.31,
-     0.599
+     0.603
     ],
     [
      0.32,
-     0.585
+     0.589
     ],
     [
      0.33,
-     0.578
+     0.582
     ],
     [
      0.34,
-     0.571
+     0.575
     ],
     [
      0.35,
-     0.571
+     0.575
     ],
     [
      0.36,
-     0.558
+     0.562
     ],
     [
      0.37,
-     0.551
+     0.555
     ],
     [
      0.38,
-     0.544
+     0.548
     ],
     [
      0.39,
-     0.537
+     0.541
     ],
     [
      0.4,
-     0.537
+     0.541
     ],
     [
      0.41,
-     0.537
+     0.541
     ],
     [
      0.42,
-     0.537
+     0.541
     ],
     [
      0.43,
-     0.537
+     0.541
     ],
     [
      0.44,
-     0.537
+     0.541
     ],
     [
      0.45,
-     0.531
+     0.534
     ],
     [
      0.46,
-     0.531
+     0.534
     ],
     [
      0.47,
-     0.531
+     0.534
     ],
     [
      0.48,
-     0.531
+     0.534
     ],
     [
      0.49,
-     0.524
+     0.527
     ],
     [
      0.5,
-     0.524
+     0.527
     ],
     [
      0.51,
-     0.51
+     0.514
     ],
     [
      0.52,
-     0.51
+     0.514
     ],
     [
      0.53,
-     0.51
+     0.514
     ],
     [
      0.54,
-     0.51
+     0.514
     ],
     [
      0.55,
-     0.51
+     0.514
     ],
     [
      0.56,
-     0.497
+     0.5
     ],
     [
      0.57,
-     0.497
+     0.5
     ],
     [
      0.58,
-     0.497
+     0.5
     ],
     [
      0.59,
-     0.497
+     0.5
     ],
     [
      0.6,
-     0.483
+     0.486
     ],
     [
      0.61,
-     0.476
+     0.48
     ],
     [
      0.62,
-     0.476
+     0.48
     ],
     [
      0.63,
-     0.469
+     0.473
     ],
     [
      0.64,
-     0.463
+     0.466
     ],
     [
      0.65,
-     0.463
+     0.466
     ],
     [
      0.66,
-     0.463
+     0.466
     ],
     [
      0.67,
-     0.442
+     0.445
     ],
     [
      0.68,
-     0.435
+     0.438
     ],
     [
      0.69,
-     0.429
+     0.431
     ],
     [
      0.7,
-     0.415
+     0.418
     ],
     [
      0.71,
-     0.401
+     0.404
     ],
     [
      0.72,
-     0.401
+     0.404
     ],
     [
      0.73,
-     0.401
+     0.404
     ],
     [
      0.74,
-     0.401
+     0.404
     ],
     [
      0.75,
-     0.401
+     0.404
     ],
     [
      0.76,
-     0.401
+     0.404
     ],
     [
      0.77,
-     0.395
+     0.397
     ],
     [
      0.78,
-     0.395
+     0.397
     ],
     [
      0.79,
-     0.395
+     0.397
     ],
     [
      0.8,
-     0.395
+     0.397
     ],
     [
      0.81,
-     0.381
+     0.384
     ],
     [
      0.82,
-     0.381
+     0.384
     ],
     [
      0.83,
-     0.374
+     0.377
     ],
     [
      0.84,
-     0.374
+     0.377
     ],
     [
      0.85,
-     0.374
+     0.377
     ],
     [
      0.86,
-     0.367
+     0.37
     ],
     [
      0.87,
-     0.36
+     0.363
     ],
     [
      0.88,
-     0.354
+     0.356
     ],
     [
      0.89,
-     0.354
+     0.356
     ],
     [
      0.9,
-     0.354
+     0.356
     ],
     [
      0.91,
-     0.347
+     0.349
     ],
     [
      0.92,
-     0.327
+     0.329
     ],
     [
      0.93,
-     0.327
+     0.329
     ],
     [
      0.94,
-     0.327
+     0.329
     ],
     [
      0.95,
-     0.327
+     0.329
     ],
     [
      0.96,
-     0.32
+     0.322
     ],
     [
      0.97,
-     0.313
+     0.315
     ],
     [
      0.98,
-     0.313
+     0.315
     ],
     [
      0.99,
-     0.306
+     0.308
     ],
     [
      1,
-     0.306
+     0.308
     ]
    ],
    "stay": 0.488,
    "drops": [
     {
-     "t": 4.4,
-     "lost": 21.0,
+     "t": 5.0,
+     "lost": 19.2,
      "beat": "hook",
      "say": "in this flying pair pointing away in such fear?"
     },
     {
      "t": 8.2,
-     "lost": 9.5,
+     "lost": 4.8,
      "beat": "ident",
      "say": "painted by Francisco Goya on"
     },
@@ -28799,7 +28799,7 @@
     }
    },
    "hook": "You look up at this water carrier as if at a hero.",
-   "views": 452,
+   "views": 453,
    "likes": 10,
    "comments": 1,
    "score": 8.7,
@@ -29261,7 +29261,7 @@
     }
    },
    "hook": "Something about the way these skeletons tend their garden feels wrong.",
-   "views": 1004,
+   "views": 1005,
    "likes": 33,
    "comments": 1,
    "score": 11.0,
@@ -29723,7 +29723,7 @@
     }
    },
    "hook": "The prisoner in white looks down on his own judge.",
-   "views": 91,
+   "views": 108,
    "likes": 4,
    "comments": 1,
    "score": 7.33,
@@ -29763,10 +29763,10 @@
     }
    },
    "hook": "There's something in this robbery that may have left the art world fooled.",
-   "views": 369,
-   "likes": 8,
+   "views": 464,
+   "likes": 9,
    "comments": 1,
-   "score": 6.2
+   "score": 6.39
   },
   "f15VlP_pIOQ": {
    "story": "josefa-bayeu-goya",
@@ -29796,10 +29796,10 @@
     }
    },
    "hook": "This face hung for decades under the wrong name.",
-   "views": 582,
-   "likes": 17,
+   "views": 903,
+   "likes": 21,
    "comments": 1,
-   "score": 6.7
+   "score": 7.07
   },
   "orhUtW21Yn8": {
    "story": "atropos-goya",
@@ -29828,12 +29828,45 @@
     }
    },
    "hook": "The detail most people miss here is a pair of hands that are bound.",
-   "views": 65,
-   "likes": 2,
+   "views": 158,
+   "likes": 7,
    "comments": 1,
-   "score": 4.34
+   "score": 5.39
+  },
+  "xEA5mCP1X2U": {
+   "story": "lady-lilith-rossetti",
+   "slot": "E2026-12-20#2",
+   "title": "Myth calls this calm beauty a demon",
+   "publish_at": "2026-12-20T02:00:00Z",
+   "seconds": 47.6,
+   "f": {
+    "kind": "artwork",
+    "form": "hold",
+    "hook_frame": "he_she",
+    "punch": "DEMON",
+    "closer": "either_or",
+    "title_pattern": "other",
+    "theme": "innocence in danger",
+    "century": "19th",
+    "length": "under 60 s",
+    "writer": "claude",
+    "judge": 7,
+    "judge_scores": {
+     "G": 0,
+     "D": 2,
+     "F": 1,
+     "T": 2,
+     "Y": 1,
+     "S": 1
+    }
+   },
+   "hook": "She looks like a gentle beauty, yet myth made her a demon.",
+   "views": 162,
+   "likes": 3,
+   "comments": 1,
+   "score": 5.28
   }
  },
- "read_at": "2026-12-19T23:49:44Z",
+ "read_at": "2026-12-20T10:52:56Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }

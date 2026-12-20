@@ -2251,6 +2251,153 @@
    "disqualified": null
   },
   {
+   "id": "los-disparates-goya",
+   "kind": "artwork",
+   "wikipedia": "Los disparates",
+   "person": "Francisco Goya",
+   "why": "from List of works by Francisco Goya",
+   "wikidata": "Q4809372",
+   "picture": "Prado_-_Los_Disparates_(1864)_-_No._13_-_Modo_de_volar.jpg",
+   "picture_px": 2952,
+   "score": 8,
+   "scores": {
+    "G": 0,
+    "D": 2,
+    "F": 2,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The figures are focused on their own flight or struggle; no direct eye contact is made with the viewer.",
+    "D": "Powerful, high-contrast silhouette of figures against an encroaching, textured dark void, perfectly readable on a phone.",
+    "F": "The immediate impression is of mythical, divine flight, but the crude strapping and mechanical wings reveal a desperate, futile human invention.",
+    "T": "The silence of the void and the terrifying isolation of the figures evoke a sense of inevitable doom without needing graphic blood.",
+    "Y": "The viewer is invited to judge the sanity of this act: 'Would you trust these fragile wings?'",
+    "S": "The series 'Los Disparates' by Francisco Goya provides a clear historical source about his late-life descent into dark, enigmatic dreamscapes."
+   },
+   "character": {
+    "figure": "figures in desperate flight",
+    "threat": "gravity and human madness",
+    "feeling": "eerie, isolated, doomed",
+    "theme": "fallen"
+   },
+   "angle": {
+    "first_impression": "Men soaring like gods through the silent, eternal night sky.",
+    "detail": "the makeshift leather straps binding the wings",
+    "readings": [
+     "a vision of mankind mastering the heavens",
+     "a portrait of a man falling into his own madness"
+    ],
+    "question": "So, are they finally touching the stars, or are they just falling to earth?",
+    "punch": [
+     "FALLING",
+     "MADNESS",
+     "DESPERATE"
+    ],
+    "form": "riddle"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "bacchus-caravaggio",
+   "kind": "artwork",
+   "wikipedia": "Bacchus (Caravaggio)",
+   "person": "Caravaggio",
+   "why": "from List of works by Caravaggio",
+   "wikidata": "Q2011510",
+   "picture": "Bacchus_by_Caravaggio_1.jpg",
+   "picture_px": 5700,
+   "score": 8,
+   "scores": {
+    "G": 2,
+    "D": 2,
+    "F": 2,
+    "T": 1,
+    "Y": 1,
+    "S": 0
+   },
+   "reasons": {
+    "G": "The subject stares directly at the viewer with an inviting, suggestive gaze.",
+    "D": "A single figure isolated against a dark, nondescript background makes it instantly readable on a phone.",
+    "F": "The rotting fruit in the basket contrasts sharply with the youthful, vibrant appearance of the god.",
+    "T": "The theme of Vanitas provides an underlying sense of decay and fleeting time beneath the hedonistic invitation.",
+    "Y": "The direct address of the invitation to 'join him' draws the viewer into the scene.",
+    "S": "While the artist and context are known, the 'story' is an interpretation of themes rather than a specific documented legend or narrative event."
+   },
+   "character": {
+    "figure": "A young, inviting Bacchus",
+    "threat": "Fleeting youth and inevitable rot",
+    "feeling": "Seductive yet morbid",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "A beautiful young god offering a glass of wine to you.",
+    "detail": "the rotting apple in the fruit bowl",
+    "readings": [
+     "a celebration of pleasure and endless youth",
+     "a reminder that all beauty eventually decays into death"
+    ],
+    "question": "So, is he offering you an eternal party, or a taste of your own decay?",
+    "punch": [
+     "Rot",
+     "Fleeting",
+     "Decay"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "madonna-and-child-with-saint-anne-caravaggio",
+   "kind": "artwork",
+   "wikipedia": "Madonna and Child with Saint Anne (Dei Palafrenieri)",
+   "person": "Caravaggio",
+   "why": "from List of works by Caravaggio",
+   "wikidata": "Q2715302",
+   "picture": "Madonna_and_Child_with_St._Anne-Caravaggio_(c._1605-6).jpg",
+   "picture_px": 10007,
+   "score": 8,
+   "scores": {
+    "G": 0,
+    "D": 2,
+    "F": 2,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "No figure makes eye contact; they are focused entirely on the serpent at their feet.",
+    "D": "Three figures are set against a stark, pitch-black background, making them instantly readable on a phone.",
+    "F": "The flip is the contrast between the motherly guidance of Mary and the cold, almost detached, indifference of Saint Anne witnessing the destruction of the serpent.",
+    "T": "The painting depicts the exact moment the Holy Family exerts dominance over the serpent, capturing a tense, silent triumph without needing overt violence.",
+    "Y": "A direct prompt like 'Would you trust the woman standing in the shadows?' engages the viewer in the scene's tension.",
+    "S": "The rejection of the painting by the Papal Grooms due to the depiction of the model Lena provides a solid, scandalous historical hook."
+   },
+   "character": {
+    "figure": "Virgin Mary, Christ, Saint Anne",
+    "threat": "crushing the serpent of evil",
+    "feeling": "Tense divine triumph",
+    "theme": "holy or feared"
+   },
+   "angle": {
+    "first_impression": "A tender religious scene of a mother teaching her son.",
+    "detail": "the detached, aged face of Saint Anne",
+    "readings": [
+     "a grandmother watching her legacy unfold",
+     "a cold witness to a necessary execution"
+    ],
+    "question": "So, is this a holy moment or the dark gaze of someone who knows too much?",
+    "punch": [
+     "UNHOLY",
+     "REJECTED",
+     "WITNESS"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
    "id": "stanczyk-matejko",
    "kind": "artwork",
    "wikipedia": "Stańczyk (painting)",
@@ -3322,6 +3469,55 @@
      "HIDDEN"
     ],
     "form": "riddle"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "the-procuress-vermeer",
+   "kind": "artwork",
+   "wikipedia": "The Procuress (Vermeer)",
+   "person": "Johannes Vermeer",
+   "why": "A figure in the shadows behind the main scene stares directly at the viewer, serving as an unsettling witness to a transaction that looks like a celebration.",
+   "wikidata": "Q63692",
+   "picture": "Johannes_Vermeer_-_The_Procuress_-_Google_Art_Project.jpg",
+   "picture_px": 3829,
+   "score": 7,
+   "scores": {
+    "G": 2,
+    "D": 1,
+    "F": 1,
+    "T": 1,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The man on the far left looks directly at the viewer with a knowing, uncomfortable grin.",
+    "D": "There are four figures, making it a busy scene rather than a singular isolated figure.",
+    "F": "The flip is the realization that the leering man on the left is widely believed to be a self-portrait of the artist, Vermeer.",
+    "T": "The painting captures the transaction of a sex act, creating a feeling of voyeuristic unease.",
+    "Y": "Asking the viewer if they recognize the man in the painting draws them into the scene.",
+    "S": "The identification of the figures as members of Vermeer's family provides a strong, scandalous narrative hook."
+   },
+   "character": {
+    "figure": "Vermeer and his family",
+    "threat": "the transaction of mercenary love",
+    "feeling": "unsettling voyeurism",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "A jovial scene of a tavern gathering with four figures.",
+    "detail": "the man on the left",
+    "readings": [
+     "a classic scene of Dutch tavern life",
+     "the artist painting his own family in a brothel"
+    ],
+    "question": "So, is that really the artist himself, watching his own family be sold?",
+    "punch": [
+     "scandal",
+     "portrait",
+     "shame"
+    ],
+    "form": "scene"
    },
    "disqualified": null
   },
@@ -5746,6 +5942,41 @@
    "disqualified": null
   },
   {
+   "id": "the-milkmaid-of-bordeaux-goya",
+   "kind": "artwork",
+   "wikipedia": "The Milkmaid of Bordeaux",
+   "person": "Francisco Goya",
+   "why": "from List of works by Francisco Goya",
+   "wikidata": "Q2088930",
+   "picture": "Goya_MilkMaid.jpg",
+   "picture_px": 2319,
+   "score": 2,
+   "scores": {
+    "G": 0,
+    "D": 1,
+    "F": 0,
+    "T": 1,
+    "Y": 0,
+    "S": 0
+   },
+   "reasons": {
+    "G": "The subject is looking down, avoiding the viewer.",
+    "D": "One clear figure, but the background is a muted, non-dramatic sky.",
+    "F": "There is no contradiction or dark twist visible; it is a straightforward portrait.",
+    "T": "The painting has a melancholic, quiet atmosphere, but no true threat.",
+    "Y": "The subject does not engage the viewer.",
+    "S": "The story is historical trivia rather than a hook that pays off a visual flip."
+   },
+   "character": {
+    "figure": "A young peasant woman",
+    "threat": "Fading memory or loneliness",
+    "feeling": "Melancholy",
+    "theme": "other"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
    "id": "water-lilies-caravaggio",
    "kind": "artwork",
    "wikipedia": "Water Lilies (Monet series)",
@@ -6358,6 +6589,41 @@
    },
    "angle": null,
    "disqualified": "The painting is a complex, crowded scene with many small figures that cannot be recognized or read at phone size."
+  },
+  {
+   "id": "the-alchemist-spitzweg",
+   "kind": "artwork",
+   "wikipedia": "Carl Spitzweg",
+   "person": "Carl Spitzweg",
+   "why": "The alchemist leans over his potion in dark surroundings; his posture is that of a frantic searcher, but his face is shadowed, leaving the viewer to wonder what he found.",
+   "wikidata": "Q164979",
+   "picture": "Carl_Spitzweg.jpg",
+   "picture_px": 2094,
+   "score": 0,
+   "scores": {
+    "G": 0,
+    "D": 1,
+    "F": 0,
+    "T": 0,
+    "Y": 0,
+    "S": 0
+   },
+   "reasons": {
+    "G": "The subject is looking away into the distance, failing to engage the viewer.",
+    "D": "It is a single portrait, clear and readable, but lacks a dark, mysterious context.",
+    "F": "There is no paradoxical detail or flip present; it is a standard academic portrait.",
+    "T": "The image is entirely neutral, depicting a man in formal wear with no sense of danger.",
+    "Y": "There is no hook or direct question to place the viewer within the frame.",
+    "S": "The provided facts are purely biographical, lacking a narrative hook or legendary status."
+   },
+   "character": {
+    "figure": "A German painter",
+    "threat": "None",
+    "feeling": "Neutral",
+    "theme": "other"
+   },
+   "angle": null,
+   "disqualified": "The candidate is a standard, neutral portrait of an artist with no dark or compelling narrative element to analyze for a 'not what it seems' format."
   }
  ],
  "rejected": [
@@ -6645,6 +6911,16 @@
    "wikipedia": "The Temptation of Saint Anthony (Callot)",
    "why": "the picture is only 720 px wide",
    "on": "2026-12-18"
+  },
+  {
+   "wikipedia": "The Temptation of Saint Anthony (Mathias Grünewald)",
+   "why": "the picture is only 727 px wide",
+   "on": "2026-12-20"
+  },
+  {
+   "wikipedia": "Saint Sebastian (Andrea Mantegna)",
+   "why": "the picture is only 616 px wide",
+   "on": "2026-12-20"
   }
  ]
 }
