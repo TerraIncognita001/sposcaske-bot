@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-20T21:22Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-20T21:28Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 67 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -46,8 +46,8 @@ Learning is **ON**: 67 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-18 15:00 | 541 | 0.547 | 94.11 | 12.64 | There's something in this robbery that may have left the art world fooled. | 4.1 s −19.9 % [hook: that may have left the art world fooled.]; 8.7 s −7.8 % [ident: painted by Georges de La Tour around 1630.]; 10.5 s −11.3 % [ident: painted by Georges de La Tour around 1630.] |
 | 2026-12-19 02:00 | 950 | 0.474 | 67.15 | 10.71 | This face hung for decades under the wrong name. | — |
 | 2026-12-19 15:00 | 213 | — | — | 5.72 | The detail most people miss here is a pair of hands that are bound. | — |
-| 2026-12-20 02:00 | 310 | — | — | 6.01 | She looks like a gentle beauty, yet myth made her a demon. | — |
-| 2026-12-20 15:00 | 88 | — | — | 4.64 | This painting may hide two women Rome knew well, and not as saints. | — |
+| 2026-12-20 02:00 | 297 | — | — | 5.98 | She looks like a gentle beauty, yet myth made her a demon. | — |
+| 2026-12-20 15:00 | 89 | — | — | 4.65 | This painting may hide two women Rome knew well, and not as saints. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
