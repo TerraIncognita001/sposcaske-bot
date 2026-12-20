@@ -1,0 +1,119 @@
+{
+ "total": 49.99247165532879,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 2.9,
+   "beat": "hook",
+   "say": "The angel saving this boy"
+  },
+  {
+   "t0": 2.9,
+   "t1": 5.15,
+   "beat": "hook",
+   "say": "was painted from the boy himself."
+  },
+  {
+   "t0": 5.8,
+   "t1": 8.34,
+   "beat": "loop",
+   "say": "Everyone sees a miracle at the last second."
+  },
+  {
+   "t0": 8.94,
+   "t1": 10.42,
+   "beat": "tour",
+   "say": "A knife is at his throat."
+  },
+  {
+   "t0": 11.02,
+   "t1": 13.05,
+   "beat": "tour",
+   "say": "A ram waits to take his place."
+  },
+  {
+   "t0": 13.65,
+   "t1": 15.67,
+   "beat": "tour",
+   "say": "And the angel's face turns away."
+  },
+  {
+   "t0": 16.27,
+   "t1": 19.71,
+   "beat": "who",
+   "say": "Caravaggio painted it for Maffeo Barberini,"
+  },
+  {
+   "t0": 19.93,
+   "t1": 21.9,
+   "beat": "who",
+   "say": "the future Pope Urban the Eighth."
+  },
+  {
+   "t0": 22.5,
+   "t1": 24.09,
+   "beat": "stakes",
+   "say": "The boy was Cecco,"
+  },
+  {
+   "t0": 24.31,
+   "t1": 26.64,
+   "beat": "stakes",
+   "say": "a model he painted again and again."
+  },
+  {
+   "t0": 27.24,
+   "t1": 29.69,
+   "beat": "stakes",
+   "say": "So why does the angel look so familiar?"
+  },
+  {
+   "t0": 30.69,
+   "t1": 32.49,
+   "beat": "rehook",
+   "say": "The answer is under the paint."
+  },
+  {
+   "t0": 33.09,
+   "t1": 36.23,
+   "beat": "fact",
+   "say": "X-rays show Cecco also posed for the angel."
+  },
+  {
+   "t0": 36.83,
+   "t1": 39.33,
+   "beat": "fact",
+   "say": "Caravaggio then changed the profile"
+  },
+  {
+   "t0": 39.33,
+   "t1": 40.32,
+   "beat": "fact",
+   "say": "and hair to hide it."
+  },
+  {
+   "t0": 40.92,
+   "t1": 42.82,
+   "beat": "flip",
+   "say": "He isn't saved by a stranger."
+  },
+  {
+   "t0": 43.42,
+   "t1": 44.9,
+   "beat": "flip",
+   "say": "He's saved by himself."
+  },
+  {
+   "t0": 45.7,
+   "t1": 47.77,
+   "beat": "question",
+   "say": "So is this an angel from heaven,"
+  },
+  {
+   "t0": 47.99,
+   "t1": 49.64,
+   "beat": "question",
+   "say": "or the boy saving himself?"
+  }
+ ]
+}
