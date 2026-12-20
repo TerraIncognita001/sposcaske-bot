@@ -1,0 +1,155 @@
+{
+ "total": 60.20659863945579,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.96,
+   "beat": "hook",
+   "say": "There's a single leaf in this basket"
+  },
+  {
+   "t0": 3.96,
+   "t1": 4.77,
+   "beat": "hook",
+   "say": "that hints at decay."
+  },
+  {
+   "t0": 5.42,
+   "t1": 7.42,
+   "beat": "ident",
+   "say": "This is Boy with a Basket of Fruit,"
+  },
+  {
+   "t0": 7.64,
+   "t1": 10.85,
+   "beat": "ident",
+   "say": "painted by Caravaggio around 1593."
+  },
+  {
+   "t0": 11.45,
+   "t1": 12.05,
+   "beat": "usual",
+   "say": "Most people see"
+  },
+  {
+   "t0": 12.05,
+   "t1": 14.65,
+   "beat": "usual",
+   "say": "a fresh young seller offering ripe fruit."
+  },
+  {
+   "t0": 15.25,
+   "t1": 17.93,
+   "beat": "usual",
+   "say": "The model was his friend Mario Minniti,"
+  },
+  {
+   "t0": 18.15,
+   "t1": 19.86,
+   "beat": "usual",
+   "say": "about sixteen years old."
+  },
+  {
+   "t0": 20.46,
+   "t1": 22.21,
+   "beat": "seems",
+   "say": "And the picture seems to agree."
+  },
+  {
+   "t0": 22.81,
+   "t1": 24.27,
+   "beat": "seems",
+   "say": "His cheeks are flushed,"
+  },
+  {
+   "t0": 24.49,
+   "t1": 27.32,
+   "beat": "seems",
+   "say": "and the basket overflows with grapes and peaches."
+  },
+  {
+   "t0": 27.92,
+   "t1": 29.07,
+   "beat": "turn",
+   "say": "But look at the leaf."
+  },
+  {
+   "t0": 29.67,
+   "t1": 31.39,
+   "beat": "detail",
+   "say": "It hangs outside the basket,"
+  },
+  {
+   "t0": 31.61,
+   "t1": 33.29,
+   "beat": "detail",
+   "say": "yellow and bending down."
+  },
+  {
+   "t0": 33.89,
+   "t1": 36.62,
+   "beat": "fact",
+   "say": "According to horticulturist Jules Janick,"
+  },
+  {
+   "t0": 36.84,
+   "t1": 40.05,
+   "beat": "fact",
+   "say": "the grape leaves carry fungal spots and insect eggs."
+  },
+  {
+   "t0": 40.65,
+   "t1": 42.07,
+   "beat": "fact",
+   "say": "The fruit is flawed,"
+  },
+  {
+   "t0": 42.29,
+   "t1": 44.89,
+   "beat": "fact",
+   "say": "and the harsh light marks his youth as fleeting."
+  },
+  {
+   "t0": 45.49,
+   "t1": 46.56,
+   "beat": "fact",
+   "say": "Like that leaf,"
+  },
+  {
+   "t0": 46.78,
+   "t1": 48.04,
+   "beat": "fact",
+   "say": "the boy himself is a gift"
+  },
+  {
+   "t0": 48.04,
+   "t1": 49.47,
+   "beat": "fact",
+   "say": "that will not last."
+  },
+  {
+   "t0": 50.07,
+   "t1": 52.18,
+   "beat": "flip",
+   "say": "This isn't a picture of fresh fruit."
+  },
+  {
+   "t0": 52.78,
+   "t1": 54.81,
+   "beat": "flip",
+   "say": "It's beauty already starting to rot."
+  },
+  {
+   "t0": 55.61,
+   "t1": 57.64,
+   "beat": "question",
+   "say": "So is he offering you ripe fruit,"
+  },
+  {
+   "t0": 57.86,
+   "t1": 59.86,
+   "beat": "question",
+   "say": "or showing how fast it fades?"
+  }
+ ]
+}

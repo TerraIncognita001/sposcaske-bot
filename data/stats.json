@@ -14827,7 +14827,7 @@
     }
    },
    "hook": "He is watching a trick, and his purse is being stolen.",
-   "views": 816,
+   "views": 817,
    "likes": 19,
    "comments": 1,
    "score": 12.4,
@@ -19907,7 +19907,7 @@
     }
    },
    "hook": "There's a candle in this dark room, and it is about to expose a coward.",
-   "views": 479,
+   "views": 480,
    "likes": 27,
    "comments": 1,
    "score": 10.1,
@@ -29763,10 +29763,10 @@
     }
    },
    "hook": "There's something in this robbery that may have left the art world fooled.",
-   "views": 464,
+   "views": 514,
    "likes": 9,
    "comments": 1,
-   "score": 6.39
+   "score": 6.47
   },
   "f15VlP_pIOQ": {
    "story": "josefa-bayeu-goya",
@@ -29796,10 +29796,10 @@
     }
    },
    "hook": "This face hung for decades under the wrong name.",
-   "views": 903,
+   "views": 953,
    "likes": 21,
    "comments": 1,
-   "score": 7.07
+   "score": 7.11
   },
   "orhUtW21Yn8": {
    "story": "atropos-goya",
@@ -29828,10 +29828,10 @@
     }
    },
    "hook": "The detail most people miss here is a pair of hands that are bound.",
-   "views": 158,
+   "views": 169,
    "likes": 7,
    "comments": 1,
-   "score": 5.39
+   "score": 5.45
   },
   "xEA5mCP1X2U": {
    "story": "lady-lilith-rossetti",
@@ -29861,12 +29861,45 @@
     }
    },
    "hook": "She looks like a gentle beauty, yet myth made her a demon.",
-   "views": 162,
-   "likes": 3,
+   "views": 215,
+   "likes": 5,
    "comments": 1,
-   "score": 5.28
+   "score": 5.63
+  },
+  "UoSruVrLcbE": {
+   "story": "martha-and-mary-magdalene-caravaggio",
+   "slot": "E2026-12-20#1",
+   "title": "The saints in this painting were courtesans",
+   "publish_at": "2026-12-20T15:00:00Z",
+   "seconds": 60.6,
+   "f": {
+    "kind": "artwork",
+    "form": "twist",
+    "hook_frame": "may_hide",
+    "punch": "SAINTS",
+    "closer": "either_or",
+    "title_pattern": "other",
+    "theme": "false calm",
+    "century": "16th",
+    "length": "60-75 s",
+    "writer": "claude",
+    "judge": 9,
+    "judge_scores": {
+     "G": 2,
+     "D": 1,
+     "F": 2,
+     "T": 2,
+     "Y": 1,
+     "S": 1
+    }
+   },
+   "hook": "This painting may hide two women Rome knew well, and not as saints.",
+   "views": 22,
+   "likes": 1,
+   "comments": 1,
+   "score": 3.25
   }
  },
- "read_at": "2026-12-20T10:52:56Z",
+ "read_at": "2026-12-20T17:14:02Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }

@@ -586,8 +586,7 @@
    "story": "martha-and-mary-magdalene-caravaggio",
    "title": "The saints in this painting were courtesans",
    "publish_at": "2026-12-20T15:00:00Z",
-   "seconds": 60.6,
-   "comment_pending": "Finding God, or just playing the part? 👇"
+   "seconds": 60.6
   },
   "E2026-12-21#2": {
    "tries": 1,
@@ -597,6 +596,15 @@
    "publish_at": "2026-12-21T02:00:00Z",
    "seconds": 48.5,
    "comment_pending": "Tired of it all, or daring you to look away? 👇"
+  },
+  "E2026-12-21#1": {
+   "tries": 1,
+   "video": "REnmh2FOkwE",
+   "story": "boy-with-a-basket-of-fruit-caravaggio",
+   "title": "One yellow leaf hangs from his perfect basket",
+   "publish_at": "2026-12-21T15:00:00Z",
+   "seconds": 60.2,
+   "comment_pending": "Offering you ripe fruit, or showing how fast it fades? 👇"
   }
  }
 }
