@@ -1,0 +1,120 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "isaac",
+   "box": [
+    0.69,
+    0.72,
+    0.86,
+    0.92
+   ],
+   "words": [
+    "boy",
+    "Isaac",
+    "throat"
+   ]
+  },
+  {
+   "name": "angel",
+   "box": [
+    0.05,
+    0.11,
+    0.24,
+    0.33
+   ],
+   "words": [
+    "angel"
+   ]
+  },
+  {
+   "name": "abraham",
+   "box": [
+    0.35,
+    0.09,
+    0.53,
+    0.36
+   ],
+   "words": [
+    "Abraham",
+    "father"
+   ]
+  },
+  {
+   "name": "knife",
+   "box": [
+    0.52,
+    0.61,
+    0.65,
+    0.76
+   ],
+   "words": [
+    "knife",
+    "blade"
+   ]
+  },
+  {
+   "name": "grip",
+   "box": [
+    0.38,
+    0.59,
+    0.52,
+    0.73
+   ],
+   "words": [
+    "wrist",
+    "grip"
+   ]
+  },
+  {
+   "name": "ram",
+   "box": [
+    0.77,
+    0.58,
+    1.0,
+    0.79
+   ],
+   "words": [
+    "ram"
+   ]
+  },
+  {
+   "name": "finger",
+   "box": [
+    0.2,
+    0.32,
+    0.34,
+    0.46
+   ],
+   "words": [
+    "finger",
+    "points"
+   ]
+  },
+  {
+   "name": "landscape",
+   "box": [
+    0.6,
+    0.12,
+    1.0,
+    0.47
+   ],
+   "words": [
+    "village",
+    "landscape"
+   ]
+  }
+ ],
+ "summary": "An old bearded Abraham presses his son Isaac's head down on a rock with one hand and holds a knife near his throat with the other; a young curly-haired angel at left grips Abraham's wrist and points toward a ram at right; Isaac screams; a hilly landscape with buildings behind."
+}

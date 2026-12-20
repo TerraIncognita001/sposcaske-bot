@@ -1,0 +1,388 @@
+{
+ "id": "sacrifice-of-isaac-caravaggio",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "The angel saving ___ was painted from ___.",
+ "closer": "either_or",
+ "detail": "angel",
+ "home": "isaac",
+ "subject": {
+  "title": "Sacrifice of Isaac",
+  "creator": "Caravaggio",
+  "year": null,
+  "wikidata": "Q125171573"
+ },
+ "lead": {
+  "commons": "Sacrifice_of_Isaac-Caravaggio_(Uffizi).jpg",
+  "width_px": 3840,
+  "aspect": 1.2982,
+  "px": 7972,
+  "license": "Public domain",
+  "credit": "Sacrifice of Isaac-Caravaggio (Uffizi) — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Caravaggio",
+  "credit": "Portrait of Caravaggio — Wikimedia Commons",
+  "license": "Public domain",
+  "commons": "Bild-Ottavio Leoni, Caravaggio.jpg"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "isaac",
+   "box": [
+    0.69,
+    0.72,
+    0.86,
+    0.92
+   ],
+   "words": [
+    "boy",
+    "isaac",
+    "throat"
+   ]
+  },
+  {
+   "name": "angel",
+   "box": [
+    0.05,
+    0.11,
+    0.24,
+    0.33
+   ],
+   "words": [
+    "angel"
+   ]
+  },
+  {
+   "name": "abraham",
+   "box": [
+    0.35,
+    0.09,
+    0.53,
+    0.36
+   ],
+   "words": [
+    "abraham",
+    "father"
+   ]
+  },
+  {
+   "name": "knife",
+   "box": [
+    0.52,
+    0.61,
+    0.65,
+    0.76
+   ],
+   "words": [
+    "knife",
+    "blade"
+   ]
+  },
+  {
+   "name": "grip",
+   "box": [
+    0.38,
+    0.59,
+    0.52,
+    0.73
+   ],
+   "words": [
+    "wrist",
+    "grip"
+   ]
+  },
+  {
+   "name": "ram",
+   "box": [
+    0.77,
+    0.58,
+    1.0,
+    0.79
+   ],
+   "words": [
+    "ram"
+   ]
+  },
+  {
+   "name": "finger",
+   "box": [
+    0.2,
+    0.32,
+    0.34,
+    0.46
+   ],
+   "words": [
+    "finger",
+    "points"
+   ]
+  },
+  {
+   "name": "landscape",
+   "box": [
+    0.6,
+    0.12,
+    1.0,
+    0.47
+   ],
+   "words": [
+    "village",
+    "landscape"
+   ]
+  }
+ ],
+ "punch": "HIMSELF",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "The angel saving this boy was painted from the boy himself.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "boy",
+     "to": "isaac"
+    },
+    {
+     "on": "himself",
+     "to": "isaac"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "Everyone sees a miracle at the last second.",
+   "kind": "READING",
+   "source": 6,
+   "show": [
+    {
+     "on": "miracle",
+     "to": "grip"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "A knife is at his throat.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "knife",
+     "to": "knife"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "A ram waits to take his place.",
+   "kind": "FACT",
+   "source": 6,
+   "show": [
+    {
+     "on": "ram",
+     "to": "ram"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "And the angel's face turns away.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "angel's",
+     "to": "angel"
+    },
+    {
+     "on": "face",
+     "to": "angel"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "Caravaggio painted it for Maffeo Barberini, the future Pope Urban the Eighth.",
+   "kind": "FACT",
+   "source": 14,
+   "show": [
+    {
+     "on": "Pope",
+     "to": "abraham"
+    }
+   ]
+  },
+  {
+   "slot": "H5",
+   "text": "The boy was Cecco, a model he painted again and again.",
+   "kind": "FACT",
+   "source": 16,
+   "show": [
+    {
+     "on": "Cecco",
+     "to": "isaac"
+    }
+   ]
+  },
+  {
+   "slot": "H5",
+   "text": "So why does the angel look so familiar?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "angel",
+     "to": "angel"
+    }
+   ]
+  },
+  {
+   "slot": "H6",
+   "text": "The answer is under the paint.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "paint",
+     "to": "angel"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "X-rays show Cecco also posed for the angel.",
+   "kind": "FACT",
+   "source": 17,
+   "show": [
+    {
+     "on": "angel",
+     "to": "angel"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "Caravaggio then changed the profile and hair to hide it.",
+   "kind": "FACT",
+   "source": 17,
+   "show": [
+    {
+     "on": "hair",
+     "to": "angel"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "He isn't saved by a stranger.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "stranger",
+     "to": "angel"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "He's saved by himself.",
+   "kind": "FACT",
+   "source": 17,
+   "show": [
+    {
+     "on": "himself",
+     "to": "isaac"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So is this an angel from heaven, or the boy saving himself?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "heaven",
+     "to": "angel"
+    },
+    {
+     "on": "himself",
+     "to": "isaac"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Caravaggio": "kah-rah-vah-jo",
+  "Cecco": "chek-ko",
+  "Barberini": "bar-beh-ree-nee",
+  "Maffeo": "maf-feh-oh"
+ },
+ "meta": {
+  "title": "The angel has the face of the boy he saves",
+  "description": "Sacrifice of Isaac, painted by Caravaggio for Cardinal Maffeo Barberini, Uffizi Gallery, Florence. X-rays show the model Cecco Boneri posed for both Isaac and the angel. #history #art",
+  "tags": [
+   "Caravaggio",
+   "Sacrifice of Isaac",
+   "Uffizi",
+   "Cecco Boneri",
+   "Abraham",
+   "art history",
+   "Baroque"
+  ],
+  "question": "An angel from heaven, or the boy saving himself?"
+ },
+ "sources": [
+  {
+   "claim": "The painting depicts the moment when Abraham, in obedience to God's command, is about to sacrifice his son Isaac, who is saved by an angel offering Abraham a ram in Isaac's place.",
+   "url": "https://en.wikipedia.org/wiki/Sacrifice_of_Isaac_(Caravaggio)",
+   "note": "sentence H2"
+  },
+  {
+   "claim": "The painting depicts the moment when Abraham, in obedience to God's command, is about to sacrifice his son Isaac, who is saved by an angel offering Abraham a ram in Isaac's place.",
+   "url": "https://en.wikipedia.org/wiki/Sacrifice_of_Isaac_(Caravaggio)",
+   "note": "sentence H3"
+  },
+  {
+   "claim": "According to the early biographer Giovanni Pietro Bellori, Caravaggio painted a version of this subject for Cardinal Maffeo Barberini, the future Pope Urban VIII, and a series of payments totalling on",
+   "url": "https://en.wikipedia.org/wiki/Sacrifice_of_Isaac_(Caravaggio)",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "Isaac has been identified as Cecco Boneri, who appeared as Caravaggio's model in several other pictures.",
+   "url": "https://en.wikipedia.org/wiki/Sacrifice_of_Isaac_(Caravaggio)",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "Recent X-ray analysis showed that Caravaggio used Cecco also for the angel, and later modified the profile and the hair to hide the resemblance.",
+   "url": "https://en.wikipedia.org/wiki/Sacrifice_of_Isaac_(Caravaggio)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "Recent X-ray analysis showed that Caravaggio used Cecco also for the angel, and later modified the profile and the hair to hide the resemblance.",
+   "url": "https://en.wikipedia.org/wiki/Sacrifice_of_Isaac_(Caravaggio)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "Recent X-ray analysis showed that Caravaggio used Cecco also for the angel, and later modified the profile and the hair to hide the resemblance.",
+   "url": "https://en.wikipedia.org/wiki/Sacrifice_of_Isaac_(Caravaggio)",
+   "note": "sentence H8"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-20"
+}
