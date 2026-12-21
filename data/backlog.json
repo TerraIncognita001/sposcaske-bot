@@ -1025,6 +1025,55 @@
    "disqualified": null
   },
   {
+   "id": "la-tauromaquia-goya",
+   "kind": "artwork",
+   "wikipedia": "La Tauromaquia",
+   "person": "Francisco Goya",
+   "why": "from List of works by Francisco Goya",
+   "wikidata": "Q3213069",
+   "picture": "Goya_-_Temeridad_de_martincho_en_la_plaza_de_Zaragoza_(The_Daring_of_Martincho_in_the_Ring_at_Saragossa).jpg",
+   "picture_px": 3000,
+   "score": 9,
+   "scores": {
+    "G": 1,
+    "D": 2,
+    "F": 2,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The matador and bull are locked in intense eye contact, but neither looks directly out at the viewer.",
+    "D": "Two stark figures stand out against a minimalist, empty arena ground, perfectly readable on a small screen.",
+    "F": "At first glance it looks like a bold stunt, until you look down and see iron shackles chained around his ankles.",
+    "T": "Maximum tension captured the instant before impact, with no blood or gore yet visible.",
+    "Y": "The scenario immediately invites the viewer to imagine being sitting in that chair with bound feet.",
+    "S": "Based on recorded historical bullfighting stunts and Goya's documented print series depicting famous matadors."
+   },
+   "character": {
+    "figure": "a shackled matador on a chair",
+    "threat": "a charging bull seconds before impact",
+    "feeling": "chilling suspense",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "a brave matador waiting for a charging bull",
+    "detail": "the iron shackles bound around his ankles",
+    "readings": [
+     "a suicidal display of absolute fearlessness",
+     "a man condemned with nowhere left to run"
+    ],
+    "question": "So would you sit completely still if your feet were chained?",
+    "punch": [
+     "BOUND",
+     "TRAPPED",
+     "STILL"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
    "id": "lady-jane-grey-delaroche",
    "kind": "artwork",
    "wikipedia": "The Execution of Lady Jane Grey",
@@ -2392,6 +2441,55 @@
      "UNHOLY",
      "REJECTED",
      "WITNESS"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "conversion-on-the-way-to-damascus-caravaggio",
+   "kind": "artwork",
+   "wikipedia": "Conversion on the Way to Damascus",
+   "person": "Caravaggio",
+   "why": "from List of works by Caravaggio",
+   "wikidata": "Q2273517",
+   "picture": "Conversion_on_the_Way_to_Damascus-Caravaggio_(c.1600-1).jpg",
+   "picture_px": 6711,
+   "score": 8,
+   "scores": {
+    "G": 0,
+    "D": 2,
+    "F": 2,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The main figures are looking at the ground or the horse, not the viewer.",
+    "D": "Strong contrast with the horse and fallen figure against a dark, empty void.",
+    "F": "The flip is the realization that the horse is the true protagonist and is missing the divine light present in the first version.",
+    "T": "The horse is stepping inches from a man, creating a moment of pure animal stillness.",
+    "Y": "A direct question about why the divine element is entirely invisible works well.",
+    "S": "The rejection of the first version by the patron provides a compelling historical hook."
+   },
+   "character": {
+    "figure": "A fallen soldier, a horse",
+    "threat": "being crushed by a horse",
+    "feeling": "divine silence",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "A man lies on the ground as a horse stands above.",
+    "detail": "the horse's hoof hovering just above the fallen man's body",
+    "readings": [
+     "the moment of a man's spiritual awakening",
+     "an accidental death in a dark stable"
+    ],
+    "question": "So, is this a miracle, or just a man about to be trampled?",
+    "punch": [
+     "DANGER",
+     "SILENCE",
+     "DIVINE"
     ],
     "form": "scene"
    },
@@ -5627,6 +5725,41 @@
    "disqualified": null
   },
   {
+   "id": "the-death-of-saint-jerome-botticelli",
+   "kind": "artwork",
+   "wikipedia": "Sandro Botticelli",
+   "person": "Sandro Botticelli",
+   "why": "The aged saint is alone with his book; his expression suggests he is witnessing a divine vision that is actually a harbinger of death.",
+   "wikidata": "Q5669",
+   "picture": "Sandro_Botticelli_083.jpg",
+   "picture_px": 2072,
+   "score": 3,
+   "scores": {
+    "G": 2,
+    "D": 1,
+    "F": 0,
+    "T": 0,
+    "Y": 0,
+    "S": 0
+   },
+   "reasons": {
+    "G": "The subject turns his head and fixes his gaze directly on the viewer.",
+    "D": "The crop isolates one main figure, but it is set in daylight with parts of another figure cut off at the edge.",
+    "F": "There is no hidden anomaly, uncanny detail, or contradiction to be found.",
+    "T": "Nothing is at stake; the scene holds zero threat, danger, or uncanny tension.",
+    "Y": "Without any tension or mystery, the viewer remains an outside observer.",
+    "S": "The facts provide only standard biographical details with no dramatic story or payoff."
+   },
+   "character": {
+    "figure": "young Sandro Botticelli",
+    "threat": "no stakes or threat present",
+    "feeling": "indifference",
+    "theme": "other"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
    "id": "the-entombment-of-christ-caravaggio",
    "kind": "artwork",
    "wikipedia": "The Entombment of Christ (Caravaggio)",
@@ -6624,6 +6757,71 @@
    },
    "angle": null,
    "disqualified": "The candidate is a standard, neutral portrait of an artist with no dark or compelling narrative element to analyze for a 'not what it seems' format."
+  },
+  {
+   "id": "crucifixion-of-saint-peter-caravaggio",
+   "kind": "artwork",
+   "wikipedia": "Crucifixion of Saint Peter (Caravaggio)",
+   "person": "Caravaggio",
+   "why": "from List of works by Caravaggio",
+   "wikidata": "Q685916",
+   "picture": "Crucifixion_of_Saint_Peter-Caravaggio_(c.1600).jpg",
+   "picture_px": 8180,
+   "score": 0,
+   "scores": {
+    "G": 2,
+    "D": 1,
+    "F": 0,
+    "T": 0,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Saint Peter looks directly out of the frame at the viewer.",
+    "D": "Multiple figures are depicted in a relatively complex, active scene.",
+    "F": "There is no hidden contradiction that flips the scene; it is a straightforward depiction of a martyrdom.",
+    "T": "The painting shows a violent, active struggle of a crucifixion, which is visually graphic and violates the 'threat without violence' criteria.",
+    "Y": "The provided facts are historical, and the painting is a well-known narrative piece rather than a psychological riddle directed at the viewer.",
+    "S": "The painting depicts a specific, well-documented historical and religious event regarding the martyrdom of Saint Peter."
+   },
+   "character": {
+    "figure": "Saint Peter and executioners",
+    "threat": "impending painful death",
+    "feeling": "anguish",
+    "theme": "holy or feared"
+   },
+   "angle": null,
+   "disqualified": "The painting depicts a violent martyrdom (a crucifixion), which falls under the restriction of showing gore/violence."
+  },
+  {
+   "id": "la-maja-desnuda-goya",
+   "kind": "artwork",
+   "wikipedia": "La maja desnuda",
+   "person": "Francisco Goya",
+   "why": "from List of works by Francisco Goya",
+   "wikidata": "Q152867",
+   "picture": "Goya_Maja_naga2.jpg",
+   "picture_px": 4724,
+   "score": 0,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 0,
+    "T": 0,
+    "Y": 0,
+    "S": 0
+   },
+   "reasons": {
+    "G": "Disqualified due to full-frontal nudity.",
+    "D": "Disqualified due to full-frontal nudity.",
+    "F": "Disqualified due to full-frontal nudity.",
+    "T": "Disqualified due to full-frontal nudity.",
+    "Y": "Disqualified due to full-frontal nudity.",
+    "S": "Disqualified due to full-frontal nudity."
+   },
+   "character": null,
+   "angle": null,
+   "disqualified": "The painting consists of a full-frontal naked body, which would be restricted or banned by short-video platforms for explicit nudity."
   }
  ],
  "rejected": [
@@ -6921,6 +7119,26 @@
    "wikipedia": "Saint Sebastian (Andrea Mantegna)",
    "why": "the picture is only 616 px wide",
    "on": "2026-12-20"
+  },
+  {
+   "wikipedia": "Self-Portrait (Rembrandt, 1669)",
+   "why": "the picture is only 590 px wide",
+   "on": "2026-12-21"
+  },
+  {
+   "wikipedia": "The Absolution of Saint Peter",
+   "why": "the picture is only 1295 px wide",
+   "on": "2026-12-21"
+  },
+  {
+   "wikipedia": "St. John the Baptist in the Wilderness (Caravaggio)",
+   "why": "Wikipedia: 60 fact sentences, picture None",
+   "on": "2026-12-21"
+  },
+  {
+   "wikipedia": "Lists of paintings",
+   "why": "Wikipedia: 1 fact sentences, picture Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+   "on": "2026-12-21"
   }
  ]
 }
