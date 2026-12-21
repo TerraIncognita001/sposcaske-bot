@@ -1,0 +1,365 @@
+{
+ "id": "madonna-and-child-with-saint-anne-caravaggio",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "After eight days ___, this painting was ___.",
+ "closer": "either_or",
+ "detail": "anne",
+ "home": "anne",
+ "subject": {
+  "title": "Madonna and Child with Saint Anne",
+  "creator": "Caravaggio",
+  "year": null,
+  "wikidata": "Q2715302"
+ },
+ "lead": {
+  "commons": "Madonna_and_Child_with_St._Anne-Caravaggio_(c._1605-6).jpg",
+  "width_px": 3840,
+  "aspect": 0.7253,
+  "px": 10007,
+  "license": "Public domain",
+  "credit": "Madonna and Child with St. Anne-Caravaggio (c. 1605-6) — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Caravaggio",
+  "credit": "Portrait of Caravaggio — Wikimedia Commons",
+  "license": "Public domain",
+  "commons": "Bild-Ottavio Leoni, Caravaggio.jpg"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "anne",
+   "box": [
+    0.57,
+    0.18,
+    0.79,
+    0.36
+   ],
+   "words": [
+    "anne",
+    "face",
+    "wrinkled"
+   ]
+  },
+  {
+   "name": "mary",
+   "box": [
+    0.38,
+    0.3,
+    0.56,
+    0.44
+   ],
+   "words": [
+    "mary",
+    "lena"
+   ]
+  },
+  {
+   "name": "child",
+   "box": [
+    0.19,
+    0.48,
+    0.61,
+    0.71
+   ],
+   "words": [
+    "boy",
+    "child",
+    "naked"
+   ]
+  },
+  {
+   "name": "serpent",
+   "box": [
+    0.4,
+    0.8,
+    0.77,
+    0.99
+   ],
+   "words": [
+    "serpent",
+    "snake",
+    "step"
+   ]
+  },
+  {
+   "name": "hands",
+   "box": [
+    0.66,
+    0.51,
+    0.84,
+    0.61
+   ],
+   "words": [
+    "hands"
+   ]
+  },
+  {
+   "name": "group",
+   "box": [
+    0.1,
+    0.18,
+    0.95,
+    0.75
+   ],
+   "words": [
+    "family",
+    "altarpiece"
+   ]
+  }
+ ],
+ "punch": "REJECTED",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "After eight days on the altar, this painting was rejected.",
+   "kind": "HOOK",
+   "source": 10,
+   "show": [
+    {
+     "on": "altar",
+     "to": "anne"
+    },
+    {
+     "on": "rejected",
+     "to": "anne"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "Everyone sees a holy family crushing evil.",
+   "kind": "READING",
+   "source": 33,
+   "show": [
+    {
+     "on": "family",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "Mary and her son step on a serpent.",
+   "kind": "FACT",
+   "source": 33,
+   "show": [
+    {
+     "on": "serpent",
+     "to": "serpent"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "The boy is fully naked.",
+   "kind": "FACT",
+   "source": 37,
+   "show": [
+    {
+     "on": "boy",
+     "to": "child"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "Saint Anne just watches, wrinkled and old.",
+   "kind": "FACT",
+   "source": 38,
+   "show": [
+    {
+     "on": "Anne",
+     "to": "anne"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "Caravaggio painted it in under four months for the Papal Grooms.",
+   "kind": "FACT",
+   "source": 8
+  },
+  {
+   "slot": "H5",
+   "text": "They paid him twenty-five scudi for it.",
+   "kind": "FACT",
+   "source": 9,
+   "show": [
+    {
+     "on": "scudi",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "H5",
+   "text": "Why would a church throw out its own altarpiece?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "altarpiece",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "H6",
+   "text": "The answer is in the faces.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "faces",
+     "to": "mary"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "Saint Anne looks like an ordinary old woman, not a saint.",
+   "kind": "FACT",
+   "source": 20,
+   "show": [
+    {
+     "on": "woman",
+     "to": "anne"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "Mary was posed by Lena, the painter's lover.",
+   "kind": "FACT",
+   "source": 12,
+   "show": [
+    {
+     "on": "Lena",
+     "to": "mary"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "It isn't a holy picture to them.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "picture",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "It's a scandal.",
+   "kind": "READING",
+   "source": 3,
+   "show": [
+    {
+     "on": "scandal",
+     "to": "mary"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So is she a saint watching, or just an old woman in the dark?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "dark",
+     "to": "anne"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Caravaggio": "kah-rah-vah-jo",
+  "scudi": "skoo-dee",
+  "Lena": "leh-nah"
+ },
+ "meta": {
+  "title": "This altarpiece came down after eight days",
+  "description": "Madonna and Child with Saint Anne (Madonna dei Palafrenieri), painted by Caravaggio in 1605 and 1606, Galleria Borghese, Rome. It was removed from its altar after days, perhaps for its ordinary Saint Anne or its model Lena. #history #art",
+  "tags": [
+   "Caravaggio",
+   "Madonna dei Palafrenieri",
+   "Saint Anne",
+   "Galleria Borghese",
+   "Lena Antonietti",
+   "art history",
+   "Baroque"
+  ],
+  "question": "A saint watching, or an old woman in the dark?"
+ },
+ "sources": [
+  {
+   "claim": "The altarpiece was placed in the new basilica on April 8 and was removed again on April 16, to the Palafrenieri's Church of St.",
+   "url": "https://en.wikipedia.org/wiki/Madonna_and_Child_with_Saint_Anne_(Dei_Palafrenieri)",
+   "note": "sentence H1"
+  },
+  {
+   "claim": "It depicts the Virgin Mary who, with the aid of her son, whom she holds, tramples and crushes a serpent, the emblem of evil or original sin.",
+   "url": "https://en.wikipedia.org/wiki/Madonna_and_Child_with_Saint_Anne_(Dei_Palafrenieri)",
+   "note": "sentence H2"
+  },
+  {
+   "claim": "It depicts the Virgin Mary who, with the aid of her son, whom she holds, tramples and crushes a serpent, the emblem of evil or original sin.",
+   "url": "https://en.wikipedia.org/wiki/Madonna_and_Child_with_Saint_Anne_(Dei_Palafrenieri)",
+   "note": "sentence H3"
+  },
+  {
+   "claim": "Both Mary and Jesus are barefoot, and Jesus is a fully naked uncircumcised child.",
+   "url": "https://en.wikipedia.org/wiki/Madonna_and_Child_with_Saint_Anne_(Dei_Palafrenieri)",
+   "note": "sentence H3"
+  },
+  {
+   "claim": "Saint Anne Saint Anne, whom the painting is intended to honor, is a wrinkled old grandmother, who witnesses the event.",
+   "url": "https://en.wikipedia.org/wiki/Madonna_and_Child_with_Saint_Anne_(Dei_Palafrenieri)",
+   "note": "sentence H3"
+  },
+  {
+   "claim": "He worked on the piece and completed it in under four months.",
+   "url": "https://en.wikipedia.org/wiki/Madonna_and_Child_with_Saint_Anne_(Dei_Palafrenieri)",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "It is unknown as to why the Confraternity picked Caravaggio to do the altarpiece; it is known that he was paid 25 scudi for the painting, according to a document found by scholar Luigi Spezzaferro, da",
+   "url": "https://en.wikipedia.org/wiki/Madonna_and_Child_with_Saint_Anne_(Dei_Palafrenieri)",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "Caravaggio depicted her as if she were just an ordinary older woman standing next to Mary and Christ.",
+   "url": "https://en.wikipedia.org/wiki/Madonna_and_Child_with_Saint_Anne_(Dei_Palafrenieri)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "Model The model that Caravaggio used to depict as the Virgin Mary was named Maddalena Antonietti, also known as Lena.",
+   "url": "https://en.wikipedia.org/wiki/Madonna_and_Child_with_Saint_Anne_(Dei_Palafrenieri)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "The painting was briefly exhibited in the parish church for the Vatican, Sant'Anna dei Palafrenieri, before its removal, due to its unorthodox portrayal of the Virgin Mary.",
+   "url": "https://en.wikipedia.org/wiki/Madonna_and_Child_with_Saint_Anne_(Dei_Palafrenieri)",
+   "note": "sentence H8"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-21"
+}

@@ -1,0 +1,97 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "anne",
+   "box": [
+    0.57,
+    0.18,
+    0.79,
+    0.36
+   ],
+   "words": [
+    "Anne",
+    "face",
+    "wrinkled"
+   ]
+  },
+  {
+   "name": "mary",
+   "box": [
+    0.38,
+    0.3,
+    0.56,
+    0.44
+   ],
+   "words": [
+    "Mary",
+    "Lena"
+   ]
+  },
+  {
+   "name": "child",
+   "box": [
+    0.19,
+    0.48,
+    0.61,
+    0.71
+   ],
+   "words": [
+    "boy",
+    "child",
+    "naked"
+   ]
+  },
+  {
+   "name": "serpent",
+   "box": [
+    0.4,
+    0.8,
+    0.77,
+    0.99
+   ],
+   "words": [
+    "serpent",
+    "snake",
+    "step"
+   ]
+  },
+  {
+   "name": "hands",
+   "box": [
+    0.66,
+    0.51,
+    0.84,
+    0.61
+   ],
+   "words": [
+    "hands"
+   ]
+  },
+  {
+   "name": "group",
+   "box": [
+    0.1,
+    0.18,
+    0.95,
+    0.75
+   ],
+   "words": [
+    "family",
+    "altarpiece"
+   ]
+  }
+ ],
+ "summary": "Against a dark ground the Virgin in red, with a thin halo, bends to hold her naked child, who steps with her on a writhing serpent; at right the old Saint Anne in a turban and grey-blue robe stands with folded hands and watches."
+}
