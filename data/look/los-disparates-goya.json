@@ -1,0 +1,93 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "man",
+   "box": [
+    0.19,
+    0.29,
+    0.48,
+    0.56
+   ],
+   "words": [
+    "man",
+    "face"
+   ]
+  },
+  {
+   "name": "wings",
+   "box": [
+    0.04,
+    0.06,
+    0.8,
+    0.68
+   ],
+   "words": [
+    "wings",
+    "bat"
+   ]
+  },
+  {
+   "name": "canopy",
+   "box": [
+    0.54,
+    0.4,
+    0.96,
+    0.69
+   ],
+   "words": [
+    "canopy",
+    "another"
+   ]
+  },
+  {
+   "name": "cords",
+   "box": [
+    0.62,
+    0.5,
+    0.84,
+    0.7
+   ],
+   "words": [
+    "cords",
+    "straps"
+   ]
+  },
+  {
+   "name": "lower",
+   "box": [
+    0.29,
+    0.66,
+    0.67,
+    0.83
+   ],
+   "words": [
+    "third"
+   ]
+  },
+  {
+   "name": "small",
+   "box": [
+    0.06,
+    0.64,
+    0.26,
+    0.75
+   ],
+   "words": [
+    "distance"
+   ]
+  }
+ ],
+ "summary": "An etching of men flying through a black night sky on homemade wings: in the centre a man grips two huge bat-like wings strapped to his body, at right another hangs under a wide feathered canopy tied by cords, below and at left two more fly with outspread wings."
+}

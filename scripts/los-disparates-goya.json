@@ -1,0 +1,329 @@
+{
+ "id": "los-disparates-goya",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "These men fly on ___, and the print stayed ___.",
+ "closer": "either_or",
+ "detail": "cords",
+ "home": "man",
+ "subject": {
+  "title": "Los disparates",
+  "creator": "Francisco Goya",
+  "year": 1864,
+  "wikidata": "Q4809372"
+ },
+ "lead": {
+  "commons": "Prado_-_Los_Disparates_(1864)_-_No._13_-_Modo_de_volar.jpg",
+  "width_px": 3840,
+  "aspect": 1.4264,
+  "px": 2952,
+  "license": "Public domain",
+  "credit": "Prado - Los Disparates (1864) - No. 13 - Modo de volar — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Francisco Goya",
+  "credit": "Portrait of Francisco Goya — Wikimedia Commons",
+  "license": "Public domain",
+  "commons": "Vicente López Portaña - el pintor Francisco de Goya.jpg"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "man",
+   "box": [
+    0.19,
+    0.29,
+    0.48,
+    0.56
+   ],
+   "words": [
+    "man",
+    "face"
+   ]
+  },
+  {
+   "name": "wings",
+   "box": [
+    0.04,
+    0.06,
+    0.8,
+    0.68
+   ],
+   "words": [
+    "wings",
+    "bat"
+   ]
+  },
+  {
+   "name": "canopy",
+   "box": [
+    0.54,
+    0.4,
+    0.96,
+    0.69
+   ],
+   "words": [
+    "canopy",
+    "another"
+   ]
+  },
+  {
+   "name": "cords",
+   "box": [
+    0.62,
+    0.5,
+    0.84,
+    0.7
+   ],
+   "words": [
+    "cords",
+    "straps"
+   ]
+  },
+  {
+   "name": "lower",
+   "box": [
+    0.29,
+    0.66,
+    0.67,
+    0.83
+   ],
+   "words": [
+    "third"
+   ]
+  },
+  {
+   "name": "small",
+   "box": [
+    0.06,
+    0.64,
+    0.26,
+    0.75
+   ],
+   "words": [
+    "distance"
+   ]
+  }
+ ],
+ "punch": "HIDDEN",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "These men fly on homemade wings, and the print stayed hidden.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "men",
+     "to": "man"
+    },
+    {
+     "on": "hidden",
+     "to": "man"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "Everyone sees a dream of humans conquering the sky.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "sky",
+     "to": "wings"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "One man grips two huge bat wings.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "wings",
+     "to": "wings"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "Another hangs beneath a wide canopy.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "canopy",
+     "to": "canopy"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "Cords tie the wings to their bodies.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "cords",
+     "to": "cords"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "Francisco Goya etched it late in life, in his house outside Madrid.",
+   "kind": "FACT",
+   "source": 2
+  },
+  {
+   "slot": "H5",
+   "text": "He never published it, because of the Inquisition.",
+   "kind": "FACT",
+   "source": 4,
+   "show": [
+    {
+     "on": "Inquisition",
+     "to": "man"
+    }
+   ]
+  },
+  {
+   "slot": "H5",
+   "text": "Why would a print of flying men be dangerous?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "men",
+     "to": "lower"
+    }
+   ]
+  },
+  {
+   "slot": "H6",
+   "text": "The answer is in the series.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "series",
+     "to": "small"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "Almost every print in it mocks power and authority.",
+   "kind": "FACT",
+   "source": 45,
+   "show": [
+    {
+     "on": "power",
+     "to": "man"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "It only appeared in 1864, long after his death.",
+   "kind": "FACT",
+   "source": 5,
+   "show": [
+    {
+     "on": "death",
+     "to": "wings"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "It isn't a dream of flight.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "H8",
+   "text": "It's an escape no one could print.",
+   "kind": "READING",
+   "source": 4,
+   "show": [
+    {
+     "on": "escape",
+     "to": "canopy"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So are they free, or about to fall?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "fall",
+     "to": "cords"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Goya": "goy-ah",
+  "disparates": "dees-pah-rah-tes"
+ },
+ "meta": {
+  "title": "Men fly on homemade wings in a hidden print",
+  "description": "A Way of Flying, from Los disparates, the last great series of prints by Francisco Goya. It stayed unpublished in his lifetime and first appeared in 1864. #history #art",
+  "tags": [
+   "Francisco Goya",
+   "Los disparates",
+   "A Way of Flying",
+   "etching",
+   "Inquisition",
+   "art history",
+   "Romanticism"
+  ],
+  "question": "Free in the sky, or about to fall?"
+ },
+ "sources": [
+  {
+   "claim": "Goya created the series while he lived in his house near Manzanares (Quinta del Sordo), on the walls of which he painted the famous Black Paintings.",
+   "url": "https://en.wikipedia.org/wiki/Los_disparates",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "During Goya's lifetime, the series was not published because of the oppressive political climate and the Inquisition.",
+   "url": "https://en.wikipedia.org/wiki/Los_disparates",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "Almost all of the works in Los disparates show how the representation of power is overthrown, humiliated, ignored, or ridiculed.",
+   "url": "https://en.wikipedia.org/wiki/Los_disparates",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "The disparates series was first made public by the Royal Academy of Fine Arts of San Fernando in 1864 under the title Proverbios (Proverbs).",
+   "url": "https://en.wikipedia.org/wiki/Los_disparates",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "During Goya's lifetime, the series was not published because of the oppressive political climate and the Inquisition.",
+   "url": "https://en.wikipedia.org/wiki/Los_disparates",
+   "note": "sentence H8"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-21"
+}
