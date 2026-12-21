@@ -1,0 +1,121 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.36,
+    0.19,
+    0.58,
+    0.37
+   ],
+   "words": [
+    "face",
+    "eyes"
+   ]
+  },
+  {
+   "name": "wreath",
+   "box": [
+    0.25,
+    0.02,
+    0.72,
+    0.29
+   ],
+   "words": [
+    "grapes",
+    "leaves",
+    "hair"
+   ]
+  },
+  {
+   "name": "glass",
+   "box": [
+    0.6,
+    0.52,
+    0.84,
+    0.74
+   ],
+   "words": [
+    "glass",
+    "wine",
+    "goblet"
+   ]
+  },
+  {
+   "name": "hand",
+   "box": [
+    0.67,
+    0.63,
+    0.83,
+    0.76
+   ],
+   "words": [
+    "hand",
+    "left"
+   ]
+  },
+  {
+   "name": "fruit",
+   "box": [
+    0.27,
+    0.73,
+    0.89,
+    0.96
+   ],
+   "words": [
+    "fruit",
+    "bowl"
+   ]
+  },
+  {
+   "name": "apple",
+   "box": [
+    0.48,
+    0.76,
+    0.62,
+    0.86
+   ],
+   "words": [
+    "apple"
+   ]
+  },
+  {
+   "name": "ribbon",
+   "box": [
+    0.45,
+    0.58,
+    0.63,
+    0.76
+   ],
+   "words": [
+    "ribbon",
+    "robe"
+   ]
+  },
+  {
+   "name": "upper",
+   "box": [
+    0.15,
+    0.12,
+    0.9,
+    0.76
+   ],
+   "words": [
+    "figure"
+   ]
+  }
+ ],
+ "summary": "A young man crowned with vine leaves and grapes reclines, his white robe slipping off one shoulder, fingering a black ribbon with one hand and holding out a shallow glass of red wine with the other; a bowl of fruit with a bruised apple and a burst pomegranate sits on the table, and a carafe of wine at left."
+}

@@ -1,0 +1,394 @@
+{
+ "id": "bacchus-caravaggio",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "He is ___, and ___.",
+ "closer": "either_or",
+ "detail": "hand",
+ "home": "face",
+ "subject": {
+  "title": "Bacchus",
+  "creator": "Caravaggio",
+  "year": 1596,
+  "wikidata": "Q2011510"
+ },
+ "lead": {
+  "commons": "Bacchus_by_Caravaggio_1.jpg",
+  "width_px": 3840,
+  "aspect": 0.8575,
+  "px": 5700,
+  "license": "Public domain",
+  "credit": "Bacchus by Caravaggio 1 — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Caravaggio",
+  "credit": "Portrait of Caravaggio — Wikimedia Commons",
+  "license": "Public domain",
+  "commons": "Bild-Ottavio Leoni, Caravaggio.jpg"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.36,
+    0.19,
+    0.58,
+    0.37
+   ],
+   "words": [
+    "face",
+    "eyes"
+   ]
+  },
+  {
+   "name": "wreath",
+   "box": [
+    0.25,
+    0.02,
+    0.72,
+    0.29
+   ],
+   "words": [
+    "grapes",
+    "leaves",
+    "hair"
+   ]
+  },
+  {
+   "name": "glass",
+   "box": [
+    0.6,
+    0.52,
+    0.84,
+    0.74
+   ],
+   "words": [
+    "glass",
+    "wine",
+    "goblet"
+   ]
+  },
+  {
+   "name": "hand",
+   "box": [
+    0.67,
+    0.63,
+    0.83,
+    0.76
+   ],
+   "words": [
+    "hand",
+    "left"
+   ]
+  },
+  {
+   "name": "fruit",
+   "box": [
+    0.27,
+    0.73,
+    0.89,
+    0.96
+   ],
+   "words": [
+    "fruit",
+    "bowl"
+   ]
+  },
+  {
+   "name": "apple",
+   "box": [
+    0.48,
+    0.76,
+    0.62,
+    0.86
+   ],
+   "words": [
+    "apple"
+   ]
+  },
+  {
+   "name": "ribbon",
+   "box": [
+    0.45,
+    0.58,
+    0.63,
+    0.76
+   ],
+   "words": [
+    "ribbon",
+    "robe"
+   ]
+  },
+  {
+   "name": "upper",
+   "box": [
+    0.15,
+    0.12,
+    0.9,
+    0.76
+   ],
+   "words": [
+    "figure"
+   ]
+  }
+ ],
+ "punch": "MIRROR",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "He is offering you wine, and his hand points to a mirror.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "wine",
+     "to": "glass"
+    },
+    {
+     "on": "hand",
+     "to": "hand"
+    },
+    {
+     "on": "mirror",
+     "to": "upper"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is Bacchus, painted by Caravaggio around 1596.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see the young god of wine inviting you to drink.",
+   "kind": "READING",
+   "source": 4,
+   "show": [
+    {
+     "on": "god",
+     "to": "face"
+    },
+    {
+     "on": "drink",
+     "to": "glass"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "His robe slips as he holds out the glass.",
+   "kind": "FACT",
+   "source": 32,
+   "show": [
+    {
+     "on": "robe",
+     "to": "ribbon"
+    },
+    {
+     "on": "glass",
+     "to": "glass"
+    }
+   ]
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "Grapes crown his hair, and a bowl of fruit sits before him.",
+   "kind": "FACT",
+   "source": 2,
+   "show": [
+    {
+     "on": "grapes",
+     "to": "wreath"
+    },
+    {
+     "on": "bowl",
+     "to": "fruit"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at his hand.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "hand",
+     "to": "hand"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "He holds the wine in his left hand.",
+   "kind": "FACT",
+   "source": 36,
+   "show": [
+    {
+     "on": "left",
+     "to": "hand"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to his rival Giovanni Baglione, Caravaggio painted himself here, using a mirror.",
+   "kind": "FACT",
+   "source": 40,
+   "show": [
+    {
+     "on": "himself",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "That awkward left hand is why many think he worked from a mirror.",
+   "kind": "FACT",
+   "source": 37,
+   "show": [
+    {
+     "on": "hand",
+     "to": "hand"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "Others believe the model was his pupil Mario Minniti.",
+   "kind": "FACT",
+   "source": 29,
+   "show": [
+    {
+     "on": "model",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "This isn't just a god of wine.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "wine",
+     "to": "glass"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "It's likely the painter, looking at himself.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "painter",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So is this a young god, or Caravaggio in a mirror?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "god",
+     "to": "face"
+    },
+    {
+     "on": "mirror",
+     "to": "face"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Caravaggio": "kah-rah-vah-jo",
+  "Baglione": "bal-yoh-neh",
+  "Minniti": "min-nee-tee",
+  "Bacchus": "bak-us"
+ },
+ "meta": {
+  "title": "Why the wine god holds his glass left-handed",
+  "description": "Bacchus, painted by Caravaggio around 1596, Uffizi Gallery, Florence. His rival Giovanni Baglione claimed it was a self-portrait made with a mirror. #history #art",
+  "tags": [
+   "Caravaggio",
+   "Bacchus",
+   "Uffizi",
+   "Giovanni Baglione",
+   "Mario Minniti",
+   "art history",
+   "Baroque"
+  ],
+  "question": "A young god, or Caravaggio in a mirror?"
+ },
+ "sources": [
+  {
+   "claim": "Bacchus (c. 1596) is an oil painting by Italian Baroque master Michelangelo Merisi da Caravaggio (1571–1610) commissioned by Cardinal Francesco Maria del Monte.",
+   "url": "https://en.wikipedia.org/wiki/Bacchus_(Caravaggio)",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "He holds out a shallow goblet of the same wine, inviting the viewer to join him.",
+   "url": "https://en.wikipedia.org/wiki/Bacchus_(Caravaggio)",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "Especially in Bacchus, the lounging model is inviting the viewer into the scene with a glass of wine and a basket of ripe fruits while his robe slips off.",
+   "url": "https://en.wikipedia.org/wiki/Bacchus_(Caravaggio)",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "The painting shows a youthful Bacchus reclining in classical fashion with grapes and vine leaves in his hair, fingering the drawstring of his loosely draped robe.",
+   "url": "https://en.wikipedia.org/wiki/Bacchus_(Caravaggio)",
+   "note": "sentence T4"
+  },
+  {
+   "claim": "Bacchus is offering of the wine with his left hand, despite the obvious effort this is causing the model.",
+   "url": "https://en.wikipedia.org/wiki/Bacchus_(Caravaggio)",
+   "note": "sentence T6"
+  },
+  {
+   "claim": "He argues that Caravaggio positioned a mirror in front of himself while he painted the scene.",
+   "url": "https://en.wikipedia.org/wiki/Bacchus_(Caravaggio)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "This has led to speculation that Caravaggio used a mirror to assist himself while working from life, doing away with the need for drawing.",
+   "url": "https://en.wikipedia.org/wiki/Bacchus_(Caravaggio)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "Model The model for Bacchus might have actually been Caravaggio's pupil, Mario Minniti, whom he had used as a model in The Musicians, Boy with a Basket of Fruit, The Fortune Teller, Lute Player, and T",
+   "url": "https://en.wikipedia.org/wiki/Bacchus_(Caravaggio)",
+   "note": "sentence T7"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-21"
+}
