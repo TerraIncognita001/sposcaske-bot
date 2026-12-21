@@ -1,0 +1,134 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "artist",
+   "box": [
+    0.05,
+    0.05,
+    0.26,
+    0.26
+   ],
+   "words": [
+    "beret",
+    "sleeves"
+   ]
+  },
+  {
+   "name": "procuress",
+   "box": [
+    0.3,
+    0.1,
+    0.46,
+    0.27
+   ],
+   "words": [
+    "procuress",
+    "black"
+   ]
+  },
+  {
+   "name": "girl",
+   "box": [
+    0.6,
+    0.15,
+    0.8,
+    0.32
+   ],
+   "words": [
+    "girl",
+    "young"
+   ]
+  },
+  {
+   "name": "soldier",
+   "box": [
+    0.4,
+    0.0,
+    0.88,
+    0.42
+   ],
+   "words": [
+    "soldier",
+    "red"
+   ]
+  },
+  {
+   "name": "coin",
+   "box": [
+    0.41,
+    0.38,
+    0.54,
+    0.52
+   ],
+   "words": [
+    "coin",
+    "hand"
+   ]
+  },
+  {
+   "name": "jug",
+   "box": [
+    0.77,
+    0.31,
+    0.95,
+    0.5
+   ],
+   "words": [
+    "jug",
+    "glass",
+    "wine"
+   ]
+  },
+  {
+   "name": "cittern",
+   "box": [
+    0.29,
+    0.36,
+    0.4,
+    0.52
+   ],
+   "words": [
+    "cittern"
+   ]
+  },
+  {
+   "name": "rug",
+   "box": [
+    0.42,
+    0.52,
+    1.0,
+    0.95
+   ],
+   "words": [
+    "rug",
+    "carpet"
+   ]
+  },
+  {
+   "name": "group",
+   "box": [
+    0.0,
+    0.0,
+    0.9,
+    0.52
+   ],
+   "words": [
+    "company",
+    "scene"
+   ]
+  }
+ ],
+ "summary": "Four figures behind a table covered with a patterned rug: at left a grinning man in a black beret and slashed sleeves raises a glass and holds a cittern, beside him an old woman in black hood leers, a soldier in a red coat and feathered hat leans over a young woman in yellow, his hand on her breast, dropping a coin into her palm; a blue-and-white jug and a wine glass at right."
+}

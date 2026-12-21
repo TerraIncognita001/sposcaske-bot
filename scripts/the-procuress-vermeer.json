@@ -1,0 +1,405 @@
+{
+ "id": "the-procuress-vermeer",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "This man ___ may be ___.",
+ "closer": "either_or",
+ "detail": "artist",
+ "home": "artist",
+ "subject": {
+  "title": "The Procuress",
+  "creator": "Johannes Vermeer",
+  "year": 1656,
+  "wikidata": "Q63692"
+ },
+ "lead": {
+  "commons": "Johannes_Vermeer_-_The_Procuress_-_Google_Art_Project.jpg",
+  "width_px": 3840,
+  "aspect": 0.8951,
+  "px": 3829,
+  "license": "Public domain",
+  "credit": "Johannes Vermeer - The Procuress - Google Art Project — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Johannes Vermeer",
+  "credit": "Portrait of Johannes Vermeer — Wikimedia Commons",
+  "license": "Public domain",
+  "commons": "Cropped version of Jan Vermeer van Delft 002.jpg"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "artist",
+   "box": [
+    0.05,
+    0.05,
+    0.26,
+    0.26
+   ],
+   "words": [
+    "beret",
+    "sleeves"
+   ]
+  },
+  {
+   "name": "procuress",
+   "box": [
+    0.3,
+    0.1,
+    0.46,
+    0.27
+   ],
+   "words": [
+    "procuress",
+    "black"
+   ]
+  },
+  {
+   "name": "girl",
+   "box": [
+    0.6,
+    0.15,
+    0.8,
+    0.32
+   ],
+   "words": [
+    "girl",
+    "young"
+   ]
+  },
+  {
+   "name": "soldier",
+   "box": [
+    0.4,
+    0.0,
+    0.88,
+    0.42
+   ],
+   "words": [
+    "soldier",
+    "red"
+   ]
+  },
+  {
+   "name": "coin",
+   "box": [
+    0.41,
+    0.38,
+    0.54,
+    0.52
+   ],
+   "words": [
+    "coin",
+    "hand"
+   ]
+  },
+  {
+   "name": "jug",
+   "box": [
+    0.77,
+    0.31,
+    0.95,
+    0.5
+   ],
+   "words": [
+    "jug",
+    "glass",
+    "wine"
+   ]
+  },
+  {
+   "name": "cittern",
+   "box": [
+    0.29,
+    0.36,
+    0.4,
+    0.52
+   ],
+   "words": [
+    "cittern"
+   ]
+  },
+  {
+   "name": "rug",
+   "box": [
+    0.42,
+    0.52,
+    1.0,
+    0.95
+   ],
+   "words": [
+    "rug",
+    "carpet"
+   ]
+  },
+  {
+   "name": "group",
+   "box": [
+    0.0,
+    0.0,
+    0.9,
+    0.52
+   ],
+   "words": [
+    "company",
+    "scene"
+   ]
+  }
+ ],
+ "punch": "PAINTER",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "This man grinning at you from a brothel may be the painter.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "man",
+     "to": "artist"
+    },
+    {
+     "on": "brothel",
+     "to": "group"
+    },
+    {
+     "on": "painter",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is The Procuress, painted by Johannes Vermeer in 1656.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see a merry scene of paid love in a Dutch brothel.",
+   "kind": "READING",
+   "source": 3,
+   "show": [
+    {
+     "on": "scene",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "A soldier in red drops a coin into the young woman's hand.",
+   "kind": "FACT",
+   "source": 16,
+   "show": [
+    {
+     "on": "soldier",
+     "to": "soldier"
+    },
+    {
+     "on": "coin",
+     "to": "coin"
+    }
+   ]
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "The woman in black grins, and a glass of wine is raised.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "black",
+     "to": "procuress"
+    },
+    {
+     "on": "wine",
+     "to": "jug"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at the man on the left.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "man",
+     "to": "artist"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "He wears a black beret and slashed sleeves.",
+   "kind": "FACT",
+   "source": 7,
+   "show": [
+    {
+     "on": "beret",
+     "to": "artist"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to art historian Benjamin Binstock, Vermeer used his own family as models here.",
+   "kind": "FACT",
+   "source": 18,
+   "show": [
+    {
+     "on": "family",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "The grinning man has been identified as a self-portrait of Vermeer.",
+   "kind": "FACT",
+   "source": 7,
+   "show": [
+    {
+     "on": "self-portrait",
+     "to": "artist"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "Binstock thinks the procuress is his wife, and the soldier her brother.",
+   "kind": "FACT",
+   "source": 18,
+   "show": [
+    {
+     "on": "procuress",
+     "to": "procuress"
+    },
+    {
+     "on": "soldier",
+     "to": "soldier"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "This isn't just a brothel scene.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "brothel",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "It's a dark portrait of his own family.",
+   "kind": "FACT",
+   "source": 17,
+   "show": [
+    {
+     "on": "family",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So is it just a tavern joke, or Vermeer painting his own family?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "joke",
+     "to": "artist"
+    },
+    {
+     "on": "family",
+     "to": "group"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Vermeer": "ver-meer",
+  "Binstock": "bin-stock"
+ },
+ "meta": {
+  "title": "The grinning man here may be Vermeer himself",
+  "description": "The Procuress, painted by Johannes Vermeer in 1656, Gemäldegalerie Alte Meister, Dresden. The man on the left has been identified as a self-portrait; Benjamin Binstock argues Vermeer used his own family as models. #history #art",
+  "tags": [
+   "Johannes Vermeer",
+   "The Procuress",
+   "Dresden",
+   "Gemäldegalerie Alte Meister",
+   "Benjamin Binstock",
+   "art history",
+   "Dutch Golden Age"
+  ],
+  "question": "A tavern joke, or Vermeer painting his own family?"
+ },
+ "sources": [
+  {
+   "claim": "The Procuress (Dutch: De koppelaarster) is a 1656 oil-on-canvas painting by the then 24-year-old Johannes Vermeer.",
+   "url": "https://en.wikipedia.org/wiki/The_Procuress_(Vermeer)",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "It is his first genre painting and shows a scene of contemporary life, an image of mercenary love perhaps in a brothel.",
+   "url": "https://en.wikipedia.org/wiki/The_Procuress_(Vermeer)",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "The man in the red jacket, a soldier, is fondling the young woman's breast and dropping a coin into her outstretched hand.",
+   "url": "https://en.wikipedia.org/wiki/The_Procuress_(Vermeer)",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "The woman in black, the leering coupler, \"in a nun's costume\", could be the eponymous procuress, while the man to her right, \"wearing a black beret and a doublet with slashed sleeves\", has been identi",
+   "url": "https://en.wikipedia.org/wiki/The_Procuress_(Vermeer)",
+   "note": "sentence T6"
+  },
+  {
+   "claim": "Binstock says Vermeer used his family as models; the procuress could be Vermeer's wife Catherina and the lewd soldier her brother Willem.",
+   "url": "https://en.wikipedia.org/wiki/The_Procuress_(Vermeer)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "The woman in black, the leering coupler, \"in a nun's costume\", could be the eponymous procuress, while the man to her right, \"wearing a black beret and a doublet with slashed sleeves\", has been identi",
+   "url": "https://en.wikipedia.org/wiki/The_Procuress_(Vermeer)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "Binstock says Vermeer used his family as models; the procuress could be Vermeer's wife Catherina and the lewd soldier her brother Willem.",
+   "url": "https://en.wikipedia.org/wiki/The_Procuress_(Vermeer)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "According to Benjamin Binstock, this \"dark and gloomy\" painting could be understood as a psychological portrait of his adopted family and does not represent a didactic message.",
+   "url": "https://en.wikipedia.org/wiki/The_Procuress_(Vermeer)",
+   "note": "sentence T8"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-21"
+}
