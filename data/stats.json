@@ -16212,7 +16212,7 @@
     }
    },
    "hook": "He was the prince of art in Munich, and then he was forgotten.",
-   "views": 567,
+   "views": 568,
    "likes": 19,
    "comments": 2,
    "score": 11.81,
@@ -28340,9 +28340,9 @@
    "views": 318,
    "likes": 10,
    "comments": 1,
-   "score": 11.02,
-   "a_views": 319,
-   "a_engagedViews": 154,
+   "score": 11.0,
+   "a_views": 318,
+   "a_engagedViews": 153,
    "a_averageViewPercentage": 55.95,
    "a_averageViewDuration": 35,
    "a_shares": 0,
@@ -28749,7 +28749,7 @@
      0.32
     ]
    ],
-   "stay": 0.483,
+   "stay": 0.481,
    "drops": [
     {
      "t": 4.4,
@@ -28799,7 +28799,7 @@
     }
    },
    "hook": "You look up at this water carrier as if at a hero.",
-   "views": 454,
+   "views": 455,
    "likes": 11,
    "comments": 1,
    "score": 8.95,
@@ -30686,10 +30686,10 @@
     }
    },
    "hook": "The detail most people miss here is a pair of hands that are bound.",
-   "views": 213,
+   "views": 252,
    "likes": 8,
    "comments": 1,
-   "score": 5.72
+   "score": 5.88
   },
   "xEA5mCP1X2U": {
    "story": "lady-lilith-rossetti",
@@ -30719,10 +30719,10 @@
     }
    },
    "hook": "She looks like a gentle beauty, yet myth made her a demon.",
-   "views": 297,
+   "views": 342,
    "likes": 6,
    "comments": 1,
-   "score": 5.98
+   "score": 6.09
   },
   "UoSruVrLcbE": {
    "story": "martha-and-mary-magdalene-caravaggio",
@@ -30752,12 +30752,12 @@
     }
    },
    "hook": "This painting may hide two women Rome knew well, and not as saints.",
-   "views": 89,
+   "views": 120,
    "likes": 2,
    "comments": 1,
-   "score": 4.65
+   "score": 4.95
   }
  },
- "read_at": "2026-12-20T21:28:08Z",
+ "read_at": "2026-12-21T01:09:22Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }

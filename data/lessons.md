@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-20T21:28Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-21T01:09Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 67 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -10,7 +10,7 @@ Learning is **ON**: 67 videos counted (on at 8 videos public for 3 days; a value
 |---|---|---|---|---|---|---|
 | 2026-12-01 02:00 | 757 | 0.511 | 64.74 | 12.01 | Something about this painting feels wrong, and it's his stare. | 4.4 s −20.8 % [hook: Something about this painting feels wrong,]; 8.8 s −21.8 % [ident: painted by Parmigianino around 1527.]; 18.8 s −3.8 % [usual: She sits in a burst] |
 | 2026-12-01 15:00 | 562 | 0.468 | 69.93 | 11.3 | This painting may hide a tired old man under all that glory. | 4.2 s −34.4 % [hook: a tired old man under all that glory.]; 9.8 s −5.3 % [tour: Feathers on top.]; 12.1 s −1.9 % [tour: Light pours over the metal.] |
-| 2026-12-02 02:00 | 567 | 0.503 | 49.21 | 11.81 | He was the prince of art in Munich, and then he was forgotten. | 4.6 s −7.0 % [hook: and then he was forgotten.]; 5.8 s −40.2 % [hook: and then he was forgotten.]; 16.1 s −8.4 % [usual: He taught painting at the Munich Academy for decades.] |
+| 2026-12-02 02:00 | 568 | 0.503 | 49.21 | 11.81 | He was the prince of art in Munich, and then he was forgotten. | 4.6 s −7.0 % [hook: and then he was forgotten.]; 5.8 s −40.2 % [hook: and then he was forgotten.]; 16.1 s −8.4 % [usual: He taught painting at the Munich Academy for decades.] |
 | 2026-12-02 15:00 | 1012 | 0.414 | 70.91 | 10.62 | She is looking back at you, and Rome called her guilty. | 4.3 s −34.5 % [hook: and Rome called her guilty.]; 10.0 s −4.5 % [tour: Soft white robes.]; 17.5 s −1.7 % [who: It was long credited to Guido Reni.] |
 | 2026-12-03 02:00 | 255 | 0.506 | 42.92 | 10.79 | What if this whole painting is one giant eye, and it's watching? | 4.2 s −57.0 % [hook: What if this whole painting is one giant eye,]; 16.8 s −2.0 % [usual: Most people see a round chart of sins,]; 18.0 s −13.0 % [usual: like a lesson for children.] |
 | 2026-12-03 15:00 | 1009 | 0.415 | 50.47999999999999 | 10.15 | Just look at that eye, made by a man sliding into madness. | 4.5 s −29.0 % [hook: made by a man sliding into madness.]; 8.5 s −12.0 % [loop: a fallen angel crushed among the mountains.]; 12.9 s −8.4 % [tour: A crown of red stones.] |
@@ -39,15 +39,15 @@ Learning is **ON**: 67 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-15 02:00 | 68 | 0.353 | 360.18 | 14.14 | For four centuries, this dying woman has remained completely calm. | 4.1 s −16.7 % [hook: this dying woman has remained completely calm.]; 9.2 s −22.2 % [loop: Everyone sees a holy martyr accepting her death.]; 50.0 s −411.1 % [question: or a dying victim frozen in calm?] |
 | 2026-12-15 15:00 | 52 | 0.481 | 55.39000000000001 | 10.33 | This painting may hide a woman leaning on her lover's grave. | 4.2 s −8.0 % [hook: a woman leaning on her lover's grave.]; 5.4 s −12.0 % [hook: a woman leaning on her lover's grave.]; 9.0 s −16.0 % [ident: painted by Francisco Goya on] |
 | 2026-12-16 02:00 | 303 | 0.341 | 44.71 | 8.62 | Eleven times, this man was painted with the same doubt. | 5.3 s −28.8 % [hook: this man was painted with the same doubt.]; 9.7 s −22.1 % [loop: Everyone sees a man watching his lover betray him.]; 16.4 s −5.1 % [tour: His own eyes never turn around.] |
-| 2026-12-16 15:00 | 318 | 0.483 | 55.95 | 11.02 | Why is the man in this flying pair pointing away in such fear? | 4.4 s −21.6 % [hook: in this flying pair pointing away in such fear?]; 8.2 s −9.8 % [ident: painted by Francisco Goya on]; 14.5 s −3.9 % [usual: Most people see a witch and a demon,] |
-| 2026-12-17 02:00 | 454 | 0.352 | 48.81 | 8.95 | You look up at this water carrier as if at a hero. | 4.2 s −20.9 % [hook: as if at a hero.]; 6.1 s −4.0 % [loop: Everyone sees a simple girl selling water.]; 7.1 s −15.3 % [loop: Everyone sees a simple girl selling water.] |
+| 2026-12-16 15:00 | 318 | 0.481 | 55.95 | 11.0 | Why is the man in this flying pair pointing away in such fear? | 4.4 s −21.6 % [hook: in this flying pair pointing away in such fear?]; 8.2 s −9.8 % [ident: painted by Francisco Goya on]; 14.5 s −3.9 % [usual: Most people see a witch and a demon,] |
+| 2026-12-17 02:00 | 455 | 0.352 | 48.81 | 8.95 | You look up at this water carrier as if at a hero. | 4.2 s −20.9 % [hook: as if at a hero.]; 6.1 s −4.0 % [loop: Everyone sees a simple girl selling water.]; 7.1 s −15.3 % [loop: Everyone sees a simple girl selling water.] |
 | 2026-12-17 15:00 | 1006 | 0.46 | 60.27 | 11.08 | Something about the way these skeletons tend their garden feels wrong. | 4.5 s −38.6 % [hook: these skeletons tend their garden feels wrong.]; 10.2 s −3.4 % [ident: painted by Hugo Simberg in 1896.]; 12.4 s −2.2 % [usual: Most people see three Grim Reapers in black robes.] |
 | 2026-12-18 02:00 | 108 | 0.325 | 56.14 | 7.55 | The prisoner in white looks down on his own judge. | 4.2 s −9.1 % [hook: on his own judge.]; 5.6 s −9.1 % [loop: Everyone sees a doomed man facing his accuser.]; 10.2 s −9.1 % [tour: A priest points a finger at him.] |
 | 2026-12-18 15:00 | 541 | 0.547 | 94.11 | 12.64 | There's something in this robbery that may have left the art world fooled. | 4.1 s −19.9 % [hook: that may have left the art world fooled.]; 8.7 s −7.8 % [ident: painted by Georges de La Tour around 1630.]; 10.5 s −11.3 % [ident: painted by Georges de La Tour around 1630.] |
 | 2026-12-19 02:00 | 950 | 0.474 | 67.15 | 10.71 | This face hung for decades under the wrong name. | — |
-| 2026-12-19 15:00 | 213 | — | — | 5.72 | The detail most people miss here is a pair of hands that are bound. | — |
-| 2026-12-20 02:00 | 297 | — | — | 5.98 | She looks like a gentle beauty, yet myth made her a demon. | — |
-| 2026-12-20 15:00 | 89 | — | — | 4.65 | This painting may hide two women Rome knew well, and not as saints. | — |
+| 2026-12-19 15:00 | 252 | — | — | 5.88 | The detail most people miss here is a pair of hands that are bound. | — |
+| 2026-12-20 02:00 | 342 | — | — | 6.09 | She looks like a gentle beauty, yet myth made her a demon. | — |
+| 2026-12-20 15:00 | 120 | — | — | 4.95 | This painting may hide two women Rome knew well, and not as saints. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
