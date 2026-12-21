@@ -1,0 +1,119 @@
+{
+ "total": 50.671337868480734,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.9,
+   "beat": "hook",
+   "say": "These men fly on homemade wings,"
+  },
+  {
+   "t0": 4.12,
+   "t1": 5.61,
+   "beat": "hook",
+   "say": "and the print stayed hidden."
+  },
+  {
+   "t0": 6.26,
+   "t1": 9.41,
+   "beat": "loop",
+   "say": "Everyone sees a dream of humans conquering the sky."
+  },
+  {
+   "t0": 10.01,
+   "t1": 12.43,
+   "beat": "tour",
+   "say": "One man grips two huge bat wings."
+  },
+  {
+   "t0": 13.03,
+   "t1": 15.43,
+   "beat": "tour",
+   "say": "Another hangs beneath a wide canopy."
+  },
+  {
+   "t0": 16.03,
+   "t1": 18.33,
+   "beat": "tour",
+   "say": "Cords tie the wings to their bodies."
+  },
+  {
+   "t0": 18.93,
+   "t1": 21.51,
+   "beat": "who",
+   "say": "Francisco Goya etched it late in life,"
+  },
+  {
+   "t0": 21.73,
+   "t1": 23.67,
+   "beat": "who",
+   "say": "in his house outside Madrid."
+  },
+  {
+   "t0": 24.27,
+   "t1": 25.59,
+   "beat": "stakes",
+   "say": "He never published it,"
+  },
+  {
+   "t0": 25.81,
+   "t1": 27.66,
+   "beat": "stakes",
+   "say": "because of the Inquisition."
+  },
+  {
+   "t0": 28.26,
+   "t1": 30.9,
+   "beat": "stakes",
+   "say": "Why would a print of flying men be dangerous?"
+  },
+  {
+   "t0": 31.9,
+   "t1": 33.46,
+   "beat": "rehook",
+   "say": "The answer is in the series."
+  },
+  {
+   "t0": 34.06,
+   "t1": 37.18,
+   "beat": "fact",
+   "say": "Almost every print in it mocks power and authority."
+  },
+  {
+   "t0": 37.78,
+   "t1": 40.2,
+   "beat": "fact",
+   "say": "It only appeared in 1864,"
+  },
+  {
+   "t0": 40.42,
+   "t1": 41.79,
+   "beat": "fact",
+   "say": "long after his death."
+  },
+  {
+   "t0": 42.39,
+   "t1": 44.07,
+   "beat": "flip",
+   "say": "It isn't a dream of flight."
+  },
+  {
+   "t0": 44.67,
+   "t1": 46.7,
+   "beat": "flip",
+   "say": "It's an escape no one could print."
+  },
+  {
+   "t0": 47.5,
+   "t1": 48.79,
+   "beat": "question",
+   "say": "So are they free,"
+  },
+  {
+   "t0": 49.01,
+   "t1": 50.32,
+   "beat": "question",
+   "say": "or about to fall?"
+  }
+ ]
+}

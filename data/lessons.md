@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-21T21:01Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-21T21:21Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 69 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -44,10 +44,10 @@ Learning is **ON**: 69 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-18 15:00 | 542 | 0.563 | 74.29 | 13.01 | There's something in this robbery that may have left the art world fooled. | 4.1 s −21.1 % [hook: that may have left the art world fooled.]; 7.6 s −28.1 % [ident: This is The Fortune Teller,]; 53.5 s −3.3 % [flip: It's the buyers who may be fooled too.] |
 | 2026-12-19 02:00 | 985 | 0.516 | 71.41 | 12.12 | This face hung for decades under the wrong name. | 4.4 s −33.0 % [hook: This face hung for decades under the wrong name.]; 15.0 s −5.4 % [who: Francisco Goya painted her around 1815,]; 40.2 s −3.7 % [fact: his companion after his wife died.] |
 | 2026-12-19 15:00 | 304 | 0.444 | 55.50999999999999 | 9.79 | The detail most people miss here is a pair of hands that are bound. | 4.4 s −25.4 % [hook: is a pair of hands that are bound.]; 9.4 s −11.2 % [ident: painted by Francisco Goya on]; 20.6 s −8.5 % [usual: and one a pair of scissors.] |
-| 2026-12-20 02:00 | 418 | 0.387 | 63.7 | 8.84 | She looks like a gentle beauty, yet myth made her a demon. | — |
-| 2026-12-20 15:00 | 225 | — | — | 5.67 | This painting may hide two women Rome knew well, and not as saints. | — |
+| 2026-12-20 02:00 | 414 | 0.387 | 63.7 | 8.84 | She looks like a gentle beauty, yet myth made her a demon. | — |
+| 2026-12-20 15:00 | 222 | — | — | 5.66 | This painting may hide two women Rome knew well, and not as saints. | — |
 | 2026-12-21 02:00 | 390 | — | — | 6.46 | At sixty-nine, with the Inquisition after him, he stays defiant. | — |
-| 2026-12-21 15:00 | 122 | — | — | 5.03 | There's a single leaf in this basket that hints at decay. | — |
+| 2026-12-21 15:00 | 126 | — | — | 5.06 | There's a single leaf in this basket that hints at decay. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
