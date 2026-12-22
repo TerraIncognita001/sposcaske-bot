@@ -1,0 +1,119 @@
+{
+ "total": 48.50891156462586,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.32,
+   "beat": "hook",
+   "say": "The horse in this famous scene"
+  },
+  {
+   "t0": 3.32,
+   "t1": 4.66,
+   "beat": "hook",
+   "say": "is not in the Bible."
+  },
+  {
+   "t0": 5.31,
+   "t1": 8.35,
+   "beat": "loop",
+   "say": "Everyone sees Saul thrown from his horse by God."
+  },
+  {
+   "t0": 8.95,
+   "t1": 10.98,
+   "beat": "tour",
+   "say": "An old groom holds the bridle."
+  },
+  {
+   "t0": 11.58,
+   "t1": 14.05,
+   "beat": "tour",
+   "say": "Saul lies still, arms raised, eyes shut."
+  },
+  {
+   "t0": 14.65,
+   "t1": 16.97,
+   "beat": "tour",
+   "say": "A hoof hangs right above his body."
+  },
+  {
+   "t0": 17.57,
+   "t1": 20.21,
+   "beat": "who",
+   "say": "Caravaggio painted it in 1601"
+  },
+  {
+   "t0": 20.21,
+   "t1": 21.59,
+   "beat": "who",
+   "say": "for a chapel in Rome."
+  },
+  {
+   "t0": 22.19,
+   "t1": 24.51,
+   "beat": "stakes",
+   "say": "His first version of it was rejected."
+  },
+  {
+   "t0": 25.11,
+   "t1": 26.95,
+   "beat": "stakes",
+   "say": "Why paint a horse so huge?"
+  },
+  {
+   "t0": 27.95,
+   "t1": 29.79,
+   "beat": "rehook",
+   "say": "The answer is not in the text."
+  },
+  {
+   "t0": 30.39,
+   "t1": 33.16,
+   "beat": "fact",
+   "say": "The New Testament never mentions a horse at all."
+  },
+  {
+   "t0": 33.76,
+   "t1": 35.6,
+   "beat": "fact",
+   "say": "It says Saul fell to the ground,"
+  },
+  {
+   "t0": 35.82,
+   "t1": 37.3,
+   "beat": "fact",
+   "say": "blinded by a light."
+  },
+  {
+   "t0": 37.9,
+   "t1": 39.63,
+   "beat": "flip",
+   "say": "He isn't thrown from a horse."
+  },
+  {
+   "t0": 40.23,
+   "t1": 41.43,
+   "beat": "flip",
+   "say": "He's struck by light,"
+  },
+  {
+   "t0": 41.65,
+   "t1": 42.7,
+   "beat": "flip",
+   "say": "on the ground."
+  },
+  {
+   "t0": 43.5,
+   "t1": 45.37,
+   "beat": "question",
+   "say": "So did God knock him down,"
+  },
+  {
+   "t0": 45.59,
+   "t1": 48.16,
+   "beat": "question",
+   "say": "or did Caravaggio invent the horse?"
+  }
+ ]
+}
