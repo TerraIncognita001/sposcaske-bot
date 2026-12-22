@@ -1,0 +1,149 @@
+{
+ "total": 60.06140589569162,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.0,
+   "beat": "hook",
+   "say": "Just look at his feet,"
+  },
+  {
+   "t0": 3.22,
+   "t1": 5.34,
+   "beat": "hook",
+   "say": "this bullfighter has nowhere to run."
+  },
+  {
+   "t0": 5.99,
+   "t1": 8.4,
+   "beat": "ident",
+   "say": "This is a plate of La Tauromaquia,"
+  },
+  {
+   "t0": 8.62,
+   "t1": 11.67,
+   "beat": "ident",
+   "say": "made by Francisco Goya in 1816."
+  },
+  {
+   "t0": 12.27,
+   "t1": 14.46,
+   "beat": "usual",
+   "say": "Most people see a fearless bullfighter,"
+  },
+  {
+   "t0": 14.68,
+   "t1": 16.23,
+   "beat": "usual",
+   "say": "daring death in the ring."
+  },
+  {
+   "t0": 16.83,
+   "t1": 19.21,
+   "beat": "usual",
+   "say": "The crowd leans over the barrier to watch."
+  },
+  {
+   "t0": 19.81,
+   "t1": 21.55,
+   "beat": "seems",
+   "say": "And the picture seems to agree."
+  },
+  {
+   "t0": 22.15,
+   "t1": 23.24,
+   "beat": "seems",
+   "say": "He sits on a chair"
+  },
+  {
+   "t0": 23.24,
+   "t1": 25.75,
+   "beat": "seems",
+   "say": "and holds out his hat as the bull charges."
+  },
+  {
+   "t0": 26.35,
+   "t1": 27.76,
+   "beat": "turn",
+   "say": "But look at his ankles."
+  },
+  {
+   "t0": 28.36,
+   "t1": 30.7,
+   "beat": "detail",
+   "say": "Iron shackles chain his feet together."
+  },
+  {
+   "t0": 31.3,
+   "t1": 32.95,
+   "beat": "fact",
+   "say": "According to his own letters,"
+  },
+  {
+   "t0": 33.17,
+   "t1": 34.5,
+   "beat": "fact",
+   "say": "Goya loved bulls"
+  },
+  {
+   "t0": 34.5,
+   "t1": 37.19,
+   "beat": "fact",
+   "say": "so much he signed himself Francisco of the Bulls."
+  },
+  {
+   "t0": 37.79,
+   "t1": 39.17,
+   "beat": "fact",
+   "say": "He made these prints during"
+  },
+  {
+   "t0": 39.17,
+   "t1": 41.26,
+   "beat": "fact",
+   "say": "a break from his Disasters of War."
+  },
+  {
+   "t0": 41.86,
+   "t1": 44.16,
+   "beat": "fact",
+   "say": "Those darker prints were seen by few,"
+  },
+  {
+   "t0": 44.38,
+   "t1": 46.77,
+   "beat": "fact",
+   "say": "but bulls were not politically sensitive,"
+  },
+  {
+   "t0": 46.99,
+   "t1": 48.64,
+   "beat": "fact",
+   "say": "so this series was published."
+  },
+  {
+   "t0": 49.24,
+   "t1": 51.74,
+   "beat": "flip",
+   "say": "This isn't just a daredevil at a bullfight."
+  },
+  {
+   "t0": 52.34,
+   "t1": 54.85,
+   "beat": "flip",
+   "say": "It's the one fight Goya was free to print."
+  },
+  {
+   "t0": 55.65,
+   "t1": 57.16,
+   "beat": "question",
+   "say": "So is he showing courage,"
+  },
+  {
+   "t0": 57.38,
+   "t1": 59.71,
+   "beat": "question",
+   "say": "or sitting chained with nowhere to run?"
+  }
+ ]
+}

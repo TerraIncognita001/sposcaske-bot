@@ -618,8 +618,7 @@
    "story": "bacchus-caravaggio",
    "title": "Why the wine god holds his glass left-handed",
    "publish_at": "2026-12-22T15:00:00Z",
-   "seconds": 55.9,
-   "comment_pending": "A young god, or Caravaggio in a mirror? 👇"
+   "seconds": 55.9
   },
   "E2026-12-23#2": {
    "tries": 1,
@@ -629,6 +628,15 @@
    "publish_at": "2026-12-23T02:00:00Z",
    "seconds": 50.7,
    "comment_pending": "Free in the sky, or about to fall? 👇"
+  },
+  "E2026-12-23#1": {
+   "tries": 1,
+   "video": "AgGGK4Bq9zo",
+   "story": "la-tauromaquia-goya",
+   "title": "This bullfighter faces the bull in chains",
+   "publish_at": "2026-12-23T15:00:00Z",
+   "seconds": 60.1,
+   "comment_pending": "Courage, or chained with nowhere to run? 👇"
   }
  }
 }
