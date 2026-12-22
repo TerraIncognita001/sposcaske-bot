@@ -2496,6 +2496,104 @@
    "disqualified": null
   },
   {
+   "id": "the-scapegoat-hunt",
+   "kind": "artwork",
+   "wikipedia": "The Scapegoat (painting)",
+   "person": "William Holman Hunt",
+   "why": "A solitary goat stands in a dead salt landscape under a crimson sky, staring at the viewer under the weight of unseen sins.",
+   "wikidata": "Q3402890",
+   "picture": "William_Holman_Hunt_-_The_Scapegoat.jpg",
+   "picture_px": 3716,
+   "score": 8,
+   "scores": {
+    "G": 1,
+    "D": 1,
+    "F": 2,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The goat turns its exhausted eye toward the viewer, conveying distress without a direct piercing human gaze.",
+    "D": "Features a single central animal figure, but framed by a wide daylight landscape rather than a dark background.",
+    "F": "The bright red wool wrapped around the goat's horns reveals this is not just a stray animal, but a ritual sacrifice driven out to die.",
+    "T": "The goat is stranded in toxic salt mud next to skeletons, facing a slow and inevitable death with zero active violence shown.",
+    "Y": "The viewer is confronted with the question of whether they would cast their own sins onto an innocent creature.",
+    "S": "Based directly on the ritual described in Leviticus and Hunt's documented expedition to the Dead Sea at Sodom."
+   },
+   "character": {
+    "figure": "a lone goat in desert",
+    "threat": "dying for the sins of others",
+    "feeling": "haunting guilt",
+    "theme": "innocence in danger"
+   },
+   "angle": {
+    "first_impression": "A lonely goat wandering across a sunny salt flat",
+    "detail": "the red cloth around its horns",
+    "readings": [
+     "a stray animal lost by the water",
+     "a creature loaded with human sins sent to die"
+    ],
+    "question": "So would you let an innocent creature carry your darkest sins into the wasteland?",
+    "punch": [
+     "DOOMED",
+     "GUILT",
+     "SINNER"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "phaedra-cabanel",
+   "kind": "artwork",
+   "wikipedia": "Phaedra (Cabanel)",
+   "person": "Alexandre Cabanel",
+   "why": "Phaedra lies pale in deep darkness staring blankly into empty space while her servant watches her in silent dread.",
+   "wikidata": "Q19895125",
+   "picture": "Alexandre_Cabanel_Phèdre.jpg",
+   "picture_px": 2090,
+   "score": 8,
+   "scores": {
+    "G": 2,
+    "D": 1,
+    "F": 1,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Phaedra is being watched anxiously by her nurse, while her own hollow eyes stare dark and unblinking into space.",
+    "D": "Three figures are shown in an ornate, dim interior scene.",
+    "F": "Her sunken, dark-shadowed eyes and rigid stance contradict the soft, lazy luxury of a reclining nude.",
+    "T": "The moment of silent, consuming obsession right before suicide and a deadly accusation; no violence is shown yet.",
+    "Y": "The viewer is brought into her chamber to witness her private torment and fatal secret.",
+    "S": "Backed by classical drama from Euripides and Racine about Phaedra, Hippolytus, and Theseus."
+   },
+   "character": {
+    "figure": "Phaedra and her nurse",
+    "threat": "fatal obsession driving a deadly lie",
+    "feeling": "haunting dread",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "A beautiful tragic woman resting lazily inside a luxury palace",
+    "detail": "the hollow shadow over her eyes",
+    "readings": [
+     "a woman dying from uncontrollable love",
+     "a dark heart resolving on revenge"
+    ],
+    "question": "So would you pity her forbidden grief or fear what she does next?",
+    "punch": [
+     "DOOMED",
+     "SECRET",
+     "DEADLY"
+    ],
+    "form": "emotion"
+   },
+   "disqualified": null
+  },
+  {
    "id": "stanczyk-matejko",
    "kind": "artwork",
    "wikipedia": "Stańczyk (painting)",
@@ -3620,6 +3718,55 @@
    "disqualified": null
   },
   {
+   "id": "cutting-the-stone-bosch",
+   "kind": "artwork",
+   "wikipedia": "Cutting the Stone",
+   "person": "Hieronymus Bosch",
+   "why": "A surgeon with a funnel hat cuts into a patient's skull in an empty field while a monk calmly watches the fraud.",
+   "wikidata": "Q2270768",
+   "picture": "Cutting_the_Stone_(Bosch).jpg",
+   "picture_px": 2134,
+   "score": 7,
+   "scores": {
+    "G": 1,
+    "D": 1,
+    "F": 2,
+    "T": 1,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The patient looks up in distress and the onlookers watch the operation, but no figure makes direct eye contact with the viewer.",
+    "D": "Four figures are gathered outdoors in broad daylight inside a circular frame.",
+    "F": "A close crop reveals that the doctor is not removing a brain tumor or stone, but a flower stalk growing out of the scalp.",
+    "T": "A sinister medical procedure is being performed by a quack, creating an uncanny sense of danger without showing blood or gore.",
+    "Y": "The scenario easily invites the viewer to ask if they would trust a surgeon wearing an inverted funnel.",
+    "S": "The gold inscription names the victim as Lubbert Das, a famous foolish character in Dutch satirical lore."
+   },
+   "character": {
+    "figure": "a quack surgeon and fool",
+    "threat": "cruel medical deception of a foolish victim",
+    "feeling": "uncanny absurd dread",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "A medieval doctor performing brain surgery on a patient outdoors",
+    "detail": "the flower stalk emerging from his head",
+    "readings": [
+     "a charlatan stealing money from a gullible fool",
+     "a satire of fake spiritual and medical cures"
+    ],
+    "question": "So would you trust a surgeon who wears a funnel on his head?",
+    "punch": [
+     "QUACK",
+     "FOOL",
+     "TRICK"
+    ],
+    "form": "riddle"
+   },
+   "disqualified": null
+  },
+  {
    "id": "the-raising-of-lazarus-rembrandt",
    "kind": "artwork",
    "wikipedia": "The Raising of Lazarus (Rembrandt)",
@@ -4152,6 +4299,104 @@
      "DECAY",
      "TRAP",
      "ROTTING"
+    ],
+    "form": "riddle"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "belshazzar-s-feast-rembrandt",
+   "kind": "artwork",
+   "wikipedia": "Belshazzar's Feast (Rembrandt)",
+   "person": "Rembrandt",
+   "why": "King Belshazzar turns from shadow to stare terrified at glowing divine writing, his hand raised in mid-gesture.",
+   "wikidata": "Q1167932",
+   "picture": "Rembrandt-Belsazar.jpg",
+   "picture_px": 5308,
+   "score": 6,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 2,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "No figure looks directly at the viewer; they are all reacting to the writing on the wall.",
+    "D": "The painting features a crowded table, which makes it cluttered for small phone screens.",
+    "F": "The main focus is the floating, glowing hand writing a divine death sentence in the middle of a lavish party.",
+    "T": "The king's face displays sheer terror at the moment of his impending downfall, but no direct violence is depicted.",
+    "Y": "A powerful question like 'How would you react if your own death sentence appeared on the wall?' pulls the viewer into the scene.",
+    "S": "The story of Belshazzar and the writing on the wall is a famous biblical account that provides a clear resolution to the mystery."
+   },
+   "character": {
+    "figure": "A terrified Babylonian king",
+    "threat": "Impending divine destruction",
+    "feeling": "Dread",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "A king enjoying a lavish, golden, and drunken banquet feast.",
+    "detail": "the glowing Hebrew inscription",
+    "readings": [
+     "the moment a king realizes his reign is over",
+     "the sudden intrusion of divine judgement into human vanity"
+    ],
+    "question": "So, if the wall behind you suddenly started writing your fate, would you run?",
+    "punch": [
+     "JUDGED",
+     "WRITTEN",
+     "VANITY"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "the-crucifixion-of-saint-andrew-caravaggio",
+   "kind": "artwork",
+   "wikipedia": "The Crucifixion of Saint Andrew (Caravaggio)",
+   "person": "Caravaggio",
+   "why": "from List of works by Caravaggio",
+   "wikidata": "Q3221991",
+   "picture": "Caravaggio_-_The_Crucifixion_of_Saint_Andrew_-_1976.2_-_Cleveland_Museum_of_Art.tiff",
+   "picture_px": 11447,
+   "score": 6,
+   "scores": {
+    "G": 1,
+    "D": 1,
+    "F": 2,
+    "T": 1,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Saint Andrew's pained expression is directed upward, creating an intense, non-reciprocal focus.",
+    "D": "There are five figures clustered together in a tight, dark composition typical of Caravaggio.",
+    "F": "The flip is the saint's prayer; he isn't a victim of the executioners, but a man forcing his own torture.",
+    "T": "It depicts the moment of agony during martyrdom without focusing on blood or explicit gore.",
+    "Y": "The provided facts lack a direct rhetorical hook to pull the viewer into the scene.",
+    "S": "The story of the Roman Proconsul and the saint's miraculous prayer is well-documented."
+   },
+   "character": {
+    "figure": "Saint Andrew, executioners, Proconsul",
+    "threat": "The agony of divine martyrdom",
+    "feeling": "Spiritual defiance",
+    "theme": "holy or feared"
+   },
+   "angle": {
+    "first_impression": "A saint being tied to the cross by his cruel executioners.",
+    "detail": "the saint's calm, upward gaze",
+    "readings": [
+     "the martyr submissively accepting his painful fate",
+     "a man using prayer to paralyze his captors"
+    ],
+    "question": "So, is he the prisoner of these men, or are they prisoners of his prayer?",
+    "punch": [
+     "Defiant",
+     "Prayer",
+     "Master"
     ],
     "form": "riddle"
    },
@@ -6110,6 +6355,41 @@
    "disqualified": null
   },
   {
+   "id": "the-madhouse-goya",
+   "kind": "artwork",
+   "wikipedia": "The Madhouse",
+   "person": "Francisco Goya",
+   "why": "from List of works by Francisco Goya",
+   "wikidata": "Q8341785",
+   "picture": "Francisco_de_Goya_-_La_casa_de_locos_-_Google_Art_Project.jpg",
+   "picture_px": 4480,
+   "score": 2,
+   "scores": {
+    "G": 1,
+    "D": 0,
+    "F": 1,
+    "T": 0,
+    "Y": 0,
+    "S": 0
+   },
+   "reasons": {
+    "G": "One figure performs a mock blessing toward the viewer, but it is lost in a busy crowd.",
+    "D": "There are many figures in a room; it is not readable as a single, punchy subject at phone scale.",
+    "F": "The blessing gesture is a flip, but it requires close explanation to distinguish from the chaos.",
+    "T": "The painting depicts a chaotic, crowded scene rather than a singular, focused moment of stillness.",
+    "Y": "The provided facts describe the history of the asylum and Goya, failing to bridge the gap to the viewer.",
+    "S": "The facts are about art history and Goya's life, not a specific named legend or event payoff."
+   },
+   "character": {
+    "figure": "Patients in an asylum",
+    "threat": "The loss of human dignity",
+    "feeling": "Disturbing chaos",
+    "theme": "other"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
    "id": "water-lilies-caravaggio",
    "kind": "artwork",
    "wikipedia": "Water Lilies (Monet series)",
@@ -7139,6 +7419,41 @@
    "wikipedia": "Lists of paintings",
    "why": "Wikipedia: 1 fact sentences, picture Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
    "on": "2026-12-21"
+  },
+  {
+   "wikipedia": "The Desperate Man",
+   "why": "Wikipedia: 1 fact sentences, picture None",
+   "on": "2026-12-22"
+  },
+  {
+   "wikipedia": "A Boy Blowing on an Ember",
+   "why": "the picture is only 1000 px wide",
+   "on": "2026-12-22"
+  },
+  {
+   "wikipedia": "The Colossus (painting)",
+   "why": "the picture is only 1708 px wide",
+   "on": "2026-12-22"
+  },
+  {
+   "wikipedia": "The Treasures of Satan",
+   "why": "the picture is only 768 px wide",
+   "on": "2026-12-22"
+  },
+  {
+   "wikipedia": "The Crying Spider",
+   "why": "Wikipedia: 33 fact sentences, picture None",
+   "on": "2026-12-22"
+  },
+  {
+   "wikipedia": "Urbain Grandier",
+   "why": "the picture is only 731 px wide",
+   "on": "2026-12-22"
+  },
+  {
+   "wikipedia": "Norton Simon Museum",
+   "why": "the picture is not free (CC BY 2.0)",
+   "on": "2026-12-22"
   }
  ]
 }
