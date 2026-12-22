@@ -1,0 +1,374 @@
+{
+ "id": "conversion-on-the-way-to-damascus-caravaggio",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "The horse in this ___ is not in the ___.",
+ "closer": "either_or",
+ "detail": "hoof",
+ "home": "saul",
+ "subject": {
+  "title": "Conversion on the Way to Damascus",
+  "creator": "Caravaggio",
+  "year": 1601,
+  "wikidata": "Q2273517"
+ },
+ "lead": {
+  "commons": "Conversion_on_the_Way_to_Damascus-Caravaggio_(c.1600-1).jpg",
+  "width_px": 3840,
+  "aspect": 0.761,
+  "px": 6711,
+  "license": "Public domain",
+  "credit": "Conversion on the Way to Damascus-Caravaggio (c.1600-1) — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Caravaggio",
+  "credit": "Portrait of Caravaggio — Wikimedia Commons",
+  "license": "Public domain",
+  "commons": "Bild-Ottavio Leoni, Caravaggio.jpg"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "saul",
+   "box": [
+    0.6,
+    0.79,
+    0.85,
+    0.97
+   ],
+   "words": [
+    "saul",
+    "face",
+    "eyes"
+   ]
+  },
+  {
+   "name": "hoof",
+   "box": [
+    0.52,
+    0.48,
+    0.7,
+    0.62
+   ],
+   "words": [
+    "hoof"
+   ]
+  },
+  {
+   "name": "horse",
+   "box": [
+    0.05,
+    0.07,
+    0.97,
+    0.6
+   ],
+   "words": [
+    "horse"
+   ]
+  },
+  {
+   "name": "groom",
+   "box": [
+    0.69,
+    0.06,
+    0.96,
+    0.24
+   ],
+   "words": [
+    "groom",
+    "bridle"
+   ]
+  },
+  {
+   "name": "arms",
+   "box": [
+    0.21,
+    0.54,
+    0.99,
+    0.73
+   ],
+   "words": [
+    "arms"
+   ]
+  },
+  {
+   "name": "sword",
+   "box": [
+    0.13,
+    0.8,
+    0.39,
+    0.93
+   ],
+   "words": [
+    "sword"
+   ]
+  },
+  {
+   "name": "helmet",
+   "box": [
+    0.77,
+    0.83,
+    1.0,
+    0.98
+   ],
+   "words": [
+    "helmet"
+   ]
+  }
+ ],
+ "punch": "BIBLE",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "The horse in this famous scene is not in the Bible.",
+   "kind": "HOOK",
+   "source": 41,
+   "show": [
+    {
+     "on": "horse",
+     "to": "saul"
+    },
+    {
+     "on": "Bible",
+     "to": "saul"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "Everyone sees Saul thrown from his horse by God.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "Saul",
+     "to": "saul"
+    },
+    {
+     "on": "horse",
+     "to": "horse"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "An old groom holds the bridle.",
+   "kind": "FACT",
+   "source": 35,
+   "show": [
+    {
+     "on": "groom",
+     "to": "groom"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "Saul lies still, arms raised, eyes shut.",
+   "kind": "FACT",
+   "source": 31,
+   "show": [
+    {
+     "on": "arms",
+     "to": "arms"
+    },
+    {
+     "on": "eyes",
+     "to": "saul"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "A hoof hangs right above his body.",
+   "kind": "FACT",
+   "source": 37,
+   "show": [
+    {
+     "on": "hoof",
+     "to": "hoof"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "Caravaggio painted it in 1601 for a chapel in Rome.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "H5",
+   "text": "His first version of it was rejected.",
+   "kind": "FACT",
+   "source": 19,
+   "show": [
+    {
+     "on": "version",
+     "to": "horse"
+    }
+   ]
+  },
+  {
+   "slot": "H5",
+   "text": "Why paint a horse so huge?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "horse",
+     "to": "horse"
+    }
+   ]
+  },
+  {
+   "slot": "H6",
+   "text": "The answer is not in the text.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "text",
+     "to": "saul"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "The New Testament never mentions a horse at all.",
+   "kind": "FACT",
+   "source": 41,
+   "show": [
+    {
+     "on": "horse",
+     "to": "hoof"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "It says Saul fell to the ground, blinded by a light.",
+   "kind": "FACT",
+   "source": 42,
+   "show": [
+    {
+     "on": "ground",
+     "to": "saul"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "He isn't thrown from a horse.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "horse",
+     "to": "horse"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "He's struck by light, on the ground.",
+   "kind": "FACT",
+   "source": 30,
+   "show": [
+    {
+     "on": "light",
+     "to": "saul"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So did God knock him down, or did Caravaggio invent the horse?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "horse",
+     "to": "hoof"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Caravaggio": "kah-rah-vah-jo",
+  "Saul": "sawl"
+ },
+ "meta": {
+  "title": "This famous horse is nowhere in the Bible",
+  "description": "Conversion on the Way to Damascus, painted by Caravaggio in 1601 for the Cerasi Chapel, Santa Maria del Popolo, Rome. The New Testament account does not mention a horse at all. #history #art",
+  "tags": [
+   "Caravaggio",
+   "Conversion on the Way to Damascus",
+   "Saint Paul",
+   "Santa Maria del Popolo",
+   "Cerasi Chapel",
+   "art history",
+   "Baroque"
+  ],
+  "question": "God knocked him down, or Caravaggio invented the horse?"
+ },
+ "sources": [
+  {
+   "claim": "This painting has helped form the myth of Paul being on a horse although the text does not mention a horse at all.",
+   "url": "https://en.wikipedia.org/wiki/Conversion_on_the_Way_to_Damascus",
+   "note": "sentence H1"
+  },
+  {
+   "claim": "The horse is passing over him led by an old groom, who points his finger at the ground.",
+   "url": "https://en.wikipedia.org/wiki/Conversion_on_the_Way_to_Damascus",
+   "note": "sentence H3"
+  },
+  {
+   "claim": "For Saul this is a moment of intense religious ecstasy: he is lying on the ground, supine, eyes shut, with his legs spread and his arms raised upward as if embracing his vision.",
+   "url": "https://en.wikipedia.org/wiki/Conversion_on_the_Way_to_Damascus",
+   "note": "sentence H3"
+  },
+  {
+   "claim": "The huge steed has a mottled brown and cream coat; it is still foaming at the mouth, and its hoof is hanging in the air.",
+   "url": "https://en.wikipedia.org/wiki/Conversion_on_the_Way_to_Damascus",
+   "note": "sentence H3"
+  },
+  {
+   "claim": "The Conversion on the Way to Damascus (Conversione di San Paolo) is a work by Caravaggio, painted in 1601 for the Cerasi Chapel of the church of Santa Maria del Popolo, in Rome.",
+   "url": "https://en.wikipedia.org/wiki/Conversion_on_the_Way_to_Damascus",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "The first version Giovanni Baglione in his 1642 biography about Caravaggio reports that the first versions of both paintings were rejected: \"The panels at first had been painted in a different style, ",
+   "url": "https://en.wikipedia.org/wiki/Conversion_on_the_Way_to_Damascus",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "This painting has helped form the myth of Paul being on a horse although the text does not mention a horse at all.",
+   "url": "https://en.wikipedia.org/wiki/Conversion_on_the_Way_to_Damascus",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "Rather in Acts 9:8 it says that afterwards \"Saul got up from the ground and opened his eyes, but could not see a thing.",
+   "url": "https://en.wikipedia.org/wiki/Conversion_on_the_Way_to_Damascus",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "As he went he drew near Damascus, and suddenly a light from heaven shone around him.",
+   "url": "https://en.wikipedia.org/wiki/Conversion_on_the_Way_to_Damascus",
+   "note": "sentence H8"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-22"
+}
