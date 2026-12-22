@@ -18521,7 +18521,7 @@
     }
    },
    "hook": "This man raises his hands to the light, and gets pierced.",
-   "views": 1136,
+   "views": 1137,
    "likes": 52,
    "comments": 1,
    "score": 10.61,
@@ -31570,8 +31570,8 @@
     }
    },
    "hook": "She looks like a gentle beauty, yet myth made her a demon.",
-   "views": 414,
-   "likes": 9,
+   "views": 428,
+   "likes": 10,
    "comments": 1,
    "score": 8.84,
    "a_views": 111,
@@ -31610,10 +31610,10 @@
     }
    },
    "hook": "This painting may hide two women Rome knew well, and not as saints.",
-   "views": 222,
-   "likes": 5,
+   "views": 242,
+   "likes": 6,
    "comments": 1,
-   "score": 5.66
+   "score": 5.78
   },
   "3i3hDbPkBnU": {
    "story": "self-portrait-at-69-years-goya",
@@ -31643,10 +31643,10 @@
     }
    },
    "hook": "At sixty-nine, with the Inquisition after him, he stays defiant.",
-   "views": 390,
-   "likes": 14,
+   "views": 427,
+   "likes": 15,
    "comments": 2,
-   "score": 6.46
+   "score": 6.53
   },
   "REnmh2FOkwE": {
    "story": "boy-with-a-basket-of-fruit-caravaggio",
@@ -31676,12 +31676,44 @@
     }
    },
    "hook": "There's a single leaf in this basket that hints at decay.",
-   "views": 126,
-   "likes": 4,
+   "views": 203,
+   "likes": 8,
    "comments": 1,
-   "score": 5.06
+   "score": 5.67
+  },
+  "8RmUJYp5pFg": {
+   "story": "sacrifice-of-isaac-caravaggio",
+   "slot": "E2026-12-22#2",
+   "title": "The angel has the face of the boy he saves",
+   "publish_at": "2026-12-22T02:00:00Z",
+   "seconds": 50.0,
+   "f": {
+    "kind": "artwork",
+    "form": "hold",
+    "hook_frame": "other",
+    "punch": "HIMSELF",
+    "closer": "either_or",
+    "title_pattern": "other",
+    "theme": "innocence in danger",
+    "length": "under 60 s",
+    "writer": "claude",
+    "judge": 7,
+    "judge_scores": {
+     "G": 1,
+     "D": 1,
+     "F": 1,
+     "T": 2,
+     "Y": 1,
+     "S": 1
+    }
+   },
+   "hook": "The angel saving this boy was painted from the boy himself.",
+   "views": 14,
+   "likes": 1,
+   "comments": 1,
+   "score": 2.82
   }
  },
- "read_at": "2026-12-21T21:21:22Z",
+ "read_at": "2026-12-22T02:38:11Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }
