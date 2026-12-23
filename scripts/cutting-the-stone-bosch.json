@@ -1,0 +1,379 @@
+{
+ "id": "cutting-the-stone-bosch",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "The stone this ___ pulls from ___ is a ___.",
+ "closer": "either_or",
+ "detail": "head",
+ "home": "head",
+ "subject": {
+  "title": "Cutting the Stone",
+  "creator": "Hieronymus Bosch",
+  "year": 1494,
+  "wikidata": "Q2270768"
+ },
+ "lead": {
+  "commons": "Cutting_the_Stone_(Bosch).jpg",
+  "width_px": 3840,
+  "aspect": 0.6995,
+  "px": 2134,
+  "license": "Public domain",
+  "credit": "Cutting the Stone (Bosch) — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Hieronymus Bosch",
+  "credit": "Portrait of Hieronymus Bosch — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "head",
+   "box": [
+    0.25,
+    0.4,
+    0.41,
+    0.51
+   ],
+   "words": [
+    "head",
+    "stone",
+    "bulb",
+    "flower"
+   ]
+  },
+  {
+   "name": "patient",
+   "box": [
+    0.27,
+    0.42,
+    0.53,
+    0.6
+   ],
+   "words": [
+    "patient",
+    "fool",
+    "man"
+   ]
+  },
+  {
+   "name": "surgeon",
+   "box": [
+    0.17,
+    0.29,
+    0.4,
+    0.47
+   ],
+   "words": [
+    "surgeon",
+    "doctor",
+    "funnel",
+    "hat"
+   ]
+  },
+  {
+   "name": "monk",
+   "box": [
+    0.43,
+    0.37,
+    0.64,
+    0.52
+   ],
+   "words": [
+    "monk",
+    "jug"
+   ]
+  },
+  {
+   "name": "woman",
+   "box": [
+    0.62,
+    0.37,
+    0.84,
+    0.54
+   ],
+   "words": [
+    "woman",
+    "book"
+   ]
+  },
+  {
+   "name": "table",
+   "box": [
+    0.56,
+    0.51,
+    0.81,
+    0.6
+   ],
+   "words": [
+    "table"
+   ]
+  },
+  {
+   "name": "scene",
+   "box": [
+    0.13,
+    0.28,
+    0.88,
+    0.75
+   ],
+   "words": [
+    "scene",
+    "cure"
+   ]
+  }
+ ],
+ "punch": "FLOWER",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "The stone this doctor pulls from a man's head is a flower.",
+   "kind": "HOOK",
+   "source": 5,
+   "show": [
+    {
+     "on": "doctor",
+     "to": "head"
+    },
+    {
+     "on": "flower",
+     "to": "head"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "Everyone sees a surgeon curing a madman.",
+   "kind": "READING",
+   "source": 3,
+   "show": [
+    {
+     "on": "surgeon",
+     "to": "surgeon"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "The doctor wears a funnel for a hat.",
+   "kind": "FACT",
+   "source": 3,
+   "show": [
+    {
+     "on": "funnel",
+     "to": "surgeon"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "A monk stands by with a jug.",
+   "kind": "FACT",
+   "source": 4,
+   "show": [
+    {
+     "on": "monk",
+     "to": "monk"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "The stone in his head is a bulb.",
+   "kind": "FACT",
+   "source": 5,
+   "show": [
+    {
+     "on": "bulb",
+     "to": "head"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "Hieronymus Bosch painted it around 1494, or later.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "H5",
+   "text": "It now hangs in the Prado in Madrid.",
+   "kind": "FACT",
+   "source": 2,
+   "show": [
+    {
+     "on": "Prado",
+     "to": "scene"
+    }
+   ]
+  },
+  {
+   "slot": "H5",
+   "text": "Why would a cure for madness grow a flower?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "flower",
+     "to": "head"
+    }
+   ]
+  },
+  {
+   "slot": "H6",
+   "text": "The answer is a pun.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "pun",
+     "to": "head"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "In Dutch, the word kei means both stone and bulb.",
+   "kind": "FACT",
+   "source": 5,
+   "show": [
+    {
+     "on": "stone",
+     "to": "head"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "The funnel hat may mark him as a fraud.",
+   "kind": "FACT",
+   "source": 8,
+   "show": [
+    {
+     "on": "funnel",
+     "to": "surgeon"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "He isn't a doctor.",
+   "kind": "READING",
+   "source": 8,
+   "show": [
+    {
+     "on": "doctor",
+     "to": "surgeon"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "He's a quack, and the fool pays.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "fool",
+     "to": "patient"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So is he curing madness, or selling it back to the fool?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "fool",
+     "to": "head"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Bosch": "bosh",
+  "Hieronymus": "heer-on-ih-mus",
+  "kei": "kay"
+ },
+ "meta": {
+  "title": "The stone of madness here is a flower bulb",
+  "description": "Cutting the Stone, painted by Hieronymus Bosch around 1494 or later, Museo del Prado, Madrid. A doctor in a funnel hat draws a flower bulb from a man's head: in Dutch, kei means both stone and bulb. #history #art",
+  "tags": [
+   "Hieronymus Bosch",
+   "Cutting the Stone",
+   "The Cure of Folly",
+   "Museo del Prado",
+   "stone of madness",
+   "art history",
+   "Early Netherlandish"
+  ],
+  "question": "Curing madness, or selling it back to the fool?"
+ },
+ "sources": [
+  {
+   "claim": "Playing on the double-meaning of the word kei (stone or bulb), the stone appears as a flower bulb, while another flower rests on the table.",
+   "url": "https://en.wikipedia.org/wiki/Cutting_the_Stone",
+   "note": "sentence H1"
+  },
+  {
+   "claim": "The painting depicts a surgeon, wearing a funnel hat, removing the stone of madness from a patient's head by trepanation.",
+   "url": "https://en.wikipedia.org/wiki/Cutting_the_Stone",
+   "note": "sentence H2"
+  },
+  {
+   "claim": "The painting depicts a surgeon, wearing a funnel hat, removing the stone of madness from a patient's head by trepanation.",
+   "url": "https://en.wikipedia.org/wiki/Cutting_the_Stone",
+   "note": "sentence H3"
+  },
+  {
+   "claim": "An assistant, a monk bearing a tankard, stands nearby.",
+   "url": "https://en.wikipedia.org/wiki/Cutting_the_Stone",
+   "note": "sentence H3"
+  },
+  {
+   "claim": "Playing on the double-meaning of the word kei (stone or bulb), the stone appears as a flower bulb, while another flower rests on the table.",
+   "url": "https://en.wikipedia.org/wiki/Cutting_the_Stone",
+   "note": "sentence H3"
+  },
+  {
+   "claim": "Cutting the Stone, also called The Extraction of the Stone of Madness or The Cure of Folly, is an oil-on-panel painting completed c.1494 or later by the Dutch painter Hieronymus Bosch.",
+   "url": "https://en.wikipedia.org/wiki/Cutting_the_Stone",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "It is now in the Museo del Prado in Madrid.",
+   "url": "https://en.wikipedia.org/wiki/Cutting_the_Stone",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "Playing on the double-meaning of the word kei (stone or bulb), the stone appears as a flower bulb, while another flower rests on the table.",
+   "url": "https://en.wikipedia.org/wiki/Cutting_the_Stone",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "Interpretations It is possible that the flower hints that the doctor is a charlatan as does the funnel hat.",
+   "url": "https://en.wikipedia.org/wiki/Cutting_the_Stone",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "Interpretations It is possible that the flower hints that the doctor is a charlatan as does the funnel hat.",
+   "url": "https://en.wikipedia.org/wiki/Cutting_the_Stone",
+   "note": "sentence H8"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-23"
+}

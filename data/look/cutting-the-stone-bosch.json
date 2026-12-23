@@ -1,0 +1,112 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "head",
+   "box": [
+    0.25,
+    0.4,
+    0.41,
+    0.51
+   ],
+   "words": [
+    "head",
+    "stone",
+    "bulb",
+    "flower"
+   ]
+  },
+  {
+   "name": "patient",
+   "box": [
+    0.27,
+    0.42,
+    0.53,
+    0.6
+   ],
+   "words": [
+    "patient",
+    "fool",
+    "man"
+   ]
+  },
+  {
+   "name": "surgeon",
+   "box": [
+    0.17,
+    0.29,
+    0.4,
+    0.47
+   ],
+   "words": [
+    "surgeon",
+    "doctor",
+    "funnel",
+    "hat"
+   ]
+  },
+  {
+   "name": "monk",
+   "box": [
+    0.43,
+    0.37,
+    0.64,
+    0.52
+   ],
+   "words": [
+    "monk",
+    "jug"
+   ]
+  },
+  {
+   "name": "woman",
+   "box": [
+    0.62,
+    0.37,
+    0.84,
+    0.54
+   ],
+   "words": [
+    "woman",
+    "book"
+   ]
+  },
+  {
+   "name": "table",
+   "box": [
+    0.56,
+    0.51,
+    0.81,
+    0.6
+   ],
+   "words": [
+    "table"
+   ]
+  },
+  {
+   "name": "scene",
+   "box": [
+    0.13,
+    0.28,
+    0.88,
+    0.75
+   ],
+   "words": [
+    "scene",
+    "cure"
+   ]
+  }
+ ],
+ "summary": "Inside a round view of a landscape, a doctor wearing a funnel as a hat cuts into the head of a seated man and draws out a flower bulb; a monk holding a jug gestures beside him and a woman with a closed book balanced on her head leans on a small table; gold Gothic letters run above and below."
+}
