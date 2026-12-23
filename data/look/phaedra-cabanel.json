@@ -1,0 +1,110 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.16,
+    0.25,
+    0.3,
+    0.45
+   ],
+   "words": [
+    "face",
+    "eyes",
+    "Phaedra"
+   ]
+  },
+  {
+   "name": "body",
+   "box": [
+    0.15,
+    0.22,
+    0.84,
+    0.55
+   ],
+   "words": [
+    "body",
+    "sheet",
+    "queen"
+   ]
+  },
+  {
+   "name": "bed",
+   "box": [
+    0.07,
+    0.26,
+    0.86,
+    0.8
+   ],
+   "words": [
+    "bed",
+    "palace"
+   ]
+  },
+  {
+   "name": "sleeper",
+   "box": [
+    0.54,
+    0.41,
+    0.76,
+    0.62
+   ],
+   "words": [
+    "sleeps",
+    "asleep"
+   ]
+  },
+  {
+   "name": "servant",
+   "box": [
+    0.75,
+    0.2,
+    1.0,
+    0.6
+   ],
+   "words": [
+    "peers",
+    "clasped",
+    "servant"
+   ]
+  },
+  {
+   "name": "shield",
+   "box": [
+    0.76,
+    0.04,
+    0.89,
+    0.25
+   ],
+   "words": [
+    "shield",
+    "helmet"
+   ]
+  },
+  {
+   "name": "lamp",
+   "box": [
+    0.55,
+    0.1,
+    0.65,
+    0.21
+   ],
+   "words": [
+    "lamp"
+   ]
+  }
+ ],
+ "summary": "A pale woman with long red hair lies on her side on a richly decorated bed under a sheer white sheet, head on her hand, staring left with shadowed eyes; one servant sleeps sitting against the bed, another leans in from the right with clasped hands; a shield and helmet hang on a column, a small lamp burns behind."
+}

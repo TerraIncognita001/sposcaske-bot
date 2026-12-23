@@ -1,0 +1,375 @@
+{
+ "id": "phaedra-cabanel",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "Something about her eyes says ___.",
+ "closer": "either_or",
+ "detail": "face",
+ "home": "face",
+ "subject": {
+  "title": "Phaedra",
+  "creator": "Alexandre Cabanel",
+  "year": 1880,
+  "wikidata": "Q19895125"
+ },
+ "lead": {
+  "commons": "Alexandre_Cabanel_Phèdre.jpg",
+  "width_px": 3840,
+  "aspect": 1.4612,
+  "px": 2090,
+  "license": "Public domain",
+  "credit": "Alexandre Cabanel Phèdre — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Alexandre Cabanel",
+  "credit": "Portrait of Alexandre Cabanel — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.16,
+    0.25,
+    0.3,
+    0.45
+   ],
+   "words": [
+    "face",
+    "eyes",
+    "phaedra"
+   ]
+  },
+  {
+   "name": "body",
+   "box": [
+    0.15,
+    0.22,
+    0.84,
+    0.55
+   ],
+   "words": [
+    "body",
+    "sheet",
+    "queen"
+   ]
+  },
+  {
+   "name": "bed",
+   "box": [
+    0.07,
+    0.26,
+    0.86,
+    0.8
+   ],
+   "words": [
+    "bed",
+    "palace"
+   ]
+  },
+  {
+   "name": "sleeper",
+   "box": [
+    0.54,
+    0.41,
+    0.76,
+    0.62
+   ],
+   "words": [
+    "sleeps",
+    "asleep"
+   ]
+  },
+  {
+   "name": "servant",
+   "box": [
+    0.75,
+    0.2,
+    1.0,
+    0.6
+   ],
+   "words": [
+    "peers",
+    "clasped",
+    "servant"
+   ]
+  },
+  {
+   "name": "shield",
+   "box": [
+    0.76,
+    0.04,
+    0.89,
+    0.25
+   ],
+   "words": [
+    "shield",
+    "helmet"
+   ]
+  },
+  {
+   "name": "lamp",
+   "box": [
+    0.55,
+    0.1,
+    0.65,
+    0.21
+   ],
+   "words": [
+    "lamp"
+   ]
+  }
+ ],
+ "punch": "DYING",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "Something about her eyes says she is not resting, she is dying.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "eyes",
+     "to": "face"
+    },
+    {
+     "on": "dying",
+     "to": "body"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is Phaedra, painted by Alexandre Cabanel in 1880.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see a beautiful queen lounging in a rich palace.",
+   "kind": "READING",
+   "source": 15,
+   "show": [
+    {
+     "on": "queen",
+     "to": "body"
+    },
+    {
+     "on": "palace",
+     "to": "bed"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "She lies on a lavish bed under a sheer white sheet.",
+   "kind": "FACT",
+   "source": 8,
+   "show": [
+    {
+     "on": "sheet",
+     "to": "body"
+    }
+   ]
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "One servant sleeps by the bed, and another peers in with clasped hands.",
+   "kind": "FACT",
+   "source": 11,
+   "show": [
+    {
+     "on": "sleeps",
+     "to": "sleeper"
+    },
+    {
+     "on": "peers",
+     "to": "servant"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at her eyes.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "eyes",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "Her face is dark and resolute.",
+   "kind": "FACT",
+   "source": 7,
+   "show": [
+    {
+     "on": "face",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to the Salon's own program, it is her third day without food, and she means to end her life.",
+   "kind": "FACT",
+   "source": 28,
+   "show": [
+    {
+     "on": "food",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "In Euripides' play, she loves her stepson Hippolytus, who rejects her.",
+   "kind": "FACT",
+   "source": 21,
+   "show": [
+    {
+     "on": "stepson",
+     "to": "servant"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "She hangs herself and leaves a note calling him her seducer.",
+   "kind": "FACT",
+   "source": 22,
+   "show": [
+    {
+     "on": "note",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "She isn't resting.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "resting",
+     "to": "body"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "She's dying of a love she cannot confess.",
+   "kind": "READING",
+   "source": 26,
+   "show": [
+    {
+     "on": "love",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So do you pity her grief, or fear the lie she will leave behind?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "lie",
+     "to": "face"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Cabanel": "kah-bah-nel",
+  "Phaedra": "fee-drah",
+  "Euripides": "you-rip-ih-deez",
+  "Hippolytus": "hip-pol-ih-tus"
+ },
+ "meta": {
+  "title": "She is not resting, she is starving herself",
+  "description": "Phaedra, painted by Alexandre Cabanel in 1880, Musée Fabre, Montpellier. The Salon program quoted Euripides: it is her third day without food. #history #art",
+  "tags": [
+   "Alexandre Cabanel",
+   "Phaedra",
+   "Musée Fabre",
+   "Euripides",
+   "Hippolytus",
+   "art history",
+   "academic art"
+  ],
+  "question": "Pity her grief, or fear the lie she leaves behind?"
+ },
+ "sources": [
+  {
+   "claim": "Phaedra is an oil-on-canvas painting executed in 1880 by the French academic painter Alexandre Cabanel.",
+   "url": "https://en.wikipedia.org/wiki/Phaedra_(Cabanel)",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "The furniture and architecture are adorned with oriental designs, creating a foreign look of drama and wealth.",
+   "url": "https://en.wikipedia.org/wiki/Phaedra_(Cabanel)",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "Her pale nude body covered by a sheer white sheet contrasts with the deep red, black, and gold tones around her.",
+   "url": "https://en.wikipedia.org/wiki/Phaedra_(Cabanel)",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "Her body is half out of the picture plane as she peers over at Phaedra, hands clasped as if silently imploring the woman to move.",
+   "url": "https://en.wikipedia.org/wiki/Phaedra_(Cabanel)",
+   "note": "sentence T4"
+  },
+  {
+   "claim": "She stares out of the left side of the picture plane, her face dark and resolute, while her unkempt hair is splayed on the decorated pillow.",
+   "url": "https://en.wikipedia.org/wiki/Phaedra_(Cabanel)",
+   "note": "sentence T6"
+  },
+  {
+   "claim": "This is the third day she has gone without food as she is intent on ending her wretched existence.\" This excerpt places Cabanel's Phaedra in a weakened and emotional moment, in contrast to the often h",
+   "url": "https://en.wikipedia.org/wiki/Phaedra_(Cabanel)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "Cabanel would have studied Euripides' Hippolytus, written in 429 BCE, a play that details Phaedra's love and betrayal of her stepson, Hippolytus, who denies his stepmother's love.",
+   "url": "https://en.wikipedia.org/wiki/Phaedra_(Cabanel)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "In her sorrow, Phaedra hangs herself, but leaves a suicide note of sorts calling Hippolytus her seducer.",
+   "url": "https://en.wikipedia.org/wiki/Phaedra_(Cabanel)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "The Salon program's description of Phaedra contained an excerpt from Euripides' classical play: \"Consumed with love's sorrow, Phaedra has locked herself in her palace.",
+   "url": "https://en.wikipedia.org/wiki/Phaedra_(Cabanel)",
+   "note": "sentence T8"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-23"
+}
