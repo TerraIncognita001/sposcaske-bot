@@ -2361,14 +2361,14 @@
    "views": 725,
    "likes": 33,
    "comments": 4,
-   "score": 13.32,
-   "a_views": 726,
-   "a_engagedViews": 416,
+   "score": 13.31,
+   "a_views": 725,
+   "a_engagedViews": 415,
    "a_averageViewPercentage": 72.7,
    "a_averageViewDuration": 84,
    "a_shares": 2,
    "a_subscribersGained": 3,
-   "stay": 0.573,
+   "stay": 0.572,
    "curve": [
     [
      0.01,
@@ -13903,7 +13903,7 @@
     }
    },
    "hook": "This man stands in front of everyone, and he is alone.",
-   "views": 610,
+   "views": 611,
    "likes": 11,
    "comments": 1,
    "score": 10.7,
@@ -28802,14 +28802,14 @@
    "views": 455,
    "likes": 11,
    "comments": 1,
-   "score": 9.0,
-   "a_views": 456,
+   "score": 9.01,
+   "a_views": 455,
    "a_engagedViews": 162,
    "a_averageViewPercentage": 48.89,
    "a_averageViewDuration": 23,
    "a_shares": 0,
    "a_subscribersGained": 1,
-   "stay": 0.355,
+   "stay": 0.356,
    "curve": [
     [
      0.01,
@@ -30650,14 +30650,14 @@
    "views": 988,
    "likes": 23,
    "comments": 1,
-   "score": 12.1,
-   "a_views": 992,
+   "score": 12.12,
+   "a_views": 990,
    "a_engagedViews": 510,
    "a_averageViewPercentage": 71.27,
    "a_averageViewDuration": 34,
    "a_shares": 0,
    "a_subscribersGained": 0,
-   "stay": 0.514,
+   "stay": 0.515,
    "curve": [
     [
      0.01,
@@ -32494,7 +32494,7 @@
     }
    },
    "hook": "At sixty-nine, with the Inquisition after him, he stays defiant.",
-   "views": 506,
+   "views": 516,
    "likes": 15,
    "comments": 2,
    "score": 10.25,
@@ -32534,10 +32534,10 @@
     }
    },
    "hook": "There's a single leaf in this basket that hints at decay.",
-   "views": 325,
-   "likes": 10,
+   "views": 330,
+   "likes": 11,
    "comments": 2,
-   "score": 6.25
+   "score": 6.29
   },
   "8RmUJYp5pFg": {
    "story": "sacrifice-of-isaac-caravaggio",
@@ -32566,10 +32566,10 @@
     }
    },
    "hook": "The angel saving this boy was painted from the boy himself.",
-   "views": 178,
+   "views": 211,
    "likes": 5,
    "comments": 1,
-   "score": 5.44
+   "score": 5.61
   },
   "R7XQHD7Nvik": {
    "story": "bacchus-caravaggio",
@@ -32599,12 +32599,12 @@
     }
    },
    "hook": "He is offering you wine, and his hand points to a mirror.",
-   "views": 72,
-   "likes": 2,
+   "views": 126,
+   "likes": 3,
    "comments": 1,
-   "score": 4.44
+   "score": 5.03
   }
  },
- "read_at": "2026-12-22T21:21:53Z",
+ "read_at": "2026-12-23T00:21:41Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }

@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-22T21:21Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-23T00:21Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 71 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -36,18 +36,18 @@ Learning is **ON**: 71 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-15 15:00 | 52 | 0.481 | 55.39000000000001 | 10.33 | This painting may hide a woman leaning on her lover's grave. | 4.2 s −8.0 % [hook: a woman leaning on her lover's grave.]; 5.4 s −12.0 % [hook: a woman leaning on her lover's grave.]; 9.0 s −16.0 % [ident: painted by Francisco Goya on] |
 | 2026-12-16 02:00 | 303 | 0.34 | 44.71 | 8.61 | Eleven times, this man was painted with the same doubt. | 5.3 s −28.8 % [hook: this man was painted with the same doubt.]; 9.7 s −22.1 % [loop: Everyone sees a man watching his lover betray him.]; 16.4 s −5.1 % [tour: His own eyes never turn around.] |
 | 2026-12-16 15:00 | 318 | 0.481 | 56.25 | 11.0 | Why is the man in this flying pair pointing away in such fear? | 4.4 s −21.6 % [hook: in this flying pair pointing away in such fear?]; 8.2 s −9.8 % [ident: painted by Francisco Goya on]; 14.5 s −3.9 % [usual: Most people see a witch and a demon,] |
-| 2026-12-17 02:00 | 455 | 0.355 | 48.89 | 9.0 | You look up at this water carrier as if at a hero. | 4.2 s −20.7 % [hook: as if at a hero.]; 6.1 s −4.0 % [loop: Everyone sees a simple girl selling water.]; 7.1 s −15.1 % [loop: Everyone sees a simple girl selling water.] |
+| 2026-12-17 02:00 | 455 | 0.356 | 48.89 | 9.01 | You look up at this water carrier as if at a hero. | 4.2 s −20.7 % [hook: as if at a hero.]; 6.1 s −4.0 % [loop: Everyone sees a simple girl selling water.]; 7.1 s −15.1 % [loop: Everyone sees a simple girl selling water.] |
 | 2026-12-17 15:00 | 1006 | 0.463 | 60.54999999999999 | 11.16 | Something about the way these skeletons tend their garden feels wrong. | 4.5 s −38.6 % [hook: these skeletons tend their garden feels wrong.]; 10.2 s −3.4 % [ident: painted by Hugo Simberg in 1896.]; 12.4 s −2.6 % [usual: Most people see three Grim Reapers in black robes.] |
 | 2026-12-18 02:00 | 108 | 0.37 | 95.53 | 9.12 | The prisoner in white looks down on his own judge. | 5.1 s −12.5 % [loop: Everyone sees a doomed man facing his accuser.]; 10.2 s −8.3 % [tour: A priest points a finger at him.]; 13.4 s −8.4 % [tour: One candle is the only light.] |
 | 2026-12-18 15:00 | 542 | 0.56 | 71.44 | 12.93 | There's something in this robbery that may have left the art world fooled. | 4.1 s −50.0 % [hook: that may have left the art world fooled.]; 40.1 s −3.3 % [fact: It surfaced only in the last century,]; 52.9 s −4.3 % [flip: It's the buyers who may be fooled too.] |
-| 2026-12-19 02:00 | 988 | 0.514 | 71.27 | 12.1 | This face hung for decades under the wrong name. | 4.4 s −27.7 % [hook: This face hung for decades under the wrong name.]; 8.7 s −3.9 % [tour: Her hands rest in white gloves.]; 10.2 s −2.3 % [tour: Her hands rest in white gloves.] |
+| 2026-12-19 02:00 | 988 | 0.515 | 71.27 | 12.12 | This face hung for decades under the wrong name. | 4.4 s −27.7 % [hook: This face hung for decades under the wrong name.]; 8.7 s −3.9 % [tour: Her hands rest in white gloves.]; 10.2 s −2.3 % [tour: Her hands rest in white gloves.] |
 | 2026-12-19 15:00 | 304 | 0.436 | 57.71000000000001 | 9.98 | The detail most people miss here is a pair of hands that are bound. | 4.4 s −4.1 % [hook: is a pair of hands that are bound.]; 5.6 s −18.7 % [hook: is a pair of hands that are bound.]; 10.0 s −5.7 % [ident: painted by Francisco Goya on] |
 | 2026-12-20 02:00 | 438 | 0.386 | 58.709999999999994 | 9.34 | She looks like a gentle beauty, yet myth made her a demon. | 4.3 s −12.1 % [hook: yet myth made her a demon.]; 6.7 s −7.5 % [loop: Everyone sees a lady admiring herself in a mirror.]; 9.0 s −6.6 % [loop: Everyone sees a lady admiring herself in a mirror.] |
 | 2026-12-20 15:00 | 269 | 0.481 | 186.95 | 12.82 | This painting may hide two women Rome knew well, and not as saints. | 4.2 s −24.2 % [hook: This painting may hide two women Rome knew well,]; 10.9 s −9.9 % [ident: painted by Caravaggio around 1598.]; 57.0 s −5.5 % [question: So is she finding God,] |
-| 2026-12-21 02:00 | 506 | 0.414 | 64.74 | 10.25 | At sixty-nine, with the Inquisition after him, he stays defiant. | — |
-| 2026-12-21 15:00 | 325 | — | — | 6.25 | There's a single leaf in this basket that hints at decay. | — |
-| 2026-12-22 02:00 | 178 | — | — | 5.44 | The angel saving this boy was painted from the boy himself. | — |
-| 2026-12-22 15:00 | 72 | — | — | 4.44 | He is offering you wine, and his hand points to a mirror. | — |
+| 2026-12-21 02:00 | 516 | 0.414 | 64.74 | 10.25 | At sixty-nine, with the Inquisition after him, he stays defiant. | — |
+| 2026-12-21 15:00 | 330 | — | — | 6.29 | There's a single leaf in this basket that hints at decay. | — |
+| 2026-12-22 02:00 | 211 | — | — | 5.61 | The angel saving this boy was painted from the boy himself. | — |
+| 2026-12-22 15:00 | 126 | — | — | 5.03 | He is offering you wine, and his hand points to a mirror. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
@@ -55,7 +55,7 @@ Learning is **ON**: 71 videos counted (on at 8 videos public for 3 days; a value
 
 **hook_frame**: may_hide ×1.12 (n=5, mean 11.45); something_about ×1.07 (n=9, mean 10.89); detail_most_miss ×1.06 (n=3, mean 10.79); this_x ×1.06 (n=9, mean 10.78); why ×1.03 (n=6, mean 10.47); he_she ×1.02 (n=6, mean 10.36); other ×0.99 (n=19, mean 10.09); reason ×1.0 (n=2, mean 10.05); about_to ×1.0 (n=2, mean 8.61); what_if ×0.84 (n=10, mean 8.57)
 
-**closer**: open ×1.05 (n=7, mean 10.75); either_or ×1.0 (n=63, mean 10.2)
+**closer**: open ×1.05 (n=7, mean 10.75); either_or ×1.0 (n=63, mean 10.21)
 
 **kind**: artwork ×1.02 (n=69, mean 10.39); story ×1.0 (n=1, mean 1.47)
 
@@ -63,9 +63,9 @@ Learning is **ON**: 71 videos counted (on at 8 videos public for 3 days; a value
 
 **century**: 15th ×1.0 (n=1, mean 12.56); 16th ×1.08 (n=12, mean 11.04); 17th ×1.04 (n=12, mean 10.64); 13th ×1.0 (n=1, mean 10.61); 19th ×1.0 (n=23, mean 10.16); 20th ×0.98 (n=4, mean 9.96); 18th ×0.7 (n=8, mean 7.19)
 
-**length**: over 75 s ×1.0 (n=5, mean 10.24); under 60 s ×1.0 (n=54, mean 10.22); 60-75 s ×0.99 (n=12, mean 10.13)
+**length**: over 75 s ×1.0 (n=5, mean 10.23); under 60 s ×1.0 (n=54, mean 10.22); 60-75 s ×0.99 (n=12, mean 10.13)
 
-**writer**: gemini ×1.0 (n=2, mean 11.75); claude ×1.0 (n=68, mean 10.21); hand ×1.0 (n=1, mean 6.33)
+**writer**: gemini ×1.0 (n=2, mean 11.75); claude ×1.0 (n=68, mean 10.22); hand ×1.0 (n=1, mean 6.33)
 
 **title_pattern**: action ×1.07 (n=7, mean 10.91); why ×1.06 (n=4, mean 10.83); who ×1.0 (n=19, mean 10.19); other ×0.99 (n=40, mean 10.12)
 

@@ -1,6 +1,6 @@
 {
  "_about": "written by learn.py (v1.09) from data/stats.json. on = false: the bot ignores this file.",
- "updated": "2026-12-22T21:21Z",
+ "updated": "2026-12-23T00:21Z",
  "on": true,
  "videos_counted": 71,
  "rule": "on at 8 videos public for 3 days; a value needs 3 videos",
@@ -92,7 +92,7 @@
    },
    "either_or": {
     "n": 63,
-    "mean": 10.2,
+    "mean": 10.21,
     "m": 1.0
    }
   },
@@ -195,7 +195,7 @@
   "length": {
    "over 75 s": {
     "n": 5,
-    "mean": 10.24,
+    "mean": 10.23,
     "m": 1.0
    },
    "under 60 s": {
@@ -217,7 +217,7 @@
    },
    "claude": {
     "n": 68,
-    "mean": 10.21,
+    "mean": 10.22,
     "m": 1.0
    },
    "hand": {
