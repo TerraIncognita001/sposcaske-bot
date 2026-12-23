@@ -1,6 +1,6 @@
 {
  "_about": "written by learn.py (v1.09) from data/stats.json. on = false: the bot ignores this file.",
- "updated": "2026-12-23T21:22Z",
+ "updated": "2026-12-23T23:42Z",
  "on": true,
  "videos_counted": 73,
  "rule": "on at 8 videos public for 3 days; a value needs 3 videos",
@@ -46,7 +46,7 @@
    "detail_most_miss": {
     "n": 3,
     "mean": 10.79,
-    "m": 1.06
+    "m": 1.05
    },
    "this_x": {
     "n": 9,
@@ -60,7 +60,7 @@
    },
    "he_she": {
     "n": 7,
-    "mean": 10.24,
+    "mean": 10.25,
     "m": 1.0
    },
    "other": {
@@ -151,7 +151,7 @@
    },
    "innocence in danger": {
     "n": 11,
-    "mean": 7.76,
+    "mean": 7.77,
     "m": 0.76
    }
   },
@@ -258,5 +258,5 @@
   "S": 0.99
  },
  "judge_fit": 0.05,
- "mean_score": 10.22
+ "mean_score": 10.23
 }

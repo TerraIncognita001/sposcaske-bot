@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-23T21:22Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-23T23:42Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 73 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -37,29 +37,29 @@ Learning is **ON**: 73 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-17 02:00 | 455 | 0.356 | 48.89 | 9.01 | You look up at this water carrier as if at a hero. | 4.2 s −20.7 % [hook: as if at a hero.]; 6.1 s −4.0 % [loop: Everyone sees a simple girl selling water.]; 7.1 s −15.1 % [loop: Everyone sees a simple girl selling water.] |
 | 2026-12-17 15:00 | 1006 | 0.463 | 60.54999999999999 | 11.16 | Something about the way these skeletons tend their garden feels wrong. | 4.5 s −38.6 % [hook: these skeletons tend their garden feels wrong.]; 10.2 s −3.4 % [ident: painted by Hugo Simberg in 1896.]; 12.4 s −2.6 % [usual: Most people see three Grim Reapers in black robes.] |
 | 2026-12-18 02:00 | 108 | 0.37 | 95.53 | 9.12 | The prisoner in white looks down on his own judge. | 5.1 s −12.5 % [loop: Everyone sees a doomed man facing his accuser.]; 10.2 s −8.3 % [tour: A priest points a finger at him.]; 13.4 s −8.4 % [tour: One candle is the only light.] |
-| 2026-12-18 15:00 | 542 | 0.56 | 71.44 | 12.93 | There's something in this robbery that may have left the art world fooled. | 4.1 s −49.8 % [hook: that may have left the art world fooled.]; 40.1 s −3.3 % [fact: It surfaced only in the last century,]; 52.9 s −4.3 % [flip: It's the buyers who may be fooled too.] |
-| 2026-12-19 02:00 | 987 | 0.516 | 71.15 | 12.12 | This face hung for decades under the wrong name. | 4.4 s −31.6 % [hook: This face hung for decades under the wrong name.]; 10.2 s −2.3 % [tour: Her hands rest in white gloves.]; 40.2 s −3.6 % [fact: his companion after his wife died.] |
-| 2026-12-19 15:00 | 304 | 0.442 | 57.42 | 10.11 | The detail most people miss here is a pair of hands that are bound. | 5.6 s −20.0 % [hook: is a pair of hands that are bound.]; 9.4 s −7.4 % [ident: painted by Francisco Goya on]; 15.0 s −5.2 % [usual: deciding every human life.] |
-| 2026-12-20 02:00 | 438 | 0.386 | 65.54 | 9.53 | She looks like a gentle beauty, yet myth made her a demon. | 4.3 s −4.7 % [hook: yet myth made her a demon.]; 5.2 s −3.9 % [hook: yet myth made her a demon.]; 6.7 s −7.0 % [loop: Everyone sees a lady admiring herself in a mirror.] |
-| 2026-12-20 15:00 | 269 | 0.47 | 151.21 | 12.16 | This painting may hide two women Rome knew well, and not as saints. | 4.2 s −12.9 % [hook: This painting may hide two women Rome knew well,]; 6.7 s −8.9 % [ident: This is Martha and Mary Magdalene,]; 11.5 s −6.5 % [ident: painted by Caravaggio around 1598.] |
+| 2026-12-18 15:00 | 542 | 0.559 | 71.44 | 12.92 | There's something in this robbery that may have left the art world fooled. | 4.1 s −49.8 % [hook: that may have left the art world fooled.]; 40.1 s −3.3 % [fact: It surfaced only in the last century,]; 52.9 s −4.3 % [flip: It's the buyers who may be fooled too.] |
+| 2026-12-19 02:00 | 987 | 0.517 | 71.15 | 12.15 | This face hung for decades under the wrong name. | 4.4 s −31.6 % [hook: This face hung for decades under the wrong name.]; 10.2 s −2.3 % [tour: Her hands rest in white gloves.]; 40.2 s −3.6 % [fact: his companion after his wife died.] |
+| 2026-12-19 15:00 | 304 | 0.444 | 57.42 | 10.14 | The detail most people miss here is a pair of hands that are bound. | 5.6 s −20.0 % [hook: is a pair of hands that are bound.]; 9.4 s −7.4 % [ident: painted by Francisco Goya on]; 15.0 s −5.2 % [usual: deciding every human life.] |
+| 2026-12-20 02:00 | 438 | 0.389 | 65.54 | 9.57 | She looks like a gentle beauty, yet myth made her a demon. | 4.3 s −4.7 % [hook: yet myth made her a demon.]; 5.2 s −3.9 % [hook: yet myth made her a demon.]; 6.7 s −7.0 % [loop: Everyone sees a lady admiring herself in a mirror.] |
+| 2026-12-20 15:00 | 270 | 0.47 | 151.21 | 12.16 | This painting may hide two women Rome knew well, and not as saints. | 4.2 s −12.9 % [hook: This painting may hide two women Rome knew well,]; 6.7 s −8.9 % [ident: This is Martha and Mary Magdalene,]; 11.5 s −6.5 % [ident: painted by Caravaggio around 1598.] |
 | 2026-12-21 02:00 | 520 | 0.414 | 55.81 | 10.1 | At sixty-nine, with the Inquisition after him, he stays defiant. | 4.4 s −48.5 % [hook: At sixty-nine, with the Inquisition after him,]; 12.1 s −3.0 % [tour: His shirt hangs open at the neck.]; 46.1 s −3.0 % [question: So is he tired of it all,] |
 | 2026-12-21 15:00 | 366 | 0.441 | 59.89 | 10.09 | There's a single leaf in this basket that hints at decay. | 4.2 s −14.6 % [hook: There's a single leaf in this basket]; 7.2 s −24.4 % [ident: This is Boy with a Basket of Fruit,]; 59.6 s −3.3 % [question: or showing how fast it fades?] |
-| 2026-12-22 02:00 | 318 | 0.407 | 49.86 | 8.76 | The angel saving this boy was painted from the boy himself. | — |
-| 2026-12-22 15:00 | 246 | — | — | 5.83 | He is offering you wine, and his hand points to a mirror. | — |
+| 2026-12-22 02:00 | 321 | 0.407 | 49.86 | 8.76 | The angel saving this boy was painted from the boy himself. | — |
+| 2026-12-22 15:00 | 244 | — | — | 5.82 | He is offering you wine, and his hand points to a mirror. | — |
 | 2026-12-23 02:00 | 48 | — | — | 4.01 | These men fly on homemade wings, and the print stayed hidden. | — |
-| 2026-12-23 15:00 | 15 | — | — | 2.86 | Just look at his feet, this bullfighter has nowhere to run. | — |
+| 2026-12-23 15:00 | 18 | — | — | 3.03 | Just look at his feet, this bullfighter has nowhere to run. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
 **form**: emotion ×1.22 (n=4, mean 12.43); twist ×1.02 (n=32, mean 10.39); hold ×0.99 (n=27, mean 10.11); riddle ×0.98 (n=9, mean 9.98); legend ×1.0 (n=1, mean 1.47)
 
-**hook_frame**: may_hide ×1.13 (n=6, mean 11.57); something_about ×1.07 (n=9, mean 10.89); detail_most_miss ×1.06 (n=3, mean 10.79); this_x ×1.05 (n=9, mean 10.78); why ×1.03 (n=6, mean 10.48); he_she ×1.0 (n=7, mean 10.24); other ×0.99 (n=19, mean 10.1); reason ×1.0 (n=2, mean 10.05); about_to ×1.0 (n=2, mean 8.61); what_if ×0.84 (n=10, mean 8.57)
+**hook_frame**: may_hide ×1.13 (n=6, mean 11.57); something_about ×1.07 (n=9, mean 10.89); detail_most_miss ×1.05 (n=3, mean 10.79); this_x ×1.05 (n=9, mean 10.78); why ×1.03 (n=6, mean 10.48); he_she ×1.0 (n=7, mean 10.25); other ×0.99 (n=19, mean 10.1); reason ×1.0 (n=2, mean 10.05); about_to ×1.0 (n=2, mean 8.61); what_if ×0.84 (n=10, mean 8.57)
 
 **closer**: open ×1.05 (n=7, mean 10.75); either_or ×1.0 (n=65, mean 10.23)
 
 **kind**: artwork ×1.02 (n=71, mean 10.4); story ×1.0 (n=1, mean 1.47)
 
-**theme**:  holy or feared ×1.0 (n=1, mean 12.1); pact ×1.0 (n=1, mean 11.98); fallen ×1.09 (n=4, mean 11.18);  false calm ×1.0 (n=1, mean 11.16); watcher ×1.06 (n=16, mean 10.85); last moment ×1.06 (n=6, mean 10.8); false calm ×1.05 (n=26, mean 10.76); holy or feared ×0.92 (n=6, mean 9.4); innocence in danger ×0.76 (n=11, mean 7.76)
+**theme**:  holy or feared ×1.0 (n=1, mean 12.1); pact ×1.0 (n=1, mean 11.98); fallen ×1.09 (n=4, mean 11.18);  false calm ×1.0 (n=1, mean 11.16); watcher ×1.06 (n=16, mean 10.85); last moment ×1.06 (n=6, mean 10.8); false calm ×1.05 (n=26, mean 10.76); holy or feared ×0.92 (n=6, mean 9.4); innocence in danger ×0.76 (n=11, mean 7.77)
 
 **century**: 15th ×1.0 (n=1, mean 12.56); 16th ×1.09 (n=13, mean 11.13); 17th ×1.04 (n=12, mean 10.64); 13th ×1.0 (n=1, mean 10.6); 19th ×0.99 (n=24, mean 10.13); 20th ×0.97 (n=4, mean 9.96); 18th ×0.7 (n=8, mean 7.19)
 
