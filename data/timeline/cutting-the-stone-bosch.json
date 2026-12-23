@@ -1,0 +1,113 @@
+{
+ "total": 46.19675736961452,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.76,
+   "beat": "hook",
+   "say": "The stone this doctor pulls from"
+  },
+  {
+   "t0": 3.76,
+   "t1": 5.17,
+   "beat": "hook",
+   "say": "a man's head is a flower."
+  },
+  {
+   "t0": 5.82,
+   "t1": 8.42,
+   "beat": "loop",
+   "say": "Everyone sees a surgeon curing a madman."
+  },
+  {
+   "t0": 9.02,
+   "t1": 11.08,
+   "beat": "tour",
+   "say": "The doctor wears a funnel for a hat."
+  },
+  {
+   "t0": 11.68,
+   "t1": 13.61,
+   "beat": "tour",
+   "say": "A monk stands by with a jug."
+  },
+  {
+   "t0": 14.21,
+   "t1": 16.12,
+   "beat": "tour",
+   "say": "The stone in his head is a bulb."
+  },
+  {
+   "t0": 16.72,
+   "t1": 20.75,
+   "beat": "who",
+   "say": "Hieronymus Bosch painted it around 1494, or later."
+  },
+  {
+   "t0": 21.35,
+   "t1": 23.78,
+   "beat": "stakes",
+   "say": "It now hangs in the Prado in Madrid."
+  },
+  {
+   "t0": 24.38,
+   "t1": 26.85,
+   "beat": "stakes",
+   "say": "Why would a cure for madness grow a flower?"
+  },
+  {
+   "t0": 27.85,
+   "t1": 29.33,
+   "beat": "rehook",
+   "say": "The answer is a pun."
+  },
+  {
+   "t0": 29.93,
+   "t1": 30.75,
+   "beat": "fact",
+   "say": "In Dutch,"
+  },
+  {
+   "t0": 30.97,
+   "t1": 33.4,
+   "beat": "fact",
+   "say": "the word kei means both stone and bulb."
+  },
+  {
+   "t0": 34.0,
+   "t1": 36.37,
+   "beat": "fact",
+   "say": "The funnel hat may mark him as a fraud."
+  },
+  {
+   "t0": 36.97,
+   "t1": 38.33,
+   "beat": "flip",
+   "say": "He isn't a doctor."
+  },
+  {
+   "t0": 38.93,
+   "t1": 39.74,
+   "beat": "flip",
+   "say": "He's a quack,"
+  },
+  {
+   "t0": 39.96,
+   "t1": 41.4,
+   "beat": "flip",
+   "say": "and the fool pays."
+  },
+  {
+   "t0": 42.2,
+   "t1": 43.85,
+   "beat": "question",
+   "say": "So is he curing madness,"
+  },
+  {
+   "t0": 44.07,
+   "t1": 45.85,
+   "beat": "question",
+   "say": "or selling it back to the fool?"
+  }
+ ]
+}
