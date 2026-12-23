@@ -626,8 +626,7 @@
    "story": "los-disparates-goya",
    "title": "Men fly on homemade wings in a hidden print",
    "publish_at": "2026-12-23T02:00:00Z",
-   "seconds": 50.7,
-   "comment_pending": "Free in the sky, or about to fall? 👇"
+   "seconds": 50.7
   },
   "E2026-12-23#1": {
    "tries": 1,
@@ -635,8 +634,7 @@
    "story": "la-tauromaquia-goya",
    "title": "This bullfighter faces the bull in chains",
    "publish_at": "2026-12-23T15:00:00Z",
-   "seconds": 60.1,
-   "comment_pending": "Courage, or chained with nowhere to run? 👇"
+   "seconds": 60.1
   },
   "E2026-12-24#2": {
    "tries": 1,
@@ -646,6 +644,15 @@
    "publish_at": "2026-12-24T02:00:00Z",
    "seconds": 48.5,
    "comment_pending": "God knocked him down, or Caravaggio invented the horse? 👇"
+  },
+  "E2026-12-24#1": {
+   "tries": 1,
+   "video": "jgKDZVGm3fc",
+   "story": "phaedra-cabanel",
+   "title": "She is not resting, she is starving herself",
+   "publish_at": "2026-12-24T15:00:00Z",
+   "seconds": 57.6,
+   "comment_pending": "Pity her grief, or fear the lie she leaves behind? 👇"
   }
  }
 }

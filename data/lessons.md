@@ -1,15 +1,13 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-23T00:21Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-23T18:58Z from `data/stats.json`. Do not edit by hand.
 
-Learning is **ON**: 71 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
+Learning is **ON**: 73 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
 ## Videos
 
 | public (UTC) | views | stayed | avg % viewed | score | hook | where viewers left |
 |---|---|---|---|---|---|---|
-| 2026-12-03 02:00 | 255 | 0.506 | 42.92 | 10.79 | What if this whole painting is one giant eye, and it's watching? | 4.2 s −57.0 % [hook: What if this whole painting is one giant eye,]; 16.8 s −2.0 % [usual: Most people see a round chart of sins,]; 18.0 s −13.0 % [usual: like a lesson for children.] |
-| 2026-12-03 15:00 | 1009 | 0.415 | 50.47999999999999 | 10.15 | Just look at that eye, made by a man sliding into madness. | 4.5 s −29.0 % [hook: made by a man sliding into madness.]; 8.5 s −12.0 % [loop: a fallen angel crushed among the mountains.]; 12.9 s −8.4 % [tour: A crown of red stones.] |
 | 2026-12-04 02:00 | 1039 | 0.526 | 75.41 | 12.56 | Why does only one face in this swarm of demons stay calm? | 7.3 s −8.1 % [ident: This is The Temptation of Saint Anthony,]; 9.1 s −14.9 % [ident: engraved by Martin Schongauer around 1470.]; 17.6 s −8.1 % [usual: Grotesque demons swarm around him,] |
 | 2026-12-04 15:00 | 1137 | 0.428 | 52.04 | 10.61 | This man raises his hands to the light, and gets pierced. | 4.3 s −34.9 % [hook: This man raises his hands to the light,]; 14.2 s −2.7 % [tour: Golden lines run from it.]; 18.5 s −2.5 % [who: Giotto painted it around 1295,] |
 | 2026-12-05 02:00 | 1092 | 0.44 | 48.63 | 10.56 | They were not expecting him, because he came back from exile. | 4.2 s −21.4 % [hook: because he came back from exile.]; 7.2 s −21.4 % [ident: This is They Did Not Expect Him,]; 10.8 s −14.3 % [ident: painted by Ilya Repin in 1884.] |
@@ -39,37 +37,39 @@ Learning is **ON**: 71 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-17 02:00 | 455 | 0.356 | 48.89 | 9.01 | You look up at this water carrier as if at a hero. | 4.2 s −20.7 % [hook: as if at a hero.]; 6.1 s −4.0 % [loop: Everyone sees a simple girl selling water.]; 7.1 s −15.1 % [loop: Everyone sees a simple girl selling water.] |
 | 2026-12-17 15:00 | 1006 | 0.463 | 60.54999999999999 | 11.16 | Something about the way these skeletons tend their garden feels wrong. | 4.5 s −38.6 % [hook: these skeletons tend their garden feels wrong.]; 10.2 s −3.4 % [ident: painted by Hugo Simberg in 1896.]; 12.4 s −2.6 % [usual: Most people see three Grim Reapers in black robes.] |
 | 2026-12-18 02:00 | 108 | 0.37 | 95.53 | 9.12 | The prisoner in white looks down on his own judge. | 5.1 s −12.5 % [loop: Everyone sees a doomed man facing his accuser.]; 10.2 s −8.3 % [tour: A priest points a finger at him.]; 13.4 s −8.4 % [tour: One candle is the only light.] |
-| 2026-12-18 15:00 | 542 | 0.56 | 71.44 | 12.93 | There's something in this robbery that may have left the art world fooled. | 4.1 s −50.0 % [hook: that may have left the art world fooled.]; 40.1 s −3.3 % [fact: It surfaced only in the last century,]; 52.9 s −4.3 % [flip: It's the buyers who may be fooled too.] |
-| 2026-12-19 02:00 | 988 | 0.515 | 71.27 | 12.12 | This face hung for decades under the wrong name. | 4.4 s −27.7 % [hook: This face hung for decades under the wrong name.]; 8.7 s −3.9 % [tour: Her hands rest in white gloves.]; 10.2 s −2.3 % [tour: Her hands rest in white gloves.] |
-| 2026-12-19 15:00 | 304 | 0.436 | 57.71000000000001 | 9.98 | The detail most people miss here is a pair of hands that are bound. | 4.4 s −4.1 % [hook: is a pair of hands that are bound.]; 5.6 s −18.7 % [hook: is a pair of hands that are bound.]; 10.0 s −5.7 % [ident: painted by Francisco Goya on] |
+| 2026-12-18 15:00 | 542 | 0.56 | 71.44 | 12.93 | There's something in this robbery that may have left the art world fooled. | 4.1 s −49.8 % [hook: that may have left the art world fooled.]; 40.1 s −3.3 % [fact: It surfaced only in the last century,]; 52.9 s −4.3 % [flip: It's the buyers who may be fooled too.] |
+| 2026-12-19 02:00 | 987 | 0.515 | 71.27 | 12.12 | This face hung for decades under the wrong name. | 4.4 s −27.9 % [hook: This face hung for decades under the wrong name.]; 8.7 s −3.9 % [tour: Her hands rest in white gloves.]; 10.2 s −2.4 % [tour: Her hands rest in white gloves.] |
+| 2026-12-19 15:00 | 304 | 0.436 | 57.71000000000001 | 9.98 | The detail most people miss here is a pair of hands that are bound. | 6.2 s −16.4 % [ident: This is Atropos,]; 10.0 s −4.9 % [ident: painted by Francisco Goya on]; 15.0 s −5.8 % [usual: deciding every human life.] |
 | 2026-12-20 02:00 | 438 | 0.386 | 58.709999999999994 | 9.34 | She looks like a gentle beauty, yet myth made her a demon. | 4.3 s −12.1 % [hook: yet myth made her a demon.]; 6.7 s −7.5 % [loop: Everyone sees a lady admiring herself in a mirror.]; 9.0 s −6.6 % [loop: Everyone sees a lady admiring herself in a mirror.] |
 | 2026-12-20 15:00 | 269 | 0.481 | 186.95 | 12.82 | This painting may hide two women Rome knew well, and not as saints. | 4.2 s −24.2 % [hook: This painting may hide two women Rome knew well,]; 10.9 s −9.9 % [ident: painted by Caravaggio around 1598.]; 57.0 s −5.5 % [question: So is she finding God,] |
-| 2026-12-21 02:00 | 516 | 0.414 | 64.74 | 10.25 | At sixty-nine, with the Inquisition after him, he stays defiant. | — |
-| 2026-12-21 15:00 | 330 | — | — | 6.29 | There's a single leaf in this basket that hints at decay. | — |
-| 2026-12-22 02:00 | 211 | — | — | 5.61 | The angel saving this boy was painted from the boy himself. | — |
-| 2026-12-22 15:00 | 126 | — | — | 5.03 | He is offering you wine, and his hand points to a mirror. | — |
+| 2026-12-21 02:00 | 520 | 0.414 | 64.74 | 10.25 | At sixty-nine, with the Inquisition after him, he stays defiant. | — |
+| 2026-12-21 15:00 | 366 | — | — | 6.42 | There's a single leaf in this basket that hints at decay. | — |
+| 2026-12-22 02:00 | 288 | — | — | 5.98 | The angel saving this boy was painted from the boy himself. | — |
+| 2026-12-22 15:00 | 230 | — | — | 5.69 | He is offering you wine, and his hand points to a mirror. | — |
+| 2026-12-23 02:00 | 46 | — | — | 3.97 | These men fly on homemade wings, and the print stayed hidden. | — |
+| 2026-12-23 15:00 | 12 | — | — | 2.65 | Just look at his feet, this bullfighter has nowhere to run. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
-**form**: emotion ×1.22 (n=4, mean 12.43); twist ×1.01 (n=31, mean 10.33); hold ×0.99 (n=26, mean 10.13); riddle ×0.98 (n=9, mean 9.98); legend ×1.0 (n=1, mean 1.47)
+**form**: emotion ×1.21 (n=4, mean 12.43); twist ×1.02 (n=32, mean 10.41); hold ×0.99 (n=27, mean 10.1); riddle ×0.98 (n=9, mean 9.98); legend ×1.0 (n=1, mean 1.47)
 
-**hook_frame**: may_hide ×1.12 (n=5, mean 11.45); something_about ×1.07 (n=9, mean 10.89); detail_most_miss ×1.06 (n=3, mean 10.79); this_x ×1.06 (n=9, mean 10.78); why ×1.03 (n=6, mean 10.47); he_she ×1.02 (n=6, mean 10.36); other ×0.99 (n=19, mean 10.09); reason ×1.0 (n=2, mean 10.05); about_to ×1.0 (n=2, mean 8.61); what_if ×0.84 (n=10, mean 8.57)
+**hook_frame**: may_hide ×1.14 (n=6, mean 11.68); something_about ×1.07 (n=9, mean 10.89); detail_most_miss ×1.05 (n=3, mean 10.79); this_x ×1.05 (n=9, mean 10.78); why ×1.02 (n=6, mean 10.47); he_she ×1.0 (n=7, mean 10.21); other ×0.99 (n=19, mean 10.09); reason ×1.0 (n=2, mean 10.05); about_to ×1.0 (n=2, mean 8.61); what_if ×0.84 (n=10, mean 8.57)
 
-**closer**: open ×1.05 (n=7, mean 10.75); either_or ×1.0 (n=63, mean 10.21)
+**closer**: open ×1.05 (n=7, mean 10.75); either_or ×1.0 (n=65, mean 10.23)
 
-**kind**: artwork ×1.02 (n=69, mean 10.39); story ×1.0 (n=1, mean 1.47)
+**kind**: artwork ×1.02 (n=71, mean 10.41); story ×1.0 (n=1, mean 1.47)
 
-**theme**:  holy or feared ×1.0 (n=1, mean 12.1); pact ×1.0 (n=1, mean 11.98); fallen ×1.1 (n=4, mean 11.18);  false calm ×1.0 (n=1, mean 11.16); watcher ×1.06 (n=16, mean 10.84); last moment ×1.06 (n=6, mean 10.8); false calm ×1.05 (n=25, mean 10.71); holy or feared ×0.92 (n=6, mean 9.39); innocence in danger ×0.74 (n=10, mean 7.59)
+**theme**:  holy or feared ×1.0 (n=1, mean 12.1); pact ×1.0 (n=1, mean 11.98); fallen ×1.09 (n=4, mean 11.18);  false calm ×1.0 (n=1, mean 11.16); watcher ×1.06 (n=16, mean 10.84); last moment ×1.06 (n=6, mean 10.8); false calm ×1.05 (n=26, mean 10.79); holy or feared ×0.92 (n=6, mean 9.39); innocence in danger ×0.76 (n=11, mean 7.75)
 
-**century**: 15th ×1.0 (n=1, mean 12.56); 16th ×1.08 (n=12, mean 11.04); 17th ×1.04 (n=12, mean 10.64); 13th ×1.0 (n=1, mean 10.61); 19th ×1.0 (n=23, mean 10.16); 20th ×0.98 (n=4, mean 9.96); 18th ×0.7 (n=8, mean 7.19)
+**century**: 15th ×1.0 (n=1, mean 12.56); 16th ×1.09 (n=13, mean 11.18); 17th ×1.04 (n=12, mean 10.64); 13th ×1.0 (n=1, mean 10.61); 19th ×0.99 (n=24, mean 10.12); 20th ×0.97 (n=4, mean 9.96); 18th ×0.7 (n=8, mean 7.19)
 
-**length**: over 75 s ×1.0 (n=5, mean 10.23); under 60 s ×1.0 (n=54, mean 10.22); 60-75 s ×0.99 (n=12, mean 10.13)
+**length**: 60-75 s ×1.01 (n=13, mean 10.34); over 75 s ×1.0 (n=5, mean 10.23); under 60 s ×1.0 (n=55, mean 10.2)
 
-**writer**: gemini ×1.0 (n=2, mean 11.75); claude ×1.0 (n=68, mean 10.22); hand ×1.0 (n=1, mean 6.33)
+**writer**: gemini ×1.0 (n=2, mean 11.75); claude ×1.0 (n=70, mean 10.24); hand ×1.0 (n=1, mean 6.33)
 
-**title_pattern**: action ×1.07 (n=7, mean 10.91); why ×1.06 (n=4, mean 10.83); who ×1.0 (n=19, mean 10.19); other ×0.99 (n=40, mean 10.12)
+**title_pattern**: action ×1.07 (n=7, mean 10.91); why ×1.06 (n=4, mean 10.83); who ×1.0 (n=19, mean 10.19); other ×0.99 (n=42, mean 10.17)
 
 ## The judge's scale on our numbers
 
-Weights of the six marks (1.0 = as the judge gives them): G 1.16, D 1.28, F 0.85, T 0.69, Y 1.01, S 0.98.
-Correlation of the judge's total with our score: 0.03.
+Weights of the six marks (1.0 = as the judge gives them): G 1.18, D 1.26, F 0.88, T 0.7, Y 1.01, S 0.99.
+Correlation of the judge's total with our score: 0.05.

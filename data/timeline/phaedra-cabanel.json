@@ -1,0 +1,155 @@
+{
+ "total": 57.62265306122449,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 4.38,
+   "beat": "hook",
+   "say": "Something about her eyes says she is not resting,"
+  },
+  {
+   "t0": 4.6,
+   "t1": 5.66,
+   "beat": "hook",
+   "say": "she is dying."
+  },
+  {
+   "t0": 6.31,
+   "t1": 7.65,
+   "beat": "ident",
+   "say": "This is Phaedra,"
+  },
+  {
+   "t0": 7.87,
+   "t1": 11.05,
+   "beat": "ident",
+   "say": "painted by Alexandre Cabanel in 1880."
+  },
+  {
+   "t0": 11.65,
+   "t1": 14.47,
+   "beat": "usual",
+   "say": "Most people see a beautiful queen lounging"
+  },
+  {
+   "t0": 14.47,
+   "t1": 15.2,
+   "beat": "usual",
+   "say": "in a rich palace."
+  },
+  {
+   "t0": 15.8,
+   "t1": 16.96,
+   "beat": "usual",
+   "say": "She lies on a lavish bed"
+  },
+  {
+   "t0": 16.96,
+   "t1": 18.61,
+   "beat": "usual",
+   "say": "under a sheer white sheet."
+  },
+  {
+   "t0": 19.21,
+   "t1": 20.96,
+   "beat": "seems",
+   "say": "And the picture seems to agree."
+  },
+  {
+   "t0": 21.56,
+   "t1": 23.4,
+   "beat": "seems",
+   "say": "One servant sleeps by the bed,"
+  },
+  {
+   "t0": 23.62,
+   "t1": 25.93,
+   "beat": "seems",
+   "say": "and another peers in with clasped hands."
+  },
+  {
+   "t0": 26.53,
+   "t1": 27.81,
+   "beat": "turn",
+   "say": "But look at her eyes."
+  },
+  {
+   "t0": 28.41,
+   "t1": 30.48,
+   "beat": "detail",
+   "say": "Her face is dark and resolute."
+  },
+  {
+   "t0": 31.08,
+   "t1": 33.31,
+   "beat": "fact",
+   "say": "According to the Salon's own program,"
+  },
+  {
+   "t0": 33.53,
+   "t1": 35.57,
+   "beat": "fact",
+   "say": "it is her third day without food,"
+  },
+  {
+   "t0": 35.79,
+   "t1": 37.37,
+   "beat": "fact",
+   "say": "and she means to end her life."
+  },
+  {
+   "t0": 37.97,
+   "t1": 39.73,
+   "beat": "fact",
+   "say": "In Euripides' play,"
+  },
+  {
+   "t0": 39.95,
+   "t1": 42.26,
+   "beat": "fact",
+   "say": "she loves her stepson Hippolytus,"
+  },
+  {
+   "t0": 42.48,
+   "t1": 43.72,
+   "beat": "fact",
+   "say": "who rejects her."
+  },
+  {
+   "t0": 44.32,
+   "t1": 44.99,
+   "beat": "fact",
+   "say": "She hangs herself"
+  },
+  {
+   "t0": 44.99,
+   "t1": 47.58,
+   "beat": "fact",
+   "say": "and leaves a note calling him her seducer."
+  },
+  {
+   "t0": 48.18,
+   "t1": 49.44,
+   "beat": "flip",
+   "say": "She isn't resting."
+  },
+  {
+   "t0": 50.04,
+   "t1": 52.46,
+   "beat": "flip",
+   "say": "She's dying of a love she cannot confess."
+  },
+  {
+   "t0": 53.26,
+   "t1": 54.76,
+   "beat": "question",
+   "say": "So do you pity her grief,"
+  },
+  {
+   "t0": 54.98,
+   "t1": 57.27,
+   "beat": "question",
+   "say": "or fear the lie she will leave behind?"
+  }
+ ]
+}
