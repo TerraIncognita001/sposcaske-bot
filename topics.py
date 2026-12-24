@@ -53,8 +53,12 @@ def list_candidates(n, have, seed, per_page=2):
     for page in pages:
         if len(out) >= n:
             break
-        d = sources.api("en.wikipedia.org", action="query", titles=page, redirects=1, prop="links", plnamespace=0, pllimit="max")
-        links = [l["title"] for p in ((d or {}).get("query", {}).get("pages", {}) or {}).values() for l in p.get("links", [])]
+        if page.startswith("Category:"):                               # v1.32: most painters have no list article, but a category of their paintings
+            d = sources.api("en.wikipedia.org", action="query", list="categorymembers", cmtitle=page, cmnamespace=0, cmlimit="max")
+            links = [m["title"] for m in ((d or {}).get("query", {}).get("categorymembers", []) or [])]
+        else:
+            d = sources.api("en.wikipedia.org", action="query", titles=page, redirects=1, prop="links", plnamespace=0, pllimit="max")
+            links = [l["title"] for p in ((d or {}).get("query", {}).get("pages", {}) or {}).values() for l in p.get("links", [])]
         person = MASTER_LISTS[page]
         links = [t for t in links if t.lower() not in have and not SKIP_LINK.match(t) and person.split()[-1] != t.split()[-1] and len(t) >= 4
                  and not re.search(r"\((film|novel|opera|album|song|TV|book)\b", t)]
