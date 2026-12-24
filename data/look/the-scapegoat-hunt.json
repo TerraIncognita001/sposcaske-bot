@@ -1,0 +1,82 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.22,
+    0.42,
+    0.41,
+    0.73
+   ],
+   "words": [
+    "face",
+    "eyes"
+   ]
+  },
+  {
+   "name": "cloth",
+   "box": [
+    0.24,
+    0.4,
+    0.45,
+    0.56
+   ],
+   "words": [
+    "cloth",
+    "horns",
+    "red"
+   ]
+  },
+  {
+   "name": "goat",
+   "box": [
+    0.21,
+    0.34,
+    0.76,
+    0.94
+   ],
+   "words": [
+    "goat",
+    "stray"
+   ]
+  },
+  {
+   "name": "skeleton",
+   "box": [
+    0.7,
+    0.33,
+    0.97,
+    0.49
+   ],
+   "words": [
+    "skeleton",
+    "bones"
+   ]
+  },
+  {
+   "name": "skull",
+   "box": [
+    0.0,
+    0.63,
+    0.13,
+    0.84
+   ],
+   "words": [
+    "skull"
+   ]
+  }
+ ],
+ "summary": "A shaggy white goat with a red cloth wound around its horns stands alone on a cracked salt flat by the Dead Sea at sunset; animal bones and a skeleton lie in the shallows behind it, a skull at left, purple mountains across the water."
+}

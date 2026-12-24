@@ -1,0 +1,335 @@
+{
+ "id": "the-scapegoat-hunt",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "There's something on ___ that marks ___.",
+ "closer": "either_or",
+ "detail": "cloth",
+ "home": "face",
+ "subject": {
+  "title": "The Scapegoat",
+  "creator": "William Holman Hunt",
+  "year": null,
+  "wikidata": "Q3402890"
+ },
+ "lead": {
+  "commons": "William_Holman_Hunt_-_The_Scapegoat.jpg",
+  "width_px": 3840,
+  "aspect": 1.6299,
+  "px": 3716,
+  "license": "Public domain",
+  "credit": "William Holman Hunt - The Scapegoat — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "William Holman Hunt",
+  "credit": "Portrait of William Holman Hunt — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.22,
+    0.42,
+    0.41,
+    0.73
+   ],
+   "words": [
+    "face",
+    "eyes"
+   ]
+  },
+  {
+   "name": "cloth",
+   "box": [
+    0.24,
+    0.4,
+    0.45,
+    0.56
+   ],
+   "words": [
+    "cloth",
+    "horns",
+    "red"
+   ]
+  },
+  {
+   "name": "goat",
+   "box": [
+    0.21,
+    0.34,
+    0.76,
+    0.94
+   ],
+   "words": [
+    "goat",
+    "stray"
+   ]
+  },
+  {
+   "name": "skeleton",
+   "box": [
+    0.7,
+    0.33,
+    0.97,
+    0.49
+   ],
+   "words": [
+    "skeleton",
+    "bones"
+   ]
+  },
+  {
+   "name": "skull",
+   "box": [
+    0.0,
+    0.63,
+    0.13,
+    0.84
+   ],
+   "words": [
+    "skull"
+   ]
+  }
+ ],
+ "punch": "DEATH",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "There's something on this goat's horns that marks it for death.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "horns",
+     "to": "cloth"
+    },
+    {
+     "on": "death",
+     "to": "goat"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is The Scapegoat, painted by William Holman Hunt on the shore of the Dead Sea.",
+   "kind": "FACT",
+   "source": 3
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see a lost goat wandering across a sunny salt flat.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "goat",
+     "to": "goat"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "Hunt painted it at Sodom, on the salt shallows of the Dead Sea.",
+   "kind": "FACT",
+   "source": 6,
+   "show": [
+    {
+     "on": "salt",
+     "to": "goat"
+    }
+   ]
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "Bones lie in the water behind it, and a skull rests in the salt.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "bones",
+     "to": "skeleton"
+    },
+    {
+     "on": "skull",
+     "to": "skull"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at its horns.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "horns",
+     "to": "cloth"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "A red cloth is wrapped around them.",
+   "kind": "FACT",
+   "source": 2,
+   "show": [
+    {
+     "on": "cloth",
+     "to": "cloth"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to the Book of Leviticus, on the Day of Atonement a goat's horns were wrapped in red for the people's sins.",
+   "kind": "FACT",
+   "source": 2,
+   "show": [
+    {
+     "on": "red",
+     "to": "cloth"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "Then the goat was driven off, carrying them away.",
+   "kind": "FACT",
+   "source": 2,
+   "show": [
+    {
+     "on": "goat",
+     "to": "goat"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "Hunt saw it as a prototype for the sacrifice of Jesus.",
+   "kind": "FACT",
+   "source": 15,
+   "show": [
+    {
+     "on": "sacrifice",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "It isn't a lost goat.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "goat",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "It's carrying everyone's guilt to its death.",
+   "kind": "READING",
+   "source": 2,
+   "show": [
+    {
+     "on": "guilt",
+     "to": "cloth"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So is it just a stray goat, or the sins of a whole people?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "stray",
+     "to": "goat"
+    },
+    {
+     "on": "people",
+     "to": "face"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Leviticus": "leh-vit-ih-kus",
+  "Sodom": "sod-um"
+ },
+ "meta": {
+  "title": "The red cloth on this goat marks it for death",
+  "description": "The Scapegoat by William Holman Hunt, begun on the shore of the Dead Sea. In Leviticus, a goat's horns were wrapped in red for the people's sins before it was driven off. #history #art",
+  "tags": [
+   "William Holman Hunt",
+   "The Scapegoat",
+   "Pre-Raphaelite",
+   "Dead Sea",
+   "Leviticus",
+   "art history",
+   "Victorian"
+  ],
+  "question": "A stray goat, or the sins of a whole people?"
+ },
+ "sources": [
+  {
+   "claim": "Hunt started painting on the shore of the Dead Sea, and continued it in his studio in London.",
+   "url": "https://en.wikipedia.org/wiki/The_Scapegoat_(painting)",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "History In the Royal Academy exhibition catalogue Hunt wrote that \"the scene was painted at Sodom, on the margin of the salt-encrusted shallows of the Dead Sea.",
+   "url": "https://en.wikipedia.org/wiki/The_Scapegoat_(painting)",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "On the Day of Atonement, a goat would have its horns wrapped with a red cloth – representing the sins of the community – and be driven off.",
+   "url": "https://en.wikipedia.org/wiki/The_Scapegoat_(painting)",
+   "note": "sentence T6"
+  },
+  {
+   "claim": "On the Day of Atonement, a goat would have its horns wrapped with a red cloth – representing the sins of the community – and be driven off.",
+   "url": "https://en.wikipedia.org/wiki/The_Scapegoat_(painting)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "On the Day of Atonement, a goat would have its horns wrapped with a red cloth – representing the sins of the community – and be driven off.",
+   "url": "https://en.wikipedia.org/wiki/The_Scapegoat_(painting)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "In line with traditional Christian theology, Hunt believed that the scapegoat was a prototype for the redemptive sacrifice of Jesus, and that the goat represented that aspect of the Messiah described ",
+   "url": "https://en.wikipedia.org/wiki/The_Scapegoat_(painting)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "On the Day of Atonement, a goat would have its horns wrapped with a red cloth – representing the sins of the community – and be driven off.",
+   "url": "https://en.wikipedia.org/wiki/The_Scapegoat_(painting)",
+   "note": "sentence T8"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-24"
+}
