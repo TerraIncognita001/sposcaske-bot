@@ -642,8 +642,7 @@
    "story": "conversion-on-the-way-to-damascus-caravaggio",
    "title": "This famous horse is nowhere in the Bible",
    "publish_at": "2026-12-24T02:00:00Z",
-   "seconds": 48.5,
-   "comment_pending": "God knocked him down, or Caravaggio invented the horse? 👇"
+   "seconds": 48.5
   },
   "E2026-12-24#1": {
    "tries": 1,
@@ -651,8 +650,7 @@
    "story": "phaedra-cabanel",
    "title": "She is not resting, she is starving herself",
    "publish_at": "2026-12-24T15:00:00Z",
-   "seconds": 57.6,
-   "comment_pending": "Pity her grief, or fear the lie she leaves behind? 👇"
+   "seconds": 57.6
   },
   "E2026-12-25#2": {
    "tries": 1,
@@ -662,6 +660,15 @@
    "publish_at": "2026-12-25T02:00:00Z",
    "seconds": 46.2,
    "comment_pending": "Curing madness, or selling it back to the fool? 👇"
+  },
+  "E2026-12-25#1": {
+   "tries": 1,
+   "video": "IvUkxcuWb8Y",
+   "story": "the-procuress-vermeer",
+   "title": "The grinning man here may be Vermeer himself",
+   "publish_at": "2026-12-25T15:00:00Z",
+   "seconds": 58.1,
+   "comment_pending": "A tavern joke, or Vermeer painting his own family? 👇"
   }
  }
 }

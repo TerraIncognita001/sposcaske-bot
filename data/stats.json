@@ -513,14 +513,14 @@
    "views": 169,
    "likes": 11,
    "comments": 1,
-   "score": 11.85,
-   "a_views": 166,
-   "a_engagedViews": 95,
-   "a_averageViewPercentage": 55.16,
-   "a_averageViewDuration": 33,
+   "score": 12.55,
+   "a_views": 69,
+   "a_engagedViews": 47,
+   "a_averageViewPercentage": 22.18,
+   "a_averageViewDuration": 13,
    "a_shares": 0,
    "a_subscribersGained": 0,
-   "stay": 0.572,
+   "stay": 0.681,
    "curve": [
     [
      0.01,
@@ -5591,7 +5591,7 @@
     }
    },
    "hook": "Something about this girl sleeping on the dark water feels completely wrong.",
-   "views": 271,
+   "views": 273,
    "likes": 3,
    "comments": 1,
    "score": 9.76,
@@ -13441,7 +13441,7 @@
     }
    },
    "hook": "What if this famous vampire is really just a kiss?",
-   "views": 281,
+   "views": 282,
    "likes": 6,
    "comments": 3,
    "score": 10.16,
@@ -15289,7 +15289,7 @@
     }
    },
    "hook": "Something about this painting feels wrong, and it's his stare.",
-   "views": 758,
+   "views": 759,
    "likes": 21,
    "comments": 2,
    "score": 12.01,
@@ -19907,7 +19907,7 @@
     }
    },
    "hook": "There's a candle in this dark room, and it is about to expose a coward.",
-   "views": 480,
+   "views": 481,
    "likes": 27,
    "comments": 1,
    "score": 10.09,
@@ -20369,7 +20369,7 @@
     }
    },
    "hook": "The detail most people miss is that this man is your judge.",
-   "views": 414,
+   "views": 415,
    "likes": 9,
    "comments": 2,
    "score": 8.25,
@@ -26491,7 +26491,7 @@
     }
    },
    "hook": "There's a reason nobody in this crowded church speaks up for the man who is doomed.",
-   "views": 39,
+   "views": 40,
    "likes": 0,
    "comments": 1,
    "score": 8.01,
@@ -28799,7 +28799,7 @@
     }
    },
    "hook": "You look up at this water carrier as if at a hero.",
-   "views": 455,
+   "views": 456,
    "likes": 11,
    "comments": 1,
    "score": 9.01,
@@ -30191,7 +30191,7 @@
    "score": 12.92,
    "a_views": 542,
    "a_engagedViews": 303,
-   "a_averageViewPercentage": 71.44,
+   "a_averageViewPercentage": 71.64,
    "a_averageViewDuration": 42,
    "a_shares": 0,
    "a_subscribersGained": 3,
@@ -30650,10 +30650,10 @@
    "views": 987,
    "likes": 23,
    "comments": 1,
-   "score": 12.15,
+   "score": 12.14,
    "a_views": 984,
    "a_engagedViews": 509,
-   "a_averageViewPercentage": 71.15,
+   "a_averageViewPercentage": 70.87,
    "a_averageViewDuration": 34,
    "a_shares": 0,
    "a_subscribersGained": 0,
@@ -31111,10 +31111,10 @@
    "views": 304,
    "likes": 8,
    "comments": 1,
-   "score": 10.14,
+   "score": 10.15,
    "a_views": 304,
    "a_engagedViews": 135,
-   "a_averageViewPercentage": 57.42,
+   "a_averageViewPercentage": 57.72999999999999,
    "a_averageViewDuration": 36,
    "a_shares": 0,
    "a_subscribersGained": 0,
@@ -32045,422 +32045,422 @@
    "curve": [
     [
      0.01,
-     3.113
+     3.096
     ],
     [
      0.02,
-     3.056
+     3.04
     ],
     [
      0.03,
-     3.016
+     3
     ],
     [
      0.04,
-     2.936
+     2.92
     ],
     [
      0.05,
-     2.895
+     2.88
     ],
     [
      0.06,
-     2.887
+     2.872
     ],
     [
      0.07,
-     2.887
+     2.872
     ],
     [
      0.08,
-     2.839
+     2.824
     ],
     [
      0.09,
-     2.79
+     2.776
     ],
     [
      0.1,
-     2.758
+     2.744
     ],
     [
      0.11,
-     2.742
+     2.728
     ],
     [
      0.12,
-     2.653
+     2.64
     ],
     [
      0.13,
-     2.637
+     2.624
     ],
     [
      0.14,
-     2.637
+     2.624
     ],
     [
      0.15,
-     2.621
+     2.608
     ],
     [
      0.16,
-     2.597
+     2.584
     ],
     [
      0.17,
-     2.597
+     2.584
     ],
     [
      0.18,
-     2.597
+     2.584
     ],
     [
      0.19,
-     2.589
+     2.568
     ],
     [
      0.2,
-     2.524
+     2.504
     ],
     [
      0.21,
-     2.508
+     2.488
     ],
     [
      0.22,
-     2.516
+     2.496
     ],
     [
      0.23,
-     2.508
+     2.488
     ],
     [
      0.24,
-     2.508
+     2.488
     ],
     [
      0.25,
-     2.492
+     2.472
     ],
     [
      0.26,
-     2.476
+     2.456
     ],
     [
      0.27,
-     2.476
+     2.456
     ],
     [
      0.28,
-     2.468
+     2.448
     ],
     [
      0.29,
-     2.468
+     2.448
     ],
     [
      0.3,
-     2.452
+     2.432
     ],
     [
      0.31,
-     2.443
+     2.424
     ],
     [
      0.32,
-     2.443
+     2.424
     ],
     [
      0.33,
-     2.427
+     2.408
     ],
     [
      0.34,
-     2.427
+     2.408
     ],
     [
      0.35,
-     2.419
+     2.4
     ],
     [
      0.36,
-     2.419
+     2.4
     ],
     [
      0.37,
-     2.419
+     2.4
     ],
     [
      0.38,
-     2.419
+     2.4
     ],
     [
      0.39,
-     2.411
+     2.392
     ],
     [
      0.4,
-     2.403
+     2.384
     ],
     [
      0.41,
-     2.403
+     2.384
     ],
     [
      0.42,
-     2.403
+     2.384
     ],
     [
      0.43,
-     2.403
+     2.384
     ],
     [
      0.44,
-     2.403
+     2.384
     ],
     [
      0.45,
-     2.387
+     2.368
     ],
     [
      0.46,
-     2.379
+     2.36
     ],
     [
      0.47,
-     2.371
+     2.352
     ],
     [
      0.48,
-     2.363
+     2.344
     ],
     [
      0.49,
-     2.363
+     2.344
     ],
     [
      0.5,
-     2.363
+     2.344
     ],
     [
      0.51,
-     2.363
+     2.344
     ],
     [
      0.52,
-     2.363
+     2.344
     ],
     [
      0.53,
-     2.363
+     2.344
     ],
     [
      0.54,
-     2.363
+     2.344
     ],
     [
      0.55,
-     2.355
+     2.336
     ],
     [
      0.56,
-     2.355
+     2.336
     ],
     [
      0.57,
-     2.355
+     2.336
     ],
     [
      0.58,
-     2.355
+     2.336
     ],
     [
      0.59,
-     2.347
+     2.328
     ],
     [
      0.6,
-     2.339
+     2.32
     ],
     [
      0.61,
-     2.323
+     2.304
     ],
     [
      0.62,
-     2.323
+     2.304
     ],
     [
      0.63,
-     2.323
+     2.304
     ],
     [
      0.64,
-     2.323
+     2.304
     ],
     [
      0.65,
-     2.323
+     2.304
     ],
     [
      0.66,
-     2.314
+     2.296
     ],
     [
      0.67,
-     2.314
+     2.296
     ],
     [
      0.68,
-     2.307
+     2.288
     ],
     [
      0.69,
-     2.307
+     2.288
     ],
     [
      0.7,
-     2.298
+     2.28
     ],
     [
      0.71,
-     2.29
+     2.272
     ],
     [
      0.72,
-     2.29
+     2.272
     ],
     [
      0.73,
-     2.282
+     2.264
     ],
     [
      0.74,
-     2.282
+     2.264
     ],
     [
      0.75,
-     2.266
+     2.248
     ],
     [
      0.76,
-     2.266
+     2.248
     ],
     [
      0.77,
-     2.258
+     2.24
     ],
     [
      0.78,
-     2.242
+     2.224
     ],
     [
      0.79,
-     2.234
+     2.216
     ],
     [
      0.8,
-     2.234
+     2.216
     ],
     [
      0.81,
-     2.234
+     2.216
     ],
     [
      0.82,
-     2.226
+     2.208
     ],
     [
      0.83,
-     2.218
+     2.2
     ],
     [
      0.84,
-     2.21
+     2.192
     ],
     [
      0.85,
-     2.21
+     2.192
     ],
     [
      0.86,
-     2.202
+     2.184
     ],
     [
      0.87,
-     2.202
+     2.184
     ],
     [
      0.88,
-     2.186
+     2.168
     ],
     [
      0.89,
-     2.169
+     2.152
     ],
     [
      0.9,
-     2.169
+     2.152
     ],
     [
      0.91,
-     2.161
+     2.144
     ],
     [
      0.92,
-     2.161
+     2.144
     ],
     [
      0.93,
-     2.161
+     2.144
     ],
     [
      0.94,
-     2.161
+     2.144
     ],
     [
      0.95,
-     2.137
+     2.12
     ],
     [
      0.96,
-     2.129
+     2.112
     ],
     [
      0.97,
-     2.121
+     2.104
     ],
     [
      0.98,
-     2.113
+     2.096
     ],
     [
      0.99,
-     2.113
+     2.096
     ],
     [
      1,
-     2.113
+     2.096
     ]
    ],
    "stay": 0.47,
    "drops": [
     {
      "t": 4.2,
-     "lost": 12.9,
+     "lost": 12.8,
      "beat": "hook",
      "say": "This painting may hide two women Rome knew well,"
     },
     {
      "t": 6.7,
-     "lost": 8.9,
+     "lost": 8.8,
      "beat": "ident",
      "say": "This is Martha and Mary Magdalene,"
     },
     {
      "t": 11.5,
-     "lost": 6.5,
+     "lost": 6.4,
      "beat": "ident",
      "say": "painted by Caravaggio around 1598."
     }
@@ -32494,7 +32494,7 @@
     }
    },
    "hook": "At sixty-nine, with the Inquisition after him, he stays defiant.",
-   "views": 520,
+   "views": 523,
    "likes": 16,
    "comments": 2,
    "score": 10.1,
@@ -32956,7 +32956,7 @@
     }
    },
    "hook": "There's a single leaf in this basket that hints at decay.",
-   "views": 366,
+   "views": 367,
    "likes": 14,
    "comments": 2,
    "score": 10.09,
@@ -33417,7 +33417,7 @@
     }
    },
    "hook": "The angel saving this boy was painted from the boy himself.",
-   "views": 321,
+   "views": 346,
    "likes": 8,
    "comments": 1,
    "score": 8.76,
@@ -33457,10 +33457,10 @@
     }
    },
    "hook": "He is offering you wine, and his hand points to a mirror.",
-   "views": 244,
-   "likes": 7,
+   "views": 303,
+   "likes": 11,
    "comments": 1,
-   "score": 5.82
+   "score": 6.16
   },
   "3tFi6lumyEY": {
    "story": "los-disparates-goya",
@@ -33490,10 +33490,10 @@
     }
    },
    "hook": "These men fly on homemade wings, and the print stayed hidden.",
-   "views": 48,
+   "views": 72,
    "likes": 1,
    "comments": 1,
-   "score": 4.01
+   "score": 4.41
   },
   "AgGGK4Bq9zo": {
    "story": "la-tauromaquia-goya",
@@ -33523,12 +33523,78 @@
     }
    },
    "hook": "Just look at his feet, this bullfighter has nowhere to run.",
-   "views": 18,
+   "views": 36,
    "likes": 0,
    "comments": 1,
-   "score": 3.03
+   "score": 3.69
+  },
+  "D2zGWak-Jig": {
+   "story": "conversion-on-the-way-to-damascus-caravaggio",
+   "slot": "E2026-12-24#2",
+   "title": "This famous horse is nowhere in the Bible",
+   "publish_at": "2026-12-24T02:00:00Z",
+   "seconds": 48.5,
+   "f": {
+    "kind": "artwork",
+    "form": "hold",
+    "hook_frame": "other",
+    "punch": "BIBLE",
+    "closer": "either_or",
+    "title_pattern": "other",
+    "theme": "false calm",
+    "century": "17th",
+    "length": "under 60 s",
+    "writer": "claude",
+    "judge": 8,
+    "judge_scores": {
+     "G": 0,
+     "D": 2,
+     "F": 2,
+     "T": 2,
+     "Y": 1,
+     "S": 1
+    }
+   },
+   "hook": "The horse in this famous scene is not in the Bible.",
+   "views": 162,
+   "likes": 4,
+   "comments": 1,
+   "score": 5.31
+  },
+  "jgKDZVGm3fc": {
+   "story": "phaedra-cabanel",
+   "slot": "E2026-12-24#1",
+   "title": "She is not resting, she is starving herself",
+   "publish_at": "2026-12-24T15:00:00Z",
+   "seconds": 57.6,
+   "f": {
+    "kind": "artwork",
+    "form": "twist",
+    "hook_frame": "something_about",
+    "punch": "DYING",
+    "closer": "either_or",
+    "title_pattern": "other",
+    "theme": "false calm",
+    "century": "19th",
+    "length": "under 60 s",
+    "writer": "claude",
+    "judge": 8,
+    "judge_scores": {
+     "G": 2,
+     "D": 1,
+     "F": 1,
+     "T": 2,
+     "Y": 1,
+     "S": 1
+    }
+   },
+   "hook": "Something about her eyes says she is not resting, she is dying.",
+   "views": 24,
+   "likes": 2,
+   "comments": 1,
+   "score": 3.37
   }
  },
- "read_at": "2026-12-23T23:42:02Z",
+ "read_at": "2026-12-24T18:41:47Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }

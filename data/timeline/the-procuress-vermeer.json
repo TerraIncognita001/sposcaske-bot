@@ -1,0 +1,143 @@
+{
+ "total": 58.13072562358277,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.59,
+   "beat": "hook",
+   "say": "This man grinning at you from"
+  },
+  {
+   "t0": 3.59,
+   "t1": 4.87,
+   "beat": "hook",
+   "say": "a brothel may be the painter."
+  },
+  {
+   "t0": 5.52,
+   "t1": 7.06,
+   "beat": "ident",
+   "say": "This is The Procuress,"
+  },
+  {
+   "t0": 7.28,
+   "t1": 10.54,
+   "beat": "ident",
+   "say": "painted by Johannes Vermeer in 1656."
+  },
+  {
+   "t0": 11.14,
+   "t1": 12.5,
+   "beat": "usual",
+   "say": "Most people see a merry scene"
+  },
+  {
+   "t0": 12.5,
+   "t1": 14.58,
+   "beat": "usual",
+   "say": "of paid love in a Dutch brothel."
+  },
+  {
+   "t0": 15.18,
+   "t1": 16.31,
+   "beat": "usual",
+   "say": "A soldier in red drops"
+  },
+  {
+   "t0": 16.31,
+   "t1": 18.72,
+   "beat": "usual",
+   "say": "a coin into the young woman's hand."
+  },
+  {
+   "t0": 19.32,
+   "t1": 21.07,
+   "beat": "seems",
+   "say": "And the picture seems to agree."
+  },
+  {
+   "t0": 21.67,
+   "t1": 23.43,
+   "beat": "seems",
+   "say": "The woman in black grins,"
+  },
+  {
+   "t0": 23.65,
+   "t1": 25.49,
+   "beat": "seems",
+   "say": "and a glass of wine is raised."
+  },
+  {
+   "t0": 26.09,
+   "t1": 27.92,
+   "beat": "turn",
+   "say": "But look at the man on the left."
+  },
+  {
+   "t0": 28.52,
+   "t1": 30.84,
+   "beat": "detail",
+   "say": "He wears a black beret and slashed sleeves."
+  },
+  {
+   "t0": 31.44,
+   "t1": 34.34,
+   "beat": "fact",
+   "say": "According to art historian Benjamin Binstock,"
+  },
+  {
+   "t0": 34.56,
+   "t1": 37.35,
+   "beat": "fact",
+   "say": "Vermeer used his own family as models here."
+  },
+  {
+   "t0": 37.95,
+   "t1": 39.91,
+   "beat": "fact",
+   "say": "The grinning man has been identified"
+  },
+  {
+   "t0": 39.91,
+   "t1": 42.0,
+   "beat": "fact",
+   "say": "as a self-portrait of Vermeer."
+  },
+  {
+   "t0": 42.6,
+   "t1": 45.05,
+   "beat": "fact",
+   "say": "Binstock thinks the procuress is his wife,"
+  },
+  {
+   "t0": 45.27,
+   "t1": 47.0,
+   "beat": "fact",
+   "say": "and the soldier her brother."
+  },
+  {
+   "t0": 47.6,
+   "t1": 49.65,
+   "beat": "flip",
+   "say": "This isn't just a brothel scene."
+  },
+  {
+   "t0": 50.25,
+   "t1": 52.58,
+   "beat": "flip",
+   "say": "It's a dark portrait of his own family."
+  },
+  {
+   "t0": 53.38,
+   "t1": 55.42,
+   "beat": "question",
+   "say": "So is it just a tavern joke,"
+  },
+  {
+   "t0": 55.64,
+   "t1": 57.78,
+   "beat": "question",
+   "say": "or Vermeer painting his own family?"
+  }
+ ]
+}
