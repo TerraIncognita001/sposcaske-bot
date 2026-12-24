@@ -4,13 +4,17 @@ on:
     branches: [probe-masters]
 permissions:
   contents: read
+concurrency: {group: probe, cancel-in-progress: true}
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 8
+    strategy:
+      fail-fast: false
+      matrix: {part: [0, 1, 2, 3]}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.13"}
       - run: pip install -q -r requirements.txt
-      - run: python probe.py
+      - run: python probe.py ${{ matrix.part }}

@@ -5,10 +5,19 @@ N="""Henry Fuseli|Joseph Wright of Derby|Edvard Munch|Artemisia Gentileschi|Remb
 b,_=topics.load()
 have={t["wikipedia"].lower() for t in b["topics"]}|{r["wikipedia"].lower() for r in b.get("rejected",[])}
 old=list(topics.MASTER_LISTS)
-P={f"Category:Paintings by {n}":n for n in N}
-P.update({k:topics.MASTER_LISTS[k] for k in old})
-P.update({f"Category:Paintings by {topics.MASTER_LISTS[k]}":topics.MASTER_LISTS[k] for k in old})
-for page,name in P.items():
-    topics.MASTER_LISTS={page:name}
-    got=topics.list_candidates(99,set(have),1,per_page=99)
-    print(f"{len(got):3d}  {page} :: "+"; ".join(g["wikipedia"] for g in got[:12]),flush=True)
+old=set(topics.MASTER_LISTS.values())
+part=int(sys.argv[1])
+import re,time,sources
+for n in (N+sorted(old-set(N)))[part::4]:
+    t0=time.time()
+    d=sources.api("en.wikipedia.org",action="query",list="categorymembers",cmtitle=f"Category:Paintings by {n}",cmnamespace=0,cmlimit="max")
+    L=[m["title"] for m in ((d or {}).get("query",{}).get("categorymembers",[]))]
+    L=[t for t in L if t.lower() not in have and not topics.SKIP_LINK.match(t)]
+    ok=[]
+    for i in range(0,len(L),50):
+        q=sources.api("en.wikipedia.org",action="query",titles="|".join(L[i:i+50]),prop="info|pageimages",piprop="original",pilimit="max")
+        if q is None: ok.append("API-NONE")
+        for p in ((q or {}).get("query",{}).get("pages",{}) or {}).values():
+            if p.get("length",0)>=6000 and (p.get("original") or {}).get("width",0)>=topics.MIN_WIDTH: ok.append(p["title"])
+    print(f"RES {len(ok):3d} of {len(L):3d} new | {n} | api {'ok' if d else 'NONE'} {time.time()-t0:.0f}s :: "+"; ".join(ok),flush=True)
+    time.sleep(1)
