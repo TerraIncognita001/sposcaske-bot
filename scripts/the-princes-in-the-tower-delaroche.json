@@ -1,0 +1,348 @@
+{
+ "id": "the-princes-in-the-tower-delaroche",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "The older prince in this painting may have been ___.",
+ "closer": "either_or",
+ "detail": "older",
+ "home": "older",
+ "subject": {
+  "title": "The Princes in the Tower",
+  "creator": "Paul Delaroche",
+  "year": 1878,
+  "wikidata": "Q2413587"
+ },
+ "lead": {
+  "commons": "The_Princes_in_the_Tower_by_John_Everett_Millais_(1878).png",
+  "width_px": 3840,
+  "aspect": 0.6026,
+  "px": 1830,
+  "license": "Public domain",
+  "credit": "The Princes in the Tower by John Everett Millais (1878) — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "John Everett Millais",
+  "credit": "Portrait of John Everett Millais — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "older",
+   "box": [
+    0.5,
+    0.26,
+    0.77,
+    0.39
+   ],
+   "words": [
+    "older",
+    "taller",
+    "pale"
+   ]
+  },
+  {
+   "name": "younger",
+   "box": [
+    0.33,
+    0.28,
+    0.53,
+    0.41
+   ],
+   "words": [
+    "younger",
+    "clutches"
+   ]
+  },
+  {
+   "name": "faces",
+   "box": [
+    0.31,
+    0.25,
+    0.78,
+    0.42
+   ],
+   "words": [
+    "princes",
+    "boys",
+    "brothers"
+   ]
+  },
+  {
+   "name": "hands",
+   "box": [
+    0.43,
+    0.57,
+    0.57,
+    0.66
+   ],
+   "words": [
+    "hands"
+   ]
+  },
+  {
+   "name": "stairs",
+   "box": [
+    0.0,
+    0.42,
+    0.45,
+    0.66
+   ],
+   "words": [
+    "stairs",
+    "shadow",
+    "dark"
+   ]
+  },
+  {
+   "name": "hat",
+   "box": [
+    0.63,
+    0.6,
+    0.81,
+    0.71
+   ],
+   "words": [
+    "hat"
+   ]
+  }
+ ],
+ "punch": "GIRL",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "The older prince in this painting may have been a girl.",
+   "kind": "HOOK",
+   "source": 9,
+   "show": [
+    {
+     "on": "prince",
+     "to": "older"
+    },
+    {
+     "on": "girl",
+     "to": "older"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "Everyone sees two young princes, waiting in the dark.",
+   "kind": "READING",
+   "source": 2,
+   "show": [
+    {
+     "on": "princes",
+     "to": "faces"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "Stairs climb behind them into shadow.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "stairs",
+     "to": "stairs"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "The younger one clutches his brother.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "younger",
+     "to": "younger"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "The older stares ahead, very pale.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "older",
+     "to": "older"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "John Everett Millais painted them in 1878, for the Royal Academy.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "H5",
+   "text": "Their uncle Richard the Third ruled the kingdom.",
+   "kind": "FACT",
+   "source": 2,
+   "show": [
+    {
+     "on": "uncle",
+     "to": "stairs"
+    }
+   ]
+  },
+  {
+   "slot": "H5",
+   "text": "So who posed for the boys?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "boys",
+     "to": "faces"
+    }
+   ]
+  },
+  {
+   "slot": "H6",
+   "text": "The answer depends on who you ask.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "answer",
+     "to": "older"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "Millais's son named a model's two sons.",
+   "kind": "FACT",
+   "source": 8,
+   "show": [
+    {
+     "on": "sons",
+     "to": "faces"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "Other sources say the taller one was a girl, Winifred Dallas-Yorke.",
+   "kind": "FACT",
+   "source": 9,
+   "show": [
+    {
+     "on": "taller",
+     "to": "older"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "It isn't just two princes.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "princes",
+     "to": "faces"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "It's a riddle about who posed.",
+   "kind": "READING",
+   "source": 9,
+   "show": [
+    {
+     "on": "riddle",
+     "to": "older"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So is the older prince a boy, or a girl in disguise?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "disguise",
+     "to": "older"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Millais": "mil-ay",
+  "Winifred": "win-ih-fred",
+  "Dallas-Yorke": "dal-us york"
+ },
+ "meta": {
+  "title": "The older prince here may have been a girl",
+  "description": "The Princes in the Tower, painted by John Everett Millais in 1878, Royal Holloway, London. Some sources say the taller prince was posed by Winifred Dallas-Yorke, later Duchess of Portland. #history #art",
+  "tags": [
+   "John Everett Millais",
+   "The Princes in the Tower",
+   "Richard III",
+   "Royal Holloway",
+   "Pre-Raphaelite",
+   "art history",
+   "Victorian"
+  ],
+  "question": "A boy, or a girl in disguise?"
+ },
+ "sources": [
+  {
+   "claim": "Other sources state Winifred Dallas-Yorke, later the Duchess of Portland, served as the model for the taller brother, her younger brother Charley the other, and that Millais offered to paint them afte",
+   "url": "https://en.wikipedia.org/wiki/The_Princes_in_the_Tower_(painting)",
+   "note": "sentence H1"
+  },
+  {
+   "claim": "It depicts the Princes in the Tower, Edward V and his younger brother Richard, Duke of York, in the Tower of London during the rule of their uncle Richard III.",
+   "url": "https://en.wikipedia.org/wiki/The_Princes_in_the_Tower_(painting)",
+   "note": "sentence H2"
+  },
+  {
+   "claim": "The Princes in the Tower is an 1878 history painting by the British artist John Everett Millais.",
+   "url": "https://en.wikipedia.org/wiki/The_Princes_in_the_Tower_(painting)",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "It depicts the Princes in the Tower, Edward V and his younger brother Richard, Duke of York, in the Tower of London during the rule of their uncle Richard III.",
+   "url": "https://en.wikipedia.org/wiki/The_Princes_in_the_Tower_(painting)",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "According to Millais's son John, she took her sons to see Millais, who at once assigned to them the characters of the princes.",
+   "url": "https://en.wikipedia.org/wiki/The_Princes_in_the_Tower_(painting)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "Other sources state Winifred Dallas-Yorke, later the Duchess of Portland, served as the model for the taller brother, her younger brother Charley the other, and that Millais offered to paint them afte",
+   "url": "https://en.wikipedia.org/wiki/The_Princes_in_the_Tower_(painting)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "Other sources state Winifred Dallas-Yorke, later the Duchess of Portland, served as the model for the taller brother, her younger brother Charley the other, and that Millais offered to paint them afte",
+   "url": "https://en.wikipedia.org/wiki/The_Princes_in_the_Tower_(painting)",
+   "note": "sentence H8"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-24"
+}
