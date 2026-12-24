@@ -6005,6 +6005,41 @@
    "disqualified": null
   },
   {
+   "id": "the-martyrdom-of-saint-matthew-caravaggio",
+   "kind": "artwork",
+   "wikipedia": "The Martyrdom of Saint Matthew (Caravaggio)",
+   "person": "Caravaggio",
+   "why": "from List of works by Caravaggio",
+   "wikidata": "Q2338417",
+   "picture": "Caravaggio_—_The_Martyrdom_of_Saint_Matthew.jpg",
+   "picture_px": 8414,
+   "score": 3,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 2,
+    "T": 0,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Multiple figures are reacting to the violence, but none make direct, sustained eye contact with the viewer.",
+    "D": "The composition is a complex, crowded melee that loses clarity when scaled down to a mobile screen.",
+    "F": "The flip is the revelation that the saint is not recoiling in fear, but reaching for the palm of martyrdom.",
+    "T": "The painting depicts the act of violence itself with an executioner and a drawn sword, which lowers engagement according to the data.",
+    "Y": "The provided facts do not suggest a direct 'you' hook that anchors the viewer inside the specific action.",
+    "S": "The story of Saint Matthew and the king of Ethiopia is a clear, named historical and religious narrative."
+   },
+   "character": {
+    "figure": "Saint Matthew and assassin",
+    "threat": "violent martyrdom",
+    "feeling": "divine surrender",
+    "theme": "holy or feared"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
    "id": "the-entombment-of-christ-caravaggio",
    "kind": "artwork",
    "wikipedia": "The Entombment of Christ (Caravaggio)",
@@ -7454,6 +7489,46 @@
    "wikipedia": "Norton Simon Museum",
    "why": "the picture is not free (CC BY 2.0)",
    "on": "2026-12-22"
+  },
+  {
+   "wikipedia": "Two Old Men (Goya)",
+   "why": "the picture is only 1361 px wide",
+   "on": "2026-12-24"
+  },
+  {
+   "wikipedia": "I Lock My Door Upon Myself",
+   "why": "Wikipedia: 6 fact sentences, picture Oates,_Joyce_Carol_-MBFI_02.jpg",
+   "on": "2026-12-24"
+  },
+  {
+   "wikipedia": "Salome Dancing before Herod",
+   "why": "the picture is only 1074 px wide",
+   "on": "2026-12-24"
+  },
+  {
+   "wikipedia": "The Beguiling of Merlin",
+   "why": "the picture is only 1721 px wide",
+   "on": "2026-12-24"
+  },
+  {
+   "wikipedia": "Silence (Fuseli)",
+   "why": "the picture is only 361 px wide",
+   "on": "2026-12-24"
+  },
+  {
+   "wikipedia": "Judith and the Head of Holofernes (Klimt)",
+   "why": "the picture is only 1666 px wide",
+   "on": "2026-12-24"
+  },
+  {
+   "wikipedia": "Self-Portrait with Skeleton",
+   "why": "the picture is only 1524 px wide",
+   "on": "2026-12-24"
+  },
+  {
+   "wikipedia": "The Temptation of Saint Anthony (Craesbeeck)",
+   "why": "the picture is only 720 px wide",
+   "on": "2026-12-24"
   }
  ]
 }
