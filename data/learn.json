@@ -1,6 +1,6 @@
 {
  "_about": "written by learn.py (v1.09) from data/stats.json. on = false: the bot ignores this file.",
- "updated": "2026-12-24T21:21Z",
+ "updated": "2026-12-24T23:25Z",
  "on": true,
  "videos_counted": 75,
  "rule": "on at 8 videos public for 3 days; a value needs 3 videos",
@@ -18,7 +18,7 @@
    },
    "hold": {
     "n": 28,
-    "mean": 10.11,
+    "mean": 10.12,
     "m": 0.99
    },
    "riddle": {
@@ -92,14 +92,14 @@
    },
    "either_or": {
     "n": 67,
-    "mean": 10.24,
+    "mean": 10.25,
     "m": 1.0
    }
   },
   "kind": {
    "artwork": {
     "n": 73,
-    "mean": 10.41,
+    "mean": 10.42,
     "m": 1.02
    },
    "story": {
@@ -141,7 +141,7 @@
    },
    "false calm": {
     "n": 27,
-    "mean": 10.75,
+    "mean": 10.76,
     "m": 1.05
    },
    "holy or feared": {
@@ -245,7 +245,7 @@
    "other": {
     "n": 44,
     "mean": 10.19,
-    "m": 0.99
+    "m": 1.0
    }
   }
  },
