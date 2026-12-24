@@ -113,7 +113,10 @@ def cache_put(tid, facts, image, qid, title, licence, jpg):
     """v1.31: data/cache/<id>/facts.json (the article's facts, picture, Wikidata id, title, licence) + lead.jpg (1600 px)."""
     d = CACHE / tid
     d.mkdir(parents=True, exist_ok=True)
-    (d / "lead.jpg").write_bytes(Path(jpg).read_bytes())
+    from PIL import Image                                             # v1.32: always a JPEG of at most 1600 px (Commons gave Millais' PNG at full size, 12 MB)
+    im = Image.open(jpg).convert("RGB")
+    im.thumbnail((1600, 1600 * 4))
+    im.save(d / "lead.jpg", "JPEG", quality=90)
     (d / "facts.json").write_text(json.dumps({"facts": facts, "image": image, "wikidata": qid, "title": title, "license": licence,
                                               "cached": time.strftime("%Y-%m-%d")}, indent=1, ensure_ascii=False), encoding="utf-8")
 
@@ -130,7 +133,13 @@ def cache_fill(b, used, work):
                 d.rmdir()
                 print(f"cache: removed {t['id']} (used)")
             continue
-        if (t.get("score") or 0) < MAKE or (d / "facts.json").exists() and (d / "lead.jpg").exists():
+        if t.get("hold") and d.exists():                                 # v1.32: a topic on hold is not made: no cache
+            for f in d.iterdir():
+                f.unlink()
+            d.rmdir()
+            print(f"cache: removed {t['id']} (on hold)")
+            continue
+        if t.get("hold") or (t.get("score") or 0) < MAKE or (d / "facts.json").exists() and (d / "lead.jpg").exists() and (d / "lead.jpg").stat().st_size < 3e6:
             continue
         facts, image, qid, title = sources.wikipedia(t["wikipedia"])
         image = image or t.get("picture")

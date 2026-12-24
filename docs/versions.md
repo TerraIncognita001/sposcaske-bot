@@ -5,6 +5,10 @@ The system is taken from the warehouse `ww2-bot` (Andrii, 2026-11-13: 'візь�
 Andrii, date ('his words'): what changed, the numbers, why`. Search here before changing a behaviour: it may have been
 tried and rolled back.
 
+- v1.32 = THE CACHE IS A SMALL JPEG, Andrii, Dec 24 2026 (the fix of v1.31, his 'так, кешуй'): the first cache
+  (run 51554842822) kept Millais' Princes in the Tower as Commons sent it, a 12 MB PNG of 1830x3037; `cache_put` now
+  saves every picture as a JPEG of at most 1600 px wide (quality 90; the Princes file is 0.6 MB), an oversized old file
+  is cached again, and a topic on hold (Tartini, John Dee) gets no cache. Note: the 12 MB PNG stays in git history.
 - v1.31 = THE SCOUT CACHES FACTS AND PICTURES; STOCK 3 DAYS; THE DAILY CYCLE, Andrii, Dec 24 2026 ('Так, кешуй
   факти й картинки при scout. хочу щоб ти кожного дня писав нові відео, впускав нові відео та мав запас як мінімум на 3
   дня. раз на 3 дня переглядай перфоменс відео та адаптовуйся ... створи щоденне завдання щоб бот не зупинявся').
