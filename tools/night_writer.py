@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """night_writer.py — the tools of the nightly Claude writer (v1.09; its rules: docs/NIGHT_WRITER.md).
 
-    python tools/night_writer.py stock [--want 4]            what is ready, what to write tonight
+    python tools/night_writer.py stock [--want 6]            what is ready, what to write tonight
     python tools/night_writer.py brief <topic id>            facts + the lead picture + the whole task -> work/night/<id>/
     python tools/night_writer.py crops <topic id> <look.json>    every box of LOOK cut out, to look at (are the boxes right?)
     python tools/night_writer.py save <topic id> <answer.json> <look.json>    check, assemble -> scripts/<id>.json
@@ -51,19 +51,32 @@ def brief(tid):
         return 3
     d = NIGHT / tid
     d.mkdir(parents=True, exist_ok=True)
-    facts, image, qid, title = writer.topic_facts(topic)               # v1.17: + the articles in "more_wikipedia"
-    image = image or topic.get("picture")
-    if len(facts) < 8 or not image:
-        print(f"{tid}: Wikipedia gave {len(facts)} sentences and picture {image}: not enough (skip this topic, say so in the report)")
-        return 3
-    lic = sources.licence([image]).get(image.replace("_", " "))
-    if lic and not sources.free(lic[0]):
-        print(f"{tid}: the lead picture {image} is not free ({lic[0]}): skip this topic")
-        return 3
-    code, _ = sources.curl("https://commons.wikimedia.org/wiki/Special:FilePath/" + sources.urllib.parse.quote(image) + "?width=1600", d / "lead.jpg")
-    if code != 200:
-        print(f"{tid}: the lead picture did not download ({code}); try again in a few minutes")
-        return 3
+    cached = ROOT / "data/cache" / tid                                  # v1.31 (Andrii, Dec 24): the scout's cache first, no Wikimedia from this cloud
+    if (cached / "facts.json").exists() and (cached / "lead.jpg").exists():
+        c = json.loads((cached / "facts.json").read_text(encoding="utf-8"))
+        facts, image, qid, title, lic = c["facts"], c["image"], c.get("wikidata"), c.get("title") or topic["wikipedia"], [c.get("license") or "Public domain"]
+        for extra in topic.get("more_wikipedia", []):                    # v1.17's second article: best effort, the cache is enough
+            try:
+                more, _, _, t2 = sources.wikipedia("=" + extra)
+                facts += [f"[{t2}] {x}" for x in more]
+            except Exception:
+                pass
+        (d / "lead.jpg").write_bytes((cached / "lead.jpg").read_bytes())
+        print(f"{tid}: facts and picture from data/cache ({c.get('cached')})")
+    else:
+        facts, image, qid, title = writer.topic_facts(topic)           # v1.17: + the articles in "more_wikipedia"
+        image = image or topic.get("picture")
+        if len(facts) < 8 or not image:
+            print(f"{tid}: Wikipedia gave {len(facts)} sentences and picture {image}: not enough (skip this topic, say so in the report)")
+            return 3
+        lic = sources.licence([image]).get(image.replace("_", " "))
+        if lic and not sources.free(lic[0]):
+            print(f"{tid}: the lead picture {image} is not free ({lic[0]}): skip this topic")
+            return 3
+        code, _ = sources.curl("https://commons.wikimedia.org/wiki/Special:FilePath/" + sources.urllib.parse.quote(image) + "?width=1600", d / "lead.jpg")
+        if code != 200:
+            print(f"{tid}: the lead picture did not download ({code}); try again in a few minutes")
+            return 3
     cache = ROOT / "data/look" / f"{tid}.json"
     look = json.loads(cache.read_text(encoding="utf-8")) if cache.exists() else None
     (d / "facts.json").write_text(json.dumps({"facts": facts, "image": image, "wikidata": qid, "title": title, "aspect": writer.picture_aspect(d / "lead.jpg"),
@@ -240,6 +253,6 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("cmd", choices=["stock", "brief", "crops", "save", "preview", "sheet"])
     ap.add_argument("args", nargs="*")
-    ap.add_argument("--want", type=int, default=4)
+    ap.add_argument("--want", type=int, default=6)    # v1.31 (Andrii, Dec 24: 'запас як мінімум на 3 дня'): 6 scripts = 3 days (was 4)
     a = ap.parse_args()
     sys.exit(stock(a.want) if a.cmd == "stock" else {"brief": brief, "crops": crops, "save": save, "preview": preview, "sheet": sheet}[a.cmd](*a.args))

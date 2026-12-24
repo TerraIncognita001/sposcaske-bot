@@ -5,6 +5,16 @@ The system is taken from the warehouse `ww2-bot` (Andrii, 2026-11-13: 'візь�
 Andrii, date ('his words'): what changed, the numbers, why`. Search here before changing a behaviour: it may have been
 tried and rolled back.
 
+- v1.31 = THE SCOUT CACHES FACTS AND PICTURES; STOCK 3 DAYS; THE DAILY CYCLE, Andrii, Dec 24 2026 ('Так, кешуй
+  факти й картинки при scout. хочу щоб ти кожного дня писав нові відео, впускав нові відео та мав запас як мінімум на 3
+  дня. раз на 3 дня переглядай перфоменс відео та адаптовуйся ... створи щоденне завдання щоб бот не зупинявся').
+  `topics.judge` keeps the picture at 1600 px (was 1280) and, for a topic of 6+, writes `data/cache/<id>/facts.json`
+  + `lead.jpg`; at the end of every scout `topics.cache_fill` caches each topic of 6+ that has none and removes the
+  cache of used topics (`--cache` does only that). `tools/night_writer.py brief` reads the cache first and asks
+  Wikimedia only for a topic with no cache. Why: from Dec 15 Wikimedia answered 429 to the night writer's cloud almost
+  every night (briefs on the 3rd try, Delaroche/Millais blocked four nights). The stock wanted is 6 scripts (3 days,
+  was 4). `docs/NIGHT_WRITER.md` 2a: every run fills empty slots (Andrii's standing permission), starts the scout
+  when fewer than 6 topics wait, and every third day writes `data/review.md` from the statistics and writes by it.
 - v1.30 = A FREE PORTRAIT FOR ONE-NAME PAINTERS, Andrii, Dec 4 2026 ('1. Так'): `sources.free_portrait(name, qid)`
   also tries the person's Wikidata English label and aliases and accepts a file named exactly after the person. Why:
   on Dec 3 the dry run of Saint Francis fell, Wikidata's 'Uffizi Giotto.jpg' is CC BY-SA 3.0 and the v1.24 search for

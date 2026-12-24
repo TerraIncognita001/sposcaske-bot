@@ -20,6 +20,7 @@ import sources
 from writer import gemini
 
 BACKLOG, USED = ROOT / "data/backlog.json", ROOT / "data/used.json"
+CACHE = ROOT / "data/cache"    # v1.31 (Andrii, Dec 24: 'так, кешуй факти й картинки при scout'): the night writer reads a topic's facts and picture here, Wikimedia blocks its cloud IP
 MAKE, KEEP, MIN_WIDTH = 6, 5, 1800    # v1.26 (Andrii, Nov 29: Р29 «так, роби (в)»): the bot makes topics of 6 and more (was 7): no topic of 7+ was left
 KEYS = ("G", "D", "F", "T", "Y", "S")
 LIMIT = {"G": 2, "D": 2, "F": 2, "T": 2, "Y": 1, "S": 1}
@@ -94,7 +95,7 @@ def judge(topic, work):
     if width < MIN_WIDTH:
         return None, f"the picture is only {width} px wide"
     jpg = Path(work) / "judge.jpg"
-    code, _ = sources.curl("https://commons.wikimedia.org/wiki/Special:FilePath/" + sources.urllib.parse.quote(image) + "?width=1280", jpg)
+    code, _ = sources.curl("https://commons.wikimedia.org/wiki/Special:FilePath/" + sources.urllib.parse.quote(image) + "?width=1600", jpg)    # v1.31: 1600 (was 1280), the size the night writer looks at, kept in the cache
     if code != 200:
         return None, f"the picture did not download ({code})"
     prompt = (ROOT / "prompts/judge.txt").read_text(encoding="utf-8") + f"\n\nCANDIDATE  {title} ({topic['kind']})\n\nFACTS\n" + "\n".join(f"{i + 1}. {s}" for i, s in enumerate(facts[:25]))
@@ -102,8 +103,48 @@ def judge(topic, work):
     j = gemini(prompt, ok, extra=[{"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(jpg.read_bytes()).decode()}}], purpose="judge")
     sc = {k: max(0, min(LIMIT[k], int(j["scores"][k]))) for k in KEYS}                 # the code adds up, not the model
     total = 0 if j.get("disqualified") else max(1, sum(sc.values()))
+    if total >= MAKE:                                                   # v1.31: a topic the bot will make -> its facts and picture to data/cache
+        cache_put(topic["id"], facts, image, qid, title, lic[0], jpg)
     return dict(topic, wikipedia=title, wikidata=qid, picture=image, picture_px=width, score=total, scores=sc, reasons=j.get("reasons", {}),
                 character=j.get("character", {}), angle=j.get("angle") if total >= KEEP else None, disqualified=j.get("disqualified")), None
+
+
+def cache_put(tid, facts, image, qid, title, licence, jpg):
+    """v1.31: data/cache/<id>/facts.json (the article's facts, picture, Wikidata id, title, licence) + lead.jpg (1600 px)."""
+    d = CACHE / tid
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "lead.jpg").write_bytes(Path(jpg).read_bytes())
+    (d / "facts.json").write_text(json.dumps({"facts": facts, "image": image, "wikidata": qid, "title": title, "license": licence,
+                                              "cached": time.strftime("%Y-%m-%d")}, indent=1, ensure_ascii=False), encoding="utf-8")
+
+
+def cache_fill(b, used, work):
+    """v1.31: every topic the bot will make that has no cache yet gets one (on the runner Wikimedia answers; in the
+    night writer's cloud it answers 429); the cache of a used topic is removed, so the public repository stays small."""
+    for t in b["topics"]:
+        d = CACHE / t["id"]
+        if t["id"] in used:
+            if d.exists():
+                for f in d.iterdir():
+                    f.unlink()
+                d.rmdir()
+                print(f"cache: removed {t['id']} (used)")
+            continue
+        if (t.get("score") or 0) < MAKE or (d / "facts.json").exists() and (d / "lead.jpg").exists():
+            continue
+        facts, image, qid, title = sources.wikipedia(t["wikipedia"])
+        image = image or t.get("picture")
+        if len(facts) < 8 or not image:
+            print(f"cache: {t['id']} not cached (Wikipedia gave {len(facts)} sentences, picture {image})")
+            continue
+        jpg = Path(work) / "cache.jpg"
+        code, _ = sources.curl("https://commons.wikimedia.org/wiki/Special:FilePath/" + sources.urllib.parse.quote(image) + "?width=1600", jpg)
+        if code != 200:
+            print(f"cache: {t['id']} not cached (picture {code})")
+            continue
+        lic = sources.licence([image]).get(image.replace("_", " "))
+        cache_put(t["id"], facts, image, qid, title, lic[0] if lic else "Public domain", jpg)
+        print(f"cache: {t['id']} ({len(facts)} facts, {image})")
 
 
 def load():
@@ -129,6 +170,7 @@ if __name__ == "__main__":
     ap.add_argument("--scout", type=int, default=0)
     ap.add_argument("--rejudge", action="store_true")
     ap.add_argument("--show", action="store_true")
+    ap.add_argument("--cache", action="store_true")                     # v1.31: only fill data/cache
     ap.add_argument("--work", default="work")
     a = ap.parse_args()
     b, used = load()
@@ -169,4 +211,6 @@ if __name__ == "__main__":
             print(f"judged {j['wikipedia']}: {j['score']}  {j['scores']}  {(j.get('angle') or {}).get('detail', j.get('disqualified') or '')}")
             save(b)
     save(b)
+    if a.scout or a.rejudge or a.cache:
+        cache_fill(*load(), work)                                       # v1.31
     show(*load())
