@@ -36,6 +36,12 @@ MASTER_LISTS = {                                                       # v1.28 (
     "List of works by Jean-Léon Gérôme": "Jean-Léon Gérôme", "List of works by Eugène Delacroix": "Eugène Delacroix",
     "List of works by Théodore Géricault": "Théodore Géricault", "List of works by Gustave Doré": "Gustave Doré",
     "List of works by William Blake": "William Blake",
+    # v1.33 (Andrii, Dec 24: 'Розшир список'): 23 more painters of the dark, each with at least one article left that passes the filter below
+    **{f"Category:Paintings by {n}": n for n in (
+        "Joseph Wright of Derby", "Henry Fuseli", "Edvard Munch", "Artemisia Gentileschi", "Orazio Gentileschi", "John Martin",
+        "Albrecht Dürer", "Hans Holbein the Younger", "Matthias Grünewald", "Georges de La Tour", "Salvator Rosa", "Luca Giordano",
+        "Paul Delaroche", "Alexandre Cabanel", "Gustave Moreau", "James Ensor", "John William Waterhouse", "Evelyn De Morgan",
+        "Vasily Vereshchagin", "Nikolai Ge", "Vasily Surikov", "Vasily Perov", "Ivan Kramskoi")},
 }
 SKIP_LINK = re.compile(r"^(List of|Index of|Category:|Catalogue|Museum|Galler|National |Royal |Musée|Museo|Kunst|Rijks|Prado|Louvre|Hermitage|Uffizi|Metropolitan|Art Institute|[A-Z][a-z]+ (University|Church|Cathedral)\b)")
 
@@ -53,9 +59,9 @@ def list_candidates(n, have, seed, per_page=2):
     for page in pages:
         if len(out) >= n:
             break
-        if page.startswith("Category:"):                               # v1.32: most painters have no list article, but a category of their paintings
+        if page.startswith("Category:"):                               # v1.33: most painters have no list article, but a category of the articles on their paintings
             d = sources.api("en.wikipedia.org", action="query", list="categorymembers", cmtitle=page, cmnamespace=0, cmlimit="max")
-            links = [m["title"] for m in ((d or {}).get("query", {}).get("categorymembers", []) or [])]
+            links = [m["title"] for m in (d or {}).get("query", {}).get("categorymembers", [])]
         else:
             d = sources.api("en.wikipedia.org", action="query", titles=page, redirects=1, prop="links", plnamespace=0, pllimit="max")
             links = [l["title"] for p in ((d or {}).get("query", {}).get("pages", {}) or {}).values() for l in p.get("links", [])]
@@ -117,7 +123,10 @@ def cache_put(tid, facts, image, qid, title, licence, jpg):
     """v1.31: data/cache/<id>/facts.json (the article's facts, picture, Wikidata id, title, licence) + lead.jpg (1600 px)."""
     d = CACHE / tid
     d.mkdir(parents=True, exist_ok=True)
-    (d / "lead.jpg").write_bytes(Path(jpg).read_bytes())
+    from PIL import Image                                             # v1.32: always a JPEG of at most 1600 px (Commons gave Millais' PNG at full size, 12 MB)
+    im = Image.open(jpg).convert("RGB")
+    im.thumbnail((1600, 1600 * 4))
+    im.save(d / "lead.jpg", "JPEG", quality=90)
     (d / "facts.json").write_text(json.dumps({"facts": facts, "image": image, "wikidata": qid, "title": title, "license": licence,
                                               "cached": time.strftime("%Y-%m-%d")}, indent=1, ensure_ascii=False), encoding="utf-8")
 
@@ -134,7 +143,13 @@ def cache_fill(b, used, work):
                 d.rmdir()
                 print(f"cache: removed {t['id']} (used)")
             continue
-        if (t.get("score") or 0) < MAKE or (d / "facts.json").exists() and (d / "lead.jpg").exists():
+        if t.get("hold") and d.exists():                                 # v1.32: a topic on hold is not made: no cache
+            for f in d.iterdir():
+                f.unlink()
+            d.rmdir()
+            print(f"cache: removed {t['id']} (on hold)")
+            continue
+        if t.get("hold") or (t.get("score") or 0) < MAKE or (d / "facts.json").exists() and (d / "lead.jpg").exists() and (d / "lead.jpg").stat().st_size < 3e6:
             continue
         facts, image, qid, title = sources.wikipedia(t["wikipedia"])
         image = image or t.get("picture")
