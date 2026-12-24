@@ -36,6 +36,12 @@ MASTER_LISTS = {                                                       # v1.28 (
     "List of works by Jean-Léon Gérôme": "Jean-Léon Gérôme", "List of works by Eugène Delacroix": "Eugène Delacroix",
     "List of works by Théodore Géricault": "Théodore Géricault", "List of works by Gustave Doré": "Gustave Doré",
     "List of works by William Blake": "William Blake",
+    # v1.33 (Andrii, Dec 24: 'Розшир список'): 23 more painters of the dark, each with at least one article left that passes the filter below
+    **{f"Category:Paintings by {n}": n for n in (
+        "Joseph Wright of Derby", "Henry Fuseli", "Edvard Munch", "Artemisia Gentileschi", "Orazio Gentileschi", "John Martin",
+        "Albrecht Dürer", "Hans Holbein the Younger", "Matthias Grünewald", "Georges de La Tour", "Salvator Rosa", "Luca Giordano",
+        "Paul Delaroche", "Alexandre Cabanel", "Gustave Moreau", "James Ensor", "John William Waterhouse", "Evelyn De Morgan",
+        "Vasily Vereshchagin", "Nikolai Ge", "Vasily Surikov", "Vasily Perov", "Ivan Kramskoi")},
 }
 SKIP_LINK = re.compile(r"^(List of|Index of|Category:|Catalogue|Museum|Galler|National |Royal |Musée|Museo|Kunst|Rijks|Prado|Louvre|Hermitage|Uffizi|Metropolitan|Art Institute|[A-Z][a-z]+ (University|Church|Cathedral)\b)")
 
@@ -53,8 +59,12 @@ def list_candidates(n, have, seed, per_page=2):
     for page in pages:
         if len(out) >= n:
             break
-        d = sources.api("en.wikipedia.org", action="query", titles=page, redirects=1, prop="links", plnamespace=0, pllimit="max")
-        links = [l["title"] for p in ((d or {}).get("query", {}).get("pages", {}) or {}).values() for l in p.get("links", [])]
+        if page.startswith("Category:"):                               # v1.33: most painters have no list article, but a category of the articles on their paintings
+            d = sources.api("en.wikipedia.org", action="query", list="categorymembers", cmtitle=page, cmnamespace=0, cmlimit="max")
+            links = [m["title"] for m in (d or {}).get("query", {}).get("categorymembers", [])]
+        else:
+            d = sources.api("en.wikipedia.org", action="query", titles=page, redirects=1, prop="links", plnamespace=0, pllimit="max")
+            links = [l["title"] for p in ((d or {}).get("query", {}).get("pages", {}) or {}).values() for l in p.get("links", [])]
         person = MASTER_LISTS[page]
         links = [t for t in links if t.lower() not in have and not SKIP_LINK.match(t) and person.split()[-1] != t.split()[-1] and len(t) >= 4
                  and not re.search(r"\((film|novel|opera|album|song|TV|book)\b", t)]

@@ -5,6 +5,14 @@ The system is taken from the warehouse `ww2-bot` (Andrii, 2026-11-13: 'візь�
 Andrii, date ('his words'): what changed, the numbers, why`. Search here before changing a behaviour: it may have been
 tried and rolled back.
 
+- v1.33 = 23 MORE PAINTERS OF THE DARK, Andrii, Dec 24 2026 ('Розшир список'). Why: the scouts of Dec 18 and 21 gave
+  2 topics each, 33 of the 167 topics are Caravaggio's and 28 Goya's. `topics.MASTER_LISTS` has 36 painters (was 13):
+  + Wright of Derby, Fuseli, Munch, Artemisia and Orazio Gentileschi, John Martin, Durer, Holbein, Grunewald, La Tour,
+  Rosa, Giordano, Delaroche, Cabanel, Moreau, Ensor, Waterhouse, De Morgan, Vereshchagin, Ge, Surikov, Perov, Kramskoi.
+  Most painters have no 'List of works' article, so `list_candidates` also reads 'Category:Paintings by X'. Each was
+  checked on the runner against the real Wikipedia (run 51555513550): at least one new article passes the filter
+  (Munch 11, Artemisia 7, Martin 5, Wright 4). NOT added: Rembrandt, Rubens, Titian, Velazquez, El Greco, Friedrich,
+  Bruegel (Andrii took them out in v1.28 as calm); Redon, Rops, Reni, Honthorst, Zurbaran, Baldung (nothing left there).
 - v1.32 = THE CACHE IS A SMALL JPEG, Andrii, Dec 24 2026 (the fix of v1.31, his 'так, кешуй'): the first cache
   (run 51554842822) kept Millais' Princes in the Tower as Commons sent it, a 12 MB PNG of 1830x3037; `cache_put` now
   saves every picture as a JPEG of at most 1600 px wide (quality 90; the Princes file is now 1 MB), an oversized old file
