@@ -15,6 +15,9 @@ tried and rolled back.
   orange wash. All numbers are in `format.json` "fx", "title_word.worn", "burn.fire"; `"fx": {"enabled": false}` turns
   the moving effects and their sounds off. The effects are ours, not measured on the reference: compare 'stayed' and
   the average % viewed of the videos from Dec 26 15:00 on with the ones before.
+- NOTE on v1.33: two different changes went out under this one number on Dec 24-25, from two sessions: '23 more painters
+  of the dark' (commit cdbe037) and 'the picture is the work's own' (commit bcfe95c). Both are live; the branch
+  sposcaske-v1.33 points at the second and holds both. Before a push: `git fetch`, then take the number after main's newest.
 - v1.33 = 23 MORE PAINTERS OF THE DARK, Andrii, Dec 24 2026 ('Розшир список'). Why: the scouts of Dec 18 and 21 gave
   2 topics each, 33 of the 167 topics are Caravaggio's and 28 Goya's. `topics.MASTER_LISTS` has 36 painters (was 13):
   + Wright of Derby, Fuseli, Munch, Artemisia and Orazio Gentileschi, John Martin, Durer, Holbein, Grunewald, La Tour,
