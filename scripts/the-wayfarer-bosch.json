@@ -1,0 +1,355 @@
+{
+ "id": "the-wayfarer-bosch",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "This man walks away from ___, but he can't stop ___.",
+ "closer": "either_or",
+ "detail": "door",
+ "home": "man",
+ "subject": {
+  "title": "The Wayfarer",
+  "creator": "Hieronymus Bosch",
+  "year": 1500,
+  "wikidata": "Q2400652"
+ },
+ "lead": {
+  "commons": "Jheronimus_Bosch_-_The_Pedlar_-_Google_Art_Project.jpg",
+  "width_px": 3840,
+  "aspect": 0.9864,
+  "px": 5877,
+  "license": "Public domain",
+  "credit": "Jheronimus Bosch - The Pedlar - Google Art Project — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Hieronymus Bosch",
+  "credit": "Portrait of Hieronymus Bosch — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "man",
+   "box": [
+    0.34,
+    0.22,
+    0.76,
+    0.62
+   ],
+   "words": [
+    "man",
+    "pedlar",
+    "soul",
+    "back"
+   ]
+  },
+  {
+   "name": "house",
+   "box": [
+    0.05,
+    0.16,
+    0.36,
+    0.47
+   ],
+   "words": [
+    "house",
+    "roof"
+   ]
+  },
+  {
+   "name": "door",
+   "box": [
+    0.08,
+    0.38,
+    0.32,
+    0.6
+   ],
+   "words": [
+    "couple",
+    "doorway",
+    "debauchery",
+    "sin"
+   ]
+  },
+  {
+   "name": "gate",
+   "box": [
+    0.65,
+    0.48,
+    0.91,
+    0.78
+   ],
+   "words": [
+    "gate",
+    "virtue"
+   ]
+  },
+  {
+   "name": "dog",
+   "box": [
+    0.18,
+    0.6,
+    0.38,
+    0.77
+   ],
+   "words": [
+    "dog",
+    "collar"
+   ]
+  },
+  {
+   "name": "feet",
+   "box": [
+    0.32,
+    0.62,
+    0.62,
+    0.86
+   ],
+   "words": [
+    "trousers",
+    "shoes"
+   ]
+  }
+ ],
+ "punch": "BACK",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "This man walks away from that house, but he can't stop looking back.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "house",
+     "to": "house"
+    },
+    {
+     "on": "back",
+     "to": "man"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is The Wayfarer, painted by Hieronymus Bosch around 1500.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see a poor old pedlar on a country road.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "pedlar",
+     "to": "man"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "His trousers are torn, and his shoes don't match.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "trousers",
+     "to": "feet"
+    },
+    {
+     "on": "shoes",
+     "to": "feet"
+    }
+   ]
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "A dog in a spiked collar trails behind him.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "dog",
+     "to": "dog"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at the house behind him.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "house",
+     "to": "house"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "It has been read as a house of debauchery, with a couple in the doorway.",
+   "kind": "FACT",
+   "source": 6,
+   "show": [
+    {
+     "on": "debauchery",
+     "to": "door"
+    },
+    {
+     "on": "couple",
+     "to": "door"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to that reading, he must choose between the house and the gate on the right.",
+   "kind": "FACT",
+   "source": 6,
+   "show": [
+    {
+     "on": "gate",
+     "to": "gate"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "The gate is the path of virtue.",
+   "kind": "FACT",
+   "source": 6,
+   "show": [
+    {
+     "on": "virtue",
+     "to": "gate"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "A man just like him walks the Path of Life on the outside of The Haywain Triptych.",
+   "kind": "FACT",
+   "source": 5,
+   "show": [
+    {
+     "on": "man",
+     "to": "man"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "He isn't just a pedlar.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "pedlar",
+     "to": "man"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "He's a soul choosing between sin and the gate.",
+   "kind": "READING",
+   "source": 6,
+   "show": [
+    {
+     "on": "soul",
+     "to": "man"
+    },
+    {
+     "on": "gate",
+     "to": "gate"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So will he walk through the gate, or go back to the house?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "gate",
+     "to": "gate"
+    },
+    {
+     "on": "house",
+     "to": "house"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Hieronymus": "hee-ron-ih-mus",
+  "Haywain": "hay-wain"
+ },
+ "meta": {
+  "title": "He leaves the house but keeps looking back",
+  "description": "The Wayfarer, painted by Hieronymus Bosch around 1500, Museum Boijmans Van Beuningen, Rotterdam. One reading: he must choose between the house of debauchery behind him and the gate of virtue ahead. #history #art",
+  "tags": [
+   "Hieronymus Bosch",
+   "The Wayfarer",
+   "The Pedlar",
+   "Museum Boijmans Van Beuningen",
+   "Haywain Triptych",
+   "art history",
+   "Early Netherlandish"
+  ],
+  "question": "Through the gate, or back to the house?"
+ },
+ "sources": [
+  {
+   "claim": "The Wayfarer (or The Pedlar) is an oil-on-panel painting by the Early Netherlandish artist Hieronymus Bosch, created c. 1500.",
+   "url": "https://en.wikipedia.org/wiki/The_Wayfarer_(painting)",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "The character has been interpreted as choosing between the path of virtue at the gate on the right or debauchery in the house on the left, or as the prodigal son returning home from the world.",
+   "url": "https://en.wikipedia.org/wiki/The_Wayfarer_(painting)",
+   "note": "sentence T6"
+  },
+  {
+   "claim": "The character has been interpreted as choosing between the path of virtue at the gate on the right or debauchery in the house on the left, or as the prodigal son returning home from the world.",
+   "url": "https://en.wikipedia.org/wiki/The_Wayfarer_(painting)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "The character has been interpreted as choosing between the path of virtue at the gate on the right or debauchery in the house on the left, or as the prodigal son returning home from the world.",
+   "url": "https://en.wikipedia.org/wiki/The_Wayfarer_(painting)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "The figure is similar to the man depicted in The Path of Life panel on the exterior of The Haywain Triptych.",
+   "url": "https://en.wikipedia.org/wiki/The_Wayfarer_(painting)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "The character has been interpreted as choosing between the path of virtue at the gate on the right or debauchery in the house on the left, or as the prodigal son returning home from the world.",
+   "url": "https://en.wikipedia.org/wiki/The_Wayfarer_(painting)",
+   "note": "sentence T8"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-25"
+}

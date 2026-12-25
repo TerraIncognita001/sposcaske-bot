@@ -1,0 +1,98 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "man",
+   "box": [
+    0.34,
+    0.22,
+    0.76,
+    0.62
+   ],
+   "words": [
+    "man",
+    "pedlar",
+    "soul",
+    "back"
+   ]
+  },
+  {
+   "name": "house",
+   "box": [
+    0.05,
+    0.16,
+    0.36,
+    0.47
+   ],
+   "words": [
+    "house",
+    "roof"
+   ]
+  },
+  {
+   "name": "door",
+   "box": [
+    0.08,
+    0.38,
+    0.32,
+    0.6
+   ],
+   "words": [
+    "couple",
+    "doorway",
+    "debauchery",
+    "sin"
+   ]
+  },
+  {
+   "name": "gate",
+   "box": [
+    0.65,
+    0.48,
+    0.91,
+    0.78
+   ],
+   "words": [
+    "gate",
+    "virtue"
+   ]
+  },
+  {
+   "name": "dog",
+   "box": [
+    0.18,
+    0.6,
+    0.38,
+    0.77
+   ],
+   "words": [
+    "dog",
+    "collar"
+   ]
+  },
+  {
+   "name": "feet",
+   "box": [
+    0.32,
+    0.62,
+    0.62,
+    0.86
+   ],
+   "words": [
+    "trousers",
+    "shoes"
+   ]
+  }
+ ]
+}
