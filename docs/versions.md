@@ -5,6 +5,16 @@ The system is taken from the warehouse `ww2-bot` (Andrii, 2026-11-13: 'візь�
 Andrii, date ('his words'): what changed, the numbers, why`. Search here before changing a behaviour: it may have been
 tried and rolled back.
 
+- v1.34 = SPECIAL EFFECTS IN EVERY VIDEO, Andrii, Dec 25 2026 ('Викочуй спецефекти'; asked for on Nov 30: 'більше
+  спецефектів на відео!', then 'коли появляється червоний напис добав якийсь звук. на сам напис теж наклади якийсь
+  ефект потертості. також покращ ефект цього спалаху вогню та звуковий ефект під час нього'). `render.py`: class `FX` =
+  a punch-in of 7 % for 0.35 s and a shake under the red word; an RGB-split glitch with a whoosh on each turn of the
+  story (at least 3 s apart); a light pulse on the accent lines; old-film scratches (14 % of frames). `title_hit` = a
+  boom with a metallic ring as the red word lands (+6 dB over the voice); the red word looks worn (holes, scratches,
+  uneven ink); `fire_frame` + `fire_burst` = a real fire burst of 0.55 s with its own sound instead of the 0.22 s
+  orange wash. All numbers are in `format.json` "fx", "title_word.worn", "burn.fire"; `"fx": {"enabled": false}` turns
+  the moving effects and their sounds off. The effects are ours, not measured on the reference: compare 'stayed' and
+  the average % viewed of the videos from Dec 26 15:00 on with the ones before.
 - v1.33 = 23 MORE PAINTERS OF THE DARK, Andrii, Dec 24 2026 ('Розшир список'). Why: the scouts of Dec 18 and 21 gave
   2 topics each, 33 of the 167 topics are Caravaggio's and 28 Goya's. `topics.MASTER_LISTS` has 36 painters (was 13):
   + Wright of Derby, Fuseli, Munch, Artemisia and Orazio Gentileschi, John Martin, Durer, Holbein, Grunewald, La Tour,
