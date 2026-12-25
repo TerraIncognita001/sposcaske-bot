@@ -1,0 +1,367 @@
+{
+ "id": "belshazzar-s-feast-rembrandt",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "There's a reason this king ___, and it is ___.",
+ "closer": "either_or",
+ "detail": "letters",
+ "home": "king",
+ "subject": {
+  "title": "Belshazzar's Feast",
+  "creator": "Rembrandt",
+  "year": null,
+  "wikidata": "Q1167932"
+ },
+ "lead": {
+  "commons": "Rembrandt-Belsazar.jpg",
+  "width_px": 3840,
+  "aspect": 1.2557,
+  "px": 5308,
+  "license": "Public domain",
+  "credit": "Rembrandt-Belsazar — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Rembrandt",
+  "credit": "Portrait of Rembrandt — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "king",
+   "box": [
+    0.42,
+    0.18,
+    0.57,
+    0.36
+   ],
+   "words": [
+    "king",
+    "face",
+    "belshazzar"
+   ]
+  },
+  {
+   "name": "letters",
+   "box": [
+    0.66,
+    0.03,
+    0.9,
+    0.25
+   ],
+   "words": [
+    "letters",
+    "wall",
+    "hand",
+    "writing",
+    "words"
+   ]
+  },
+  {
+   "name": "cup",
+   "box": [
+    0.7,
+    0.45,
+    0.95,
+    0.7
+   ],
+   "words": [
+    "cup",
+    "spills",
+    "woman"
+   ]
+  },
+  {
+   "name": "guests",
+   "box": [
+    0.07,
+    0.35,
+    0.34,
+    0.63
+   ],
+   "words": [
+    "guests",
+    "stare"
+   ]
+  },
+  {
+   "name": "table",
+   "box": [
+    0.14,
+    0.66,
+    0.55,
+    0.9
+   ],
+   "words": [
+    "table",
+    "grapes",
+    "plates"
+   ]
+  },
+  {
+   "name": "crown",
+   "box": [
+    0.33,
+    0.07,
+    0.44,
+    0.19
+   ],
+   "words": [
+    "crown",
+    "turban"
+   ]
+  },
+  {
+   "name": "feast",
+   "box": [
+    0.05,
+    0.15,
+    0.95,
+    0.85
+   ],
+   "words": [
+    "feast",
+    "party"
+   ]
+  }
+ ],
+ "punch": "WALL",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "There's a reason this king drops his feast, and it is written on the wall.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "king",
+     "to": "king"
+    },
+    {
+     "on": "wall",
+     "to": "feast"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is Belshazzar's Feast, painted by Rembrandt in the 1630s.",
+   "kind": "FACT",
+   "source": 3
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see a king enjoying a lavish, drunken feast.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "feast",
+     "to": "feast"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "Gold plates and grapes fill his table.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "plates",
+     "to": "table"
+    }
+   ]
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "A woman spills wine from a golden cup, and the guests stare.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "cup",
+     "to": "cup"
+    },
+    {
+     "on": "guests",
+     "to": "guests"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at the wall.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "wall",
+     "to": "letters"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "A hand writes glowing letters in the dark.",
+   "kind": "FACT",
+   "source": 6,
+   "show": [
+    {
+     "on": "hand",
+     "to": "letters"
+    },
+    {
+     "on": "letters",
+     "to": "letters"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to the Book of Daniel, the king was drinking from golden cups stolen from the Temple in Jerusalem.",
+   "kind": "FACT",
+   "source": 5,
+   "show": [
+    {
+     "on": "cups",
+     "to": "cup"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "The words mean his days are numbered, and he is found wanting.",
+   "kind": "FACT",
+   "source": 8,
+   "show": [
+    {
+     "on": "words",
+     "to": "letters"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "His kingdom is to be given to the Medes and Persians.",
+   "kind": "FACT",
+   "source": 8,
+   "show": [
+    {
+     "on": "kingdom",
+     "to": "king"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "This isn't a party.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "party",
+     "to": "feast"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "It's a king reading his own sentence.",
+   "kind": "READING",
+   "source": 6,
+   "show": [
+    {
+     "on": "sentence",
+     "to": "letters"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So is he still a king, or a man reading his sentence?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "king",
+     "to": "king"
+    },
+    {
+     "on": "sentence",
+     "to": "letters"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Belshazzar": "bel-shaz-ar",
+  "Rembrandt": "rem-brant",
+  "Medes": "meedz"
+ },
+ "meta": {
+  "title": "The king's feast stops when the wall writes",
+  "description": "Belshazzar's Feast, painted by Rembrandt in the 1630s, National Gallery, London. In the Book of Daniel, the king drinks from cups looted from the Temple when a hand writes his sentence on the wall. #history #art",
+  "tags": [
+   "Rembrandt",
+   "Belshazzar's Feast",
+   "National Gallery",
+   "Book of Daniel",
+   "writing on the wall",
+   "art history",
+   "Baroque"
+  ],
+  "question": "Still a king, or a man reading his sentence?"
+ },
+ "sources": [
+  {
+   "claim": "The date of the painting is unknown, but most sources give a date between 1635 and 1638.",
+   "url": "https://en.wikipedia.org/wiki/Belshazzar's_Feast_(Rembrandt)",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "His son Belshazzar used these cups for a great feast where the hand of God appeared and wrote the inscription on the wall prophesying the downfall of Belshazzar's reign.",
+   "url": "https://en.wikipedia.org/wiki/Belshazzar's_Feast_(Rembrandt)",
+   "note": "sentence T6"
+  },
+  {
+   "claim": "The Babylonian king Nebuchadnezzar looted the Temple in Jerusalem and stole sacred artefacts such as golden cups.",
+   "url": "https://en.wikipedia.org/wiki/Belshazzar's_Feast_(Rembrandt)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "Biblical scholars interpret this to mean \"God has numbered the days of your kingdom and brought it to an end; you have been weighed in the balances and found wanting; your kingdom is given to the Mede",
+   "url": "https://en.wikipedia.org/wiki/Belshazzar's_Feast_(Rembrandt)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "Biblical scholars interpret this to mean \"God has numbered the days of your kingdom and brought it to an end; you have been weighed in the balances and found wanting; your kingdom is given to the Mede",
+   "url": "https://en.wikipedia.org/wiki/Belshazzar's_Feast_(Rembrandt)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "His son Belshazzar used these cups for a great feast where the hand of God appeared and wrote the inscription on the wall prophesying the downfall of Belshazzar's reign.",
+   "url": "https://en.wikipedia.org/wiki/Belshazzar's_Feast_(Rembrandt)",
+   "note": "sentence T8"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-25"
+}
