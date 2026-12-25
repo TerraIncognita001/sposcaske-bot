@@ -1,0 +1,322 @@
+{
+ "id": "the-crucifixion-of-saint-andrew-caravaggio",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "The man on this ladder is trying to ___, but ___.",
+ "closer": "either_or",
+ "detail": "saint",
+ "home": "saint",
+ "subject": {
+  "title": "The Crucifixion of Saint Andrew",
+  "creator": "Caravaggio",
+  "year": 1607,
+  "wikidata": "Q3221991"
+ },
+ "lead": {
+  "commons": "Caravaggio_-_The_Crucifixion_of_Saint_Andrew_-_1976.2_-_Cleveland_Museum_of_Art.tiff",
+  "width_px": 3840,
+  "aspect": 0.7538,
+  "px": 11447,
+  "license": "Public domain",
+  "credit": "Caravaggio - The Crucifixion of Saint Andrew - 1976.2 - Cleveland Museum of Art — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Caravaggio",
+  "credit": "Portrait of Caravaggio — Wikimedia Commons",
+  "license": "Public domain",
+  "commons": "Bild-Ottavio Leoni, Caravaggio.jpg"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "saint",
+   "box": [
+    0.5,
+    0.05,
+    0.72,
+    0.2
+   ],
+   "words": [
+    "saint",
+    "eyes",
+    "face"
+   ]
+  },
+  {
+   "name": "climber",
+   "box": [
+    0.0,
+    0.1,
+    0.45,
+    0.42
+   ],
+   "words": [
+    "ladder",
+    "climbs"
+   ]
+  },
+  {
+   "name": "ropes",
+   "box": [
+    0.0,
+    0.01,
+    0.22,
+    0.12
+   ],
+   "words": [
+    "ropes",
+    "rope"
+   ]
+  },
+  {
+   "name": "governor",
+   "box": [
+    0.58,
+    0.55,
+    0.96,
+    0.78
+   ],
+   "words": [
+    "governor",
+    "soldier",
+    "armour"
+   ]
+  },
+  {
+   "name": "crowd",
+   "box": [
+    0.0,
+    0.55,
+    0.98,
+    0.95
+   ],
+   "words": [
+    "crowd",
+    "below"
+   ]
+  }
+ ],
+ "punch": "FREEZES",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "The man on this ladder is trying to free him, but freezes.",
+   "kind": "HOOK",
+   "source": 5,
+   "show": [
+    {
+     "on": "ladder",
+     "to": "climber"
+    },
+    {
+     "on": "freezes",
+     "to": "saint"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "Everyone sees executioners raising a saint onto his cross.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "saint",
+     "to": "saint"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "A man climbs a ladder to the ropes.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "climbs",
+     "to": "climber"
+    },
+    {
+     "on": "ropes",
+     "to": "ropes"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "The saint hangs calm, eyes half closed.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "saint",
+     "to": "saint"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "Caravaggio painted it in 1607, probably for the viceroy of Naples.",
+   "kind": "FACT",
+   "source": 12
+  },
+  {
+   "slot": "H5",
+   "text": "It became the family's most valued painting.",
+   "kind": "FACT",
+   "source": 9,
+   "show": [
+    {
+     "on": "painting",
+     "to": "crowd"
+    }
+   ]
+  },
+  {
+   "slot": "H5",
+   "text": "So why is the man on the ladder stuck?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "ladder",
+     "to": "climber"
+    }
+   ]
+  },
+  {
+   "slot": "H6",
+   "text": "The answer is the saint's prayer.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "prayer",
+     "to": "saint"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "Tied up, he preached for two days and won the crowd.",
+   "kind": "FACT",
+   "source": 4,
+   "show": [
+    {
+     "on": "crowd",
+     "to": "crowd"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "When the governor ordered him taken down, his men were paralysed.",
+   "kind": "FACT",
+   "source": 5,
+   "show": [
+    {
+     "on": "governor",
+     "to": "governor"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "He isn't being put up.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "put",
+     "to": "saint"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "He's refusing to come down.",
+   "kind": "READING",
+   "source": 5,
+   "show": [
+    {
+     "on": "refusing",
+     "to": "saint"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So is this a cruel execution, or a saint who chose it?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "chose",
+     "to": "saint"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Caravaggio": "kah-rah-vah-jo"
+ },
+ "meta": {
+  "title": "The man on the ladder is trying to free him",
+  "description": "The Crucifixion of Saint Andrew, painted by Caravaggio in 1607, Cleveland Museum of Art. In the legend, the governor ordered Andrew taken down, and his men were paralysed. #history #art",
+  "tags": [
+   "Caravaggio",
+   "The Crucifixion of Saint Andrew",
+   "Cleveland Museum of Art",
+   "Saint Andrew",
+   "martyrdom",
+   "art history",
+   "Baroque"
+  ],
+  "question": "A cruel execution, or a saint who chose it?"
+ },
+ "sources": [
+  {
+   "claim": "When the Roman Proconsul Aegeas—depicted lower right—ordered him taken down, his men were struck by a miraculous paralysis, in answer to the saint's prayer that he be allowed to undergo martyrdom.",
+   "url": "https://en.wikipedia.org/wiki/The_Crucifixion_of_Saint_Andrew_(Caravaggio)",
+   "note": "sentence H1"
+  },
+  {
+   "claim": "This painting was almost certainly commissioned by the viceroy, who was especially devoted to Saint Andrew and played a role in renovating the crypt of Saint Andrew in the Amalfi Cathedral.",
+   "url": "https://en.wikipedia.org/wiki/The_Crucifixion_of_Saint_Andrew_(Caravaggio)",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "The painting was installed at the family palace in Valladolid, where it was appraised, in 1653, at 1,500 ducats, by far the highest value painting in the family collection.",
+   "url": "https://en.wikipedia.org/wiki/The_Crucifixion_of_Saint_Andrew_(Caravaggio)",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "The saint, bound to the cross with ropes, was said to have survived two days, preaching to the crowd and eventually converting them so that they demanded his release.",
+   "url": "https://en.wikipedia.org/wiki/The_Crucifixion_of_Saint_Andrew_(Caravaggio)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "When the Roman Proconsul Aegeas—depicted lower right—ordered him taken down, his men were struck by a miraculous paralysis, in answer to the saint's prayer that he be allowed to undergo martyrdom.",
+   "url": "https://en.wikipedia.org/wiki/The_Crucifixion_of_Saint_Andrew_(Caravaggio)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "When the Roman Proconsul Aegeas—depicted lower right—ordered him taken down, his men were struck by a miraculous paralysis, in answer to the saint's prayer that he be allowed to undergo martyrdom.",
+   "url": "https://en.wikipedia.org/wiki/The_Crucifixion_of_Saint_Andrew_(Caravaggio)",
+   "note": "sentence H8"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-25"
+}

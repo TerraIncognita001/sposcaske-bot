@@ -1,0 +1,84 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "saint",
+   "box": [
+    0.5,
+    0.05,
+    0.72,
+    0.2
+   ],
+   "words": [
+    "saint",
+    "eyes",
+    "face"
+   ]
+  },
+  {
+   "name": "climber",
+   "box": [
+    0.0,
+    0.1,
+    0.45,
+    0.42
+   ],
+   "words": [
+    "ladder",
+    "climbs"
+   ]
+  },
+  {
+   "name": "ropes",
+   "box": [
+    0.0,
+    0.01,
+    0.22,
+    0.12
+   ],
+   "words": [
+    "ropes",
+    "rope"
+   ]
+  },
+  {
+   "name": "governor",
+   "box": [
+    0.58,
+    0.55,
+    0.96,
+    0.78
+   ],
+   "words": [
+    "governor",
+    "soldier",
+    "armour"
+   ]
+  },
+  {
+   "name": "crowd",
+   "box": [
+    0.0,
+    0.55,
+    0.98,
+    0.95
+   ],
+   "words": [
+    "crowd",
+    "below"
+   ]
+  }
+ ],
+ "summary": "An old bearded man hangs tied with ropes on a wooden cross, eyes lifted; a man on a ladder at left reaches up to the ropes at the crossbar; below, an old woman looks up, and an officer in armour with other men watches from the right."
+}
