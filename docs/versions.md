@@ -13,6 +13,12 @@ tried and rolled back.
   checked on the runner against the real Wikipedia (run 51555513550): at least one new article passes the filter
   (Munch 11, Artemisia 7, Martin 5, Wright 4). NOT added: Rembrandt, Rubens, Titian, Velazquez, El Greco, Friedrich,
   Bruegel (Andrii took them out in v1.28 as calm); Redon, Rops, Reni, Honthorst, Zurbaran, Baldung (nothing left there).
+- v1.33 = THE PICTURE IS THE WORK'S OWN, Andrii, Dec 25 2026 ('Додай перевірку картинки'): `sources.work_image`
+  reads Wikidata P18 of the article's item; when it differs from the article's page image, P18 wins. Used by
+  `topics.judge` (the picture judged, checked for licence and size and cached) and by `topics.cache_fill` (a topic
+  with no cache; a cache made before v1.33 is checked once and cached again if wrong; the backlog's "picture" follows).
+  Why: on Dec 15 the topic Asmodea came with Atropos' picture (the night writer fixed it by hand). Tested: Asmodea
+  Q959628 -> 'Vision fantástica o Asmodea (Goya).jpg'; Millais' Princes in the Tower unchanged.
 - v1.32 = THE CACHE IS A SMALL JPEG, Andrii, Dec 24 2026 (the fix of v1.31, his 'так, кешуй'): the first cache
   (run 51554842822) kept Millais' Princes in the Tower as Commons sent it, a 12 MB PNG of 1830x3037; `cache_put` now
   saves every picture as a JPEG of at most 1600 px wide (quality 90; the Princes file is now 1 MB), an oversized old file

@@ -95,6 +95,9 @@ def slug(title, person):
 def judge(topic, work):
     """Facts + the picture -> the judge's JSON, or (None, reason) when the candidate cannot be used at all."""
     facts, image, qid, title = sources.wikipedia(topic["wikipedia"])
+    image, note = sources.work_image(qid, image)                        # v1.33: the work's own picture (Wikidata P18) wins
+    if note:
+        print(f"check: {topic['wikipedia']}: {note}")
     if len(facts) < 8 or not image:
         return None, f"Wikipedia: {len(facts)} fact sentences, picture {image}"
     lic = sources.licence([image]).get(image.replace("_", " "))
@@ -128,7 +131,7 @@ def cache_put(tid, facts, image, qid, title, licence, jpg):
     im.thumbnail((1600, 1600 * 4))
     im.save(d / "lead.jpg", "JPEG", quality=90)
     (d / "facts.json").write_text(json.dumps({"facts": facts, "image": image, "wikidata": qid, "title": title, "license": licence,
-                                              "cached": time.strftime("%Y-%m-%d")}, indent=1, ensure_ascii=False), encoding="utf-8")
+                                              "cached": time.strftime("%Y-%m-%d"), "checked": True}, indent=1, ensure_ascii=False), encoding="utf-8")    # v1.33: checked = the picture is the work's P18
 
 
 def cache_fill(b, used, work):
@@ -149,10 +152,23 @@ def cache_fill(b, used, work):
             d.rmdir()
             print(f"cache: removed {t['id']} (on hold)")
             continue
-        if t.get("hold") or (t.get("score") or 0) < MAKE or (d / "facts.json").exists() and (d / "lead.jpg").exists() and (d / "lead.jpg").stat().st_size < 3e6:
+        if t.get("hold") or (t.get("score") or 0) < MAKE:
             continue
+        if (d / "facts.json").exists() and (d / "lead.jpg").exists() and (d / "lead.jpg").stat().st_size < 3e6:
+            c = json.loads((d / "facts.json").read_text(encoding="utf-8"))
+            if c.get("checked") or not c.get("wikidata"):                # v1.33: a cache made before the picture check is checked once
+                continue
+            image, note = sources.work_image(c["wikidata"], c["image"])
+            if not note:
+                (d / "facts.json").write_text(json.dumps(dict(c, checked=True), indent=1, ensure_ascii=False), encoding="utf-8")
+                continue
+            print(f"check: {t['id']}: {note}; cached again")
         facts, image, qid, title = sources.wikipedia(t["wikipedia"])
         image = image or t.get("picture")
+        image, note = sources.work_image(qid, image)                    # v1.33
+        if note:
+            print(f"check: {t['id']}: {note}")
+            t["picture"] = image                                        # the backlog follows the work's own picture
         if len(facts) < 8 or not image:
             print(f"cache: {t['id']} not cached (Wikipedia gave {len(facts)} sentences, picture {image})")
             continue
@@ -231,5 +247,7 @@ if __name__ == "__main__":
             save(b)
     save(b)
     if a.scout or a.rejudge or a.cache:
-        cache_fill(*load(), work)                                       # v1.31
+        b, used = load()
+        cache_fill(b, used, work)                                       # v1.31
+        save(b)                                                         # v1.33: a picture corrected by the check
     show(*load())

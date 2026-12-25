@@ -66,6 +66,20 @@ def free(lic):
     return bool(lic and FREE.match(lic))
 
 
+def work_image(qid, image):
+    """v1.33 (Andrii, Dec 25: 'Додай перевірку картинки'): the picture of the work itself = Wikidata P18 of the article's
+    item; it wins over the article's page image when the two differ (Asmodea's page gave Atropos on Dec 15).
+    Returns (file, note); with no P18 (or Wikidata silent) the page image stays."""
+    if not qid:
+        return image, ""
+    c = (((api("www.wikidata.org", action="wbgetentities", ids=qid, props="claims") or {}).get("entities", {}).get(qid, {})) or {}).get("claims", {})
+    p18 = next((x["mainsnak"]["datavalue"]["value"] for x in c.get("P18", []) if x.get("mainsnak", {}).get("datavalue")), None)
+    norm = lambda f: (f or "").replace("_", " ").strip()
+    if not p18 or norm(p18) == norm(image):
+        return image, ""
+    return p18.replace(" ", "_"), f"picture {image} -> {p18} (Wikidata {qid} P18)"
+
+
 def find_portrait(name, work=None):
     """The Commons file Wikidata shows for a person (P18), e.g. the painter or the hero of the story. None if none.
     v1.11: with `work` (the painting's Wikidata id) a hit that is the painting's creator (P170) wins over the first
