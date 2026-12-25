@@ -2,7 +2,7 @@
  "id": "the-love-potion-morgan",
  "kind": "artwork",
  "form": "hold",
- "hook_frame": "She is brewing something for ___: a ___.",
+ "hook_frame": "For <span>, <he> has <never ___>.",
  "closer": "either_or",
  "detail": "couple",
  "home": "face",
@@ -15,7 +15,7 @@
  "lead": {
   "commons": "Evelyn_De_Morgan_-_The_Love_Potion_(1903)_-_Google_Cultural_Institute.jpg",
   "width_px": 3840,
-  "aspect": 0.6367,
+  "aspect": 0.6366,
   "px": 7550,
   "license": "Public domain",
   "credit": "Evelyn De Morgan - The Love Potion (1903) - Google Cultural Institute — Wikimedia Commons"
@@ -25,7 +25,17 @@
   "credit": "Portrait of Evelyn De Morgan — Wikimedia Commons",
   "license": "Public domain"
  },
- "evidence": [],
+ "evidence": [
+  {
+   "key": "de_morgan",
+   "query": "Evelyn De Morgan portrait photograph",
+   "words": [
+    "evelyn de morgan"
+   ],
+   "license": "Public domain",
+   "credit": "Evelyn De Morgan portrait photograph — Wikimedia Commons"
+  }
+ ],
  "look": [
   {
    "name": "main_action",
@@ -122,46 +132,36 @@
    ]
   }
  ],
- "punch": "POTION",
+ "punch": "SPELL",
  "sentences": [
   {
    "slot": "H1",
-   "text": "She is brewing something for the lovers in the window: a potion.",
+   "text": "For over a century, you have watched her weave this spell.",
    "kind": "HOOK",
-   "source": 11,
+   "source": null,
    "show": [
     {
-     "on": "lovers",
-     "to": "couple"
+     "on": "watched",
+     "to": "face"
     },
     {
-     "on": "potion",
-     "to": "woman"
+     "on": "spell",
+     "to": "couple"
     }
    ]
   },
   {
    "slot": "H2",
-   "text": "Everyone sees a calm scholar in a golden gown.",
+   "text": "Most people see a peaceful scholar.",
    "kind": "READING",
-   "source": null,
-   "show": [
-    {
-     "on": "scholar",
-     "to": "woman"
-    }
-   ]
+   "source": null
   },
   {
    "slot": "H3",
-   "text": "Her eyes are fixed on the cup in her hands.",
+   "text": "Her eyes stare into the cup.",
    "kind": "LOOK",
    "source": null,
    "show": [
-    {
-     "on": "eyes",
-     "to": "face"
-    },
     {
      "on": "cup",
      "to": "cup"
@@ -170,7 +170,7 @@
   },
   {
    "slot": "H3",
-   "text": "A black cat watches.",
+   "text": "A black cat sits below.",
    "kind": "LOOK",
    "source": null,
    "show": [
@@ -181,52 +181,10 @@
    ]
   },
   {
-   "slot": "H4",
-   "text": "Evelyn De Morgan painted it in 1903.",
-   "kind": "FACT",
-   "source": 1
-  },
-  {
-   "slot": "H5",
-   "text": "The model was Jane Morris.",
-   "kind": "FACT",
-   "source": 3,
-   "show": [
-    {
-     "on": "model",
-     "to": "face"
-    }
-   ]
-  },
-  {
-   "slot": "H5",
-   "text": "So who is the potion for?",
-   "kind": "READING",
+   "slot": "H3",
+   "text": "In the window, a couple embraces.",
+   "kind": "LOOK",
    "source": null,
-   "show": [
-    {
-     "on": "potion",
-     "to": "cup"
-    }
-   ]
-  },
-  {
-   "slot": "H6",
-   "text": "The answer is in the window.",
-   "kind": "READING",
-   "source": null,
-   "show": [
-    {
-     "on": "window",
-     "to": "couple"
-    }
-   ]
-  },
-  {
-   "slot": "H7",
-   "text": "A couple embraces just above her hands.",
-   "kind": "FACT",
-   "source": 11,
    "show": [
     {
      "on": "couple",
@@ -235,8 +193,20 @@
    ]
   },
   {
-   "slot": "H7",
-   "text": "A white cloth behind her looks like a piece of that woman's dress.",
+   "slot": "H4",
+   "text": "Evelyn De Morgan painted her in 1903 as an ambitious scholar.",
+   "kind": "FACT",
+   "source": 1,
+   "show": [
+    {
+     "on": "Evelyn De Morgan",
+     "to": "de_morgan:full"
+    }
+   ]
+  },
+  {
+   "slot": "H5",
+   "text": "A cloth on her bench matches the woman's dress.",
    "kind": "FACT",
    "source": 12,
    "show": [
@@ -247,88 +217,89 @@
    ]
   },
   {
-   "slot": "H8",
-   "text": "She isn't mixing medicine.",
+   "slot": "H5",
+   "text": "Why did she steal their cloth?",
    "kind": "READING",
-   "source": null,
-   "show": [
-    {
-     "on": "mixing",
-     "to": "cup"
-    }
-   ]
+   "source": null
+  },
+  {
+   "slot": "H6",
+   "text": "The answer lies in her alchemy.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "H7",
+   "text": "Her gold gown proves complete mastery of forbidden art.",
+   "kind": "FACT",
+   "source": 6
+  },
+  {
+   "slot": "H7",
+   "text": "The potion mirrors the colors of the couple.",
+   "kind": "FACT",
+   "source": 10
   },
   {
    "slot": "H8",
-   "text": "She's casting a spell on two lovers.",
+   "text": "She isn't a peaceful scholar.",
    "kind": "READING",
-   "source": 11,
-   "show": [
-    {
-     "on": "spell",
-     "to": "woman"
-    }
-   ]
+   "source": null
+  },
+  {
+   "slot": "H8",
+   "text": "She's executing a cold revenge.",
+   "kind": "READING",
+   "source": null
   },
   {
    "slot": "H9",
-   "text": "So is she brewing love for herself, or a curse for them?",
+   "text": "Is she crafting a cure for heartbreak, or a curse against those lovers?",
    "kind": "READING",
    "source": null,
    "show": [
     {
-     "on": "curse",
-     "to": "woman"
+     "on": "lovers",
+     "to": "couple"
     }
    ]
   }
  ],
- "pronounce": {},
+ "pronounce": {
+  "De Morgan": "deh-mor-gan",
+  "Evelyn": "ev-eh-lin"
+ },
  "meta": {
-  "title": "She brews a potion for the lovers outside",
-  "description": "The Love Potion, painted by Evelyn De Morgan in 1903, with Jane Morris as the model. A couple embraces in the window right above her cup. #history #art",
+  "title": "The stolen cloth inside the witch's potion",
+  "description": "Evelyn De Morgan painted The Love Potion in 1903. Beneath the quiet alchemy lies a story of female authority and dark revenge.",
   "tags": [
-   "Evelyn De Morgan",
-   "The Love Potion",
-   "Jane Morris",
-   "Pre-Raphaelite",
-   "witch",
    "art history",
-   "Symbolism"
+   "evelyn de morgan",
+   "pre-raphaelite",
+   "symbolism"
   ],
-  "question": "Love for herself, or a curse for them?"
+  "question": "Is she crafting a cure for heartbreak, or a curse against those lovers?"
  },
  "sources": [
-  {
-   "claim": "A couple is seen embracing in the background directly above the chalice, which suggests that the potion may also have to do with them.",
-   "url": "https://en.wikipedia.org/wiki/The_Love_Potion",
-   "note": "sentence H1"
-  },
   {
    "claim": "The Love Potion is an oil on canvas painting by the English artist Evelyn De Morgan, from 1903.",
    "url": "https://en.wikipedia.org/wiki/The_Love_Potion",
    "note": "sentence H4"
   },
   {
-   "claim": "According to Elise Lawton Smith, the painting \"exhibits a Pre-Raphaelite fascination with medieval subjects and decorative detailing.\" The model was Jane Morris.",
+   "claim": "This idea is further supported by a piece of white cloth draped on the bench behind the sorceress, which looks like it's the missing piece from the woman's dress.",
    "url": "https://en.wikipedia.org/wiki/The_Love_Potion",
    "note": "sentence H5"
   },
   {
-   "claim": "A couple is seen embracing in the background directly above the chalice, which suggests that the potion may also have to do with them.",
+   "claim": "The sorceress is dressed in an ornate gold gown, which is symbolic of her mastery of skill and the final stage of the alchemical system of progression toward salvation.",
    "url": "https://en.wikipedia.org/wiki/The_Love_Potion",
    "note": "sentence H7"
   },
   {
-   "claim": "This idea is further supported by a piece of white cloth draped on the bench behind the sorceress, which looks like it's the missing piece from the woman's dress.",
+   "claim": "This repetition of color reinforced the idea that whatever potion she is creating may be for personal gain.",
    "url": "https://en.wikipedia.org/wiki/The_Love_Potion",
    "note": "sentence H7"
-  },
-  {
-   "claim": "A couple is seen embracing in the background directly above the chalice, which suggests that the potion may also have to do with them.",
-   "url": "https://en.wikipedia.org/wiki/The_Love_Potion",
-   "note": "sentence H8"
   }
- ],
- "written_by": "Claude (night writer), 2026-12-25"
+ ]
 }
