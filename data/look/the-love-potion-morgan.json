@@ -1,0 +1,98 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "woman",
+   "box": [
+    0.3,
+    0.12,
+    0.92,
+    0.48
+   ],
+   "words": [
+    "scholar",
+    "gown",
+    "spell",
+    "brewing",
+    "curse"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.52,
+    0.14,
+    0.68,
+    0.28
+   ],
+   "words": [
+    "eyes",
+    "face",
+    "model"
+   ]
+  },
+  {
+   "name": "couple",
+   "box": [
+    0.7,
+    0.18,
+    0.95,
+    0.32
+   ],
+   "words": [
+    "lovers",
+    "couple",
+    "window",
+    "love"
+   ]
+  },
+  {
+   "name": "cup",
+   "box": [
+    0.76,
+    0.3,
+    0.93,
+    0.46
+   ],
+   "words": [
+    "cup",
+    "potion"
+   ]
+  },
+  {
+   "name": "cat",
+   "box": [
+    0.62,
+    0.8,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "cat"
+   ]
+  },
+  {
+   "name": "cloth",
+   "box": [
+    0.0,
+    0.59,
+    0.21,
+    0.78
+   ],
+   "words": [
+    "cloth"
+   ]
+  }
+ ]
+}
