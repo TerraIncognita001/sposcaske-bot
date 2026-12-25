@@ -17597,7 +17597,7 @@
     }
    },
    "hook": "Just look at that eye, made by a man sliding into madness.",
-   "views": 1010,
+   "views": 1011,
    "likes": 19,
    "comments": 1,
    "score": 10.16,
@@ -32497,14 +32497,14 @@
    "views": 523,
    "likes": 16,
    "comments": 2,
-   "score": 10.26,
+   "score": 10.23,
    "a_views": 522,
-   "a_engagedViews": 221,
+   "a_engagedViews": 220,
    "a_averageViewPercentage": 54.88000000000001,
    "a_averageViewDuration": 26,
    "a_shares": 2,
    "a_subscribersGained": 0,
-   "stay": 0.423,
+   "stay": 0.421,
    "curve": [
     [
      0.01,
@@ -34916,10 +34916,10 @@
     }
    },
    "hook": "The stone this doctor pulls from a man's head is a flower.",
-   "views": 1177,
+   "views": 1223,
    "likes": 28,
    "comments": 1,
-   "score": 7.33
+   "score": 7.36
   },
   "IvUkxcuWb8Y": {
    "story": "the-procuress-vermeer",
@@ -34949,12 +34949,12 @@
     }
    },
    "hook": "This man grinning at you from a brothel may be the painter.",
-   "views": 66,
+   "views": 92,
    "likes": 4,
    "comments": 1,
-   "score": 4.42
+   "score": 4.75
   }
  },
- "read_at": "2026-12-25T21:22:22Z",
+ "read_at": "2026-12-25T23:23:52Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }

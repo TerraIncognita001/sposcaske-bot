@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-25T21:22Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-25T23:23Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 77 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -38,7 +38,7 @@ Learning is **ON**: 77 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-19 15:00 | 304 | 0.444 | 57.72999999999999 | 10.15 | The detail most people miss here is a pair of hands that are bound. | 5.6 s −20.0 % [hook: is a pair of hands that are bound.]; 9.4 s −7.4 % [ident: painted by Francisco Goya on]; 15.0 s −5.2 % [usual: deciding every human life.] |
 | 2026-12-20 02:00 | 438 | 0.39 | 65.54 | 9.6 | She looks like a gentle beauty, yet myth made her a demon. | 4.3 s −4.7 % [hook: yet myth made her a demon.]; 5.2 s −3.9 % [hook: yet myth made her a demon.]; 6.7 s −7.0 % [loop: Everyone sees a lady admiring herself in a mirror.] |
 | 2026-12-20 15:00 | 270 | 0.47 | 149.36 | 12.15 | This painting may hide two women Rome knew well, and not as saints. | 4.2 s −12.6 % [hook: This painting may hide two women Rome knew well,]; 6.7 s −8.7 % [ident: This is Martha and Mary Magdalene,]; 11.5 s −6.3 % [ident: painted by Caravaggio around 1598.] |
-| 2026-12-21 02:00 | 523 | 0.423 | 54.88000000000001 | 10.26 | At sixty-nine, with the Inquisition after him, he stays defiant. | 4.4 s −47.1 % [hook: At sixty-nine, with the Inquisition after him,]; 11.2 s −7.0 % [tour: His shirt hangs open at the neck.]; 46.1 s −2.5 % [question: So is he tired of it all,] |
+| 2026-12-21 02:00 | 523 | 0.421 | 54.88000000000001 | 10.23 | At sixty-nine, with the Inquisition after him, he stays defiant. | 4.4 s −47.1 % [hook: At sixty-nine, with the Inquisition after him,]; 11.2 s −7.0 % [tour: His shirt hangs open at the neck.]; 46.1 s −2.5 % [question: So is he tired of it all,] |
 | 2026-12-21 15:00 | 367 | 0.474 | 59.31000000000001 | 10.75 | There's a single leaf in this basket that hints at decay. | 4.2 s −12.7 % [hook: There's a single leaf in this basket]; 7.2 s −24.2 % [ident: This is Boy with a Basket of Fruit,]; 59.6 s −2.3 % [question: or showing how fast it fades?] |
 | 2026-12-22 02:00 | 355 | 0.417 | 109.20999999999998 | 10.7 | The angel saving this boy was painted from the boy himself. | 5.0 s −13.5 % [hook: was painted from the boy himself.]; 7.0 s −9.0 % [loop: Everyone sees a miracle at the last second.]; 17.5 s −8.1 % [who: Caravaggio painted it for Maffeo Barberini,] |
 | 2026-12-22 15:00 | 303 | 0.427 | 59.91 | 10.21 | He is offering you wine, and his hand points to a mirror. | 4.5 s −41.5 % [hook: and his hand points to a mirror.]; 17.9 s −4.9 % [usual: His robe slips as he holds out the glass.]; 53.1 s −7.3 % [question: So is this a young god,] |
@@ -46,12 +46,12 @@ Learning is **ON**: 77 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-23 15:00 | 78 | 0.258 | 36.46 | 5.62 | Just look at his feet, this bullfighter has nowhere to run. | — |
 | 2026-12-24 02:00 | 248 | 0.403 | 57.03 | 8.79 | The horse in this famous scene is not in the Bible. | — |
 | 2026-12-24 15:00 | 145 | — | — | 5.23 | Something about her eyes says she is not resting, she is dying. | — |
-| 2026-12-25 02:00 | 1177 | — | — | 7.33 | The stone this doctor pulls from a man's head is a flower. | — |
-| 2026-12-25 15:00 | 66 | — | — | 4.42 | This man grinning at you from a brothel may be the painter. | — |
+| 2026-12-25 02:00 | 1223 | — | — | 7.36 | The stone this doctor pulls from a man's head is a flower. | — |
+| 2026-12-25 15:00 | 92 | — | — | 4.75 | This man grinning at you from a brothel may be the painter. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
-**form**: emotion ×1.21 (n=4, mean 12.43); twist ×1.02 (n=34, mean 10.4); hold ×0.99 (n=29, mean 10.14); riddle ×0.97 (n=9, mean 9.96); legend ×1.0 (n=1, mean 1.47)
+**form**: emotion ×1.21 (n=4, mean 12.43); twist ×1.02 (n=34, mean 10.4); hold ×0.99 (n=29, mean 10.13); riddle ×0.97 (n=9, mean 9.96); legend ×1.0 (n=1, mean 1.47)
 
 **hook_frame**: may_hide ×1.11 (n=6, mean 11.4); detail_most_miss ×1.08 (n=3, mean 11.04); something_about ×1.06 (n=9, mean 10.9); this_x ×1.05 (n=9, mean 10.78); why ×1.02 (n=6, mean 10.49); he_she ×1.0 (n=8, mean 10.25); other ×0.99 (n=22, mean 10.16); reason ×1.0 (n=2, mean 10.05); about_to ×1.0 (n=2, mean 8.61); what_if ×0.84 (n=10, mean 8.57)
 
@@ -59,7 +59,7 @@ Learning is **ON**: 77 videos counted (on at 8 videos public for 3 days; a value
 
 **kind**: artwork ×1.02 (n=75, mean 10.4); story ×1.0 (n=1, mean 1.47)
 
-**theme**:  holy or feared ×1.0 (n=1, mean 12.1); pact ×1.0 (n=1, mean 11.98); fallen ×1.09 (n=4, mean 11.18);  false calm ×1.0 (n=1, mean 11.16); last moment ×1.06 (n=6, mean 10.8); watcher ×1.06 (n=17, mean 10.8); false calm ×1.05 (n=28, mean 10.74); holy or feared ×0.92 (n=6, mean 9.4); innocence in danger ×0.78 (n=12, mean 8.02)
+**theme**:  holy or feared ×1.0 (n=1, mean 12.1); pact ×1.0 (n=1, mean 11.98); fallen ×1.09 (n=4, mean 11.18);  false calm ×1.0 (n=1, mean 11.16); last moment ×1.06 (n=6, mean 10.8); watcher ×1.05 (n=17, mean 10.8); false calm ×1.05 (n=28, mean 10.74); holy or feared ×0.92 (n=6, mean 9.4); innocence in danger ×0.78 (n=12, mean 8.02)
 
 **century**: 15th ×1.0 (n=1, mean 12.56); 16th ×1.08 (n=15, mean 11.04); 17th ×1.04 (n=12, mean 10.64); 13th ×1.0 (n=1, mean 10.6); 19th ×0.99 (n=25, mean 10.13); 20th ×0.97 (n=4, mean 9.96); 18th ×0.7 (n=8, mean 7.19)
 
