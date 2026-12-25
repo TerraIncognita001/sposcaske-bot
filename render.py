@@ -613,7 +613,7 @@ def fire_frame(st, u, seed=0):
     from the bottom and the sides, a white-hot core at the peak, sparks fly up, then it burns away (u = 0..1)."""
     h, w = st.shape[:2]
     rng = np.random.default_rng(seed)
-    yy = np.linspace(1, 0, h, dtype=np.float32)[:, None]               # 1 at the bottom
+    yy = np.linspace(0, 1, h, dtype=np.float32)[:, None]               # 1 at the bottom: v1.35 (Andrii, Dec 25: 'Переверни вогонь'), it was 1 at the top and the flames hid the face
     xx = np.abs(np.linspace(-1, 1, w, dtype=np.float32))[None, :]
     def noise(cell, shift):                                            # tall cells: tongues of flame, not blotches
         g = np.random.default_rng(seed // 3 + cell).random((h // (3 * cell) + 3, w // cell + 2)).astype(np.float32)

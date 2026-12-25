@@ -5,6 +5,10 @@ The system is taken from the warehouse `ww2-bot` (Andrii, 2026-11-13: 'візь�
 Andrii, date ('his words'): what changed, the numbers, why`. Search here before changing a behaviour: it may have been
 tried and rolled back.
 
+- v1.35 = THE FIRE RISES FROM BELOW, Andrii, Dec 25 2026 ('Переверни вогонь'). `render.fire_frame` had the height scale
+  upside down (1 at the top), so in the demo of Nov 30 and in v1.34 the flames fell from the top and hid the face. Now
+  they rise from the bottom and the face stays visible: light added to the top third 15, to the bottom third 126 (of 255).
+  One video went out with the fire of v1.34 (Dec 26 15:00).
 - v1.34 = SPECIAL EFFECTS IN EVERY VIDEO, Andrii, Dec 25 2026 ('Викочуй спецефекти'; asked for on Nov 30: 'більше
   спецефектів на відео!', then 'коли появляється червоний напис добав якийсь звук. на сам напис теж наклади якийсь
   ефект потертості. також покращ ефект цього спалаху вогню та звуковий ефект під час нього'). `render.py`: class `FX` =
