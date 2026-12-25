@@ -1,0 +1,347 @@
+{
+ "id": "oedipus-and-the-sphinx-moreau",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "This woman looks at him like ___, but ___.",
+ "closer": "either_or",
+ "detail": "claws",
+ "home": "faces",
+ "subject": {
+  "title": "Oedipus and the Sphinx",
+  "creator": "Gustave Moreau",
+  "year": 1864,
+  "wikidata": "Q293990"
+ },
+ "lead": {
+  "commons": "Oedipus_and_the_Sphinx_MET_DP-14201-023.jpg",
+  "width_px": 3840,
+  "aspect": 0.518,
+  "px": 2072,
+  "license": "CC0",
+  "credit": "Oedipus and the Sphinx MET DP-14201-023 — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Gustave Moreau",
+  "credit": "Portrait of Gustave Moreau — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "faces",
+   "box": [
+    0.4,
+    0.23,
+    0.67,
+    0.36
+   ],
+   "words": [
+    "lover",
+    "eyes",
+    "face",
+    "stare"
+   ]
+  },
+  {
+   "name": "sphinx",
+   "box": [
+    0.15,
+    0.12,
+    0.62,
+    0.5
+   ],
+   "words": [
+    "wings",
+    "sphinx"
+   ]
+  },
+  {
+   "name": "claws",
+   "box": [
+    0.46,
+    0.29,
+    0.72,
+    0.42
+   ],
+   "words": [
+    "hands",
+    "paws",
+    "chest",
+    "clawing"
+   ]
+  },
+  {
+   "name": "group",
+   "box": [
+    0.15,
+    0.15,
+    0.9,
+    0.6
+   ],
+   "words": [
+    "claws",
+    "embrace",
+    "victim",
+    "monster",
+    "lovers",
+    "cling"
+   ]
+  },
+  {
+   "name": "remains",
+   "box": [
+    0.4,
+    0.84,
+    0.95,
+    0.99
+   ],
+   "words": [
+    "remains",
+    "crown",
+    "foot",
+    "death"
+   ]
+  }
+ ],
+ "punch": "CLAWS",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "This woman looks at him like a lover, but holds him with claws.",
+   "kind": "HOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "lover",
+     "to": "faces"
+    },
+    {
+     "on": "claws",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is Oedipus and the Sphinx, painted by Gustave Moreau in 1864.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see two lovers in a tender embrace.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "lovers",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "Her wings rise as she leans close to his face.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "wings",
+     "to": "sphinx"
+    },
+    {
+     "on": "face",
+     "to": "faces"
+    }
+   ]
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "They stare into each other's eyes, inches apart.",
+   "kind": "LOOK",
+   "source": 25,
+   "show": [
+    {
+     "on": "stare",
+     "to": "faces"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at her hands.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "hands",
+     "to": "claws"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "Her paws are clawing at his chest, and his victory is not yet certain.",
+   "kind": "FACT",
+   "source": 15,
+   "show": [
+    {
+     "on": "paws",
+     "to": "claws"
+    },
+    {
+     "on": "chest",
+     "to": "claws"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to Sophocles, Oedipus must answer her riddle on the road to Thebes, or die.",
+   "kind": "FACT",
+   "source": 3,
+   "show": [
+    {
+     "on": "riddle",
+     "to": "faces"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "Failure means his own death, and the death of the whole city.",
+   "kind": "FACT",
+   "source": 6,
+   "show": [
+    {
+     "on": "death",
+     "to": "remains"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "Even her name comes from a Greek word meaning to clutch or cling.",
+   "kind": "FACT",
+   "source": 22,
+   "show": [
+    {
+     "on": "cling",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "She isn't his lover.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "lover",
+     "to": "faces"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "She's a monster clinging to her next victim.",
+   "kind": "READING",
+   "source": 17,
+   "show": [
+    {
+     "on": "monster",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So is she holding a lover, or her next victim?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "victim",
+     "to": "group"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Oedipus": "ed-ih-pus",
+  "Moreau": "mo-roh",
+  "Sophocles": "sof-oh-kleez",
+  "Thebes": "theebz"
+ },
+ "meta": {
+  "title": "She holds him like a lover, but with claws",
+  "description": "Oedipus and the Sphinx, painted by Gustave Moreau in 1864, Metropolitan Museum of Art. Oedipus must answer the Sphinx's riddle or die, and her paws are already in his chest. #history #art",
+  "tags": [
+   "Gustave Moreau",
+   "Oedipus and the Sphinx",
+   "Metropolitan Museum of Art",
+   "Sphinx",
+   "Greek mythology",
+   "art history",
+   "Symbolism"
+  ],
+  "question": "A lover, or her next victim?"
+ },
+ "sources": [
+  {
+   "claim": "Oedipus and the Sphinx is an 1864 oil on canvas painting by Gustave Moreau that was first exhibited at the French Salon of 1864 where it was an immediate success.",
+   "url": "https://en.wikipedia.org/wiki/Oedipus_and_the_Sphinx",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "The intense gaze shared between the two has been seen as characteristic of Moreau \"who again and again suggests an ambiguous mirror-image, two aspects, two abstract entities that confront each other a",
+   "url": "https://en.wikipedia.org/wiki/Oedipus_and_the_Sphinx",
+   "note": "sentence T4"
+  },
+  {
+   "claim": "Unlike Ingres' version where Oedipus appears as the dominant figure with the Sphinx on the defensive and partly obscured, in Moreau's version the Sphinx is on the offensive, clawing at Oedipus whose v",
+   "url": "https://en.wikipedia.org/wiki/Oedipus_and_the_Sphinx",
+   "note": "sentence T6"
+  },
+  {
+   "claim": "The work was a fresh treatment of the established subject of the meeting between Oedipus and the Sphinx on the road outside Thebes, as described in Sophocles's play Oedipus Rex.",
+   "url": "https://en.wikipedia.org/wiki/Oedipus_and_the_Sphinx",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "Failure means his own death and that of the besieged Thebans.",
+   "url": "https://en.wikipedia.org/wiki/Oedipus_and_the_Sphinx",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "By contrast, Henri Dorra has suggested that the poses of the sphinx and Oedipus are derived from the Greek etymological meaning of the word sphinx, which is to clutch, embrace, or cling to.",
+   "url": "https://en.wikipedia.org/wiki/Oedipus_and_the_Sphinx",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "The Sphinx in the painting may be seen as a form of femme fatale, a common theme in late nineteenth century arts and particularly of Symbolist painting.",
+   "url": "https://en.wikipedia.org/wiki/Oedipus_and_the_Sphinx",
+   "note": "sentence T8"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-25"
+}

@@ -1,0 +1,91 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "faces",
+   "box": [
+    0.4,
+    0.23,
+    0.67,
+    0.36
+   ],
+   "words": [
+    "lover",
+    "eyes",
+    "face",
+    "stare"
+   ]
+  },
+  {
+   "name": "sphinx",
+   "box": [
+    0.15,
+    0.12,
+    0.62,
+    0.5
+   ],
+   "words": [
+    "wings",
+    "Sphinx"
+   ]
+  },
+  {
+   "name": "claws",
+   "box": [
+    0.46,
+    0.29,
+    0.72,
+    0.42
+   ],
+   "words": [
+    "hands",
+    "paws",
+    "chest",
+    "clawing"
+   ]
+  },
+  {
+   "name": "group",
+   "box": [
+    0.15,
+    0.15,
+    0.9,
+    0.6
+   ],
+   "words": [
+    "claws",
+    "embrace",
+    "victim",
+    "monster",
+    "lovers",
+    "cling"
+   ]
+  },
+  {
+   "name": "remains",
+   "box": [
+    0.4,
+    0.84,
+    0.95,
+    0.99
+   ],
+   "words": [
+    "remains",
+    "crown",
+    "foot",
+    "death"
+   ]
+  }
+ ]
+}
