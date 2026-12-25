@@ -2594,6 +2594,55 @@
    "disqualified": null
   },
   {
+   "id": "oedipus-and-the-sphinx-moreau",
+   "kind": "artwork",
+   "wikipedia": "Oedipus and the Sphinx",
+   "person": "Gustave Moreau",
+   "why": "Oedipus stands frozen against a dark cliff as the monstrous Sphinx leaps onto his chest, locked in an intense gaze right before one of them dies.",
+   "wikidata": "Q293990",
+   "picture": "Oedipus_and_the_Sphinx_MET_DP-14201-023.jpg",
+   "picture_px": 2072,
+   "score": 8,
+   "scores": {
+    "G": 1,
+    "D": 2,
+    "F": 2,
+    "T": 1,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The two figures lock into an intense, hypnotic eye contact with each other, though neither looks out at the viewer.",
+    "D": "Two central figures are sharply silhouetted against dark vertical rocks, easily readable on a small screen.",
+    "F": "What looks at first glance like an intimate embrace of lovers is actually a deadly monster clawing into his torso.",
+    "T": "Extreme psychological tension and life-or-death stakes, though remains of past victims are visible below.",
+    "Y": "The viewer is invited into the standoff: could you maintain composure under such a gaze?",
+    "S": "Based on the famous myth of Oedipus and the Sphinx recorded by Sophocles."
+   },
+   "character": {
+    "figure": "Oedipus and the Sphinx",
+    "threat": "a fatal riddle and clawing monster",
+    "feeling": "intense tension",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "two beautiful figures locked in an intimate lovers' embrace",
+    "detail": "the monster's claws digging into his chest",
+    "readings": [
+     "a seductive moment between lovers",
+     "a deadly predator clinging to her victim"
+    ],
+    "question": "So could you hold her gaze when death is clinging to your chest?",
+    "punch": [
+     "CLAWS",
+     "RIDDLE",
+     "GAZE"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
    "id": "stanczyk-matejko",
    "kind": "artwork",
    "wikipedia": "Stańczyk (painting)",
@@ -3767,6 +3816,104 @@
    "disqualified": null
   },
   {
+   "id": "saint-sebastian-tended-by-saint-irene-tour",
+   "kind": "artwork",
+   "wikipedia": "Saint Sebastian Tended by Saint Irene",
+   "person": "Georges de La Tour",
+   "why": "Lit by a single candle in total darkness, a woman quietly tends a pale, limp body that resembles a corpse under a silent, watching gaze.",
+   "wikidata": "Q21251731",
+   "picture": "Vicente_López_y_Portaña_-_Saint_Sebastian_Tended_by_Saint_Irene_-_2000.47_-_J._Paul_Getty_Museum.jpg",
+   "picture_px": 3340,
+   "score": 7,
+   "scores": {
+    "G": 2,
+    "D": 1,
+    "F": 1,
+    "T": 1,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The maid on the right looks directly at the viewer while assisting.",
+    "D": "Three central figures fill the frame against a dark background, readable on a phone.",
+    "F": "The hands are pulling an arrow out of his body rather than shooting him.",
+    "T": "Depicts the tense aftermath of an execution attempt while the hero is nursed back to life.",
+    "Y": "Asks whether the viewer would risk their own life to tend a condemned man.",
+    "S": "Rooted in the legend of Irene rescuing Sebastian after his first martyrdom."
+   },
+   "character": {
+    "figure": "Saint Sebastian and Saint Irene",
+    "threat": "rescuing a condemned martyr in secret",
+    "feeling": "tense relief",
+    "theme": "innocence in danger"
+   },
+   "angle": {
+    "first_impression": "A martyr tied to a tree being killed with arrows",
+    "detail": "the woman pulling the arrow out of his leg",
+    "readings": [
+     "a violent execution taking place",
+     "a secret rescue mission after he survived"
+    ],
+    "question": "So would you risk your life to tend a man condemned by Rome?",
+    "punch": [
+     "SURVIVED",
+     "RESCUE",
+     "HEALED"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "the-love-potion-morgan",
+   "kind": "artwork",
+   "wikipedia": "The Love Potion",
+   "person": "Evelyn De Morgan",
+   "why": "from Category:Paintings by Evelyn De Morgan",
+   "wikidata": "Q4271772",
+   "picture": "Evelyn_De_Morgan_-_The_Love_Potion_(1903)_-_Google_Cultural_Institute.jpg",
+   "picture_px": 7550,
+   "score": 7,
+   "scores": {
+    "G": 2,
+    "D": 1,
+    "F": 1,
+    "T": 2,
+    "Y": 1,
+    "S": 0
+   },
+   "reasons": {
+    "G": "The black cat at the bottom stares straight out at the viewer with wide yellow eyes.",
+    "D": "One main figure dominates the frame, set inside a detailed Pre-Raphaelite interior rather than a dark void.",
+    "F": "The tiny couple embracing outside and matching white cloth reveal her illicit motive, but must be pointed out.",
+    "T": "Forbidden sorcery and chemical manipulation are taking place in secret, with zero violence shown.",
+    "Y": "A simple question about whether she is brewing love or revenge draws the viewer straight in.",
+    "S": "The facts offer rich alchemical and symbolic art history, but no specific named legend or mythic narrative."
+   },
+   "character": {
+    "figure": "a sorceress scholar brewing alchemy",
+    "threat": "secret spellcraft and illicit emotional control",
+    "feeling": "uncanny mystery",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "A beautiful scholar in a gold dress quietly mixes a potion",
+    "detail": "the embracing couple framed in the window",
+    "readings": [
+     "brewing a potion to secure her own lost love",
+     "using dark alchemy to secretly destroy a rival couple"
+    ],
+    "question": "So is she crafting a cure for heartbreak, or a curse of revenge?",
+    "punch": [
+     "POTION",
+     "SPELL",
+     "WITCH"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
    "id": "the-raising-of-lazarus-rembrandt",
    "kind": "artwork",
    "wikipedia": "The Raising of Lazarus (Rembrandt)",
@@ -4399,6 +4546,104 @@
      "Master"
     ],
     "form": "riddle"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "the-wayfarer-bosch",
+   "kind": "artwork",
+   "wikipedia": "The Wayfarer (painting)",
+   "person": "Hieronymus Bosch",
+   "why": "A haggard traveler walks past a ruined tavern, looking nervously back over his shoulder as if sensing an invisible threat following him.",
+   "wikidata": "Q2400652",
+   "picture": "Jheronimus_Bosch_-_The_Pedlar_-_Google_Art_Project.jpg",
+   "picture_px": 5877,
+   "score": 6,
+   "scores": {
+    "G": 1,
+    "D": 1,
+    "F": 1,
+    "T": 1,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The traveler looks back over his shoulder toward the house rather than directly at the viewer.",
+    "D": "A prominent central traveler in daylight surrounded by a detailed background with a house, animals, and minor figures.",
+    "F": "What looks like a simple poor vagabond is actually facing a symbolic moral choice between the brothel and the gate.",
+    "T": "The threat of moral decay and temptation is present with a growling dog and dilapidated brothel, without explicit violence.",
+    "Y": "The viewer can be asked whether they would look back at temptation or press forward through the gate.",
+    "S": "Tied to the biblical parable of the Prodigal Son and recorded Bosch iconographic allegories."
+   },
+   "character": {
+    "figure": "a ragged traveler hesitating",
+    "threat": "falling back into temptation and ruin",
+    "feeling": "uneasy hesitation",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "a poor traveler making his way through the quiet countryside",
+    "detail": "his backward glance at the dilapidated house",
+    "readings": [
+     "a sinner escaping a life of debauchery",
+     "a wanderer unable to resist looking back at vice"
+    ],
+    "question": "So would you press forward through the gate or look back one last time?",
+    "punch": [
+     "CHOICE",
+     "ESCAPE",
+     "STRAY"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "bonaparte-crossing-the-alps-delaroche",
+   "kind": "artwork",
+   "wikipedia": "Bonaparte Crossing the Alps",
+   "person": "Paul Delaroche",
+   "why": "from Category:Paintings by Paul Delaroche",
+   "wikidata": "Q1224572",
+   "picture": "Bonaparte_franchissant_les_Alpes_-_Paul_Delaroche_-_Musée_du_Louvre_Peintures_RF_1982_75.jpg",
+   "picture_px": 6805,
+   "score": 6,
+   "scores": {
+    "G": 0,
+    "D": 1,
+    "F": 2,
+    "T": 1,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Napoleon looks past the viewer, not at them.",
+    "D": "There are multiple figures and a clear daylight mountain landscape.",
+    "F": "The flip is the realization that this 'heroic' conqueror is hunched on a stubborn mule, not a stallion.",
+    "T": "The painting shows the aftermath of a grueling journey, emphasizing exhaustion rather than immediate mortal danger.",
+    "Y": "The video can ask if the viewer would see a leader or a tired traveler.",
+    "S": "The painting is a direct, documented reaction against David's propaganda painting of the same subject."
+   },
+   "character": {
+    "figure": "Napoleon on a mule",
+    "threat": "The harsh alpine winter",
+    "feeling": "de-mystification",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "Napoleon Bonaparte leads a grand army through the snowy Alps.",
+    "detail": "the humble, shaggy mule",
+    "readings": [
+     "a realistic, weary man forced to survive nature",
+     "a comedic deconstruction of imperial propaganda"
+    ],
+    "question": "So, when you see a conqueror, are you seeing the man or the legend?",
+    "punch": [
+     "Unmasked",
+     "Exposed",
+     "Deflated"
+    ],
+    "form": "scene"
    },
    "disqualified": null
   },
@@ -5236,6 +5481,55 @@
    "disqualified": null
   },
   {
+   "id": "isenheim-altarpiece-grnewald",
+   "kind": "artwork",
+   "wikipedia": "Isenheim Altarpiece",
+   "person": "Matthias Grünewald",
+   "why": "from Category:Paintings by Matthias Grünewald",
+   "wikidata": "Q591762",
+   "picture": "Isenheim_Altarpiece_-_In_situ_(cropped).jpg",
+   "picture_px": 4429,
+   "score": 5,
+   "scores": {
+    "G": 0,
+    "D": 1,
+    "F": 2,
+    "T": 0,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "No figure makes direct eye contact with the viewer; eyes are turned toward Christ, down in grief, or pointing.",
+    "D": "The central panel presents five main figures clearly framed against a pitch-black night sky.",
+    "F": "Christ's skin is covered in horrific ergotism gangrene and plague sores to match the symptoms of hospital patients.",
+    "T": "The explicit violence of the execution, blood, and tortured corpse are shown in full view.",
+    "Y": "The video can directly ask the viewer how they would feel if brought before this image as a dying medieval patient.",
+    "S": "Supported by documented facts about Grünewald and the Issenheim hospital order treating Saint Anthony's Fire."
+   },
+   "character": {
+    "figure": "diseased crucified Christ",
+    "threat": "dying from severe ergotism and plague",
+    "feeling": "haunting empathy",
+    "theme": "holy or feared"
+   },
+   "angle": {
+    "first_impression": "A gory medieval depiction of Christ dying on the cross",
+    "detail": "the green plague sores covering Christ's skin",
+    "readings": [
+     "a brutal depiction of divine execution",
+     "a therapeutic comfort designed for dying hospital patients"
+    ],
+    "question": "So would seeing God share your horrific illness bring you solace or terror?",
+    "punch": [
+     "SORES",
+     "PLAGUE",
+     "AGONY"
+    ],
+    "form": "riddle"
+   },
+   "disqualified": null
+  },
+  {
    "id": "death-of-marat-david",
    "kind": "artwork",
    "wikipedia": "The Death of Marat",
@@ -6040,6 +6334,41 @@
    "disqualified": null
   },
   {
+   "id": "the-vision-of-saint-eustace-drer",
+   "kind": "artwork",
+   "wikipedia": "The Vision of Saint Eustace",
+   "person": "Albrecht Dürer",
+   "why": "A hunter halts in a desolate dark forest as a stag carrying a glowing crucifix turns to stare directly at him.",
+   "wikidata": "Q669872",
+   "picture": "Pisanello_018.jpg",
+   "picture_px": 5137,
+   "score": 3,
+   "scores": {
+    "G": 1,
+    "D": 0,
+    "F": 1,
+    "T": 0,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Saint Eustace and the stag look at each other in profile, but no eyes meet the viewer.",
+    "D": "The canvas is a crowded medieval landscape filled with over a dozen animals scattered across the scene.",
+    "F": "A small crucifix appears between the stag's antlers, turning a lavish hunt into a divine encounter.",
+    "T": "The scene shows a peaceful divine vision; there is no uncanny threat, danger, or horror present.",
+    "Y": "The profile composition keeps the viewer strictly as an outside observer.",
+    "S": "The narrative is rooted in the Golden Legend of Saint Eustace's miraculous conversion."
+   },
+   "character": {
+    "figure": "Saint Eustace on horseback",
+    "threat": "divine interruption of a hunt",
+    "feeling": "pious wonder",
+    "theme": "holy or feared"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
    "id": "the-entombment-of-christ-caravaggio",
    "kind": "artwork",
    "wikipedia": "The Entombment of Christ (Caravaggio)",
@@ -6419,6 +6748,146 @@
     "figure": "Patients in an asylum",
     "threat": "The loss of human dignity",
     "feeling": "Disturbing chaos",
+    "theme": "other"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
+   "id": "an-allegory-of-the-old-and-new-testaments-younge",
+   "kind": "artwork",
+   "wikipedia": "An Allegory of the Old and New Testaments",
+   "person": "Hans Holbein the Younger",
+   "why": "from Category:Paintings by Hans Holbein the Younger",
+   "wikidata": "Q9144767",
+   "picture": "Hans_Holbein_the_Younger_-_An_Allegory_of_the_Old_and_New_Testaments_-_Google_Art_Project.jpg",
+   "picture_px": 4001,
+   "score": 2,
+   "scores": {
+    "G": 1,
+    "D": 0,
+    "F": 0,
+    "T": 0,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The miniature risen Christ glances forward, but the scene is dominated by profile figures gesturing toward narrative vignettes rather than engaging the viewer.",
+    "D": "A sprawling, busy landscape packed with over a dozen figures, multiple biblical episodes, and Latin labels readable only upon close study.",
+    "F": "There is no visual contradiction or hidden shock; it is a literal didactic theological chart explaining Lutheran doctrine.",
+    "T": "Shows skeletons, death, and the Crucifixion as standard theological emblems rather than building unresolved tension or dread.",
+    "Y": "The viewer remains entirely detached, observing a complex academic sermon laid out across the panel.",
+    "S": "Grounded in historical Protestant theology, specifically Martin Luther's doctrine of Law and Grace popularized by Lucas Cranach."
+   },
+   "character": {
+    "figure": "naked Man between prophets",
+    "threat": "damnation under the Old Law",
+    "feeling": "didactic clarity",
+    "theme": "other"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
+   "id": "solothurn-madonna-younger",
+   "kind": "artwork",
+   "wikipedia": "Solothurn Madonna",
+   "person": "Hans Holbein the Younger",
+   "why": "from Category:Paintings by Hans Holbein the Younger",
+   "wikidata": "Q1661697",
+   "picture": "Hans_Holbein_d._J._010.jpg",
+   "picture_px": 2024,
+   "score": 2,
+   "scores": {
+    "G": 1,
+    "D": 1,
+    "F": 0,
+    "T": 0,
+    "Y": 0,
+    "S": 0
+   },
+   "reasons": {
+    "G": "The figures look downward at the child or at one another, with no direct piercing eye contact with the viewer.",
+    "D": "The composition contains five figures arranged across a daylight scene within an arched window frame.",
+    "F": "It is a standard Renaissance devotional image with no visual flip or dark underlying contradiction.",
+    "T": "The mood is entirely peaceful and holy, with no threat, forbidden element, or tension.",
+    "Y": "The composition keeps the viewer strictly outside as a passive observer of an altarpiece.",
+    "S": "The facts contain only routine art-historical information about Holbein's models and painting provenance."
+   },
+   "character": {
+    "figure": "Virgin Mary with saints",
+    "threat": "no threat or conflict present",
+    "feeling": "serene devotion",
+    "theme": "other"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
+   "id": "saint-amelia-queen-of-hungary-delaroche",
+   "kind": "artwork",
+   "wikipedia": "Saint Amelia, Queen of Hungary",
+   "person": "Paul Delaroche",
+   "why": "from Category:Paintings by Paul Delaroche",
+   "wikidata": "Q27813772",
+   "picture": "Sainte_Amelie_-_attributed_to_Paul_Delaroche.jpg",
+   "picture_px": 2075,
+   "score": 2,
+   "scores": {
+    "G": 0,
+    "D": 1,
+    "F": 0,
+    "T": 0,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The queen looks sideways toward the reliquary while her attendants pray with downcast eyes; no gaze meets the viewer.",
+    "D": "Four figures are presented in a bright, fully lit terrace scene rather than emerging from dark shadow.",
+    "F": "The visual details present a standard scene of royal piety with no visible detail contradicting the peaceful image.",
+    "T": "The mood is entirely calm and devotional with nothing at stake, no hidden danger, and no uncanny tension.",
+    "Y": "The scene is self-contained and does not engage or address the viewer.",
+    "S": "The backstory contains named historical figures and the documented oddity of a saint who didn't exist in history."
+   },
+   "character": {
+    "figure": "a queen praying with attendants",
+    "threat": "no visible threat or danger",
+    "feeling": "placid devotion",
+    "theme": "other"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
+   "id": "nikita-pustosvyat-debate-about-faith-perov",
+   "kind": "artwork",
+   "wikipedia": "Nikita Pustosvyat. Debate about faith",
+   "person": "Vasily Perov",
+   "why": "from Category:Paintings by Vasily Perov",
+   "wikidata": "Q28842303",
+   "picture": "Nikita_Pustosviat._Dispute_on_the_Confession_of_Faith.jpg",
+   "picture_px": 1961,
+   "score": 2,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 0,
+    "T": 1,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "All eyes are engaged in the chaotic internal dispute; no figure makes direct eye contact with the viewer.",
+    "D": "The composition is a densely packed crowd of dozens of figures, unreadable on a phone screen in one second.",
+    "F": "There is no instant visual contradiction in a close crop; the picture is a straightforward depiction of historical chaos requiring backstory.",
+    "T": "Captures the tension before execution and religious persecution, but the violent yelling and chaotic crowd lessen the psychological dread.",
+    "Y": "The viewer remains entirely an outside observer of complex 17th-century Russian palace intrigue.",
+    "S": "Based on a documented historical event (1682 Moscow Uprising) featuring named figures like Nikita Pustosvyat and Tsarevna Sophia."
+   },
+   "character": {
+    "figure": "Nikita Pustosvyat and Tsarevna Sophia",
+    "threat": "execution for religious heresy",
+    "feeling": "fanatical chaos",
     "theme": "other"
    },
    "angle": null,
@@ -7137,6 +7606,76 @@
    "character": null,
    "angle": null,
    "disqualified": "The painting consists of a full-frontal naked body, which would be restricted or banned by short-video platforms for explicit nudity."
+  },
+  {
+   "id": "the-birth-of-venus-cabanel",
+   "kind": "artwork",
+   "wikipedia": "The Birth of Venus (Cabanel)",
+   "person": "Alexandre Cabanel",
+   "why": "from Category:Paintings by Alexandre Cabanel",
+   "wikidata": "Q1212861",
+   "picture": "Alexandre_Cabanel_-_The_Birth_of_Venus_-_Google_Art_Project_2.jpg",
+   "picture_px": 4032,
+   "score": 0,
+   "scores": {
+    "G": 1,
+    "D": 0,
+    "F": 1,
+    "T": 0,
+    "Y": 0,
+    "S": 0
+   },
+   "reasons": {
+    "G": "Her eyes are barely visible, creating a sense of hidden observation rather than direct confrontation.",
+    "D": "The composition is a wide, busy landscape with multiple putti, failing the one-figure dark focus.",
+    "F": "The flip requires explaining that she is not asleep, as it is not immediately obvious at a glance.",
+    "T": "There is no inherent danger or uncanny threat, just a classical mythological scene.",
+    "Y": "The prompt stays external, failing to pull the viewer into an unsettling internal question.",
+    "S": "The facts are art-historical and lack a specific, gripping legend or narrative payoff."
+   },
+   "character": {
+    "figure": "Venus and cherubs",
+    "threat": "none",
+    "feeling": "sensual, passive",
+    "theme": "other"
+   },
+   "angle": null,
+   "disqualified": "This painting is a depiction of a nude figure, which triggers the policy restriction on generating content around sexualized art imagery."
+  },
+  {
+   "id": "summer-goya",
+   "kind": "artwork",
+   "wikipedia": "Summer (Goya)",
+   "person": "Francisco Goya",
+   "why": "from List of works by Francisco Goya",
+   "wikidata": "Q5849818",
+   "picture": "La_era.jpg",
+   "picture_px": 3051,
+   "score": 0,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 0,
+    "T": 0,
+    "Y": 0,
+    "S": 0
+   },
+   "reasons": {
+    "G": "The figures are small and engaged with each other rather than the viewer.",
+    "D": "The painting is a wide, bright landscape with many figures, making it illegible at phone size.",
+    "F": "There is no singular, jarring flip; it is a generic pastoral scene.",
+    "T": "There is no tension or sense of a threat; it depicts idle, peaceful laborers.",
+    "Y": "The image is too busy to invite the viewer directly into the composition.",
+    "S": "The facts provide historical context for the commission but lack a specific narrative arc."
+   },
+   "character": {
+    "figure": "group of tired harvesters",
+    "threat": "no threat present",
+    "feeling": "pastoral idyll",
+    "theme": "false calm"
+   },
+   "angle": null,
+   "disqualified": "The painting is a large, complex landscape scene with too many figures, rendering it impossible to read or hold attention on a small phone screen."
   }
  ],
  "rejected": [
@@ -7529,6 +8068,41 @@
    "wikipedia": "The Temptation of Saint Anthony (Craesbeeck)",
    "why": "the picture is only 720 px wide",
    "on": "2026-12-24"
+  },
+  {
+   "wikipedia": "The Sin (painting)",
+   "why": "the picture is only 447 px wide",
+   "on": "2026-12-25"
+  },
+  {
+   "wikipedia": "Judith and Holofernes (Goya)",
+   "why": "the picture is only 1690 px wide",
+   "on": "2026-12-25"
+  },
+  {
+   "wikipedia": "The Flying Demon",
+   "why": "the picture is only 1270 px wide",
+   "on": "2026-12-25"
+  },
+  {
+   "wikipedia": "Hecate (Blake)",
+   "why": "the picture is only 1000 px wide",
+   "on": "2026-12-25"
+  },
+  {
+   "wikipedia": "Jacob's Dream (Ribera)",
+   "why": "Wikipedia: 7 fact sentences, picture El_sueño_de_Jacob,_by_José_de_Ribera,_from_Prado_in_Google_Earth.jpg",
+   "on": "2026-12-25"
+  },
+  {
+   "wikipedia": "Gilles de Rais",
+   "why": "the picture is only 741 px wide",
+   "on": "2026-12-25"
+  },
+  {
+   "wikipedia": "Thamar (Cabanel)",
+   "why": "the picture is not free (CC BY 3.0)",
+   "on": "2026-12-25"
   }
  ]
 }
