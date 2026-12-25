@@ -658,8 +658,7 @@
    "story": "cutting-the-stone-bosch",
    "title": "The stone of madness here is a flower bulb",
    "publish_at": "2026-12-25T02:00:00Z",
-   "seconds": 46.2,
-   "comment_pending": "Curing madness, or selling it back to the fool? 👇"
+   "seconds": 46.2
   },
   "E2026-12-25#1": {
    "tries": 1,
@@ -678,6 +677,15 @@
    "publish_at": "2026-12-26T02:00:00Z",
    "seconds": 49.1,
    "comment_pending": "A saint watching, or an old woman in the dark? 👇"
+  },
+  "E2026-12-26#1": {
+   "tries": 1,
+   "video": "GB0PAKed-yw",
+   "story": "oedipus-and-the-sphinx-moreau",
+   "title": "She holds him like a lover, but with claws",
+   "publish_at": "2026-12-26T15:00:00Z",
+   "seconds": 56.2,
+   "comment_pending": "A lover, or her next victim? 👇"
   }
  }
 }

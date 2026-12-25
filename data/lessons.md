@@ -1,20 +1,19 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-24T23:25Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-25T09:54Z from `data/stats.json`. Do not edit by hand.
 
-Learning is **ON**: 75 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
+Learning is **ON**: 76 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
 ## Videos
 
 | public (UTC) | views | stayed | avg % viewed | score | hook | where viewers left |
 |---|---|---|---|---|---|---|
-| 2026-12-05 02:00 | 1092 | 0.44 | 48.63 | 10.56 | They were not expecting him, because he came back from exile. | 4.2 s −21.4 % [hook: because he came back from exile.]; 7.2 s −21.4 % [ident: This is They Did Not Expect Him,]; 10.8 s −14.3 % [ident: painted by Ilya Repin in 1884.] |
 | 2026-12-05 15:00 | 542 | 0.304 | 43.09 | 7.89 | Something about the man behind him looks almost like pity. | 4.2 s −33.4 % [hook: behind him looks almost like pity.]; 8.0 s −11.5 % [loop: It looks like a prisoner shown to a crowd.]; 9.9 s −9.1 % [tour: A crown of thorns.] |
 | 2026-12-06 02:00 | 481 | 0.419 | 53.53 | 10.09 | There's a candle in this dark room, and it is about to expose a coward. | 3.6 s −35.1 % [hook: There's a candle in this dark room,]; 10.9 s −13.1 % [ident: painted by Rembrandt in 1660.]; 57.8 s −9.7 % [question: So is that light making him holy,] |
 | 2026-12-06 15:00 | 415 | 0.324 | 52.78 | 8.25 | The detail most people miss is that this man is your judge. | 4.3 s −5.3 % [hook: is that this man is your judge.]; 6.2 s −24.9 % [loop: It looks like a calm cardinal in red silk.]; 10.5 s −6.8 % [tour: Rings on his fingers.] |
 | 2026-12-07 02:00 | 153 | 0.425 | 55.58 | 9.46 | He is playing cards with new friends, and he is being robbed. | 4.2 s −8.5 % [hook: He is playing cards with new friends,]; 6.3 s −40.0 % [ident: This is The Cardsharps,]; 48.5 s −8.6 % [question: So who are you in this game, the boy,] |
 | 2026-12-07 15:00 | 150 | 0.407 | 45.49 | 8.98 | Why does the man raising the dead look so drained? | 3.8 s −37.3 % [hook: the dead look so drained?]; 8.5 s −11.9 % [loop: in a dark tomb.]; 44.7 s −6.8 % [question: So is this a triumph,] |
-| 2026-12-08 02:00 | 1086 | 0.474 | 74.35 | 11.61 | There's a hidden insult in this picture, and it is aimed at the pope. | 4.8 s −9.7 % [hook: and it is aimed at the pope.]; 6.6 s −6.5 % [ident: This is Christ Crowned with Thorns,]; 11.4 s −6.4 % [ident: painted by Hieronymus Bosch around 1510.] |
+| 2026-12-08 02:00 | 1087 | 0.474 | 74.35 | 11.61 | There's a hidden insult in this picture, and it is aimed at the pope. | 4.8 s −9.7 % [hook: and it is aimed at the pope.]; 6.6 s −6.5 % [ident: This is Christ Crowned with Thorns,]; 11.4 s −6.4 % [ident: painted by Hieronymus Bosch around 1510.] |
 | 2026-12-08 15:00 | 389 | 0.432 | 57.85 | 10.08 | The detail most people miss is that this glow is urine. | 7.1 s −3.6 % [loop: It looks like a holy man kneeling]; 8.1 s −6.0 % [loop: It looks like a holy man kneeling]; 11.2 s −8.3 % [tour: Gothic arches above.] |
 | 2026-12-09 02:00 | 3 | — | 38.8 | 1.47 | What if a child on a galloping horse saw the king who came for him, and was taken? | — |
 | 2026-12-09 15:00 | 2 | — | 100 | 1.18 | What if the sweetest child portrait ever painted is really about prey? | — |
@@ -39,35 +38,36 @@ Learning is **ON**: 75 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-19 02:00 | 987 | 0.518 | 70.65 | 12.15 | This face hung for decades under the wrong name. | 4.4 s −33.5 % [hook: This face hung for decades under the wrong name.]; 15.0 s −5.2 % [who: Francisco Goya painted her around 1815,]; 40.2 s −3.6 % [fact: his companion after his wife died.] |
 | 2026-12-19 15:00 | 304 | 0.444 | 57.72999999999999 | 10.15 | The detail most people miss here is a pair of hands that are bound. | 5.6 s −20.0 % [hook: is a pair of hands that are bound.]; 9.4 s −7.4 % [ident: painted by Francisco Goya on]; 15.0 s −5.2 % [usual: deciding every human life.] |
 | 2026-12-20 02:00 | 438 | 0.39 | 65.54 | 9.6 | She looks like a gentle beauty, yet myth made her a demon. | 4.3 s −4.7 % [hook: yet myth made her a demon.]; 5.2 s −3.9 % [hook: yet myth made her a demon.]; 6.7 s −7.0 % [loop: Everyone sees a lady admiring herself in a mirror.] |
-| 2026-12-20 15:00 | 270 | 0.47 | 150.41 | 12.17 | This painting may hide two women Rome knew well, and not as saints. | 4.2 s −12.6 % [hook: This painting may hide two women Rome knew well,]; 6.7 s −8.7 % [ident: This is Martha and Mary Magdalene,]; 11.5 s −6.3 % [ident: painted by Caravaggio around 1598.] |
-| 2026-12-21 02:00 | 523 | 0.424 | 55.06999999999999 | 10.27 | At sixty-nine, with the Inquisition after him, he stays defiant. | 4.4 s −47.1 % [hook: At sixty-nine, with the Inquisition after him,]; 11.2 s −7.0 % [tour: His shirt hangs open at the neck.]; 46.1 s −2.5 % [question: So is he tired of it all,] |
+| 2026-12-20 15:00 | 270 | 0.47 | 149.36 | 12.15 | This painting may hide two women Rome knew well, and not as saints. | 4.2 s −12.6 % [hook: This painting may hide two women Rome knew well,]; 6.7 s −8.7 % [ident: This is Martha and Mary Magdalene,]; 11.5 s −6.3 % [ident: painted by Caravaggio around 1598.] |
+| 2026-12-21 02:00 | 523 | 0.424 | 55.06999999999999 | 10.27 | At sixty-nine, with the Inquisition after him, he stays defiant. | 4.4 s −46.8 % [hook: At sixty-nine, with the Inquisition after him,]; 11.2 s −7.1 % [tour: His shirt hangs open at the neck.]; 46.1 s −2.5 % [question: So is he tired of it all,] |
 | 2026-12-21 15:00 | 367 | 0.463 | 60.27 | 10.57 | There's a single leaf in this basket that hints at decay. | 4.2 s −39.3 % [hook: There's a single leaf in this basket]; 49.4 s −2.5 % [fact: that will not last.]; 59.6 s −2.5 % [question: or showing how fast it fades?] |
-| 2026-12-22 02:00 | 347 | 0.39 | 136.67 | 10.59 | The angel saving this boy was painted from the boy himself. | 4.0 s −18.2 % [hook: was painted from the boy himself.]; 7.0 s −13.6 % [loop: Everyone sees a miracle at the last second.]; 10.5 s −18.2 % [tour: A knife is at his throat.] |
+| 2026-12-22 02:00 | 351 | 0.39 | 136.67 | 10.59 | The angel saving this boy was painted from the boy himself. | 4.0 s −18.2 % [hook: was painted from the boy himself.]; 7.0 s −13.6 % [loop: Everyone sees a miracle at the last second.]; 10.5 s −18.2 % [tour: A knife is at his throat.] |
 | 2026-12-22 15:00 | 303 | 0.448 | 58.51 | 9.98 | He is offering you wine, and his hand points to a mirror. | 4.5 s −45.1 % [hook: and his hand points to a mirror.]; 37.5 s −3.6 % [fact: That awkward left hand is why many think]; 53.1 s −7.3 % [question: So is this a young god,] |
-| 2026-12-23 02:00 | 72 | — | 17.32 | 4.41 | These men fly on homemade wings, and the print stayed hidden. | — |
-| 2026-12-23 15:00 | 51 | — | — | 4.07 | Just look at his feet, this bullfighter has nowhere to run. | — |
-| 2026-12-24 02:00 | 180 | — | — | 5.42 | The horse in this famous scene is not in the Bible. | — |
-| 2026-12-24 15:00 | 47 | — | — | 4.02 | Something about her eyes says she is not resting, she is dying. | — |
+| 2026-12-23 02:00 | 80 | — | 17.32 | 4.51 | These men fly on homemade wings, and the print stayed hidden. | — |
+| 2026-12-23 15:00 | 69 | — | — | 4.37 | Just look at his feet, this bullfighter has nowhere to run. | — |
+| 2026-12-24 02:00 | 208 | — | — | 5.56 | The horse in this famous scene is not in the Bible. | — |
+| 2026-12-24 15:00 | 101 | — | — | 4.81 | Something about her eyes says she is not resting, she is dying. | — |
+| 2026-12-25 02:00 | 1042 | — | — | 7.22 | The stone this doctor pulls from a man's head is a flower. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
-**form**: emotion ×1.21 (n=4, mean 12.43); twist ×1.02 (n=33, mean 10.4); hold ×0.99 (n=28, mean 10.12); riddle ×0.98 (n=9, mean 10.06); legend ×1.0 (n=1, mean 1.47)
+**form**: emotion ×1.21 (n=4, mean 12.43); twist ×1.01 (n=33, mean 10.4); hold ×0.99 (n=29, mean 10.13); riddle ×0.98 (n=9, mean 10.06); legend ×1.0 (n=1, mean 1.47)
 
-**hook_frame**: may_hide ×1.13 (n=6, mean 11.57); detail_most_miss ×1.08 (n=3, mean 11.04); something_about ×1.06 (n=9, mean 10.89); this_x ×1.05 (n=9, mean 10.78); why ×1.02 (n=6, mean 10.48); he_she ×1.0 (n=7, mean 10.25); other ×0.99 (n=21, mean 10.13); reason ×1.0 (n=2, mean 10.05); about_to ×1.0 (n=2, mean 8.61); what_if ×0.84 (n=10, mean 8.57)
+**hook_frame**: may_hide ×1.13 (n=6, mean 11.57); detail_most_miss ×1.08 (n=3, mean 11.04); something_about ×1.06 (n=9, mean 10.89); this_x ×1.05 (n=9, mean 10.78); why ×1.02 (n=6, mean 10.48); he_she ×1.0 (n=7, mean 10.25); other ×0.99 (n=22, mean 10.15); reason ×1.0 (n=2, mean 10.05); about_to ×1.0 (n=2, mean 8.61); what_if ×0.84 (n=10, mean 8.57)
 
-**closer**: open ×1.05 (n=7, mean 10.75); either_or ×1.0 (n=67, mean 10.25)
+**closer**: open ×1.05 (n=7, mean 10.75); either_or ×1.0 (n=68, mean 10.25)
 
-**kind**: artwork ×1.02 (n=73, mean 10.42); story ×1.0 (n=1, mean 1.47)
+**kind**: artwork ×1.02 (n=74, mean 10.42); story ×1.0 (n=1, mean 1.47)
 
-**theme**:  holy or feared ×1.0 (n=1, mean 12.1); pact ×1.0 (n=1, mean 11.98); fallen ×1.09 (n=4, mean 11.18);  false calm ×1.0 (n=1, mean 11.16); watcher ×1.06 (n=17, mean 10.86); last moment ×1.05 (n=6, mean 10.8); false calm ×1.05 (n=27, mean 10.76); holy or feared ×0.92 (n=6, mean 9.4); innocence in danger ×0.76 (n=11, mean 7.77)
+**theme**:  holy or feared ×1.0 (n=1, mean 12.1); pact ×1.0 (n=1, mean 11.98); fallen ×1.09 (n=4, mean 11.18);  false calm ×1.0 (n=1, mean 11.16); watcher ×1.06 (n=17, mean 10.86); last moment ×1.05 (n=6, mean 10.8); false calm ×1.05 (n=27, mean 10.76); holy or feared ×0.92 (n=6, mean 9.4); innocence in danger ×0.78 (n=12, mean 8.01)
 
 **century**: 15th ×1.0 (n=1, mean 12.56); 16th ×1.08 (n=14, mean 11.09); 17th ×1.04 (n=12, mean 10.64); 13th ×1.0 (n=1, mean 10.6); 19th ×0.99 (n=25, mean 10.17); 20th ×0.97 (n=4, mean 9.96); 18th ×0.7 (n=8, mean 7.18)
 
-**length**: 60-75 s ×1.01 (n=14, mean 10.38); over 75 s ×1.0 (n=5, mean 10.23); under 60 s ×1.0 (n=56, mean 10.21)
+**length**: 60-75 s ×1.01 (n=14, mean 10.38); over 75 s ×1.0 (n=5, mean 10.23); under 60 s ×1.0 (n=57, mean 10.21)
 
-**writer**: gemini ×1.0 (n=2, mean 11.75); claude ×1.0 (n=72, mean 10.25); hand ×1.0 (n=1, mean 6.33)
+**writer**: gemini ×1.0 (n=2, mean 11.75); claude ×1.0 (n=73, mean 10.26); hand ×1.0 (n=1, mean 6.33)
 
-**title_pattern**: action ×1.07 (n=7, mean 10.91); why ×1.06 (n=4, mean 10.84); who ×1.0 (n=19, mean 10.19); other ×1.0 (n=44, mean 10.19)
+**title_pattern**: action ×1.07 (n=7, mean 10.91); why ×1.06 (n=4, mean 10.84); other ×1.0 (n=45, mean 10.2); who ×0.99 (n=19, mean 10.19)
 
 ## The judge's scale on our numbers
 

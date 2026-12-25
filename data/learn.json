@@ -1,8 +1,8 @@
 {
  "_about": "written by learn.py (v1.09) from data/stats.json. on = false: the bot ignores this file.",
- "updated": "2026-12-24T23:25Z",
+ "updated": "2026-12-25T09:54Z",
  "on": true,
- "videos_counted": 75,
+ "videos_counted": 76,
  "rule": "on at 8 videos public for 3 days; a value needs 3 videos",
  "mult": {
   "form": {
@@ -14,11 +14,11 @@
    "twist": {
     "n": 33,
     "mean": 10.4,
-    "m": 1.02
+    "m": 1.01
    },
    "hold": {
-    "n": 28,
-    "mean": 10.12,
+    "n": 29,
+    "mean": 10.13,
     "m": 0.99
    },
    "riddle": {
@@ -64,8 +64,8 @@
     "m": 1.0
    },
    "other": {
-    "n": 21,
-    "mean": 10.13,
+    "n": 22,
+    "mean": 10.15,
     "m": 0.99
    },
    "reason": {
@@ -91,14 +91,14 @@
     "m": 1.05
    },
    "either_or": {
-    "n": 67,
+    "n": 68,
     "mean": 10.25,
     "m": 1.0
    }
   },
   "kind": {
    "artwork": {
-    "n": 73,
+    "n": 74,
     "mean": 10.42,
     "m": 1.02
    },
@@ -150,9 +150,9 @@
     "m": 0.92
    },
    "innocence in danger": {
-    "n": 11,
-    "mean": 7.77,
-    "m": 0.76
+    "n": 12,
+    "mean": 8.01,
+    "m": 0.78
    }
   },
   "century": {
@@ -204,7 +204,7 @@
     "m": 1.0
    },
    "under 60 s": {
-    "n": 56,
+    "n": 57,
     "mean": 10.21,
     "m": 1.0
    }
@@ -216,8 +216,8 @@
     "m": 1.0
    },
    "claude": {
-    "n": 72,
-    "mean": 10.25,
+    "n": 73,
+    "mean": 10.26,
     "m": 1.0
    },
    "hand": {
@@ -237,15 +237,15 @@
     "mean": 10.84,
     "m": 1.06
    },
+   "other": {
+    "n": 45,
+    "mean": 10.2,
+    "m": 1.0
+   },
    "who": {
     "n": 19,
     "mean": 10.19,
-    "m": 1.0
-   },
-   "other": {
-    "n": 44,
-    "mean": 10.19,
-    "m": 1.0
+    "m": 0.99
    }
   }
  },
@@ -258,5 +258,5 @@
   "S": 0.99
  },
  "judge_fit": 0.05,
- "mean_score": 10.24
+ "mean_score": 10.25
 }
