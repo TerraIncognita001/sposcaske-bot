@@ -1,0 +1,119 @@
+{
+ "total": 49.39081632653061,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.54,
+   "beat": "hook",
+   "say": "The older prince in this painting may"
+  },
+  {
+   "t0": 3.54,
+   "t1": 4.46,
+   "beat": "hook",
+   "say": "have been a girl."
+  },
+  {
+   "t0": 5.11,
+   "t1": 7.02,
+   "beat": "loop",
+   "say": "Everyone sees two young princes,"
+  },
+  {
+   "t0": 7.24,
+   "t1": 8.58,
+   "beat": "loop",
+   "say": "waiting in the dark."
+  },
+  {
+   "t0": 9.18,
+   "t1": 11.59,
+   "beat": "tour",
+   "say": "Stairs climb behind them into shadow."
+  },
+  {
+   "t0": 12.19,
+   "t1": 14.29,
+   "beat": "tour",
+   "say": "The younger one clutches his brother."
+  },
+  {
+   "t0": 14.89,
+   "t1": 17.12,
+   "beat": "tour",
+   "say": "The older stares ahead, very pale."
+  },
+  {
+   "t0": 17.72,
+   "t1": 21.03,
+   "beat": "who",
+   "say": "John Everett Millais painted them in 1878,"
+  },
+  {
+   "t0": 21.25,
+   "t1": 22.84,
+   "beat": "who",
+   "say": "for the Royal Academy."
+  },
+  {
+   "t0": 23.44,
+   "t1": 26.0,
+   "beat": "stakes",
+   "say": "Their uncle Richard the Third ruled the kingdom."
+  },
+  {
+   "t0": 26.6,
+   "t1": 28.34,
+   "beat": "stakes",
+   "say": "So who posed for the boys?"
+  },
+  {
+   "t0": 29.34,
+   "t1": 31.38,
+   "beat": "rehook",
+   "say": "The answer depends on who you ask."
+  },
+  {
+   "t0": 31.98,
+   "t1": 34.4,
+   "beat": "fact",
+   "say": "Millais's son named a model's two sons."
+  },
+  {
+   "t0": 35.0,
+   "t1": 37.72,
+   "beat": "fact",
+   "say": "Other sources say the taller one was a girl,"
+  },
+  {
+   "t0": 37.94,
+   "t1": 39.77,
+   "beat": "fact",
+   "say": "Winifred Dallas-Yorke."
+  },
+  {
+   "t0": 40.37,
+   "t1": 41.97,
+   "beat": "flip",
+   "say": "It isn't just two princes."
+  },
+  {
+   "t0": 42.57,
+   "t1": 44.39,
+   "beat": "flip",
+   "say": "It's a riddle about who posed."
+  },
+  {
+   "t0": 45.19,
+   "t1": 47.1,
+   "beat": "question",
+   "say": "So is the older prince a boy,"
+  },
+  {
+   "t0": 47.32,
+   "t1": 49.04,
+   "beat": "question",
+   "say": "or a girl in disguise?"
+  }
+ ]
+}
