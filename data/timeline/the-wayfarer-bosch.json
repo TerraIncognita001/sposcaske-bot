@@ -1,0 +1,149 @@
+{
+ "total": 55.0564172335601,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.73,
+   "beat": "hook",
+   "say": "This man walks away from that house,"
+  },
+  {
+   "t0": 3.95,
+   "t1": 5.6,
+   "beat": "hook",
+   "say": "but he can't stop looking back."
+  },
+  {
+   "t0": 6.25,
+   "t1": 7.71,
+   "beat": "ident",
+   "say": "This is The Wayfarer,"
+  },
+  {
+   "t0": 7.93,
+   "t1": 11.23,
+   "beat": "ident",
+   "say": "painted by Hieronymus Bosch around 1500."
+  },
+  {
+   "t0": 11.83,
+   "t1": 14.03,
+   "beat": "usual",
+   "say": "Most people see a poor old pedlar"
+  },
+  {
+   "t0": 14.03,
+   "t1": 14.86,
+   "beat": "usual",
+   "say": "on a country road."
+  },
+  {
+   "t0": 15.46,
+   "t1": 17.1,
+   "beat": "usual",
+   "say": "His trousers are torn,"
+  },
+  {
+   "t0": 17.32,
+   "t1": 18.94,
+   "beat": "usual",
+   "say": "and his shoes don't match."
+  },
+  {
+   "t0": 19.54,
+   "t1": 21.29,
+   "beat": "seems",
+   "say": "And the picture seems to agree."
+  },
+  {
+   "t0": 21.89,
+   "t1": 24.56,
+   "beat": "seems",
+   "say": "A dog in a spiked collar trails behind him."
+  },
+  {
+   "t0": 25.16,
+   "t1": 26.9,
+   "beat": "turn",
+   "say": "But look at the house behind him."
+  },
+  {
+   "t0": 27.5,
+   "t1": 30.12,
+   "beat": "detail",
+   "say": "It has been read as a house of debauchery,"
+  },
+  {
+   "t0": 30.34,
+   "t1": 32.0,
+   "beat": "detail",
+   "say": "with a couple in the doorway."
+  },
+  {
+   "t0": 32.6,
+   "t1": 34.12,
+   "beat": "fact",
+   "say": "According to that reading,"
+  },
+  {
+   "t0": 34.34,
+   "t1": 36.25,
+   "beat": "fact",
+   "say": "he must choose between the house"
+  },
+  {
+   "t0": 36.25,
+   "t1": 37.24,
+   "beat": "fact",
+   "say": "and the gate on the right."
+  },
+  {
+   "t0": 37.84,
+   "t1": 39.9,
+   "beat": "fact",
+   "say": "The gate is the path of virtue."
+  },
+  {
+   "t0": 40.5,
+   "t1": 41.72,
+   "beat": "fact",
+   "say": "A man just like him walks"
+  },
+  {
+   "t0": 41.72,
+   "t1": 42.9,
+   "beat": "fact",
+   "say": "the Path of Life on"
+  },
+  {
+   "t0": 42.9,
+   "t1": 45.25,
+   "beat": "fact",
+   "say": "the outside of The Haywain Triptych."
+  },
+  {
+   "t0": 45.85,
+   "t1": 47.36,
+   "beat": "flip",
+   "say": "He isn't just a pedlar."
+  },
+  {
+   "t0": 47.96,
+   "t1": 50.54,
+   "beat": "flip",
+   "say": "He's a soul choosing between sin and the gate."
+  },
+  {
+   "t0": 51.34,
+   "t1": 53.01,
+   "beat": "question",
+   "say": "So will he walk through the gate,"
+  },
+  {
+   "t0": 53.23,
+   "t1": 54.71,
+   "beat": "question",
+   "say": "or go back to the house?"
+  }
+ ]
+}

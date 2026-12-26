@@ -674,8 +674,7 @@
    "story": "madonna-and-child-with-saint-anne-caravaggio",
    "title": "This altarpiece came down after eight days",
    "publish_at": "2026-12-26T02:00:00Z",
-   "seconds": 49.1,
-   "comment_pending": "A saint watching, or an old woman in the dark? 👇"
+   "seconds": 49.1
   },
   "E2026-12-26#1": {
    "tries": 1,
@@ -683,8 +682,7 @@
    "story": "oedipus-and-the-sphinx-moreau",
    "title": "She holds him like a lover, but with claws",
    "publish_at": "2026-12-26T15:00:00Z",
-   "seconds": 56.2,
-   "comment_pending": "A lover, or her next victim? 👇"
+   "seconds": 56.2
   },
   "E2026-12-27#2": {
    "tries": 1,
@@ -694,6 +692,15 @@
    "publish_at": "2026-12-27T02:00:00Z",
    "seconds": 47.2,
    "comment_pending": "Is she crafting a cure for heartbreak, or a curse against those lovers? 👇"
+  },
+  "E2026-12-27#1": {
+   "tries": 1,
+   "video": "JvSR8ZB5veU",
+   "story": "the-wayfarer-bosch",
+   "title": "He leaves the house but keeps looking back",
+   "publish_at": "2026-12-27T15:00:00Z",
+   "seconds": 55.1,
+   "comment_pending": "Through the gate, or back to the house? 👇"
   }
  }
 }

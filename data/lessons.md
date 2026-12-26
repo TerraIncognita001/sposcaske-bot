@@ -1,20 +1,18 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-25T23:23Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-26T17:39Z from `data/stats.json`. Do not edit by hand.
 
-Learning is **ON**: 77 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
+Learning is **ON**: 79 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
 ## Videos
 
 | public (UTC) | views | stayed | avg % viewed | score | hook | where viewers left |
 |---|---|---|---|---|---|---|
-| 2026-12-06 02:00 | 481 | 0.419 | 53.53 | 10.09 | There's a candle in this dark room, and it is about to expose a coward. | 3.6 s −35.1 % [hook: There's a candle in this dark room,]; 10.9 s −13.1 % [ident: painted by Rembrandt in 1660.]; 57.8 s −9.7 % [question: So is that light making him holy,] |
-| 2026-12-06 15:00 | 415 | 0.323 | 52.78 | 8.24 | The detail most people miss is that this man is your judge. | 4.3 s −5.3 % [hook: is that this man is your judge.]; 6.2 s −24.9 % [loop: It looks like a calm cardinal in red silk.]; 10.5 s −6.8 % [tour: Rings on his fingers.] |
 | 2026-12-07 02:00 | 153 | 0.425 | 55.58 | 9.46 | He is playing cards with new friends, and he is being robbed. | 4.2 s −8.5 % [hook: He is playing cards with new friends,]; 6.3 s −40.0 % [ident: This is The Cardsharps,]; 48.5 s −8.6 % [question: So who are you in this game, the boy,] |
 | 2026-12-07 15:00 | 150 | 0.407 | 45.49 | 8.98 | Why does the man raising the dead look so drained? | 3.8 s −37.3 % [hook: the dead look so drained?]; 8.5 s −11.9 % [loop: in a dark tomb.]; 44.7 s −6.8 % [question: So is this a triumph,] |
-| 2026-12-08 02:00 | 1088 | 0.474 | 74.35 | 11.61 | There's a hidden insult in this picture, and it is aimed at the pope. | 4.8 s −9.7 % [hook: and it is aimed at the pope.]; 6.6 s −6.5 % [ident: This is Christ Crowned with Thorns,]; 11.4 s −6.4 % [ident: painted by Hieronymus Bosch around 1510.] |
+| 2026-12-08 02:00 | 1089 | 0.474 | 74.35 | 11.61 | There's a hidden insult in this picture, and it is aimed at the pope. | 4.8 s −9.7 % [hook: and it is aimed at the pope.]; 6.6 s −6.5 % [ident: This is Christ Crowned with Thorns,]; 11.4 s −6.4 % [ident: painted by Hieronymus Bosch around 1510.] |
 | 2026-12-08 15:00 | 389 | 0.432 | 57.85 | 10.08 | The detail most people miss is that this glow is urine. | 7.1 s −3.6 % [loop: It looks like a holy man kneeling]; 8.1 s −6.0 % [loop: It looks like a holy man kneeling]; 11.2 s −8.3 % [tour: Gothic arches above.] |
-| 2026-12-09 02:00 | 3 | — | 38.8 | 1.47 | What if a child on a galloping horse saw the king who came for him, and was taken? | — |
+| 2026-12-09 02:00 | 4 | — | 38.8 | 1.69 | What if a child on a galloping horse saw the king who came for him, and was taken? | — |
 | 2026-12-09 15:00 | 2 | — | 100 | 1.18 | What if the sweetest child portrait ever painted is really about prey? | — |
 | 2026-12-10 02:00 | 104 | 0.365 | 41.14 | 8.05 | Her eyes are wide open, and she is fast asleep. | 5.7 s −15.4 % [hook: and she is fast asleep.]; 8.5 s −15.4 % [loop: from something in the dark.]; 10.0 s −7.7 % [tour: A burning candle.] |
 | 2026-12-10 15:00 | 49 | 0.429 | 32.73 | 8.56 | This man was sure he was dying, and he painted the moment he was saved. | 5.1 s −9.5 % [hook: and he painted the moment he was saved.]; 6.8 s −9.6 % [ident: This is Self-Portrait with Dr Arrieta,]; 7.9 s −33.3 % [ident: This is Self-Portrait with Dr Arrieta,] |
@@ -37,39 +35,41 @@ Learning is **ON**: 77 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-19 02:00 | 987 | 0.518 | 70.65 | 12.15 | This face hung for decades under the wrong name. | 4.4 s −33.5 % [hook: This face hung for decades under the wrong name.]; 15.0 s −5.2 % [who: Francisco Goya painted her around 1815,]; 40.2 s −3.6 % [fact: his companion after his wife died.] |
 | 2026-12-19 15:00 | 304 | 0.444 | 57.72999999999999 | 10.15 | The detail most people miss here is a pair of hands that are bound. | 5.6 s −20.0 % [hook: is a pair of hands that are bound.]; 9.4 s −7.4 % [ident: painted by Francisco Goya on]; 15.0 s −5.2 % [usual: deciding every human life.] |
 | 2026-12-20 02:00 | 438 | 0.39 | 65.54 | 9.6 | She looks like a gentle beauty, yet myth made her a demon. | 4.3 s −4.7 % [hook: yet myth made her a demon.]; 5.2 s −3.9 % [hook: yet myth made her a demon.]; 6.7 s −7.0 % [loop: Everyone sees a lady admiring herself in a mirror.] |
-| 2026-12-20 15:00 | 270 | 0.47 | 149.36 | 12.15 | This painting may hide two women Rome knew well, and not as saints. | 4.2 s −12.6 % [hook: This painting may hide two women Rome knew well,]; 6.7 s −8.7 % [ident: This is Martha and Mary Magdalene,]; 11.5 s −6.3 % [ident: painted by Caravaggio around 1598.] |
-| 2026-12-21 02:00 | 523 | 0.421 | 54.88000000000001 | 10.23 | At sixty-nine, with the Inquisition after him, he stays defiant. | 4.4 s −47.1 % [hook: At sixty-nine, with the Inquisition after him,]; 11.2 s −7.0 % [tour: His shirt hangs open at the neck.]; 46.1 s −2.5 % [question: So is he tired of it all,] |
+| 2026-12-20 15:00 | 273 | 0.47 | 149.36 | 12.15 | This painting may hide two women Rome knew well, and not as saints. | 4.2 s −12.6 % [hook: This painting may hide two women Rome knew well,]; 6.7 s −8.7 % [ident: This is Martha and Mary Magdalene,]; 11.5 s −6.3 % [ident: painted by Caravaggio around 1598.] |
+| 2026-12-21 02:00 | 523 | 0.421 | 55.09 | 10.23 | At sixty-nine, with the Inquisition after him, he stays defiant. | 4.4 s −47.1 % [hook: At sixty-nine, with the Inquisition after him,]; 11.2 s −7.0 % [tour: His shirt hangs open at the neck.]; 46.1 s −2.5 % [question: So is he tired of it all,] |
 | 2026-12-21 15:00 | 367 | 0.474 | 59.31000000000001 | 10.75 | There's a single leaf in this basket that hints at decay. | 4.2 s −12.7 % [hook: There's a single leaf in this basket]; 7.2 s −24.2 % [ident: This is Boy with a Basket of Fruit,]; 59.6 s −2.3 % [question: or showing how fast it fades?] |
-| 2026-12-22 02:00 | 355 | 0.417 | 109.20999999999998 | 10.7 | The angel saving this boy was painted from the boy himself. | 5.0 s −13.5 % [hook: was painted from the boy himself.]; 7.0 s −9.0 % [loop: Everyone sees a miracle at the last second.]; 17.5 s −8.1 % [who: Caravaggio painted it for Maffeo Barberini,] |
+| 2026-12-22 02:00 | 356 | 0.417 | 109.20999999999998 | 10.7 | The angel saving this boy was painted from the boy himself. | 5.0 s −13.5 % [hook: was painted from the boy himself.]; 7.0 s −9.0 % [loop: Everyone sees a miracle at the last second.]; 17.5 s −8.1 % [who: Caravaggio painted it for Maffeo Barberini,] |
 | 2026-12-22 15:00 | 303 | 0.427 | 59.91 | 10.21 | He is offering you wine, and his hand points to a mirror. | 4.5 s −41.5 % [hook: and his hand points to a mirror.]; 17.9 s −4.9 % [usual: His robe slips as he holds out the glass.]; 53.1 s −7.3 % [question: So is this a young god,] |
 | 2026-12-23 02:00 | 82 | 0.433 | 28.050000000000004 | 8.65 | These men fly on homemade wings, and the print stayed hidden. | 7.6 s −23.1 % [loop: Everyone sees a dream of humans conquering the sky.]; 10.1 s −23.0 % [tour: One man grips two huge bat wings.]; 39.0 s −23.1 % [fact: It only appeared in 1864,] |
 | 2026-12-23 15:00 | 78 | 0.258 | 36.46 | 5.62 | Just look at his feet, this bullfighter has nowhere to run. | — |
-| 2026-12-24 02:00 | 248 | 0.403 | 57.03 | 8.79 | The horse in this famous scene is not in the Bible. | — |
-| 2026-12-24 15:00 | 145 | — | — | 5.23 | Something about her eyes says she is not resting, she is dying. | — |
-| 2026-12-25 02:00 | 1223 | — | — | 7.36 | The stone this doctor pulls from a man's head is a flower. | — |
-| 2026-12-25 15:00 | 92 | — | — | 4.75 | This man grinning at you from a brothel may be the painter. | — |
+| 2026-12-24 02:00 | 268 | 0.403 | 57.03 | 8.79 | The horse in this famous scene is not in the Bible. | — |
+| 2026-12-24 15:00 | 203 | — | — | 5.67 | Something about her eyes says she is not resting, she is dying. | — |
+| 2026-12-25 02:00 | 1240 | — | — | 7.37 | The stone this doctor pulls from a man's head is a flower. | — |
+| 2026-12-25 15:00 | 159 | — | — | 5.43 | This man grinning at you from a brothel may be the painter. | — |
+| 2026-12-26 02:00 | 28 | — | — | 3.52 | After eight days on the altar, this painting was rejected. | — |
+| 2026-12-26 15:00 | 15 | — | — | 2.86 | This woman looks at him like a lover, but holds him with claws. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
-**form**: emotion ×1.21 (n=4, mean 12.43); twist ×1.02 (n=34, mean 10.4); hold ×0.99 (n=29, mean 10.13); riddle ×0.97 (n=9, mean 9.96); legend ×1.0 (n=1, mean 1.47)
+**form**: emotion ×1.2 (n=4, mean 12.14); twist ×1.01 (n=35, mean 10.26); hold ×0.99 (n=30, mean 10.09); riddle ×0.98 (n=9, mean 9.96); legend ×1.0 (n=1, mean 1.69)
 
-**hook_frame**: may_hide ×1.11 (n=6, mean 11.4); detail_most_miss ×1.08 (n=3, mean 11.04); something_about ×1.06 (n=9, mean 10.9); this_x ×1.05 (n=9, mean 10.78); why ×1.02 (n=6, mean 10.49); he_she ×1.0 (n=8, mean 10.25); other ×0.99 (n=22, mean 10.16); reason ×1.0 (n=2, mean 10.05); about_to ×1.0 (n=2, mean 8.61); what_if ×0.84 (n=10, mean 8.57)
+**hook_frame**: may_hide ×1.12 (n=6, mean 11.4); detail_most_miss ×1.09 (n=3, mean 11.04); this_x ×1.06 (n=9, mean 10.78); something_about ×1.06 (n=9, mean 10.77); why ×1.03 (n=6, mean 10.49); he_she ×1.01 (n=8, mean 10.25); reason ×1.0 (n=2, mean 10.05); other ×0.98 (n=24, mean 9.91); about_to ×1.0 (n=2, mean 8.61); what_if ×0.85 (n=10, mean 8.59)
 
-**closer**: open ×1.04 (n=7, mean 10.61); either_or ×1.0 (n=69, mean 10.25)
+**closer**: open ×1.05 (n=7, mean 10.61); either_or ×1.0 (n=71, mean 10.15)
 
-**kind**: artwork ×1.02 (n=75, mean 10.4); story ×1.0 (n=1, mean 1.47)
+**kind**: artwork ×1.02 (n=77, mean 10.31); story ×1.0 (n=1, mean 1.69)
 
-**theme**:  holy or feared ×1.0 (n=1, mean 12.1); pact ×1.0 (n=1, mean 11.98); fallen ×1.09 (n=4, mean 11.18);  false calm ×1.0 (n=1, mean 11.16); last moment ×1.06 (n=6, mean 10.8); watcher ×1.05 (n=17, mean 10.8); false calm ×1.05 (n=28, mean 10.74); holy or feared ×0.92 (n=6, mean 9.4); innocence in danger ×0.78 (n=12, mean 8.02)
+**theme**:  holy or feared ×1.0 (n=1, mean 12.1); pact ×1.0 (n=1, mean 11.98);  false calm ×1.0 (n=1, mean 11.16); last moment ×1.06 (n=6, mean 10.8); watcher ×1.06 (n=17, mean 10.73); fallen ×1.05 (n=5, mean 10.68); false calm ×1.04 (n=29, mean 10.57); holy or feared ×0.93 (n=6, mean 9.4); innocence in danger ×0.79 (n=12, mean 8.04)
 
-**century**: 15th ×1.0 (n=1, mean 12.56); 16th ×1.08 (n=15, mean 11.04); 17th ×1.04 (n=12, mean 10.64); 13th ×1.0 (n=1, mean 10.6); 19th ×0.99 (n=25, mean 10.13); 20th ×0.97 (n=4, mean 9.96); 18th ×0.7 (n=8, mean 7.19)
+**century**: 15th ×1.0 (n=1, mean 12.56); 16th ×1.09 (n=15, mean 11.04); 13th ×1.0 (n=1, mean 10.6); 17th ×1.04 (n=12, mean 10.55); 20th ×0.98 (n=4, mean 9.96); 19th ×0.98 (n=27, mean 9.91); 18th ×0.71 (n=8, mean 7.22)
 
-**length**: 60-75 s ×1.01 (n=14, mean 10.31); over 75 s ×1.0 (n=5, mean 10.23); under 60 s ×1.0 (n=58, mean 10.22)
+**length**: under 60 s ×1.0 (n=59, mean 10.19); over 75 s ×0.99 (n=5, mean 10.05); 60-75 s ×0.99 (n=15, mean 10.0)
 
-**writer**: gemini ×1.0 (n=2, mean 11.75); claude ×1.0 (n=74, mean 10.25); hand ×1.0 (n=1, mean 6.33)
+**writer**: gemini ×1.0 (n=2, mean 11.75); claude ×1.0 (n=76, mean 10.15); hand ×1.0 (n=1, mean 6.33)
 
-**title_pattern**: action ×1.07 (n=7, mean 10.91); why ×1.05 (n=5, mean 10.72); other ×1.0 (n=45, mean 10.2); who ×0.99 (n=19, mean 10.14)
+**title_pattern**: action ×1.08 (n=7, mean 10.91); why ×1.06 (n=5, mean 10.72); who ×0.99 (n=19, mean 10.09); other ×0.99 (n=47, mean 10.07)
 
 ## The judge's scale on our numbers
 
-Weights of the six marks (1.0 = as the judge gives them): G 1.17, D 1.26, F 0.88, T 0.71, Y 1.01, S 0.99.
-Correlation of the judge's total with our score: 0.04.
+Weights of the six marks (1.0 = as the judge gives them): G 1.19, D 1.2, F 0.85, T 0.69, Y 1.0, S 0.98.
+Correlation of the judge's total with our score: 0.0.
