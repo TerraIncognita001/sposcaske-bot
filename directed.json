@@ -1,0 +1,461 @@
+{
+ "schema": 1,
+ "id": "bonaparte-crossing-the-alps-delaroche",
+ "template": "painting",
+ "kind": "artwork",
+ "form": "hold",
+ "priority": 10,
+ "artwork": {
+  "title": "Bonaparte Crossing the Alps",
+  "artist": "Paul Delaroche",
+  "year": 1850,
+  "collection": null,
+  "wikidata": "Q1224572"
+ },
+ "images": {
+  "main": {
+   "commons": "Bonaparte_franchissant_les_Alpes_-_Paul_Delaroche_-_Musée_du_Louvre_Peintures_RF_1982_75.jpg",
+   "width_px": 3840,
+   "aspect": 0.7619,
+   "px": 6805,
+   "license": "Public domain",
+   "credit": "Bonaparte franchissant les Alpes - Paul Delaroche - Musée du Louvre Peintures RF 1982 75 — Wikimedia Commons"
+  },
+  "portrait": {
+   "credit": "Portrait of Paul Delaroche — Wikimedia Commons",
+   "license": "Public domain",
+   "find": {
+    "portrait_of": "Paul Delaroche",
+    "work": "Q1224572"
+   }
+  }
+ },
+ "focus": {
+  "main_action": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "napoleon": [
+   0.18,
+   0.05,
+   0.66,
+   0.42
+  ],
+  "face": [
+   0.33,
+   0.11,
+   0.53,
+   0.25
+  ],
+  "mule": [
+   0.1,
+   0.38,
+   0.98,
+   0.85
+  ],
+  "guide": [
+   0.62,
+   0.32,
+   0.98,
+   0.62
+  ],
+  "snow": [
+   0.0,
+   0.72,
+   1.0,
+   1.0
+  ]
+ },
+ "names": {
+  "canvas": [
+   "main_action",
+   "full",
+   "card"
+  ],
+  "napoleon": [
+   "napoleon",
+   "full",
+   "card"
+  ],
+  "conqueror": [
+   "napoleon",
+   "full",
+   "card"
+  ],
+  "legend": [
+   "napoleon",
+   "full",
+   "card"
+  ],
+  "face": [
+   "face"
+  ],
+  "mule": [
+   "mule",
+   "main_action",
+   "full",
+   "card"
+  ],
+  "animal": [
+   "mule",
+   "main_action",
+   "full",
+   "card"
+  ],
+  "guide": [
+   "guide"
+  ],
+  "snow": [
+   "snow",
+   "main_action",
+   "full",
+   "card"
+  ]
+ },
+ "hook_title": "MULE",
+ "lines": [
+  {
+   "beat": "hook",
+   "say": "This man is Napoleon,",
+   "names": {
+    "napoleon": [
+     "face"
+    ]
+   },
+   "cam": {
+    "to": "face",
+    "how": "cut",
+    "on": "napoleon"
+   }
+  },
+  {
+   "beat": "hook",
+   "say": "and he is riding a mule.",
+   "names": {
+    "mule": [
+     "mule"
+    ]
+   },
+   "cam": {
+    "to": "mule",
+    "how": "cut",
+    "on": "mule"
+   }
+  },
+  {
+   "beat": "loop",
+   "say": "Everyone sees a conqueror leading",
+   "names": {
+    "conqueror": [
+     "napoleon"
+    ]
+   },
+   "cam": [
+    {
+     "to": "full",
+     "how": "cut",
+     "push": true
+    },
+    {
+     "to": "napoleon",
+     "on": "conqueror"
+    }
+   ]
+  },
+  {
+   "beat": "loop",
+   "say": "his army over the Alps."
+  },
+  {
+   "beat": "tour",
+   "say": "A guide drags the tired animal through the snow.",
+   "names": {
+    "guide": [
+     "guide"
+    ],
+    "snow": [
+     "snow"
+    ]
+   },
+   "cam": [
+    {
+     "to": "guide",
+     "on": "guide"
+    },
+    {
+     "to": "mule",
+     "on": "animal"
+    },
+    {
+     "to": "snow",
+     "on": "snow"
+    }
+   ]
+  },
+  {
+   "beat": "tour",
+   "say": "His face looks cold and unsure.",
+   "names": {
+    "face": [
+     "face"
+    ]
+   },
+   "cam": {
+    "to": "face",
+    "on": "face"
+   }
+  },
+  {
+   "beat": "who",
+   "say": "Paul Delaroche painted it around 1850.",
+   "names": {
+    "paul": [
+     "portrait"
+    ],
+    "delaroche": [
+     "portrait"
+    ]
+   },
+   "cam": [
+    {
+     "to": "full",
+     "how": "cut"
+    },
+    {
+     "image": "portrait",
+     "on": "paul"
+    }
+   ]
+  },
+  {
+   "beat": "stakes",
+   "say": "The famous version by David shows him calm",
+   "names": {
+    "calm": [
+     "napoleon"
+    ]
+   },
+   "cam": [
+    {
+     "scene": "main",
+     "to": "full",
+     "push": true
+    },
+    {
+     "to": "napoleon",
+     "on": "calm"
+    }
+   ]
+  },
+  {
+   "beat": "stakes",
+   "say": "on a spirited horse."
+  },
+  {
+   "beat": "stakes",
+   "say": "So why did Delaroche swap",
+   "cam": {
+    "to": "full",
+    "how": "cut",
+    "push": true
+   }
+  },
+  {
+   "beat": "stakes",
+   "say": "the horse for a mule?",
+   "names": {
+    "mule": [
+     "mule"
+    ]
+   },
+   "cam": {
+    "to": "mule",
+    "on": "mule"
+   }
+  },
+  {
+   "beat": "rehook",
+   "say": "The answer is a visit to the Louvre.",
+   "accent": true,
+   "pause_before": 0.4,
+   "cam": {
+    "to": "full",
+    "how": "cut",
+    "push": true
+   }
+  },
+  {
+   "beat": "fact",
+   "say": "An earl there found David's painting unrealistic.",
+   "names": {
+    "unrealistic": [
+     "napoleon"
+    ]
+   },
+   "cam": {
+    "to": "napoleon",
+    "on": "unrealistic"
+   }
+  },
+  {
+   "beat": "fact",
+   "say": "So the earl paid Delaroche"
+  },
+  {
+   "beat": "fact",
+   "say": "for a more realistic version.",
+   "names": {
+    "realistic": [
+     "mule"
+    ]
+   },
+   "cam": {
+    "to": "mule",
+    "on": "realistic"
+   }
+  },
+  {
+   "beat": "flip",
+   "say": "He isn't a legend here.",
+   "names": {
+    "legend": [
+     "napoleon"
+    ]
+   },
+   "cam": {
+    "to": "napoleon",
+    "how": "cut",
+    "on": "legend"
+   }
+  },
+  {
+   "beat": "flip",
+   "say": "He's a cold young man on a mule.",
+   "names": {
+    "cold": [
+     "face"
+    ]
+   },
+   "cam": [
+    {
+     "to": "face",
+     "how": "cut",
+     "on": "cold"
+    },
+    {
+     "to": "mule",
+     "how": "cut",
+     "on": "mule"
+    }
+   ]
+  },
+  {
+   "beat": "question",
+   "say": "So is this the real Napoleon,",
+   "names": {
+    "napoleon": [
+     "face"
+    ]
+   },
+   "pause_before": 0.2,
+   "cam": {
+    "to": "face",
+    "on": "napoleon"
+   }
+  },
+  {
+   "beat": "question",
+   "say": "or a legend deflated?",
+   "names": {
+    "legend": [
+     "napoleon"
+    ]
+   },
+   "cam": {
+    "to": "napoleon",
+    "on": "legend"
+   }
+  }
+ ],
+ "sentences": [
+  "This man is Napoleon, and he is riding a mule.",
+  "Everyone sees a conqueror leading his army over the Alps.",
+  "A guide drags the tired animal through the snow.",
+  "His face looks cold and unsure.",
+  "Paul Delaroche painted it around 1850.",
+  "The famous version by David shows him calm on a spirited horse.",
+  "So why did Delaroche swap the horse for a mule?",
+  "The answer is a visit to the Louvre.",
+  "An earl there found David's painting unrealistic.",
+  "So the earl paid Delaroche for a more realistic version.",
+  "He isn't a legend here.",
+  "He's a cold young man on a mule.",
+  "So is this the real Napoleon, or a legend deflated?"
+ ],
+ "pronounce": {
+  "Delaroche": "duh-la-rosh",
+  "Louvre": "loov-ruh"
+ },
+ "music": {
+  "mood": [
+   "dark",
+   "ambient",
+   "humming"
+  ],
+  "file": null
+ },
+ "meta": {
+  "title": "Why Napoleon crosses the Alps on a mule",
+  "description": "Bonaparte Crossing the Alps, painted by Paul Delaroche around 1850. An earl who found David's heroic horseback version unrealistic paid for a more realistic one, mule and all. #history #art",
+  "tags": [
+   "Paul Delaroche",
+   "Bonaparte Crossing the Alps",
+   "Napoleon",
+   "Jacques-Louis David",
+   "Walker Art Gallery",
+   "art history",
+   "Romanticism"
+  ],
+  "question": "The real Napoleon, or a legend deflated?"
+ },
+ "sources": [
+  {
+   "claim": "The painting depicts Napoleon Bonaparte leading his army through the Alps on a mule,[I] a journey Napoleon and his army of soldiers made in the spring of 1800 in an attempt to surprise the Austrian ar",
+   "url": "https://en.wikipedia.org/wiki/Bonaparte_Crossing_the_Alps",
+   "note": "sentence H1"
+  },
+  {
+   "claim": "Bonaparte Crossing the Alps (sometimes called Napoleon Crossing the Alps, which is also the title of Jacques-Louis David's better-known version of the subject) is an 1848–1850 oil painting by French a",
+   "url": "https://en.wikipedia.org/wiki/Bonaparte_Crossing_the_Alps",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "The work was inspired by Jacques-Louis David's series of five paintings of Napoleon Crossing the Alps (1801–1805), which present a glorified vision of Napoleon \"calm on a spirited horse\" rather than a",
+   "url": "https://en.wikipedia.org/wiki/Bonaparte_Crossing_the_Alps",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "The Liverpool painting was commissioned by Arthur George, Third Earl of Onslow, after Delaroche and George reportedly visited the Louvre in Paris, where they saw David's version of the famous event.",
+   "url": "https://en.wikipedia.org/wiki/Bonaparte_Crossing_the_Alps",
+   "note": "sentence H6"
+  },
+  {
+   "claim": "It had only recently been re-hung in the museum after a resurgence of interest in Napoleon, nearly 40 years after he was exiled.[IV] Agreeing that the painting was unrealistic, George, who owned a siz",
+   "url": "https://en.wikipedia.org/wiki/Bonaparte_Crossing_the_Alps",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "It had only recently been re-hung in the museum after a resurgence of interest in Napoleon, nearly 40 years after he was exiled.[IV] Agreeing that the painting was unrealistic, George, who owned a siz",
+   "url": "https://en.wikipedia.org/wiki/Bonaparte_Crossing_the_Alps",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "The painting depicts Napoleon Bonaparte leading his army through the Alps on a mule,[I] a journey Napoleon and his army of soldiers made in the spring of 1800 in an attempt to surprise the Austrian ar",
+   "url": "https://en.wikipedia.org/wiki/Bonaparte_Crossing_the_Alps",
+   "note": "sentence H8"
+  }
+ ],
+ "open": "face"
+}

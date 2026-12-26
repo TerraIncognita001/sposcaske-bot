@@ -1,0 +1,288 @@
+{
+ "total": 47.71689342403629,
+ "stage": [
+  1080,
+  864
+ ],
+ "y_off": 528,
+ "events": {
+  "voice_start": 1.65,
+  "hook_end": 5.084444444444444,
+  "ident_start": 5.684444444444444,
+  "title_on": 4.984444444444445,
+  "title_off": 5.884444444444444,
+  "burn": 5.874444444444444,
+  "image_shots": [
+   [
+    15.905328798185943,
+    18.105328798185944,
+    "portrait"
+   ]
+  ],
+  "white": [
+   18.105328798185944
+  ],
+  "fx": [
+   [
+    4.984444444444445,
+    "punch"
+   ],
+   [
+    27.860589569161,
+    "glitch"
+   ],
+   [
+    38.43571428571429,
+    "glitch"
+   ],
+   [
+    43.341519274376424,
+    "glitch"
+   ]
+  ]
+ },
+ "focus_audit": [
+  {
+   "t": 2.67,
+   "word": "napoleon",
+   "line": "This man is Napoleon,",
+   "ok": true,
+   "shown": "face:100% in, 64% of frame"
+  },
+  {
+   "t": 4.78,
+   "word": "mule",
+   "line": "and he is riding a mule.",
+   "ok": true,
+   "shown": "mule:100% in, 68% of frame"
+  },
+  {
+   "t": 6.74,
+   "word": "conqueror",
+   "line": "Everyone sees a conqueror leading",
+   "ok": true,
+   "shown": "napoleon:72% in, 25% of frame"
+  },
+  {
+   "t": 9.87,
+   "word": "guide",
+   "line": "A guide drags the tired animal through the snow.",
+   "ok": true,
+   "shown": "guide:70% in, 29% of frame"
+  },
+  {
+   "t": 11.2,
+   "word": "animal",
+   "line": "A guide drags the tired animal through the snow.",
+   "ok": true,
+   "shown": "mule:74% in, 82% of frame; main_action:37% in, 100% of frame"
+  },
+  {
+   "t": 12.33,
+   "word": "snow",
+   "line": "A guide drags the tired animal through the snow.",
+   "ok": true,
+   "shown": "snow:70% in, 35% of frame"
+  },
+  {
+   "t": 13.52,
+   "word": "face",
+   "line": "His face looks cold and unsure.",
+   "ok": true,
+   "shown": "face:100% in, 57% of frame"
+  },
+  {
+   "t": 15.99,
+   "word": "paul",
+   "line": "Paul Delaroche painted it around 1850.",
+   "ok": true,
+   "shown": "portrait"
+  },
+  {
+   "t": 16.38,
+   "word": "delaroche",
+   "line": "Paul Delaroche painted it around 1850.",
+   "ok": true,
+   "shown": "portrait"
+  },
+  {
+   "t": 22.22,
+   "word": "calm",
+   "line": "The famous version by David shows him calm",
+   "ok": true,
+   "shown": "napoleon:70% in, 25% of frame"
+  },
+  {
+   "t": 26.59,
+   "word": "mule",
+   "line": "the horse for a mule?",
+   "ok": true,
+   "shown": "mule:94% in, 68% of frame"
+  },
+  {
+   "t": 33.11,
+   "word": "unrealistic",
+   "line": "An earl there found David's painting unrealistic.",
+   "ok": true,
+   "shown": "napoleon:73% in, 29% of frame"
+  },
+  {
+   "t": 36.83,
+   "word": "realistic",
+   "line": "for a more realistic version.",
+   "ok": true,
+   "shown": "mule:76% in, 65% of frame"
+  },
+  {
+   "t": 39.15,
+   "word": "legend",
+   "line": "He isn't a legend here.",
+   "ok": true,
+   "shown": "napoleon:100% in, 52% of frame"
+  },
+  {
+   "t": 40.95,
+   "word": "cold",
+   "line": "He's a cold young man on a mule.",
+   "ok": true,
+   "shown": "face:100% in, 57% of frame"
+  },
+  {
+   "t": 42.23,
+   "word": "mule",
+   "line": "He's a cold young man on a mule.",
+   "ok": true,
+   "shown": "mule:100% in, 68% of frame; main_action:61% in, 100% of frame"
+  },
+  {
+   "t": 44.72,
+   "word": "napoleon",
+   "line": "So is this the real Napoleon,",
+   "ok": true,
+   "shown": "face:100% in, 57% of frame"
+  },
+  {
+   "t": 46.01,
+   "word": "legend",
+   "line": "or a legend deflated?",
+   "ok": true,
+   "shown": "napoleon:74% in, 100% of frame"
+  }
+ ],
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.38,
+   "beat": "hook",
+   "say": "This man is Napoleon,"
+  },
+  {
+   "t0": 3.6,
+   "t1": 5.08,
+   "beat": "hook",
+   "say": "and he is riding a mule."
+  },
+  {
+   "t0": 5.73,
+   "t1": 7.83,
+   "beat": "loop",
+   "say": "Everyone sees a conqueror leading"
+  },
+  {
+   "t0": 7.83,
+   "t1": 9.13,
+   "beat": "loop",
+   "say": "his army over the Alps."
+  },
+  {
+   "t0": 9.73,
+   "t1": 12.64,
+   "beat": "tour",
+   "say": "A guide drags the tired animal through the snow."
+  },
+  {
+   "t0": 13.24,
+   "t1": 15.39,
+   "beat": "tour",
+   "say": "His face looks cold and unsure."
+  },
+  {
+   "t0": 15.99,
+   "t1": 18.92,
+   "beat": "who",
+   "say": "Paul Delaroche painted it around 1850."
+  },
+  {
+   "t0": 19.52,
+   "t1": 22.58,
+   "beat": "stakes",
+   "say": "The famous version by David shows him calm"
+  },
+  {
+   "t0": 22.58,
+   "t1": 23.57,
+   "beat": "stakes",
+   "say": "on a spirited horse."
+  },
+  {
+   "t0": 24.17,
+   "t1": 25.69,
+   "beat": "stakes",
+   "say": "So why did Delaroche swap"
+  },
+  {
+   "t0": 25.69,
+   "t1": 26.86,
+   "beat": "stakes",
+   "say": "the horse for a mule?"
+  },
+  {
+   "t0": 27.86,
+   "t1": 30.13,
+   "beat": "rehook",
+   "say": "The answer is a visit to the Louvre."
+  },
+  {
+   "t0": 30.73,
+   "t1": 33.87,
+   "beat": "fact",
+   "say": "An earl there found David's painting unrealistic."
+  },
+  {
+   "t0": 34.47,
+   "t1": 36.17,
+   "beat": "fact",
+   "say": "So the earl paid Delaroche"
+  },
+  {
+   "t0": 36.17,
+   "t1": 37.84,
+   "beat": "fact",
+   "say": "for a more realistic version."
+  },
+  {
+   "t0": 38.44,
+   "t1": 39.95,
+   "beat": "flip",
+   "say": "He isn't a legend here."
+  },
+  {
+   "t0": 40.55,
+   "t1": 42.54,
+   "beat": "flip",
+   "say": "He's a cold young man on a mule."
+  },
+  {
+   "t0": 43.34,
+   "t1": 45.31,
+   "beat": "question",
+   "say": "So is this the real Napoleon,"
+  },
+  {
+   "t0": 45.53,
+   "t1": 47.37,
+   "beat": "question",
+   "say": "or a legend deflated?"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "story": "bonaparte-crossing-the-alps-delaroche",
+ "found": [
+  "portrait: portrait of Paul Delaroche -> Delaroche autoportrait fusain 1838.jpg (Q322582)"
+ ],
+ "pictures": [
+  {
+   "key": "main",
+   "commons": "Bonaparte_franchissant_les_Alpes_-_Paul_Delaroche_-_Musée_du_Louvre_Peintures_RF_1982_75.jpg",
+   "licence_in_story": "Public domain",
+   "licence_on_commons": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Bonaparte_franchissant_les_Alpes_-_Paul_Delaroche_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1982_75.jpg",
+   "from": "download (200)",
+   "sha1": "586d96e36be7eae278601e7ac5ff0c8c8b4f990f"
+  },
+  {
+   "key": "portrait",
+   "commons": "Delaroche autoportrait fusain 1838.jpg",
+   "licence_in_story": "Public domain",
+   "licence_on_commons": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Delaroche_autoportrait_fusain_1838.jpg",
+   "from": "download (200)",
+   "sha1": "d9708127dea9f0b44c1f3e551e81d7224861c784",
+   "crop": "whole picture (no face found)"
+  }
+ ],
+ "problems": []
+}

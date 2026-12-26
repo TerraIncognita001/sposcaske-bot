@@ -1,0 +1,38 @@
+{
+ "title": "Why Napoleon crosses the Alps on a mule",
+ "description": "Bonaparte Crossing the Alps, painted by Paul Delaroche around 1850. An earl who found David's heroic horseback version unrealistic paid for a more realistic one, mule and all. #history #art\n\nPictures (public domain, Wikimedia Commons):\n- Bonaparte franchissant les Alpes - Paul Delaroche - Musée du Louvre Peintures RF 1982 75 — Wikimedia Commons\n- Portrait of Paul Delaroche — Wikimedia Commons\n\nSources:\n- https://en.wikipedia.org/wiki/Bonaparte_Crossing_the_Alps\n- https://en.wikipedia.org/wiki/Bonaparte_Crossing_the_Alps\n- https://en.wikipedia.org/wiki/Bonaparte_Crossing_the_Alps\n- https://en.wikipedia.org/wiki/Bonaparte_Crossing_the_Alps\n- https://en.wikipedia.org/wiki/Bonaparte_Crossing_the_Alps\n- https://en.wikipedia.org/wiki/Bonaparte_Crossing_the_Alps\n- https://en.wikipedia.org/wiki/Bonaparte_Crossing_the_Alps\n\nThe narration is a synthetic voice.\n\n#history #art",
+ "tags": [
+  "Paul Delaroche",
+  "Bonaparte Crossing the Alps",
+  "Napoleon",
+  "Jacques-Louis David",
+  "Walker Art Gallery",
+  "art history",
+  "Romanticism"
+ ],
+ "pinned_question": "The real Napoleon, or a legend deflated?",
+ "categoryId": "27",
+ "story": "bonaparte-crossing-the-alps-delaroche",
+ "artwork": "Bonaparte Crossing the Alps (Paul Delaroche, 1850)",
+ "pictures": [
+  {
+   "key": "main",
+   "commons": "Bonaparte_franchissant_les_Alpes_-_Paul_Delaroche_-_Musée_du_Louvre_Peintures_RF_1982_75.jpg",
+   "licence_in_story": "Public domain",
+   "licence_on_commons": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Bonaparte_franchissant_les_Alpes_-_Paul_Delaroche_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1982_75.jpg",
+   "from": "download (200)",
+   "sha1": "586d96e36be7eae278601e7ac5ff0c8c8b4f990f"
+  },
+  {
+   "key": "portrait",
+   "commons": "Delaroche autoportrait fusain 1838.jpg",
+   "licence_in_story": "Public domain",
+   "licence_on_commons": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Delaroche_autoportrait_fusain_1838.jpg",
+   "from": "download (200)",
+   "sha1": "d9708127dea9f0b44c1f3e551e81d7224861c784",
+   "crop": "whole picture (no face found)"
+  }
+ ]
+}
