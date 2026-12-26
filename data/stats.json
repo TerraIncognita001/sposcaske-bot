@@ -32494,7 +32494,7 @@
     }
    },
    "hook": "At sixty-nine, with the Inquisition after him, he stays defiant.",
-   "views": 523,
+   "views": 524,
    "likes": 16,
    "comments": 2,
    "score": 10.25,
@@ -36229,10 +36229,10 @@
     }
    },
    "hook": "This man grinning at you from a brothel may be the painter.",
-   "views": 166,
+   "views": 170,
    "likes": 8,
    "comments": 1,
-   "score": 5.47
+   "score": 5.49
   },
   "1fihKxMPaTo": {
    "story": "madonna-and-child-with-saint-anne-caravaggio",
@@ -36294,12 +36294,12 @@
     }
    },
    "hook": "This woman looks at him like a lover, but holds him with claws.",
-   "views": 16,
+   "views": 17,
    "likes": 0,
    "comments": 1,
-   "score": 2.92
+   "score": 2.97
   }
  },
- "read_at": "2026-12-26T21:21:36Z",
+ "read_at": "2026-12-26T21:40:39Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }

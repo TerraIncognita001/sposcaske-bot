@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-26T21:21Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-26T21:40Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 79 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -36,7 +36,7 @@ Learning is **ON**: 79 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-19 15:00 | 304 | 0.444 | 57.72999999999999 | 10.15 | The detail most people miss here is a pair of hands that are bound. | 5.6 s −20.0 % [hook: is a pair of hands that are bound.]; 9.4 s −7.4 % [ident: painted by Francisco Goya on]; 15.0 s −5.2 % [usual: deciding every human life.] |
 | 2026-12-20 02:00 | 438 | 0.39 | 65.54 | 9.6 | She looks like a gentle beauty, yet myth made her a demon. | 4.3 s −4.7 % [hook: yet myth made her a demon.]; 5.2 s −3.9 % [hook: yet myth made her a demon.]; 6.7 s −7.0 % [loop: Everyone sees a lady admiring herself in a mirror.] |
 | 2026-12-20 15:00 | 273 | 0.47 | 149.36 | 12.15 | This painting may hide two women Rome knew well, and not as saints. | 4.2 s −12.6 % [hook: This painting may hide two women Rome knew well,]; 6.7 s −8.7 % [ident: This is Martha and Mary Magdalene,]; 11.5 s −6.3 % [ident: painted by Caravaggio around 1598.] |
-| 2026-12-21 02:00 | 523 | 0.423 | 54.89000000000001 | 10.25 | At sixty-nine, with the Inquisition after him, he stays defiant. | 4.4 s −43.7 % [hook: At sixty-nine, with the Inquisition after him,]; 11.2 s −7.0 % [tour: His shirt hangs open at the neck.]; 46.1 s −2.5 % [question: So is he tired of it all,] |
+| 2026-12-21 02:00 | 524 | 0.423 | 54.89000000000001 | 10.25 | At sixty-nine, with the Inquisition after him, he stays defiant. | 4.4 s −43.7 % [hook: At sixty-nine, with the Inquisition after him,]; 11.2 s −7.0 % [tour: His shirt hangs open at the neck.]; 46.1 s −2.5 % [question: So is he tired of it all,] |
 | 2026-12-21 15:00 | 367 | 0.474 | 59.31000000000001 | 10.75 | There's a single leaf in this basket that hints at decay. | 4.2 s −12.7 % [hook: There's a single leaf in this basket]; 7.2 s −24.2 % [ident: This is Boy with a Basket of Fruit,]; 59.6 s −2.3 % [question: or showing how fast it fades?] |
 | 2026-12-22 02:00 | 356 | 0.41 | 109.20999999999998 | 10.59 | The angel saving this boy was painted from the boy himself. | 5.0 s −13.5 % [hook: was painted from the boy himself.]; 7.0 s −9.0 % [loop: Everyone sees a miracle at the last second.]; 17.5 s −8.1 % [who: Caravaggio painted it for Maffeo Barberini,] |
 | 2026-12-22 15:00 | 303 | 0.436 | 59.92000000000001 | 10.35 | He is offering you wine, and his hand points to a mirror. | 4.5 s −3.8 % [hook: and his hand points to a mirror.]; 5.6 s −14.4 % [hook: and his hand points to a mirror.]; 8.4 s −19.7 % [ident: painted by Caravaggio around 1596.] |
@@ -45,9 +45,9 @@ Learning is **ON**: 79 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-24 02:00 | 268 | 0.408 | 57.31 | 9.39 | The horse in this famous scene is not in the Bible. | 4.9 s −21.4 % [hook: is not in the Bible.]; 7.8 s −10.7 % [loop: Everyone sees Saul thrown from his horse by God.]; 13.1 s −14.3 % [tour: Saul lies still, arms raised, eyes shut.] |
 | 2026-12-24 15:00 | 206 | 0.366 | 86.68 | 8.86 | Something about her eyes says she is not resting, she is dying. | 6.9 s −10.8 % [ident: This is Phaedra,]; 46.1 s −8.1 % [fact: and leaves a note calling him her seducer.]; 56.4 s −5.4 % [question: or fear the lie she will leave behind?] |
 | 2026-12-25 02:00 | 1237 | 0.522 | 66.6 | 12.24 | The stone this doctor pulls from a man's head is a flower. | — |
-| 2026-12-25 15:00 | 166 | — | — | 5.47 | This man grinning at you from a brothel may be the painter. | — |
+| 2026-12-25 15:00 | 170 | — | — | 5.49 | This man grinning at you from a brothel may be the painter. | — |
 | 2026-12-26 02:00 | 32 | — | — | 3.65 | After eight days on the altar, this painting was rejected. | — |
-| 2026-12-26 15:00 | 16 | — | — | 2.92 | This woman looks at him like a lover, but holds him with claws. | — |
+| 2026-12-26 15:00 | 17 | — | — | 2.97 | This woman looks at him like a lover, but holds him with claws. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
