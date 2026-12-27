@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-27T21:21Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-27T22:06Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 81 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -45,8 +45,8 @@ Learning is **ON**: 81 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-25 02:00 | 1244 | 0.522 | 67.72 | 12.34 | The stone this doctor pulls from a man's head is a flower. | 6.0 s −10.2 % [loop: Everyone sees a surgeon curing a madman.]; 8.8 s −5.5 % [loop: Everyone sees a surgeon curing a madman.]; 10.2 s −2.8 % [tour: The doctor wears a funnel for a hat.] |
 | 2026-12-25 15:00 | 253 | 0.485 | 64.33 | 10.5 | This man grinning at you from a brothel may be the painter. | 29.6 s −3.2 % [detail: He wears a black beret and slashed sleeves.]; 32.5 s −3.2 % [fact: According to art historian Benjamin Binstock,]; 51.1 s −4.8 % [flip: It's a dark portrait of his own family.] |
 | 2026-12-26 02:00 | 79 | — | 99.74 | 4.6 | After eight days on the altar, this painting was rejected. | — |
-| 2026-12-26 15:00 | 288 | — | — | 5.92 | This woman looks at him like a lover, but holds him with claws. | — |
-| 2026-12-27 02:00 | 163 | — | — | 5.28 | For over a century, you have watched her weave this spell. | — |
+| 2026-12-26 15:00 | 294 | — | — | 5.97 | This woman looks at him like a lover, but holds him with claws. | — |
+| 2026-12-27 02:00 | 166 | — | — | 5.3 | For over a century, you have watched her weave this spell. | — |
 | 2026-12-27 15:00 | 54 | — | — | 4.12 | This man walks away from that house, but he can't stop looking back. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
