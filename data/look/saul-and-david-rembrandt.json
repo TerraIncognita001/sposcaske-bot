@@ -1,0 +1,74 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "king",
+   "box": [
+    0.05,
+    0.02,
+    0.62,
+    0.75
+   ],
+   "words": [
+    "king",
+    "Saul",
+    "spirit",
+    "throne"
+   ]
+  },
+  {
+   "name": "tear",
+   "box": [
+    0.27,
+    0.2,
+    0.52,
+    0.44
+   ],
+   "words": [
+    "tears",
+    "curtain",
+    "eyes",
+    "weeping",
+    "crying"
+   ]
+  },
+  {
+   "name": "hand",
+   "box": [
+    0.18,
+    0.55,
+    0.48,
+    0.9
+   ],
+   "words": [
+    "hand",
+    "spear",
+    "fingers"
+   ]
+  },
+  {
+   "name": "david",
+   "box": [
+    0.66,
+    0.48,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "David",
+    "harp"
+   ]
+  }
+ ]
+}
