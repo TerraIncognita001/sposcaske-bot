@@ -1,0 +1,312 @@
+{
+ "id": "saint-francis-in-ecstasy-caravaggio",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "This angel is just a ___ with stage-prop ___.",
+ "closer": "either_or",
+ "detail": "angel",
+ "home": "face",
+ "subject": {
+  "title": "Saint Francis of Assisi in Ecstasy",
+  "creator": "Caravaggio",
+  "year": 1595,
+  "wikidata": "Q2609235"
+ },
+ "lead": {
+  "commons": "Saint_Francis_of_Assisi_in_Ecstasy-Caravaggio_(c.1595).jpg",
+  "width_px": 3840,
+  "aspect": 1.3877,
+  "px": 7832,
+  "license": "Public domain",
+  "credit": "Saint Francis of Assisi in Ecstasy-Caravaggio (c.1595) — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Caravaggio",
+  "credit": "Portrait of Caravaggio — Wikimedia Commons",
+  "license": "Public domain",
+  "commons": "Bild-Ottavio Leoni, Caravaggio.jpg"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "group",
+   "box": [
+    0.25,
+    0.04,
+    1.0,
+    0.96
+   ],
+   "words": [
+    "wings",
+    "miracle",
+    "vision",
+    "scene",
+    "trance"
+   ]
+  },
+  {
+   "name": "angel",
+   "box": [
+    0.55,
+    0.05,
+    1.0,
+    0.7
+   ],
+   "words": [
+    "angel",
+    "boy",
+    "model",
+    "arms"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.55,
+    0.37,
+    0.77,
+    0.57
+   ],
+   "words": [
+    "face",
+    "patron",
+    "faces"
+   ]
+  },
+  {
+   "name": "wound",
+   "box": [
+    0.42,
+    0.42,
+    0.62,
+    0.62
+   ],
+   "words": [
+    "wound",
+    "heart"
+   ]
+  },
+  {
+   "name": "saint",
+   "box": [
+    0.0,
+    0.4,
+    0.8,
+    1.0
+   ],
+   "words": [
+    "saint",
+    "robe",
+    "limp"
+   ]
+  }
+ ],
+ "punch": "WINGS",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "This angel is just a boy in a sheet with stage-prop wings.",
+   "kind": "HOOK",
+   "source": 23,
+   "show": [
+    {
+     "on": "boy",
+     "to": "angel"
+    },
+    {
+     "on": "wings",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "Everyone sees an angel holding a saint in a holy trance.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "saint",
+     "to": "saint"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "The saint lies limp in his brown robe.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "robe",
+     "to": "saint"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "Caravaggio painted it around 1595, his first religious canvas.",
+   "kind": "FACT",
+   "source": 3
+  },
+  {
+   "slot": "H5",
+   "text": "So why does this miracle look so ordinary?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "miracle",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "H6",
+   "text": "The answer is in the faces.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "faces",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "The saint has the face of his patron, Cardinal del Monte.",
+   "kind": "FACT",
+   "source": 23,
+   "show": [
+    {
+     "on": "patron",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "The angel looks like the cheated boy in Caravaggio's Cardsharps.",
+   "kind": "FACT",
+   "source": 23,
+   "show": [
+    {
+     "on": "angel",
+     "to": "angel"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "The only wound he shows is the one in his heart.",
+   "kind": "FACT",
+   "source": 24,
+   "show": [
+    {
+     "on": "wound",
+     "to": "wound"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "This isn't a vision from heaven.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "vision",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "It's his patron, posed in the arms of a model.",
+   "kind": "READING",
+   "source": 23,
+   "show": [
+    {
+     "on": "arms",
+     "to": "angel"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So is this a miracle, or a staged scene?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "scene",
+     "to": "group"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Caravaggio": "kar-uh-vah-jo",
+  "del Monte": "del mon-tay"
+ },
+ "meta": {
+  "title": "This angel is a boy wearing stage-prop wings",
+  "description": "Saint Francis of Assisi in Ecstasy, painted by Caravaggio around 1595, Wadsworth Atheneum, Hartford. The saint has the features of Cardinal del Monte, and the angel is a boy in a sheet and stage-prop wings. #history #art",
+  "tags": [
+   "Caravaggio",
+   "Saint Francis of Assisi in Ecstasy",
+   "Wadsworth Atheneum",
+   "Cardinal del Monte",
+   "stigmata",
+   "art history",
+   "Baroque"
+  ],
+  "question": "A miracle, or a staged scene?"
+ },
+ "sources": [
+  {
+   "claim": "Caravaggio's version is much more intimate and marks a sharp change of key: the saint, who has the features of del Monte, seems to sink back peacefully into the arms of a boy (who bears a marked resem",
+   "url": "https://en.wikipedia.org/wiki/Saint_Francis_of_Assisi_in_Ecstasy_(Caravaggio)",
+   "note": "sentence H1"
+  },
+  {
+   "claim": "History and description The painting was the first of Caravaggio's religious canvasses, and is thought to date from 1595, when he had recently entered the household of Cardinal Francesco Maria del Mon",
+   "url": "https://en.wikipedia.org/wiki/Saint_Francis_of_Assisi_in_Ecstasy_(Caravaggio)",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "Caravaggio's version is much more intimate and marks a sharp change of key: the saint, who has the features of del Monte, seems to sink back peacefully into the arms of a boy (who bears a marked resem",
+   "url": "https://en.wikipedia.org/wiki/Saint_Francis_of_Assisi_in_Ecstasy_(Caravaggio)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "Caravaggio's version is much more intimate and marks a sharp change of key: the saint, who has the features of del Monte, seems to sink back peacefully into the arms of a boy (who bears a marked resem",
+   "url": "https://en.wikipedia.org/wiki/Saint_Francis_of_Assisi_in_Ecstasy_(Caravaggio)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "There is very little to indicate the subject beyond the saint's Franciscan robe – no sign of the Stigmata, or blood, except the wound in his heart, nor of the fearsome seraph.",
+   "url": "https://en.wikipedia.org/wiki/Saint_Francis_of_Assisi_in_Ecstasy_(Caravaggio)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "Caravaggio's version is much more intimate and marks a sharp change of key: the saint, who has the features of del Monte, seems to sink back peacefully into the arms of a boy (who bears a marked resem",
+   "url": "https://en.wikipedia.org/wiki/Saint_Francis_of_Assisi_in_Ecstasy_(Caravaggio)",
+   "note": "sentence H8"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-27"
+}

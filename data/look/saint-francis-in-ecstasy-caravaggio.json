@@ -1,0 +1,88 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "group",
+   "box": [
+    0.25,
+    0.04,
+    1.0,
+    0.96
+   ],
+   "words": [
+    "wings",
+    "miracle",
+    "vision",
+    "scene",
+    "trance"
+   ]
+  },
+  {
+   "name": "angel",
+   "box": [
+    0.55,
+    0.05,
+    1.0,
+    0.7
+   ],
+   "words": [
+    "angel",
+    "boy",
+    "model",
+    "arms"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.55,
+    0.37,
+    0.77,
+    0.57
+   ],
+   "words": [
+    "face",
+    "patron",
+    "faces"
+   ]
+  },
+  {
+   "name": "wound",
+   "box": [
+    0.42,
+    0.42,
+    0.62,
+    0.62
+   ],
+   "words": [
+    "wound",
+    "heart"
+   ]
+  },
+  {
+   "name": "saint",
+   "box": [
+    0.0,
+    0.4,
+    0.8,
+    1.0
+   ],
+   "words": [
+    "saint",
+    "robe",
+    "limp"
+   ]
+  }
+ ]
+}
