@@ -15751,7 +15751,7 @@
     }
    },
    "hook": "This painting may hide a tired old man under all that glory.",
-   "views": 563,
+   "views": 564,
    "likes": 23,
    "comments": 2,
    "score": 11.3,
@@ -32494,7 +32494,7 @@
     }
    },
    "hook": "At sixty-nine, with the Inquisition after him, he stays defiant.",
-   "views": 525,
+   "views": 527,
    "likes": 16,
    "comments": 2,
    "score": 10.25,
@@ -35265,7 +35265,7 @@
     }
    },
    "hook": "The horse in this famous scene is not in the Bible.",
-   "views": 268,
+   "views": 269,
    "likes": 5,
    "comments": 1,
    "score": 9.39,
@@ -35727,7 +35727,7 @@
     }
    },
    "hook": "Something about her eyes says she is not resting, she is dying.",
-   "views": 206,
+   "views": 207,
    "likes": 8,
    "comments": 1,
    "score": 8.86,
@@ -36189,7 +36189,7 @@
     }
    },
    "hook": "The stone this doctor pulls from a man's head is a flower.",
-   "views": 1238,
+   "views": 1240,
    "likes": 28,
    "comments": 1,
    "score": 12.24,
@@ -36229,10 +36229,10 @@
     }
    },
    "hook": "This man grinning at you from a brothel may be the painter.",
-   "views": 187,
-   "likes": 8,
+   "views": 236,
+   "likes": 9,
    "comments": 1,
-   "score": 5.59
+   "score": 5.85
   },
   "1fihKxMPaTo": {
    "story": "madonna-and-child-with-saint-anne-caravaggio",
@@ -36261,10 +36261,10 @@
     }
    },
    "hook": "After eight days on the altar, this painting was rejected.",
-   "views": 45,
-   "likes": 3,
+   "views": 69,
+   "likes": 4,
    "comments": 1,
-   "score": 4.01
+   "score": 4.47
   },
   "GB0PAKed-yw": {
    "story": "oedipus-and-the-sphinx-moreau",
@@ -36294,12 +36294,45 @@
     }
    },
    "hook": "This woman looks at him like a lover, but holds him with claws.",
-   "views": 54,
-   "likes": 2,
+   "views": 196,
+   "likes": 5,
    "comments": 1,
-   "score": 4.16
+   "score": 5.53
+  },
+  "CZmZFqh-gis": {
+   "story": "the-love-potion-morgan",
+   "slot": "E2026-12-27#2",
+   "title": "The stolen cloth inside the witch's potion",
+   "publish_at": "2026-12-27T02:00:00Z",
+   "seconds": 47.2,
+   "f": {
+    "kind": "artwork",
+    "form": "hold",
+    "hook_frame": "other",
+    "punch": "SPELL",
+    "closer": "either_or",
+    "title_pattern": "other",
+    "theme": "false calm",
+    "century": "20th",
+    "length": "under 60 s",
+    "writer": "gemini",
+    "judge": 7,
+    "judge_scores": {
+     "G": 2,
+     "D": 1,
+     "F": 1,
+     "T": 2,
+     "Y": 1,
+     "S": 0
+    }
+   },
+   "hook": "For over a century, you have watched her weave this spell.",
+   "views": 99,
+   "likes": 3,
+   "comments": 1,
+   "score": 4.79
   }
  },
- "read_at": "2026-12-27T01:22:51Z",
+ "read_at": "2026-12-27T11:58:10Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }

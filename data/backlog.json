@@ -1123,6 +1123,104 @@
    "disqualified": null
   },
   {
+   "id": "saint-catherine-of-alexandria-caravaggio",
+   "kind": "artwork",
+   "wikipedia": "Saint Catherine of Alexandria (Caravaggio)",
+   "person": "Caravaggio",
+   "why": "A young woman sits in darkness, her hand gripping a sword with a casual violence that contradicts her saintly appearance.",
+   "wikidata": "Q2627034",
+   "picture": "Saint_Catherine_of_Alexandria_(Caravaggio).jpg",
+   "picture_px": 25600,
+   "score": 9,
+   "scores": {
+    "G": 2,
+    "D": 2,
+    "F": 2,
+    "T": 1,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The saint makes direct, intense eye contact with the viewer.",
+    "D": "Single figure against a dark background, highly readable at phone size.",
+    "F": "The sword she leans on, which seems to imply future martyrdom, is the clear narrative flip.",
+    "T": "The presence of the execution wheel creates an atmosphere of impending death.",
+    "Y": "The direct gaze allows for a perfect 'would you' or 'is she' question.",
+    "S": "The story of the courtesan model and the non-existent saint provides a compelling payoff."
+   },
+   "character": {
+    "figure": "A defiant, poised woman",
+    "threat": "Imminent execution by spiked wheel",
+    "feeling": "Defiant calm",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "A serene noblewoman resting casually against a large wooden wheel.",
+    "detail": "the razor-sharp sword resting against her hand",
+    "readings": [
+     "a holy woman awaiting her inevitable martyrdom",
+     "a Roman courtesan playing the role of a saint"
+    ],
+    "question": "So, is she resting in prayer, or preparing for the strike that will shatter her?",
+    "punch": [
+     "Defiance",
+     "Courtesan",
+     "Martyr"
+    ],
+    "form": "emotion"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "majas-on-a-balcony-goya",
+   "kind": "artwork",
+   "wikipedia": "Majas on a Balcony",
+   "person": "Francisco Goya",
+   "why": "from List of works by Francisco Goya",
+   "wikidata": "Q109442292",
+   "picture": "Majas_en_un_balcón_por_Goya_(colección_particular).jpg",
+   "picture_px": 2416,
+   "score": 9,
+   "scores": {
+    "G": 2,
+    "D": 2,
+    "F": 2,
+    "T": 2,
+    "Y": 1,
+    "S": 0
+   },
+   "reasons": {
+    "G": "The women look directly at the viewer with an inviting yet fixed expression.",
+    "D": "Two women stand in the foreground against a pitch-black background with looming shapes.",
+    "F": "The flip is the two dark, threatening figures lurking right behind the brightly lit women.",
+    "T": "The tension of the hidden, ominous watchers creates a clear sense of looming danger without explicit violence.",
+    "Y": "A direct address about the women's safety would immediately involve the viewer.",
+    "S": "While the painting is famous, there is no single specific, sourced legend or named victim/villain story attached to these characters."
+   },
+   "character": {
+    "figure": "two women, two watchers",
+    "threat": "lurking in the shadows",
+    "feeling": "anxious, watched",
+    "theme": "watcher"
+   },
+   "angle": {
+    "first_impression": "Two beautiful women leaning on a balcony enjoying the night air.",
+    "detail": "the dark, menacing figures lurking in the shadows behind them",
+    "readings": [
+     "the women are waiting for an arranged, dangerous encounter",
+     "the women are the bait for a trap set by the hidden men"
+    ],
+    "question": "So, are they leaning on the balcony to be seen, or to lure you in?",
+    "punch": [
+     "TRAPPED",
+     "WATCHED",
+     "BAIT"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
    "id": "lady-jane-grey-delaroche",
    "kind": "artwork",
    "wikipedia": "The Execution of Lady Jane Grey",
@@ -2692,6 +2790,55 @@
    "disqualified": null
   },
   {
+   "id": "an-experiment-on-a-bird-in-the-air-pump-derby",
+   "kind": "artwork",
+   "wikipedia": "An Experiment on a Bird in the Air Pump",
+   "person": "Joseph Wright of Derby",
+   "why": "from Category:Paintings by Joseph Wright of Derby",
+   "wikidata": "Q1167796",
+   "picture": "An_Experiment_on_a_Bird_in_an_Air_Pump_by_Joseph_Wright_of_Derby,_1768.jpg",
+   "picture_px": 5639,
+   "score": 8,
+   "scores": {
+    "G": 2,
+    "D": 0,
+    "F": 2,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The scientist looks directly at the viewer, breaking the fourth wall to invite participation.",
+    "D": "The scene is complex with many figures and detailed lighting, not a simple 1-2 figure silhouette.",
+    "F": "The main focal point is a beautiful glass vessel containing a dying bird, a shocking contrast to the casual scientific curiosity of the crowd.",
+    "T": "The painting captures the suspenseful moment before a life is extinguished for entertainment, creating intense psychological tension.",
+    "Y": "The direct gaze of the scientist allows for an immediate question directed at the viewer regarding their own moral choice.",
+    "S": "The story of Joseph Wright’s scientific demonstrations and the historical context of the air pump provide a clear, sourced narrative."
+   },
+   "character": {
+    "figure": "A scientist and onlookers",
+    "threat": "suffocation of a living bird",
+    "feeling": "chilling curiosity",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "A group of people gathering to watch a scientific demonstration.",
+    "detail": "the dying bird inside the glass bowl",
+    "readings": [
+     "the birth of modern science through cold observation",
+     "the casual cruelty of enlightenment-era entertainment"
+    ],
+    "question": "So, if you were in that room, would you ask him to stop?",
+    "punch": [
+     "suffocate",
+     "curiosity",
+     "inhumane"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
    "id": "stanczyk-matejko",
    "kind": "artwork",
    "wikipedia": "Stańczyk (painting)",
@@ -4055,6 +4202,104 @@
      "MIRACLE",
      "ECSTASY",
      "EMBRACE"
+    ],
+    "form": "emotion"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "boyaryna-morozova-surikov",
+   "kind": "artwork",
+   "wikipedia": "Boyaryna Morozova (painting)",
+   "person": "Vasily Surikov",
+   "why": "from Category:Paintings by Vasily Surikov",
+   "wikidata": "Q4095553",
+   "picture": "Vasily_Surikov_-_Боярыня_Морозова_-_Google_Art_Project.jpg",
+   "picture_px": 4000,
+   "score": 7,
+   "scores": {
+    "G": 2,
+    "D": 0,
+    "F": 1,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The central figure in black is intensely watched by dozens of onlookers lining the snowy path.",
+    "D": "It is a massive, complex crowd scene with over twenty distinct faces, losing readability on a small screen.",
+    "F": "The raised hand with two fingers requires historical context about the church schism to reveal her open defiance against execution.",
+    "T": "A noblewoman bound in chains being dragged to her death conveys extreme danger without showing explicit blood or violence.",
+    "Y": "The viewer can be asked if they would raise those two fingers knowing it means torment and death.",
+    "S": "The history records Feodosia Morozova's 1671 arrest and her refusal to abandon the Old Faith."
+   },
+   "character": {
+    "figure": "a bound noblewoman in black",
+    "threat": "persecution and death for her faith",
+    "feeling": "defiant fanatical dread",
+    "theme": "innocence in danger"
+   },
+   "angle": {
+    "first_impression": "A pale woman in chains being dragged through a crowded snowy street",
+    "detail": "her raised two-fingered hand",
+    "readings": [
+     "a tragic prisoner paraded to her demise",
+     "a radical fanatic declaring war on the church"
+    ],
+    "question": "So would you hold up those two fingers when death is waiting?",
+    "punch": [
+     "DEFY",
+     "CHAIN",
+     "FAITH"
+    ],
+    "form": "emotion"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "apollo-and-marsyas-giordano",
+   "kind": "artwork",
+   "wikipedia": "Apollo and Marsyas (Giordano, Naples)",
+   "person": "Luca Giordano",
+   "why": "from Category:Paintings by Luca Giordano",
+   "wikidata": "Q97185664",
+   "picture": "Luca-giordano-apollo-and-marsia-capodimonte.jpg",
+   "picture_px": 4792,
+   "score": 7,
+   "scores": {
+    "G": 1,
+    "D": 2,
+    "F": 2,
+    "T": 0,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Apollo stares intensely, though his gaze is directed at the task rather than the viewer.",
+    "D": "Two figures dominate the dark, chaotic void, making the struggle instantly readable on a phone.",
+    "F": "Apollo looks less like a triumphant god and more like a focused, almost tender artisan at work.",
+    "T": "The painting shows the active, graphic violence of the flaying process, which minimizes the 'threat' tension.",
+    "Y": "The setup invites the viewer to consider if they would be the god or the victim.",
+    "S": "The myth of the musical contest and the specific Ovidian punishment provide a clear, sourced narrative."
+   },
+   "character": {
+    "figure": "Apollo and suffering Marsyas",
+    "threat": "the agony of being flayed alive",
+    "feeling": "divine cruelty",
+    "theme": "holy or feared"
+   },
+   "angle": {
+    "first_impression": "A golden god dominates his rival in the shadows.",
+    "detail": "the detached, clinical focus in Apollo's expression",
+    "readings": [
+     "a god performing a necessary, divine punishment",
+     "a cold artist perfecting his brutal craft"
+    ],
+    "question": "So, when the god of music becomes a butcher, do you still worship him?",
+    "punch": [
+     "Cruel",
+     "Cold",
+     "Godly"
     ],
     "form": "emotion"
    },
@@ -5873,6 +6118,55 @@
    "disqualified": null
   },
   {
+   "id": "sadak-in-search-of-the-waters-of-oblivion-martin",
+   "kind": "artwork",
+   "wikipedia": "Sadak in Search of the Waters of Oblivion",
+   "person": "John Martin",
+   "why": "from Category:Paintings by John Martin",
+   "wikidata": "Q7397516",
+   "picture": "John_Martin_-_Sadak_in_Search_of_the_Waters_of_Oblivion_-_1566-1983_-_Saint_Louis_Art_Museum.jpg",
+   "picture_px": 3364,
+   "score": 5,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 1,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The climber's face is turned away into the rock; no eyes meet the viewer.",
+    "D": "The painting is a sprawling apocalyptic landscape where the human figure is tiny.",
+    "F": "At first glance it looks like a barren fiery cavern; zooming in reveals a tiny man clinging to the ledge.",
+    "T": "Immense existential threat and physical peril as he hangs over a roaring dark abyss without showing blood.",
+    "Y": "A direct question easily puts the viewer in the climber's desperate shoes.",
+    "S": "Based on James Ridley's 1764 tale of Sadak sent by Sultan Amurath to fetch the waters of oblivion."
+   },
+   "character": {
+    "figure": "a solitary exhausted climber",
+    "threat": "falling into the deadly abyss",
+    "feeling": "despair",
+    "theme": "last moment"
+   },
+   "angle": {
+    "first_impression": "A vast, apocalyptic red landscape of jagged dark cliffs",
+    "detail": "the tiny exhausted man clinging to the ledge",
+    "readings": [
+     "a hero conquering an impossible mountain",
+     "a man suffering for a quest designed to ruin him"
+    ],
+    "question": "So would you crawl through hell if the reward was total betrayal?",
+    "punch": [
+     "DOOMED",
+     "OBLIVION",
+     "BETRAYAL"
+    ],
+    "form": "legend"
+   },
+   "disqualified": null
+  },
+  {
    "id": "death-of-marat-david",
    "kind": "artwork",
    "wikipedia": "The Death of Marat",
@@ -6217,6 +6511,41 @@
     "threat": "no threat or stakes present",
     "feeling": "mild curiosity",
     "theme": "watcher"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
+   "id": "a-philosopher-lecturing-on-the-orrery-derby",
+   "kind": "artwork",
+   "wikipedia": "A Philosopher Lecturing on the Orrery",
+   "person": "Joseph Wright of Derby",
+   "why": "from Category:Paintings by Joseph Wright of Derby",
+   "wikidata": "Q1651874",
+   "picture": "Wright_of_Derby,_The_Orrery.jpg",
+   "picture_px": 6527,
+   "score": 4,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 1,
+    "T": 1,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "No single figure locks eyes with the viewer; everyone is intently focused on the machine.",
+    "D": "The scene contains a large group of figures, which loses the immediate impact of a single silhouette at phone size.",
+    "F": "The moon phases hidden in the faces of the audience are a subtle detail that requires explanation.",
+    "T": "The painting captures the intense, almost religious awe of an scientific discovery, bordering on the uncanny.",
+    "Y": "The viewer can be drawn in by asking if they see the secret celestial map hidden in plain sight.",
+    "S": "The painting has well-documented historical context regarding the transition from religious to scientific wonder."
+   },
+   "character": {
+    "figure": "A philosopher and students",
+    "threat": "A new, scientific unknown",
+    "feeling": "Intellectual awe",
+    "theme": "false calm"
    },
    "angle": null,
    "disqualified": null
@@ -7412,6 +7741,41 @@
    "disqualified": null
   },
   {
+   "id": "the-great-day-of-his-wrath-martin",
+   "kind": "artwork",
+   "wikipedia": "The Great Day of His Wrath",
+   "person": "John Martin",
+   "why": "from Category:Paintings by John Martin",
+   "wikidata": "Q7732151",
+   "picture": "John_Martin_-_The_Great_Day_of_His_Wrath_-_Google_Art_Project.jpg",
+   "picture_px": 3136,
+   "score": 2,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 1,
+    "T": 0,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "No central figure meets the viewer's eyes; figures at the bottom are tiny and indistinct.",
+    "D": "Vast apocalyptic landscape with tiny figures, impossible to read as a single portrait on a phone screen.",
+    "F": "An upside-down city collapsing into the abyss is hidden within the mountain chaos.",
+    "T": "Active cosmic destruction and tumbling bodies are shown in full view.",
+    "Y": "The vast landscape scale keeps the viewer strictly outside as a distant observer.",
+    "S": "Based on the Book of Revelation and John Martin's recorded night journey through the Black Country."
+   },
+   "character": {
+    "figure": "a collapsing upside-down city",
+    "threat": "divine destruction of the world",
+    "feeling": "dread",
+    "theme": "holy or feared"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
    "id": "water-lilies-caravaggio",
    "kind": "artwork",
    "wikipedia": "Water Lilies (Monet series)",
@@ -7512,6 +7876,41 @@
     "threat": "bloody violence in the arena",
     "feeling": "grim chaos",
     "theme": "false calm"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
+   "id": "taking-a-snow-town-surikov",
+   "kind": "artwork",
+   "wikipedia": "Taking a Snow Town",
+   "person": "Vasily Surikov",
+   "why": "from Category:Paintings by Vasily Surikov",
+   "wikidata": "Q4110459",
+   "picture": "Vasily_Surikov_-_Taking_a_Snow_Town_-_Google_Art_Project.jpg",
+   "picture_px": 19499,
+   "score": 1,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 0,
+    "T": 0,
+    "Y": 0,
+    "S": 0
+   },
+   "reasons": {
+    "G": "No figure looks directly out at the viewer or creates a compelling gaze mechanic.",
+    "D": "The composition is a wide panoramic scene filled with a large daylight crowd and small figures.",
+    "F": "There is no visual detail in the artwork that contradicts the cheerful first impression.",
+    "T": "It depicts a cheerful winter game with no threat, uncanniness, or danger at stake.",
+    "Y": "The wide perspective keeps the viewer entirely as an outside observer.",
+    "S": "The facts detail biographical context and local tradition, but lack a dark legend or mystery payoff."
+   },
+   "character": {
+    "figure": "Siberian Cossacks playing a snow game",
+    "threat": "none, a cheerful folk tradition",
+    "feeling": "festive energy",
+    "theme": "other"
    },
    "angle": null,
    "disqualified": null
@@ -8640,6 +9039,16 @@
   {
    "wikipedia": "Last Supper (Ge)",
    "why": "the picture is only 1211 px wide",
+   "on": "2026-12-27"
+  },
+  {
+   "wikipedia": "The Hurdy-Gurdy Player",
+   "why": "the picture is not free (CC BY-SA 4.0)",
+   "on": "2026-12-27"
+  },
+  {
+   "wikipedia": "The Entombment (Giordano)",
+   "why": "the picture is not free (CC BY-SA 4.0)",
    "on": "2026-12-27"
   }
  ]
