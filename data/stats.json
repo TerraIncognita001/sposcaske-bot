@@ -3285,14 +3285,14 @@
    "views": 202,
    "likes": 11,
    "comments": 2,
-   "score": 13.59,
-   "a_views": 202,
-   "a_engagedViews": 132,
-   "a_averageViewPercentage": 75.2,
-   "a_averageViewDuration": 85,
+   "score": 12.89,
+   "a_views": 112,
+   "a_engagedViews": 66,
+   "a_averageViewPercentage": 109.22,
+   "a_averageViewDuration": 124,
    "a_shares": 0,
    "a_subscribersGained": 0,
-   "stay": 0.653,
+   "stay": 0.589,
    "curve": [
     [
      0.01,
@@ -28337,7 +28337,7 @@
     }
    },
    "hook": "Why is the man in this flying pair pointing away in such fear?",
-   "views": 318,
+   "views": 319,
    "likes": 10,
    "comments": 1,
    "score": 11.0,
@@ -34803,7 +34803,7 @@
     }
    },
    "hook": "Just look at his feet, this bullfighter has nowhere to run.",
-   "views": 78,
+   "views": 79,
    "likes": 1,
    "comments": 1,
    "score": 7.11,
@@ -36189,7 +36189,7 @@
     }
    },
    "hook": "The stone this doctor pulls from a man's head is a flower.",
-   "views": 1240,
+   "views": 1242,
    "likes": 28,
    "comments": 1,
    "score": 12.24,
@@ -36229,10 +36229,10 @@
     }
    },
    "hook": "This man grinning at you from a brothel may be the painter.",
-   "views": 236,
+   "views": 248,
    "likes": 9,
    "comments": 1,
-   "score": 5.85
+   "score": 5.9
   },
   "1fihKxMPaTo": {
    "story": "madonna-and-child-with-saint-anne-caravaggio",
@@ -36261,10 +36261,10 @@
     }
    },
    "hook": "After eight days on the altar, this painting was rejected.",
-   "views": 69,
+   "views": 75,
    "likes": 4,
    "comments": 1,
-   "score": 4.47
+   "score": 4.55
   },
   "GB0PAKed-yw": {
    "story": "oedipus-and-the-sphinx-moreau",
@@ -36294,10 +36294,10 @@
     }
    },
    "hook": "This woman looks at him like a lover, but holds him with claws.",
-   "views": 196,
+   "views": 259,
    "likes": 5,
    "comments": 1,
-   "score": 5.53
+   "score": 5.81
   },
   "CZmZFqh-gis": {
    "story": "the-love-potion-morgan",
@@ -36327,12 +36327,45 @@
     }
    },
    "hook": "For over a century, you have watched her weave this spell.",
-   "views": 99,
+   "views": 129,
    "likes": 3,
    "comments": 1,
-   "score": 4.79
+   "score": 5.05
+  },
+  "JvSR8ZB5veU": {
+   "story": "the-wayfarer-bosch",
+   "slot": "E2026-12-27#1",
+   "title": "He leaves the house but keeps looking back",
+   "publish_at": "2026-12-27T15:00:00Z",
+   "seconds": 55.1,
+   "f": {
+    "kind": "artwork",
+    "form": "twist",
+    "hook_frame": "this_x",
+    "punch": "BACK",
+    "closer": "either_or",
+    "title_pattern": "other",
+    "theme": "false calm",
+    "century": "16th",
+    "length": "under 60 s",
+    "writer": "claude",
+    "judge": 6,
+    "judge_scores": {
+     "G": 1,
+     "D": 1,
+     "F": 1,
+     "T": 1,
+     "Y": 1,
+     "S": 1
+    }
+   },
+   "hook": "This man walks away from that house, but he can't stop looking back.",
+   "views": 38,
+   "likes": 1,
+   "comments": 1,
+   "score": 3.78
   }
  },
- "read_at": "2026-12-27T11:58:10Z",
+ "read_at": "2026-12-27T18:01:15Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }
