@@ -1,0 +1,125 @@
+{
+ "total": 47.736009070294784,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.79,
+   "beat": "hook",
+   "say": "This angel is just a boy in a sheet"
+  },
+  {
+   "t0": 3.79,
+   "t1": 5.12,
+   "beat": "hook",
+   "say": "with stage-prop wings."
+  },
+  {
+   "t0": 5.77,
+   "t1": 8.05,
+   "beat": "loop",
+   "say": "Everyone sees an angel holding"
+  },
+  {
+   "t0": 8.05,
+   "t1": 9.41,
+   "beat": "loop",
+   "say": "a saint in a holy trance."
+  },
+  {
+   "t0": 10.01,
+   "t1": 12.35,
+   "beat": "tour",
+   "say": "The saint lies limp in his brown robe."
+  },
+  {
+   "t0": 12.95,
+   "t1": 16.2,
+   "beat": "who",
+   "say": "Caravaggio painted it around 1595,"
+  },
+  {
+   "t0": 16.42,
+   "t1": 18.24,
+   "beat": "who",
+   "say": "his first religious canvas."
+  },
+  {
+   "t0": 18.84,
+   "t1": 21.51,
+   "beat": "stakes",
+   "say": "So why does this miracle look so ordinary?"
+  },
+  {
+   "t0": 22.51,
+   "t1": 24.16,
+   "beat": "rehook",
+   "say": "The answer is in the faces."
+  },
+  {
+   "t0": 24.76,
+   "t1": 26.89,
+   "beat": "fact",
+   "say": "The saint has the face of his patron,"
+  },
+  {
+   "t0": 27.11,
+   "t1": 28.72,
+   "beat": "fact",
+   "say": "Cardinal del Monte."
+  },
+  {
+   "t0": 29.32,
+   "t1": 30.47,
+   "beat": "fact",
+   "say": "The angel looks like"
+  },
+  {
+   "t0": 30.47,
+   "t1": 33.62,
+   "beat": "fact",
+   "say": "the cheated boy in Caravaggio's Cardsharps."
+  },
+  {
+   "t0": 34.22,
+   "t1": 35.78,
+   "beat": "fact",
+   "say": "The only wound he shows"
+  },
+  {
+   "t0": 35.78,
+   "t1": 36.98,
+   "beat": "fact",
+   "say": "is the one in his heart."
+  },
+  {
+   "t0": 37.58,
+   "t1": 39.45,
+   "beat": "flip",
+   "say": "This isn't a vision from heaven."
+  },
+  {
+   "t0": 40.05,
+   "t1": 41.22,
+   "beat": "flip",
+   "say": "It's his patron,"
+  },
+  {
+   "t0": 41.44,
+   "t1": 43.41,
+   "beat": "flip",
+   "say": "posed in the arms of a model."
+  },
+  {
+   "t0": 44.21,
+   "t1": 45.78,
+   "beat": "question",
+   "say": "So is this a miracle,"
+  },
+  {
+   "t0": 46.0,
+   "t1": 47.39,
+   "beat": "question",
+   "say": "or a staged scene?"
+  }
+ ]
+}
