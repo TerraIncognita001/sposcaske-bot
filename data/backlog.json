@@ -1074,6 +1074,55 @@
    "disqualified": null
   },
   {
+   "id": "saul-and-david-rembrandt",
+   "kind": "artwork",
+   "wikipedia": "Saul and David (painting)",
+   "person": "Rembrandt",
+   "why": "The king watches the boy play the harp, his hand shielding his eyes to hide tears or a murderous impulse, framing a quiet moment of internal crisis.",
+   "wikidata": "Q9074913",
+   "picture": "Rembrandt_Saul_and_David.jpg",
+   "picture_px": 10008,
+   "score": 9,
+   "scores": {
+    "G": 1,
+    "D": 2,
+    "F": 2,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Saul's single haunted eye stares into empty space while David looks down at his harp; no figure looks directly at the viewer.",
+    "D": "Two figures emerging from dark shadowy surroundings, clearly readable on a phone screen.",
+    "F": "What seems like a peaceful music session reveals Saul secretly wiping a tear with a heavy curtain while tightly clutching a weapon.",
+    "T": "An invisible evil spirit torments the king who holds a deadly spear, creating intense psychological threat with zero violence shown.",
+    "Y": "The prompt easily places the viewer inside Saul's mind to ask what they would hear in that dark room.",
+    "S": "The narrative is rooted in 1 Samuel, featuring named biblical figures and recorded scripture."
+   },
+   "character": {
+    "figure": "King Saul and young David",
+    "threat": "an evil spirit driving a king to murder",
+    "feeling": "haunting tension",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "A king listening peacefully to a young boy playing music",
+    "detail": "the curtain used to wipe a tear",
+    "readings": [
+     "a king weeping in relief from sacred music",
+     "a mad ruler hiding the moment he decides to kill"
+    ],
+    "question": "So was Saul crying from peaceful relief, or hiding the moment he lost his mind?",
+    "punch": [
+     "MADNESS",
+     "DEMON",
+     "SPEAR"
+    ],
+    "form": "emotion"
+   },
+   "disqualified": null
+  },
+  {
    "id": "lady-jane-grey-delaroche",
    "kind": "artwork",
    "wikipedia": "The Execution of Lady Jane Grey",
@@ -3914,6 +3963,104 @@
    "disqualified": null
   },
   {
+   "id": "the-martyrdom-of-saint-philip-ribera",
+   "kind": "artwork",
+   "wikipedia": "The Martyrdom of Saint Philip",
+   "person": "Jusepe de Ribera",
+   "why": "The victim looks toward the viewer not with agony, but with a strange, calm intensity that transforms the execution into a silent demand for witness.",
+   "wikidata": "Q728027",
+   "picture": "José_de_Ribera_054.jpg",
+   "picture_px": 2362,
+   "score": 7,
+   "scores": {
+    "G": 2,
+    "D": 0,
+    "F": 1,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "A woman in the lower-left corner looks straight out of the picture at the viewer.",
+    "D": "A complex multi-figure scene with crowd elements rather than one or two figures.",
+    "F": "The contrast of the calm woman looking at us amid violent preparation requires explanation to fully flip the scene.",
+    "T": "The moment right before execution is captured without showing actual bloodshed or killing.",
+    "Y": "The woman's direct eye contact places the viewer among the onlookers in the crowd.",
+    "S": "The legendary martyrdom of Saint Philip, famously misidentified for centuries as Saint Bartholomew."
+   },
+   "character": {
+    "figure": "Saint Philip and his executioners",
+    "threat": "imminent martyrdom on the cross",
+    "feeling": "uncanny tension",
+    "theme": "watcher"
+   },
+   "angle": {
+    "first_impression": "A painful public execution prepared under a bright open sky",
+    "detail": "the woman looking directly at you",
+    "readings": [
+     "a quiet mother indifferent to horrific violence",
+     "an allegory of divine charity watching over death"
+    ],
+    "question": "So would you step away, or are you just another spectator in the crowd?",
+    "punch": [
+     "WATCHER",
+     "SILENCE",
+     "WITNESS"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "saint-francis-in-ecstasy-caravaggio",
+   "kind": "artwork",
+   "wikipedia": "Saint Francis of Assisi in Ecstasy (Caravaggio)",
+   "person": "Caravaggio",
+   "why": "The saint rests in the arms of an angel, his face pale and eyes closed in a way that blurs the line between holy rapture and the abandonment of the dying.",
+   "wikidata": "Q2609235",
+   "picture": "Saint_Francis_of_Assisi_in_Ecstasy-Caravaggio_(c.1595).jpg",
+   "picture_px": 7832,
+   "score": 7,
+   "scores": {
+    "G": 1,
+    "D": 2,
+    "F": 1,
+    "T": 1,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The angel gazes tenderly down at Francis, but neither figure looks outward at the viewer.",
+    "D": "Two main figures emerge dramatically from pure darkness, perfectly readable on a phone screen.",
+    "F": "The impression of a quiet, intimate embrace conceals the silent, hidden wound of the stigmata on his chest.",
+    "T": "The terrifying divine explosion described in legend is omitted, leaving only an uncanny, unconscious collapse.",
+    "Y": "The viewer is asked whether this looks like divine enlightenment or something dangerously physical.",
+    "S": "The story is rooted in Brother Leo's recorded 1224 account of Saint Francis on the mountain."
+   },
+   "character": {
+    "figure": "Saint Francis and an angel",
+    "threat": "divine agony mistaken for human intimacy",
+    "feeling": "uncanny quiet",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "A gentle angel holding a sleeping saint in the dark night",
+    "detail": "the hidden wound in his chest",
+    "readings": [
+     "a soul experiencing divine ecstasy",
+     "a man collapsing in a dark, silent trance"
+    ],
+    "question": "So would you see this as a sacred miracle, or something far more uncanny?",
+    "punch": [
+     "MIRACLE",
+     "ECSTASY",
+     "EMBRACE"
+    ],
+    "form": "emotion"
+   },
+   "disqualified": null
+  },
+  {
    "id": "the-raising-of-lazarus-rembrandt",
    "kind": "artwork",
    "wikipedia": "The Raising of Lazarus (Rembrandt)",
@@ -4644,6 +4791,55 @@
      "Deflated"
     ],
     "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "inheritance-munch",
+   "kind": "artwork",
+   "wikipedia": "Inheritance (Munch)",
+   "person": "Edvard Munch",
+   "why": "from Category:Paintings by Edvard Munch",
+   "wikidata": "Q18890243",
+   "picture": "Edvard_Munch_-_Inheritance_-_Google_Art_Project.jpg",
+   "picture_px": 3202,
+   "score": 6,
+   "scores": {
+    "G": 1,
+    "D": 2,
+    "F": 2,
+    "T": 0,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The infant's wide, staring eyes meet the viewer, though the mother is withdrawn in grief.",
+    "D": "Two figures centered against a plain, dark green wall; highly readable at phone scale.",
+    "F": "The traditional Madonna and Child icon is flipped into a horrific scene of inherited disease.",
+    "T": "The horror is already manifest; there is no 'moment before' or mystery, it is an explicit depiction of illness.",
+    "Y": "The provided facts and visual nature focus on historical context rather than a direct address to the viewer.",
+    "S": "The painting has a clear history and the artist's own documented inspiration regarding the 'sins of the fathers'."
+   },
+   "character": {
+    "figure": "Grieving mother and infected child",
+    "threat": "Fatal inherited disease",
+    "feeling": "Profound tragic sorrow",
+    "theme": "innocence in danger"
+   },
+   "angle": {
+    "first_impression": "A mother grieving over her lost, sickly infant in a hospital.",
+    "detail": "the infant's wide, unnervingly knowing eyes",
+    "readings": [
+     "a portrait of a mother's inconsolable, public agony",
+     "the child's silent accusation of the sins inherited from parents"
+    ],
+    "question": "So, is this a portrait of maternal love or a warning of inherited sin?",
+    "punch": [
+     "Legacy",
+     "Stained",
+     "Inherit"
+    ],
+    "form": "emotion"
    },
    "disqualified": null
   },
@@ -5530,6 +5726,153 @@
    "disqualified": null
   },
   {
+   "id": "the-sphinx-stuck",
+   "kind": "artwork",
+   "wikipedia": "Bonaparte Before the Sphinx",
+   "person": "Franz von Stuck",
+   "why": "The creature dominates the empty ground, locking eyes with the viewer; the stillness of her posture implies a deadly trap rather than a physical fight.",
+   "wikidata": "Q2909909",
+   "picture": "Bonaparte_ante_la_Esfinge,_por_Jean-Léon_Gérôme.jpg",
+   "picture_px": 3071,
+   "score": 5,
+   "scores": {
+    "G": 1,
+    "D": 1,
+    "F": 1,
+    "T": 1,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Napoleon gazes upward in silent dialogue with the colossal stone head, but neither face meets the viewer's eyes.",
+    "D": "A bright desert daylight scene with only a solitary rider and a stone colossus against sand and sky.",
+    "F": "Gérôme titled the painting Oedipus, reframing a conqueror's triumph as a mythic trap of doom that must be explained.",
+    "T": "The tension comes from the quiet dread of hubris and confronting fate, without any bloodshed or battle shown.",
+    "Y": "The wide landscape framing keeps the viewer as a detached observer watching history from afar.",
+    "S": "Anchored in Napoleon Bonaparte's 1798 Egyptian expedition and Gérôme's classical myth exhibition at the 1886 Salon."
+   },
+   "character": {
+    "figure": "Napoleon before the Sphinx",
+    "threat": "conquering ambition meeting inevitable ruin",
+    "feeling": "chilling insignificance",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "Napoleon Bonaparte calmly confronting the Great Sphinx in the Egyptian desert",
+    "detail": "the impassive gaze of the stone face",
+    "readings": [
+     "a master general measuring himself against eternity",
+     "a doomed man answering a riddle that seals his downfall"
+    ],
+    "question": "So did he master the riddle of destiny, or had it already measured him?",
+    "punch": [
+     "RIDDLE",
+     "DESTINY",
+     "HUBRIS"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "jupiter-and-semele-moreau",
+   "kind": "artwork",
+   "wikipedia": "Jupiter and Semele",
+   "person": "Gustave Moreau",
+   "why": "from Category:Paintings by Gustave Moreau",
+   "wikidata": "Q6314660",
+   "picture": "Jupiter_and_Semele_by_Gustave_Moreau.jpg",
+   "picture_px": 3399,
+   "score": 5,
+   "scores": {
+    "G": 2,
+    "D": 0,
+    "F": 1,
+    "T": 0,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Jupiter stares directly out at the viewer with a cold, intense, and unyielding gaze.",
+    "D": "The composition is far too dense and cluttered with small figures to be readable on a phone screen.",
+    "F": "The flip is the contrast between the gorgeous, dream-like setting and the mortal corpse being consumed on Jupiter's lap.",
+    "T": "The painting shows death occurring, which violates the 'no violence' rule for the highest engagement tier.",
+    "Y": "The direct question 'Can you see the death in his lap?' invites the viewer to navigate the chaos.",
+    "S": "The myth of Jupiter and Semele provides a clear, named, and tragic narrative arc."
+   },
+   "character": {
+    "figure": "Jupiter and dead Semele",
+    "threat": "divine love consumes mortals",
+    "feeling": "dread, awe",
+    "theme": "holy or feared"
+   },
+   "angle": {
+    "first_impression": "An ornate and beautiful dream-like scene of a god's court.",
+    "detail": "the lifeless body of Semele on his lap",
+    "readings": [
+     "an act of ultimate divine love",
+     "a lethal consumption of a mortal soul"
+    ],
+    "question": "So, is this a portrait of divine love or the moment of a soul's destruction?",
+    "punch": [
+     "Consumed",
+     "Lethal",
+     "Fatal"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "portrait-of-henry-viii-younger",
+   "kind": "artwork",
+   "wikipedia": "Portrait of Henry VIII",
+   "person": "Hans Holbein the Younger",
+   "why": "from Category:Paintings by Hans Holbein the Younger",
+   "wikidata": "Q6583495",
+   "picture": "King_Henry_VIII;_King_Henry_VII;_Elizabeth_of_York;_Jane_Seymour_by_Hans_Holbein_the_Younger.jpg",
+   "picture_px": 2400,
+   "score": 5,
+   "scores": {
+    "G": 2,
+    "D": 0,
+    "F": 1,
+    "T": 1,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Henry VIII stares directly at the viewer with an aggressive, confrontational presence.",
+    "D": "There are four figures in a complex architectural setting, making it too busy for a 1-second read.",
+    "F": "The flip is the hidden propaganda; he looks like a giant, but he was physically broken.",
+    "T": "The hand hovering over the dagger creates an implied threat of sudden violence.",
+    "Y": "The provided facts do not ask the viewer a direct personal question.",
+    "S": "The story of the lost Whitehall mural and Holbein's propaganda is well-documented."
+   },
+   "character": {
+    "figure": "King Henry VIII",
+    "threat": "The threat of the king",
+    "feeling": "intimidating propaganda",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "A king posing with supreme power and total, absolute confidence.",
+    "detail": "the hand on the dagger",
+    "readings": [
+     "a ruler projecting strength to hide his decay",
+     "a monarch ready to kill anyone in his way"
+    ],
+    "question": "So, is this the face of a god, or a man terrified of his own weakness?",
+    "punch": [
+     "FRAUD",
+     "LIES",
+     "POWER"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
    "id": "death-of-marat-david",
    "kind": "artwork",
    "wikipedia": "The Death of Marat",
@@ -6369,6 +6712,76 @@
    "disqualified": null
   },
   {
+   "id": "belshazzar-s-feast-martin",
+   "kind": "artwork",
+   "wikipedia": "Belshazzar's Feast (Martin)",
+   "person": "John Martin",
+   "why": "from Category:Paintings by John Martin",
+   "wikidata": "Q4884677",
+   "picture": "John_Martin_-_Belshazzar's_Feast_-_Google_Art_Project.jpg",
+   "picture_px": 7119,
+   "score": 3,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 1,
+    "T": 1,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The painting is a vast crowd scene; no individual gaze is readable at phone size.",
+    "D": "It is a complex architectural landscape with hundreds of figures, not a singular focused subject.",
+    "F": "There is a 'writing on the wall' element, but it requires explanation to understand its ominous significance.",
+    "T": "The painting depicts the aftermath of the supernatural intervention, focusing on the chaos and panic.",
+    "Y": "The sheer scale of the painting keeps the viewer at a distance, making direct address difficult.",
+    "S": "The story of Belshazzar's Feast and Daniel's prophecy is a well-known biblical account."
+   },
+   "character": {
+    "figure": "King Belshazzar and Daniel",
+    "threat": "divine judgment and destruction",
+    "feeling": "apocalyptic dread",
+    "theme": "holy or feared"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
+   "id": "inger-on-the-beach-munch",
+   "kind": "artwork",
+   "wikipedia": "Inger on the Beach",
+   "person": "Edvard Munch",
+   "why": "from Category:Paintings by Edvard Munch",
+   "wikidata": "Q18748731",
+   "picture": "Edvard_Munch_-_Summer_Night._Inger_on_the_Beach_(1889).jpg",
+   "picture_px": 2946,
+   "score": 3,
+   "scores": {
+    "G": 0,
+    "D": 1,
+    "F": 1,
+    "T": 1,
+    "Y": 0,
+    "S": 0
+   },
+   "reasons": {
+    "G": "The figure is looking off into the distance, away from the viewer and any other object.",
+    "D": "The scene is a landscape with a single figure, but it is in daylight and lacks the dramatic high-contrast darkness of top-performing videos.",
+    "F": "The detail is the uncanny, stiff expression of the sister which requires the context of Munch's later psychological style to fully grasp.",
+    "T": "The painting has an elegiac, lonely mood, but no immediate or palpable threat is present.",
+    "Y": "The composition encourages observation of the landscape rather than drawing the viewer into a personal interaction.",
+    "S": "While the artist is named, the story lacks a specific legend or external hook that elevates it beyond standard art-history analysis."
+   },
+   "character": {
+    "figure": "Inger, the artist's sister",
+    "threat": "existential loneliness and melancholy",
+    "feeling": "Solitude",
+    "theme": "false calm"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
    "id": "the-entombment-of-christ-caravaggio",
    "kind": "artwork",
    "wikipedia": "The Entombment of Christ (Caravaggio)",
@@ -6889,6 +7302,111 @@
     "threat": "execution for religious heresy",
     "feeling": "fanatical chaos",
     "theme": "other"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
+   "id": "crucifixus-ge",
+   "kind": "artwork",
+   "wikipedia": "Crucifixus (Nikolay Ge)",
+   "person": "Nikolai Ge",
+   "why": "from Category:Paintings by Nikolai Ge",
+   "wikidata": "Q120973963",
+   "picture": "Николай_Ге._Распятие.jpg",
+   "picture_px": 2256,
+   "score": 2,
+   "scores": {
+    "G": 0,
+    "D": 2,
+    "F": 0,
+    "T": 0,
+    "Y": 0,
+    "S": 0
+   },
+   "reasons": {
+    "G": "The figure's head slumps downward with closed eyes, meeting no one.",
+    "D": "A single central figure is clearly visible against an open background at phone size.",
+    "F": "It is a standard depiction of the crucifixion with no visual contradiction or hidden detail.",
+    "T": "The corpse and blood of the execution are directly depicted rather than implied.",
+    "Y": "The viewer remains entirely an outside observer.",
+    "S": "The facts consist only of museum provenance, exhibition history, and technical analysis."
+   },
+   "character": {
+    "figure": "crucified Jesus Christ",
+    "threat": "aftermath of an execution",
+    "feeling": "somber desolation",
+    "theme": "last moment"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
+   "id": "the-destruction-of-pompeii-and-herculaneum-marti",
+   "kind": "artwork",
+   "wikipedia": "The Destruction of Pompeii and Herculaneum",
+   "person": "John Martin",
+   "why": "from Category:Paintings by John Martin",
+   "wikidata": "Q16934315",
+   "picture": "Destruction_of_Pompeii_and_Herculaneum.jpg",
+   "picture_px": 2012,
+   "score": 2,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 1,
+    "T": 0,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The painting depicts a wide landscape with tiny, indistinguishable figures; no individual gaze is readable.",
+    "D": "It is a vast, panoramic landscape with a multitude of tiny figures; it fails the 'one or two figures' test for phone-sized clarity.",
+    "F": "The fact that this masterpiece was found rolled inside another painting after being forgotten for decades is the only hook, but it is not visible in the work itself.",
+    "T": "The painting shows a chaotic scene of a massive disaster, which is a depiction of violence/destruction rather than a contained, eerie threat.",
+    "Y": "The immense scale and lack of focal points make it difficult to ground the viewer with a personal, direct address.",
+    "S": "The story of the painting's disappearance and rediscovery inside another canvas is highly compelling and well-documented."
+   },
+   "character": {
+    "figure": "tiny fleeing citizens",
+    "threat": "an erupting volcano",
+    "feeling": "chaotic and small",
+    "theme": "other"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
+   "id": "adoration-of-the-magi-drer",
+   "kind": "artwork",
+   "wikipedia": "Adoration of the Magi (Dürer)",
+   "person": "Albrecht Dürer",
+   "why": "from Category:Paintings by Albrecht Dürer",
+   "wikidata": "Q2628761",
+   "picture": "Albrecht_Dürer_-_Adorazione_dei_Magi_-_Google_Art_Project.jpg",
+   "picture_px": 3848,
+   "score": 2,
+   "scores": {
+    "G": 1,
+    "D": 0,
+    "F": 1,
+    "T": 0,
+    "Y": 0,
+    "S": 0
+   },
+   "reasons": {
+    "G": "The Black Magus looks toward the scene, but his gaze does not lock with the viewer.",
+    "D": "There are too many figures and high-detail background elements to be readable at phone size in one second.",
+    "F": "The inclusion of the artist himself as a King is a clever detail, but requires context to fully grasp the 'why'.",
+    "T": "The painting is a standard, calm devotional scene with no underlying threat or tension.",
+    "Y": "The provided facts do not allow for a direct, engaging question to pull the viewer into the scene.",
+    "S": "While Albrecht Dürer is named, the story is about artistic technique and commission rather than a compelling legend or mystery."
+   },
+   "character": {
+    "figure": "Three Magi and Holy Family",
+    "threat": "None, it is a serene scene",
+    "feeling": "Devotional, majestic",
+    "theme": "holy or feared"
    },
    "angle": null,
    "disqualified": null
@@ -8103,6 +8621,26 @@
    "wikipedia": "Thamar (Cabanel)",
    "why": "the picture is not free (CC BY 3.0)",
    "on": "2026-12-25"
+  },
+  {
+   "wikipedia": "Saint Jerome in His Study (Ghirlandaio)",
+   "why": "the picture is not free (CC BY 3.0)",
+   "on": "2026-12-27"
+  },
+  {
+   "wikipedia": "Judith and Holofernes (Cristofano Allori)",
+   "why": "the picture is only 1000 px wide",
+   "on": "2026-12-27"
+  },
+  {
+   "wikipedia": "The Raising of Lazarus (Guercino)",
+   "why": "Wikipedia: 4 fact sentences, picture Guercino_-_Raising_of_Lazarus_-_WGA10931.jpg",
+   "on": "2026-12-27"
+  },
+  {
+   "wikipedia": "Last Supper (Ge)",
+   "why": "the picture is only 1211 px wide",
+   "on": "2026-12-27"
   }
  ]
 }
