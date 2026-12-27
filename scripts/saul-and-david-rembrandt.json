@@ -23,7 +23,8 @@
  "portrait": {
   "of": "Rembrandt",
   "credit": "Portrait of Rembrandt — Wikimedia Commons",
-  "license": "Public domain"
+  "license": "Public domain",
+  "commons": "Rembrandt van Rijn - Self-Portrait - Google Art Project.jpg"
  },
  "evidence": [],
  "look": [
@@ -106,6 +107,10 @@
    "kind": "HOOK",
    "source": null,
    "show": [
+    {
+     "on": "king",
+     "to": "king"
+    },
     {
      "on": "curtain",
      "to": "tear"
