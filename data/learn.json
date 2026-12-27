@@ -1,6 +1,6 @@
 {
  "_about": "written by learn.py (v1.09) from data/stats.json. on = false: the bot ignores this file.",
- "updated": "2026-12-26T21:40Z",
+ "updated": "2026-12-27T01:22Z",
  "on": true,
  "videos_counted": 79,
  "rule": "on at 8 videos public for 3 days; a value needs 3 videos",
@@ -126,8 +126,8 @@
    },
    "fallen": {
     "n": 5,
-    "mean": 10.83,
-    "m": 1.06
+    "mean": 10.84,
+    "m": 1.07
    },
    "last moment": {
     "n": 6,
@@ -137,7 +137,7 @@
    "watcher": {
     "n": 17,
     "mean": 10.73,
-    "m": 1.06
+    "m": 1.05
    },
    "false calm": {
     "n": 29,

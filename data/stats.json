@@ -32494,7 +32494,7 @@
     }
    },
    "hook": "At sixty-nine, with the Inquisition after him, he stays defiant.",
-   "views": 524,
+   "views": 525,
    "likes": 16,
    "comments": 2,
    "score": 10.25,
@@ -34344,8 +34344,8 @@
    "views": 82,
    "likes": 1,
    "comments": 1,
-   "score": 9.4,
-   "a_views": 81,
+   "score": 9.48,
+   "a_views": 80,
    "a_engagedViews": 33,
    "a_averageViewPercentage": 40.79,
    "a_averageViewDuration": 20,
@@ -34753,7 +34753,7 @@
      0.2
     ]
    ],
-   "stay": 0.407,
+   "stay": 0.412,
    "drops": [
     {
      "t": 7.6,
@@ -36189,7 +36189,7 @@
     }
    },
    "hook": "The stone this doctor pulls from a man's head is a flower.",
-   "views": 1237,
+   "views": 1238,
    "likes": 28,
    "comments": 1,
    "score": 12.24,
@@ -36229,10 +36229,10 @@
     }
    },
    "hook": "This man grinning at you from a brothel may be the painter.",
-   "views": 170,
+   "views": 187,
    "likes": 8,
    "comments": 1,
-   "score": 5.49
+   "score": 5.59
   },
   "1fihKxMPaTo": {
    "story": "madonna-and-child-with-saint-anne-caravaggio",
@@ -36261,10 +36261,10 @@
     }
    },
    "hook": "After eight days on the altar, this painting was rejected.",
-   "views": 32,
-   "likes": 2,
+   "views": 45,
+   "likes": 3,
    "comments": 1,
-   "score": 3.65
+   "score": 4.01
   },
   "GB0PAKed-yw": {
    "story": "oedipus-and-the-sphinx-moreau",
@@ -36294,12 +36294,12 @@
     }
    },
    "hook": "This woman looks at him like a lover, but holds him with claws.",
-   "views": 17,
-   "likes": 0,
+   "views": 54,
+   "likes": 2,
    "comments": 1,
-   "score": 2.97
+   "score": 4.16
   }
  },
- "read_at": "2026-12-26T21:40:39Z",
+ "read_at": "2026-12-27T01:22:51Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }
