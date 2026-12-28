@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-28T21:24Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-28T22:18Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 83 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -46,7 +46,7 @@ Learning is **ON**: 83 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-26 15:00 | 337 | 0.427 | 59.52 | 9.57 | This woman looks at him like a lover, but holds him with claws. | 9.0 s −22.3 % [ident: painted by Gustave Moreau in 1864.]; 15.7 s −6.0 % [usual: Most people see two lovers in a tender embrace.]; 37.1 s −10.4 % [fact: on the road to Thebes,] |
 | 2026-12-27 02:00 | 203 | 0.452 | 63.7 | 9.68 | For over a century, you have watched her weave this spell. | — |
 | 2026-12-27 15:00 | 77 | — | — | 4.54 | This man walks away from that house, but he can't stop looking back. | — |
-| 2026-12-28 02:00 | 392 | — | — | 6.34 | The older prince in this painting may have been a girl. | — |
+| 2026-12-28 02:00 | 414 | — | — | 6.4 | The older prince in this painting may have been a girl. | — |
 | 2026-12-28 15:00 | 18 | — | — | 3.06 | This king wipes his tears on a curtain, and holds a spear. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
