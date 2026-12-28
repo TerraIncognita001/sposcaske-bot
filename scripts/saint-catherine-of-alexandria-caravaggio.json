@@ -1,0 +1,342 @@
+{
+ "id": "saint-catherine-of-alexandria-caravaggio",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "This saint holds a ___, but she may never have ___.",
+ "closer": "either_or",
+ "detail": "face",
+ "home": "face",
+ "subject": {
+  "title": "Saint Catherine of Alexandria",
+  "creator": "Caravaggio",
+  "year": 1593,
+  "wikidata": "Q2627034"
+ },
+ "lead": {
+  "commons": "Saint_Catherine_of_Alexandria_(Caravaggio).jpg",
+  "width_px": 3840,
+  "aspect": 0.7692,
+  "px": 25600,
+  "license": "Public domain",
+  "credit": "Saint Catherine of Alexandria (Caravaggio) — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Caravaggio",
+  "credit": "Portrait of Caravaggio — Wikimedia Commons",
+  "license": "Public domain",
+  "commons": "Bild-Ottavio Leoni, Caravaggio.jpg"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "woman",
+   "box": [
+    0.22,
+    0.08,
+    0.78,
+    0.56
+   ],
+   "words": [
+    "saint",
+    "legend",
+    "martyr",
+    "existed"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.33,
+    0.11,
+    0.57,
+    0.29
+   ],
+   "words": [
+    "face",
+    "eyes",
+    "model",
+    "courtesan"
+   ]
+  },
+  {
+   "name": "wheel",
+   "box": [
+    0.0,
+    0.22,
+    0.4,
+    0.62
+   ],
+   "words": [
+    "wheel",
+    "spiked"
+   ]
+  },
+  {
+   "name": "sword",
+   "box": [
+    0.34,
+    0.29,
+    0.64,
+    0.51
+   ],
+   "words": [
+    "sword",
+    "hand",
+    "beheaded"
+   ]
+  },
+  {
+   "name": "palm",
+   "box": [
+    0.25,
+    0.73,
+    0.96,
+    0.99
+   ],
+   "words": [
+    "palm",
+    "knees"
+   ]
+  }
+ ],
+ "punch": "EXISTED",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "This saint holds a sword, but she may never have existed.",
+   "kind": "HOOK",
+   "source": 18,
+   "show": [
+    {
+     "on": "saint",
+     "to": "woman"
+    },
+    {
+     "on": "sword",
+     "to": "sword"
+    },
+    {
+     "on": "existed",
+     "to": "woman"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is Saint Catherine of Alexandria, painted by Caravaggio around 1593.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see a calm martyr with the tools of her death.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "martyr",
+     "to": "woman"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "She leans on a broken, spiked wheel.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "wheel",
+     "to": "wheel"
+    }
+   ]
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "A palm lies at her knees.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "palm",
+     "to": "palm"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at her face.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "face",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "Caravaggio's model was Fillide Melandroni, a well known Roman courtesan.",
+   "kind": "FACT",
+   "source": 6,
+   "show": [
+    {
+     "on": "courtesan",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to her legend, the spiked wheel shattered the moment she touched it.",
+   "kind": "FACT",
+   "source": 14,
+   "show": [
+    {
+     "on": "wheel",
+     "to": "wheel"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "Then the emperor had her beheaded.",
+   "kind": "FACT",
+   "source": 15,
+   "show": [
+    {
+     "on": "beheaded",
+     "to": "sword"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "But historians believe she probably never existed, and the Church once removed her from its calendar.",
+   "kind": "FACT",
+   "source": 18,
+   "show": [
+    {
+     "on": "existed",
+     "to": "woman"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "She isn't a saint from history.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "saint",
+     "to": "woman"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "She's a legend, played by a Roman courtesan.",
+   "kind": "READING",
+   "source": 6,
+   "show": [
+    {
+     "on": "courtesan",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So is she a real martyr, or a legend with a famous face?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "martyr",
+     "to": "woman"
+    },
+    {
+     "on": "face",
+     "to": "face"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Caravaggio": "kar-uh-vah-jo",
+  "Fillide": "fee-lee-day",
+  "Melandroni": "meh-lan-dro-nee"
+ },
+ "meta": {
+  "title": "She holds a sword, but may never have existed",
+  "description": "Saint Catherine of Alexandria, painted by Caravaggio around 1593, Thyssen-Bornemisza Museum, Madrid. The model was the Roman courtesan Fillide Melandroni, and historians believe the saint probably never existed. #history #art",
+  "tags": [
+   "Caravaggio",
+   "Saint Catherine of Alexandria",
+   "Thyssen-Bornemisza Museum",
+   "Fillide Melandroni",
+   "Catherine wheel",
+   "art history",
+   "Baroque"
+  ],
+  "question": "A real martyr, or a legend with a famous face?"
+ },
+ "sources": [
+  {
+   "claim": "In 1969, the Church removed her from the calendar of saints, persuaded by the overwhelming opinion of historians that Catherine had probably never existed.",
+   "url": "https://en.wikipedia.org/wiki/Saint_Catherine_of_Alexandria_(Caravaggio)",
+   "note": "sentence T1"
+  },
+  {
+   "claim": "Saint Catherine of Alexandria is an oil painting by the Italian Baroque master Caravaggio, from c. 1593.",
+   "url": "https://en.wikipedia.org/wiki/Saint_Catherine_of_Alexandria_(Caravaggio)",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "As the model for the saint, Caravaggio controversially chose Fillide Melandroni, a well known Roman courtesan.",
+   "url": "https://en.wikipedia.org/wiki/Saint_Catherine_of_Alexandria_(Caravaggio)",
+   "note": "sentence T6"
+  },
+  {
+   "claim": "The wheel reportedly shattered the moment Catherine touched it.",
+   "url": "https://en.wikipedia.org/wiki/Saint_Catherine_of_Alexandria_(Caravaggio)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "Maximus then had her beheaded.",
+   "url": "https://en.wikipedia.org/wiki/Saint_Catherine_of_Alexandria_(Caravaggio)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "In 1969, the Church removed her from the calendar of saints, persuaded by the overwhelming opinion of historians that Catherine had probably never existed.",
+   "url": "https://en.wikipedia.org/wiki/Saint_Catherine_of_Alexandria_(Caravaggio)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "As the model for the saint, Caravaggio controversially chose Fillide Melandroni, a well known Roman courtesan.",
+   "url": "https://en.wikipedia.org/wiki/Saint_Catherine_of_Alexandria_(Caravaggio)",
+   "note": "sentence T8"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-28"
+}
