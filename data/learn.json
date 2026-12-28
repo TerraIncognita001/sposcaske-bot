@@ -1,8 +1,8 @@
 {
  "_about": "written by learn.py (v1.09) from data/stats.json. on = false: the bot ignores this file.",
- "updated": "2026-12-28T02:46Z",
+ "updated": "2026-12-28T21:22Z",
  "on": true,
- "videos_counted": 82,
+ "videos_counted": 83,
  "rule": "on at 8 videos public for 3 days; a value needs 3 videos",
  "mult": {
   "form": {
@@ -12,8 +12,8 @@
     "m": 1.17
    },
    "twist": {
-    "n": 36,
-    "mean": 10.3,
+    "n": 37,
+    "mean": 10.35,
     "m": 1.01
    },
    "hold": {
@@ -35,7 +35,7 @@
   "hook_frame": {
    "may_hide": {
     "n": 6,
-    "mean": 11.39,
+    "mean": 11.4,
     "m": 1.12
    },
    "detail_most_miss": {
@@ -44,9 +44,9 @@
     "m": 1.08
    },
    "this_x": {
-    "n": 9,
-    "mean": 10.78,
-    "m": 1.06
+    "n": 10,
+    "mean": 10.9,
+    "m": 1.07
    },
    "something_about": {
     "n": 10,
@@ -81,7 +81,7 @@
    "what_if": {
     "n": 10,
     "mean": 8.52,
-    "m": 0.84
+    "m": 0.83
    }
   },
   "closer": {
@@ -91,16 +91,16 @@
     "m": 1.04
    },
    "either_or": {
-    "n": 74,
-    "mean": 10.2,
+    "n": 75,
+    "mean": 10.22,
     "m": 1.0
    }
   },
   "kind": {
    "artwork": {
-    "n": 80,
-    "mean": 10.34,
-    "m": 1.02
+    "n": 81,
+    "mean": 10.36,
+    "m": 1.01
    },
    "story": {
     "n": 1,
@@ -109,14 +109,14 @@
    }
   },
   "theme": {
+   "pact": {
+    "n": 1,
+    "mean": 13.08,
+    "m": 1.0
+   },
    " holy or feared": {
     "n": 1,
     "mean": 12.1,
-    "m": 1.0
-   },
-   "pact": {
-    "n": 1,
-    "mean": 11.98,
     "m": 1.0
    },
    " false calm": {
@@ -140,8 +140,8 @@
     "m": 1.05
    },
    "false calm": {
-    "n": 32,
-    "mean": 10.64,
+    "n": 33,
+    "mean": 10.65,
     "m": 1.04
    },
    "holy or feared": {
@@ -152,7 +152,7 @@
    "innocence in danger": {
     "n": 12,
     "mean": 8.01,
-    "m": 0.79
+    "m": 0.78
    }
   },
   "century": {
@@ -163,7 +163,7 @@
    },
    "16th": {
     "n": 15,
-    "mean": 11.0,
+    "mean": 11.01,
     "m": 1.08
    },
    "13th": {
@@ -172,8 +172,8 @@
     "m": 1.0
    },
    "17th": {
-    "n": 13,
-    "mean": 10.49,
+    "n": 14,
+    "mean": 10.52,
     "m": 1.03
    },
    "19th": {
@@ -194,8 +194,8 @@
   },
   "length": {
    "under 60 s": {
-    "n": 62,
-    "mean": 10.22,
+    "n": 63,
+    "mean": 10.25,
     "m": 1.0
    },
    "60-75 s": {
@@ -216,8 +216,8 @@
     "m": 1.0
    },
    "claude": {
-    "n": 79,
-    "mean": 10.2,
+    "n": 80,
+    "mean": 10.22,
     "m": 1.0
    },
    "hand": {
@@ -235,11 +235,11 @@
    "why": {
     "n": 5,
     "mean": 10.75,
-    "m": 1.06
+    "m": 1.05
    },
    "other": {
-    "n": 50,
-    "mean": 10.15,
+    "n": 51,
+    "mean": 10.18,
     "m": 1.0
    },
    "who": {
@@ -250,13 +250,13 @@
   }
  },
  "judge_weights": {
-  "G": 1.16,
+  "G": 1.17,
   "D": 1.22,
-  "F": 0.89,
+  "F": 0.88,
   "T": 0.69,
   "Y": 1.01,
   "S": 0.98
  },
  "judge_fit": 0.01,
- "mean_score": 10.19
+ "mean_score": 10.21
 }
