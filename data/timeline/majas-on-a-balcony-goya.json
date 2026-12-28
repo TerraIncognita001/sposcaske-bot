@@ -1,0 +1,119 @@
+{
+ "total": 49.86331065759637,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.1,
+   "beat": "hook",
+   "say": "They are smiling at you,"
+  },
+  {
+   "t0": 3.32,
+   "t1": 5.34,
+   "beat": "hook",
+   "say": "and two men hide in the shadows."
+  },
+  {
+   "t0": 5.99,
+   "t1": 9.48,
+   "beat": "loop",
+   "say": "Everyone sees two pretty young women enjoying the evening."
+  },
+  {
+   "t0": 10.08,
+   "t1": 12.09,
+   "beat": "tour",
+   "say": "Lace veils fall over their hair."
+  },
+  {
+   "t0": 12.69,
+   "t1": 14.01,
+   "beat": "who",
+   "say": "Goya painted it"
+  },
+  {
+   "t0": 14.01,
+   "t1": 16.55,
+   "beat": "who",
+   "say": "while Spain was at war with Napoleon's armies."
+  },
+  {
+   "t0": 17.15,
+   "t1": 20.42,
+   "beat": "stakes",
+   "say": "He called such paintings a distraction from serious work."
+  },
+  {
+   "t0": 21.02,
+   "t1": 22.92,
+   "beat": "stakes",
+   "say": "So who are the men behind them?"
+  },
+  {
+   "t0": 23.92,
+   "t1": 25.73,
+   "beat": "rehook",
+   "say": "The answer starts with the women."
+  },
+  {
+   "t0": 26.33,
+   "t1": 28.48,
+   "beat": "fact",
+   "say": "According to critic Sebastian Smee,"
+  },
+  {
+   "t0": 28.7,
+   "t1": 30.57,
+   "beat": "fact",
+   "say": "both women are courtesans."
+  },
+  {
+   "t0": 31.17,
+   "t1": 32.89,
+   "beat": "fact",
+   "say": "He calls the men threatening,"
+  },
+  {
+   "t0": 33.11,
+   "t1": 35.22,
+   "beat": "fact",
+   "say": "lurking in capes and cocked hats."
+  },
+  {
+   "t0": 35.82,
+   "t1": 38.5,
+   "beat": "fact",
+   "say": "Their dark hats and cloaks hide their features."
+  },
+  {
+   "t0": 39.1,
+   "t1": 40.79,
+   "beat": "flip",
+   "say": "This isn't an evening out."
+  },
+  {
+   "t0": 41.39,
+   "t1": 43.25,
+   "beat": "flip",
+   "say": "It's two courtesans on show,"
+  },
+  {
+   "t0": 43.47,
+   "t1": 45.08,
+   "beat": "flip",
+   "say": "with men in the shadows."
+  },
+  {
+   "t0": 45.88,
+   "t1": 47.77,
+   "beat": "question",
+   "say": "So are they waiting to be seen,"
+  },
+  {
+   "t0": 47.99,
+   "t1": 49.51,
+   "beat": "question",
+   "say": "or already being watched?"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-28T21:22Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-28T21:24Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 83 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -47,7 +47,7 @@ Learning is **ON**: 83 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-27 02:00 | 203 | 0.452 | 63.7 | 9.68 | For over a century, you have watched her weave this spell. | — |
 | 2026-12-27 15:00 | 77 | — | — | 4.54 | This man walks away from that house, but he can't stop looking back. | — |
 | 2026-12-28 02:00 | 392 | — | — | 6.34 | The older prince in this painting may have been a girl. | — |
-| 2026-12-28 15:00 | 17 | — | — | 3.01 | This king wipes his tears on a curtain, and holds a spear. | — |
+| 2026-12-28 15:00 | 18 | — | — | 3.06 | This king wipes his tears on a curtain, and holds a spear. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
