@@ -1,0 +1,313 @@
+{
+ "id": "majas-on-a-balcony-goya",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "They are smiling at you, and two men hide in ___.",
+ "closer": "either_or",
+ "detail": "men",
+ "home": "faces",
+ "subject": {
+  "title": "Majas on a Balcony",
+  "creator": "Francisco Goya",
+  "year": null,
+  "wikidata": "Q109442292"
+ },
+ "lead": {
+  "commons": "Majas_en_un_balcón_por_Goya_(colección_particular).jpg",
+  "width_px": 3840,
+  "aspect": 0.6667,
+  "px": 2416,
+  "license": "Public domain",
+  "credit": "Majas en un balcón por Goya (colección particular) — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Francisco Goya",
+  "credit": "Portrait of Francisco Goya — Wikimedia Commons",
+  "license": "Public domain",
+  "commons": "Vicente López Portaña - el pintor Francisco de Goya.jpg"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "faces",
+   "box": [
+    0.24,
+    0.3,
+    0.62,
+    0.47
+   ],
+   "words": [
+    "smiling",
+    "veils",
+    "lace"
+   ]
+  },
+  {
+   "name": "women",
+   "box": [
+    0.05,
+    0.28,
+    0.92,
+    0.72
+   ],
+   "words": [
+    "women",
+    "courtesans",
+    "ladies",
+    "balcony"
+   ]
+  },
+  {
+   "name": "men",
+   "box": [
+    0.0,
+    0.1,
+    0.96,
+    0.5
+   ],
+   "words": [
+    "men",
+    "shadows",
+    "hats",
+    "cloaks",
+    "threatening",
+    "dark"
+   ]
+  },
+  {
+   "name": "man",
+   "box": [
+    0.4,
+    0.1,
+    0.96,
+    0.48
+   ],
+   "words": [
+    "capes"
+   ]
+  }
+ ],
+ "punch": "SHADOWS",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "They are smiling at you, and two men hide in the shadows.",
+   "kind": "HOOK",
+   "source": 7,
+   "show": [
+    {
+     "on": "smiling",
+     "to": "faces"
+    },
+    {
+     "on": "shadows",
+     "to": "men"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "Everyone sees two pretty young women enjoying the evening.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "women",
+     "to": "women"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "Lace veils fall over their hair.",
+   "kind": "LOOK",
+   "source": 7,
+   "show": [
+    {
+     "on": "veils",
+     "to": "faces"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "Goya painted it while Spain was at war with Napoleon's armies.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "H5",
+   "text": "He called such paintings a distraction from serious work.",
+   "kind": "FACT",
+   "source": 5
+  },
+  {
+   "slot": "H5",
+   "text": "So who are the men behind them?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "men",
+     "to": "men"
+    }
+   ]
+  },
+  {
+   "slot": "H6",
+   "text": "The answer starts with the women.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "women",
+     "to": "women"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "According to critic Sebastian Smee, both women are courtesans.",
+   "kind": "FACT",
+   "source": 8,
+   "show": [
+    {
+     "on": "courtesans",
+     "to": "women"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "He calls the men threatening, lurking in capes and cocked hats.",
+   "kind": "FACT",
+   "source": 9,
+   "show": [
+    {
+     "on": "threatening",
+     "to": "men"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "Their dark hats and cloaks hide their features.",
+   "kind": "FACT",
+   "source": 9,
+   "show": [
+    {
+     "on": "cloaks",
+     "to": "men"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "This isn't an evening out.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "H8",
+   "text": "It's two courtesans on show, with men in the shadows.",
+   "kind": "READING",
+   "source": 8,
+   "show": [
+    {
+     "on": "courtesans",
+     "to": "women"
+    },
+    {
+     "on": "shadows",
+     "to": "men"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So are they waiting to be seen, or already being watched?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "watched",
+     "to": "men"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Goya": "goy-uh",
+  "maja": "mah-ha",
+  "Smee": "smee"
+ },
+ "meta": {
+  "title": "They smile at you while two men hide behind",
+  "description": "Majas on a Balcony, painted by Francisco Goya during the war with Napoleon's armies. Critic Sebastian Smee reads both women as courtesans and the men in the shadows as threatening. #history #art",
+  "tags": [
+   "Francisco Goya",
+   "Majas on a Balcony",
+   "maja",
+   "Sebastian Smee",
+   "Metropolitan Museum of Art",
+   "art history",
+   "Romanticism"
+  ],
+  "question": "Waiting to be seen, or already being watched?"
+ },
+ "sources": [
+  {
+   "claim": "Description The painting depicts two well-dressed women – \"majas\", beautiful young Spanish women in elaborate clothing including lace mantillas – sitting behind the balustrade of a balcony, with two m",
+   "url": "https://en.wikipedia.org/wiki/Majas_on_a_Balcony",
+   "note": "sentence H1"
+  },
+  {
+   "claim": "Description The painting depicts two well-dressed women – \"majas\", beautiful young Spanish women in elaborate clothing including lace mantillas – sitting behind the balustrade of a balcony, with two m",
+   "url": "https://en.wikipedia.org/wiki/Majas_on_a_Balcony",
+   "note": "sentence H3"
+  },
+  {
+   "claim": "Majas on a Balcony (Spanish: Las majas en el balcón) is an oil painting by Francisco Goya, completed between 1808 and 1814, while Spain was engaged in the state of conflict after the invasion of Napol",
+   "url": "https://en.wikipedia.org/wiki/Majas_on_a_Balcony",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "Goya considered his \"maja\" works, such as this painting and his contemporaneous Maja and Celestina on the Balcony, a distraction from more serious works, such as his Disasters of War.",
+   "url": "https://en.wikipedia.org/wiki/Majas_on_a_Balcony",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "According to Sebastian Smee, both women are courtesans.",
+   "url": "https://en.wikipedia.org/wiki/Majas_on_a_Balcony",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "Smee sees the two men as \"threatening\" as they \"lurk in the shadows ... dressed in capes and cocked hats.\" There is a strong contrast between the light colours of the women and their richly decorated ",
+   "url": "https://en.wikipedia.org/wiki/Majas_on_a_Balcony",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "Smee sees the two men as \"threatening\" as they \"lurk in the shadows ... dressed in capes and cocked hats.\" There is a strong contrast between the light colours of the women and their richly decorated ",
+   "url": "https://en.wikipedia.org/wiki/Majas_on_a_Balcony",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "According to Sebastian Smee, both women are courtesans.",
+   "url": "https://en.wikipedia.org/wiki/Majas_on_a_Balcony",
+   "note": "sentence H8"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-28"
+}

@@ -1,0 +1,74 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "faces",
+   "box": [
+    0.24,
+    0.3,
+    0.62,
+    0.47
+   ],
+   "words": [
+    "smiling",
+    "veils",
+    "lace"
+   ]
+  },
+  {
+   "name": "women",
+   "box": [
+    0.05,
+    0.28,
+    0.92,
+    0.72
+   ],
+   "words": [
+    "women",
+    "courtesans",
+    "ladies",
+    "balcony"
+   ]
+  },
+  {
+   "name": "men",
+   "box": [
+    0.0,
+    0.1,
+    0.96,
+    0.5
+   ],
+   "words": [
+    "men",
+    "shadows",
+    "hats",
+    "cloaks",
+    "threatening",
+    "dark"
+   ]
+  },
+  {
+   "name": "man",
+   "box": [
+    0.4,
+    0.1,
+    0.96,
+    0.48
+   ],
+   "words": [
+    "capes"
+   ]
+  }
+ ]
+}
