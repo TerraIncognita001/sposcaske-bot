@@ -1,0 +1,125 @@
+{
+ "total": 50.31401360544219,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 4.62,
+   "beat": "hook",
+   "say": "This saint was long mistaken for a different apostle."
+  },
+  {
+   "t0": 5.27,
+   "t1": 8.42,
+   "beat": "loop",
+   "say": "Everyone sees a martyr being hoisted onto his cross."
+  },
+  {
+   "t0": 9.02,
+   "t1": 10.62,
+   "beat": "tour",
+   "say": "Two men haul the ropes,"
+  },
+  {
+   "t0": 10.84,
+   "t1": 12.56,
+   "beat": "tour",
+   "say": "and a third lifts his leg."
+  },
+  {
+   "t0": 13.16,
+   "t1": 16.74,
+   "beat": "who",
+   "say": "Jusepe de Ribera painted it in 1639."
+  },
+  {
+   "t0": 17.34,
+   "t1": 18.86,
+   "beat": "stakes",
+   "say": "So who is this man?"
+  },
+  {
+   "t0": 19.86,
+   "t1": 22.11,
+   "beat": "rehook",
+   "say": "The answer came from an art historian,"
+  },
+  {
+   "t0": 22.33,
+   "t1": 23.9,
+   "beat": "rehook",
+   "say": "Delphine Fitz Derby."
+  },
+  {
+   "t0": 24.5,
+   "t1": 25.78,
+   "beat": "fact",
+   "say": "For a long time,"
+  },
+  {
+   "t0": 26.0,
+   "t1": 27.92,
+   "beat": "fact",
+   "say": "people saw Bartholomew,"
+  },
+  {
+   "t0": 28.14,
+   "t1": 30.74,
+   "beat": "fact",
+   "say": "a saint Ribera painted several times."
+  },
+  {
+   "t0": 31.34,
+   "t1": 32.88,
+   "beat": "fact",
+   "say": "She proved the man on"
+  },
+  {
+   "t0": 32.88,
+   "t1": 34.34,
+   "beat": "fact",
+   "say": "the cross is the apostle Philip."
+  },
+  {
+   "t0": 34.94,
+   "t1": 36.07,
+   "beat": "fact",
+   "say": "And on the left,"
+  },
+  {
+   "t0": 36.29,
+   "t1": 38.77,
+   "beat": "fact",
+   "say": "a woman holding a child looks straight at you."
+  },
+  {
+   "t0": 39.37,
+   "t1": 41.1,
+   "beat": "flip",
+   "say": "He isn't Bartholomew."
+  },
+  {
+   "t0": 41.7,
+   "t1": 42.46,
+   "beat": "flip",
+   "say": "He's Philip,"
+  },
+  {
+   "t0": 42.68,
+   "t1": 45.27,
+   "beat": "flip",
+   "say": "patron saint of the king this was made for."
+  },
+  {
+   "t0": 46.07,
+   "t1": 47.85,
+   "beat": "question",
+   "say": "So are you watching a martyr,"
+  },
+  {
+   "t0": 48.07,
+   "t1": 49.96,
+   "beat": "question",
+   "say": "or standing in the crowd with her?"
+  }
+ ]
+}
