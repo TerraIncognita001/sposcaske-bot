@@ -1,0 +1,98 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "woman",
+   "box": [
+    0.27,
+    0.18,
+    0.56,
+    0.72
+   ],
+   "words": [
+    "woman",
+    "sledge",
+    "chains",
+    "noblewoman",
+    "madwoman",
+    "fanatic"
+   ]
+  },
+  {
+   "name": "hand",
+   "box": [
+    0.26,
+    0.17,
+    0.44,
+    0.44
+   ],
+   "words": [
+    "hand",
+    "fingers",
+    "cross"
+   ]
+  },
+  {
+   "name": "boy",
+   "box": [
+    0.11,
+    0.33,
+    0.29,
+    0.82
+   ],
+   "words": [
+    "boy"
+   ]
+  },
+  {
+   "name": "beggar",
+   "box": [
+    0.79,
+    0.45,
+    1.0,
+    0.9
+   ],
+   "words": [
+    "beggar",
+    "barefoot"
+   ]
+  },
+  {
+   "name": "mourners",
+   "box": [
+    0.6,
+    0.14,
+    0.88,
+    0.56
+   ],
+   "words": [
+    "cry",
+    "others"
+   ]
+  },
+  {
+   "name": "crowd",
+   "box": [
+    0.0,
+    0.1,
+    1.0,
+    0.76
+   ],
+   "words": [
+    "crowd",
+    "laugh"
+   ]
+  }
+ ]
+}

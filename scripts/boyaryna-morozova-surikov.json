@@ -1,0 +1,355 @@
+{
+ "id": "boyaryna-morozova-surikov",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "This woman in chains once owned ___.",
+ "closer": "either_or",
+ "detail": "hand",
+ "home": "woman",
+ "subject": {
+  "title": "Boyaryna Morozova",
+  "creator": "Vasily Surikov",
+  "year": 1887,
+  "wikidata": "Q4095553"
+ },
+ "lead": {
+  "commons": "Vasily_Surikov_-_Боярыня_Морозова_-_Google_Art_Project.jpg",
+  "width_px": 3840,
+  "aspect": 1.9441,
+  "px": 4000,
+  "license": "Public domain",
+  "credit": "Vasily Surikov - Боярыня Морозова - Google Art Project — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Vasily Surikov",
+  "credit": "Portrait of Vasily Surikov — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "woman",
+   "box": [
+    0.27,
+    0.18,
+    0.56,
+    0.72
+   ],
+   "words": [
+    "woman",
+    "sledge",
+    "chains",
+    "noblewoman",
+    "madwoman",
+    "fanatic"
+   ]
+  },
+  {
+   "name": "hand",
+   "box": [
+    0.26,
+    0.17,
+    0.44,
+    0.44
+   ],
+   "words": [
+    "hand",
+    "fingers",
+    "cross"
+   ]
+  },
+  {
+   "name": "boy",
+   "box": [
+    0.11,
+    0.33,
+    0.29,
+    0.82
+   ],
+   "words": [
+    "boy"
+   ]
+  },
+  {
+   "name": "beggar",
+   "box": [
+    0.79,
+    0.45,
+    1.0,
+    0.9
+   ],
+   "words": [
+    "beggar",
+    "barefoot"
+   ]
+  },
+  {
+   "name": "mourners",
+   "box": [
+    0.6,
+    0.14,
+    0.88,
+    0.56
+   ],
+   "words": [
+    "cry",
+    "others"
+   ]
+  },
+  {
+   "name": "crowd",
+   "box": [
+    0.0,
+    0.1,
+    1.0,
+    0.76
+   ],
+   "words": [
+    "crowd",
+    "laugh"
+   ]
+  }
+ ],
+ "punch": "PEASANTS",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "This woman in chains once owned eight thousand peasants.",
+   "kind": "HOOK",
+   "source": 35,
+   "show": [
+    {
+     "on": "chains",
+     "to": "woman"
+    },
+    {
+     "on": "peasants",
+     "to": "crowd"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is Boyaryna Morozova, painted by Surikov and first shown in 1887.",
+   "kind": "FACT",
+   "source": 3
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see a crowd mocking a madwoman on a sledge.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "madwoman",
+     "to": "woman"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "A boy runs alongside, and a beggar sits barefoot in the snow.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "boy",
+     "to": "boy"
+    },
+    {
+     "on": "beggar",
+     "to": "beggar"
+    }
+   ]
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "Some laugh at her, while others cry.",
+   "kind": "LOOK",
+   "source": 24,
+   "show": [
+    {
+     "on": "cry",
+     "to": "mourners"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at her raised hand.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "hand",
+     "to": "hand"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "She folds her fingers in the old two-fingered sign of the cross.",
+   "kind": "FACT",
+   "source": 9,
+   "show": [
+    {
+     "on": "fingers",
+     "to": "hand"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to the Tale of Boyarina Morozova, she was taken to a monastery with a chain around her neck.",
+   "kind": "FACT",
+   "source": 9,
+   "show": [
+    {
+     "on": "chain",
+     "to": "woman"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "Korolenko wrote that she was fearless in the face of torture.",
+   "kind": "FACT",
+   "source": 38
+  },
+  {
+   "slot": "T7",
+   "text": "Garshin asked why the owner of eight thousand peasants chose to die in a rotten dugout.",
+   "kind": "FACT",
+   "source": 35,
+   "show": [
+    {
+     "on": "owner",
+     "to": "woman"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "She isn't a madwoman.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "madwoman",
+     "to": "woman"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "She's a noblewoman choosing death over her faith.",
+   "kind": "READING",
+   "source": 35,
+   "show": [
+    {
+     "on": "noblewoman",
+     "to": "woman"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So is she a fanatic, or the bravest person in this crowd?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "fanatic",
+     "to": "woman"
+    },
+    {
+     "on": "crowd",
+     "to": "crowd"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Boyaryna": "boy-ar-ee-na",
+  "Boyarina": "boy-ar-ee-na",
+  "Morozova": "mo-ro-zo-va",
+  "Surikov": "soo-ree-kov",
+  "Korolenko": "ko-ro-len-ko",
+  "Garshin": "gar-shin"
+ },
+ "meta": {
+  "title": "Why a noblewoman in chains raises two fingers",
+  "description": "Boyaryna Morozova, painted by Surikov and first shown in 1887, Tretyakov Gallery, Moscow. An owner of eight thousand peasants, taken away in chains for the old faith, raises the two-fingered sign of the cross. #history #art",
+  "tags": [
+   "Vasily Surikov",
+   "Boyaryna Morozova",
+   "Tretyakov Gallery",
+   "Old Believers",
+   "Russian history",
+   "art history",
+   "Realism"
+  ],
+  "question": "A fanatic, or the bravest person in this crowd?"
+ },
+ "sources": [
+  {
+   "claim": "This picture, and our art that takes on the task of depicting ancient Russian history, have not yet gone beyond it.In an essay on the painting, Vsevolod Garshin speculated as to why a \"noblewoman, the",
+   "url": "https://en.wikipedia.org/wiki/Boyaryna_Morozova_(painting)",
+   "note": "sentence T1"
+  },
+  {
+   "claim": "After its debut at the 15th Travelling Exhibition in 1887, it was purchased for 25 thousand rubles for the Tretyakov Gallery, where it remains one of the main exhibits.",
+   "url": "https://en.wikipedia.org/wiki/Boyaryna_Morozova_(painting)",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "Some people find the woman's fanaticism hateful, mocking, or ironic, but the majority view her with sympathy.",
+   "url": "https://en.wikipedia.org/wiki/Boyaryna_Morozova_(painting)",
+   "note": "sentence T4"
+  },
+  {
+   "claim": "When the travois approached the monastery, the noblewoman, with a chain around her neck, folded her hand in a two-fingered sign of the cross and \"exalted herself with a cross, often shielded herself w",
+   "url": "https://en.wikipedia.org/wiki/Boyaryna_Morozova_(painting)",
+   "note": "sentence T6"
+  },
+  {
+   "claim": "When the travois approached the monastery, the noblewoman, with a chain around her neck, folded her hand in a two-fingered sign of the cross and \"exalted herself with a cross, often shielded herself w",
+   "url": "https://en.wikipedia.org/wiki/Boyaryna_Morozova_(painting)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "For example, Vladimir Korolenko, who himself had been exiled for his Narodnik beliefs, argued with those who saw Boyaryna Morozova as a hymn to medieval fanaticism: She is so fearless in the face of t",
+   "url": "https://en.wikipedia.org/wiki/Boyaryna_Morozova_(painting)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "This picture, and our art that takes on the task of depicting ancient Russian history, have not yet gone beyond it.In an essay on the painting, Vsevolod Garshin speculated as to why a \"noblewoman, the",
+   "url": "https://en.wikipedia.org/wiki/Boyaryna_Morozova_(painting)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "This picture, and our art that takes on the task of depicting ancient Russian history, have not yet gone beyond it.In an essay on the painting, Vsevolod Garshin speculated as to why a \"noblewoman, the",
+   "url": "https://en.wikipedia.org/wiki/Boyaryna_Morozova_(painting)",
+   "note": "sentence T8"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-29"
+}
