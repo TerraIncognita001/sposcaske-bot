@@ -1,0 +1,98 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "saint",
+   "box": [
+    0.3,
+    0.25,
+    0.76,
+    0.75
+   ],
+   "words": [
+    "saint",
+    "Philip",
+    "martyr",
+    "man",
+    "Bartholomew"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.35,
+    0.38,
+    0.51,
+    0.54
+   ],
+   "words": [
+    "face"
+   ]
+  },
+  {
+   "name": "haulers",
+   "box": [
+    0.0,
+    0.1,
+    0.4,
+    0.56
+   ],
+   "words": [
+    "ropes",
+    "men",
+    "haul"
+   ]
+  },
+  {
+   "name": "legman",
+   "box": [
+    0.57,
+    0.44,
+    0.99,
+    0.86
+   ],
+   "words": [
+    "third",
+    "leg"
+   ]
+  },
+  {
+   "name": "mother",
+   "box": [
+    0.0,
+    0.53,
+    0.24,
+    0.82
+   ],
+   "words": [
+    "woman",
+    "child"
+   ]
+  },
+  {
+   "name": "group",
+   "box": [
+    0.0,
+    0.05,
+    1.0,
+    0.95
+   ],
+   "words": [
+    "apostle",
+    "cross",
+    "crowd"
+   ]
+  }
+ ]
+}

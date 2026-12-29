@@ -1,0 +1,334 @@
+{
+ "id": "the-martyrdom-of-saint-philip-ribera",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "This saint was long mistaken for a different ___.",
+ "closer": "either_or",
+ "detail": "mother",
+ "home": "face",
+ "subject": {
+  "title": "The Martyrdom of Saint Philip",
+  "creator": "Jusepe de Ribera",
+  "year": 1639,
+  "wikidata": "Q728027"
+ },
+ "lead": {
+  "commons": "José_de_Ribera_054.jpg",
+  "width_px": 3840,
+  "aspect": 0.9963,
+  "px": 2362,
+  "license": "Public domain",
+  "credit": "José de Ribera 054 — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Jusepe de Ribera",
+  "credit": "Portrait of Jusepe de Ribera — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "saint",
+   "box": [
+    0.3,
+    0.25,
+    0.76,
+    0.75
+   ],
+   "words": [
+    "saint",
+    "philip",
+    "martyr",
+    "man",
+    "bartholomew"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.35,
+    0.38,
+    0.51,
+    0.54
+   ],
+   "words": [
+    "face"
+   ]
+  },
+  {
+   "name": "haulers",
+   "box": [
+    0.0,
+    0.1,
+    0.4,
+    0.56
+   ],
+   "words": [
+    "ropes",
+    "men",
+    "haul"
+   ]
+  },
+  {
+   "name": "legman",
+   "box": [
+    0.57,
+    0.44,
+    0.99,
+    0.86
+   ],
+   "words": [
+    "third",
+    "leg"
+   ]
+  },
+  {
+   "name": "mother",
+   "box": [
+    0.0,
+    0.53,
+    0.24,
+    0.82
+   ],
+   "words": [
+    "woman",
+    "child"
+   ]
+  },
+  {
+   "name": "group",
+   "box": [
+    0.0,
+    0.05,
+    1.0,
+    0.95
+   ],
+   "words": [
+    "apostle",
+    "cross",
+    "crowd"
+   ]
+  }
+ ],
+ "punch": "APOSTLE",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "This saint was long mistaken for a different apostle.",
+   "kind": "HOOK",
+   "source": 4,
+   "show": [
+    {
+     "on": "saint",
+     "to": "face"
+    },
+    {
+     "on": "apostle",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "Everyone sees a martyr being hoisted onto his cross.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "martyr",
+     "to": "saint"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "Two men haul the ropes, and a third lifts his leg.",
+   "kind": "LOOK",
+   "source": 10,
+   "show": [
+    {
+     "on": "ropes",
+     "to": "haulers"
+    },
+    {
+     "on": "leg",
+     "to": "legman"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "Jusepe de Ribera painted it in 1639.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "H5",
+   "text": "So who is this man?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "man",
+     "to": "saint"
+    }
+   ]
+  },
+  {
+   "slot": "H6",
+   "text": "The answer came from an art historian, Delphine Fitz Derby.",
+   "kind": "READING",
+   "source": 5
+  },
+  {
+   "slot": "H7",
+   "text": "For a long time, people saw Bartholomew, a saint Ribera painted several times.",
+   "kind": "FACT",
+   "source": 4,
+   "show": [
+    {
+     "on": "Bartholomew",
+     "to": "saint"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "She proved the man on the cross is the apostle Philip.",
+   "kind": "FACT",
+   "source": 5,
+   "show": [
+    {
+     "on": "Philip",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "And on the left, a woman holding a child looks straight at you.",
+   "kind": "FACT",
+   "source": 14,
+   "show": [
+    {
+     "on": "woman",
+     "to": "mother"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "He isn't Bartholomew.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "Bartholomew",
+     "to": "saint"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "He's Philip, patron saint of the king this was made for.",
+   "kind": "READING",
+   "source": 18,
+   "show": [
+    {
+     "on": "Philip",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So are you watching a martyr, or standing in the crowd with her?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "martyr",
+     "to": "saint"
+    },
+    {
+     "on": "crowd",
+     "to": "group"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Jusepe": "hoo-seh-peh",
+  "Ribera": "ree-beh-ra",
+  "Bartholomew": "bar-thol-o-mew"
+ },
+ "meta": {
+  "title": "This saint was long taken for another apostle",
+  "description": "The Martyrdom of Saint Philip, painted by Jusepe de Ribera in 1639, Museo del Prado, Madrid. For a long time it was read as Bartholomew, until the art historian Delphine Fitz Derby showed it is Philip. #history #art",
+  "tags": [
+   "Jusepe de Ribera",
+   "The Martyrdom of Saint Philip",
+   "Museo del Prado",
+   "Philip the Apostle",
+   "Baroque",
+   "art history",
+   "Spanish painting"
+  ],
+  "question": "Watching a martyr, or standing in the crowd with her?"
+ },
+ "sources": [
+  {
+   "claim": "Description For a long time it was thought that this painting represented the martyrdom of the apostle Bartholomew; an event that Ribera had painted several times.",
+   "url": "https://en.wikipedia.org/wiki/The_Martyrdom_of_Saint_Philip",
+   "note": "sentence H1"
+  },
+  {
+   "claim": "Two executioners try to raise the apostle, while a third supports one of his legs.",
+   "url": "https://en.wikipedia.org/wiki/The_Martyrdom_of_Saint_Philip",
+   "note": "sentence H3"
+  },
+  {
+   "claim": "The Martyrdom of Saint Philip  (Spanish: Martirio de San Felipe) is a painting by Jusepe de Ribera from 1639.",
+   "url": "https://en.wikipedia.org/wiki/The_Martyrdom_of_Saint_Philip",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "Only in 1953 was it established that the subject is Philip the Apostle by the art historian Delphine Fitz Derby.",
+   "url": "https://en.wikipedia.org/wiki/The_Martyrdom_of_Saint_Philip",
+   "note": "sentence H6"
+  },
+  {
+   "claim": "Description For a long time it was thought that this painting represented the martyrdom of the apostle Bartholomew; an event that Ribera had painted several times.",
+   "url": "https://en.wikipedia.org/wiki/The_Martyrdom_of_Saint_Philip",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "Only in 1953 was it established that the subject is Philip the Apostle by the art historian Delphine Fitz Derby.",
+   "url": "https://en.wikipedia.org/wiki/The_Martyrdom_of_Saint_Philip",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "On the left, on the other hand, the people who appear are oblivious to what happens; there is a woman holding a little child in her arms and looking toward the viewer, putting a tender and delicate co",
+   "url": "https://en.wikipedia.org/wiki/The_Martyrdom_of_Saint_Philip",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "History The Martyrdom of Saint Philip  was likely commissioned by the II Duke of Medina de las Torres as a gift to King Philip IV of Spain; Philip the Apostle was his patron saint.",
+   "url": "https://en.wikipedia.org/wiki/The_Martyrdom_of_Saint_Philip",
+   "note": "sentence H8"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-29"
+}
