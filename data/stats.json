@@ -5132,14 +5132,14 @@
    "views": 255,
    "likes": 15,
    "comments": 2,
-   "score": 11.5,
-   "a_views": 255,
-   "a_engagedViews": 113,
-   "a_averageViewPercentage": 59.599999999999994,
-   "a_averageViewDuration": 35,
+   "score": 10.16,
+   "a_views": 106,
+   "a_engagedViews": 52,
+   "a_averageViewPercentage": 45.73,
+   "a_averageViewDuration": 27,
    "a_shares": 0,
-   "a_subscribersGained": 4,
-   "stay": 0.443,
+   "a_subscribersGained": 0,
+   "stay": 0.491,
    "curve": [
     [
      0.01,
@@ -13441,7 +13441,7 @@
     }
    },
    "hook": "What if this famous vampire is really just a kiss?",
-   "views": 282,
+   "views": 283,
    "likes": 6,
    "comments": 3,
    "score": 10.13,
@@ -15751,7 +15751,7 @@
     }
    },
    "hook": "This painting may hide a tired old man under all that glory.",
-   "views": 564,
+   "views": 566,
    "likes": 23,
    "comments": 2,
    "score": 11.31,
@@ -31108,7 +31108,7 @@
     }
    },
    "hook": "The detail most people miss here is a pair of hands that are bound.",
-   "views": 305,
+   "views": 306,
    "likes": 8,
    "comments": 1,
    "score": 10.15,
@@ -34803,7 +34803,7 @@
     }
    },
    "hook": "Just look at his feet, this bullfighter has nowhere to run.",
-   "views": 79,
+   "views": 81,
    "likes": 1,
    "comments": 1,
    "score": 7.89,
@@ -36189,7 +36189,7 @@
     }
    },
    "hook": "The stone this doctor pulls from a man's head is a flower.",
-   "views": 1249,
+   "views": 1250,
    "likes": 28,
    "comments": 1,
    "score": 12.33,
@@ -37112,7 +37112,7 @@
     }
    },
    "hook": "After eight days on the altar, this painting was rejected.",
-   "views": 80,
+   "views": 79,
    "likes": 4,
    "comments": 1,
    "score": 9.27,
@@ -38076,10 +38076,10 @@
     }
    },
    "hook": "This man walks away from that house, but he can't stop looking back.",
-   "views": 87,
-   "likes": 3,
+   "views": 97,
+   "likes": 4,
    "comments": 1,
-   "score": 4.66
+   "score": 4.8
   },
   "LDAY__wesrE": {
    "story": "the-princes-in-the-tower-delaroche",
@@ -38109,10 +38109,10 @@
     }
    },
    "hook": "The older prince in this painting may have been a girl.",
-   "views": 475,
+   "views": 561,
    "likes": 17,
    "comments": 1,
-   "score": 6.58
+   "score": 6.68
   },
   "N3kYokps57c": {
    "story": "saul-and-david-rembrandt",
@@ -38141,10 +38141,10 @@
     }
    },
    "hook": "This king wipes his tears on a curtain, and holds a spear.",
-   "views": 28,
+   "views": 47,
    "likes": 1,
    "comments": 1,
-   "score": 3.48
+   "score": 3.99
   },
   "aJNdQRURYrc": {
    "story": "saint-francis-in-ecstasy-caravaggio",
@@ -38174,12 +38174,45 @@
     }
    },
    "hook": "This angel is just a boy in a sheet with stage-prop wings.",
-   "views": 17,
+   "views": 32,
+   "likes": 1,
+   "comments": 1,
+   "score": 3.61
+  },
+  "2vvgb6pj2jM": {
+   "story": "saint-catherine-of-alexandria-caravaggio",
+   "slot": "E2026-12-29#1",
+   "title": "She holds a sword, but may never have existed",
+   "publish_at": "2026-12-29T15:00:00Z",
+   "seconds": 56.1,
+   "f": {
+    "kind": "artwork",
+    "form": "twist",
+    "hook_frame": "this_x",
+    "punch": "EXISTED",
+    "closer": "either_or",
+    "title_pattern": "other",
+    "theme": "false calm",
+    "century": "16th",
+    "length": "under 60 s",
+    "writer": "claude",
+    "judge": 9,
+    "judge_scores": {
+     "G": 2,
+     "D": 2,
+     "F": 2,
+     "T": 1,
+     "Y": 1,
+     "S": 1
+    }
+   },
+   "hook": "This saint holds a sword, but she may never have existed.",
+   "views": 16,
    "likes": 0,
    "comments": 1,
-   "score": 2.97
+   "score": 2.92
   }
  },
- "read_at": "2026-12-29T04:37:13Z",
+ "read_at": "2026-12-29T19:53:46Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }
