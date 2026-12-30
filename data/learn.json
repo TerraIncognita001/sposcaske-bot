@@ -1,6 +1,6 @@
 {
  "_about": "written by learn.py (v1.09) from data/stats.json. on = false: the bot ignores this file.",
- "updated": "2026-12-30T19:26Z",
+ "updated": "2026-12-30T21:21Z",
  "on": true,
  "videos_counted": 87,
  "rule": "on at 8 videos public for 3 days; a value needs 3 videos",
@@ -13,12 +13,12 @@
    },
    "twist": {
     "n": 39,
-    "mean": 10.21,
+    "mean": 10.22,
     "m": 1.01
    },
    "hold": {
     "n": 34,
-    "mean": 10.11,
+    "mean": 10.1,
     "m": 1.0
    },
    "riddle": {
@@ -45,7 +45,7 @@
    },
    "something_about": {
     "n": 10,
-    "mean": 10.65,
+    "mean": 10.67,
     "m": 1.05
    },
    "why": {
@@ -55,12 +55,12 @@
    },
    "this_x": {
     "n": 12,
-    "mean": 10.37,
-    "m": 1.02
+    "mean": 10.38,
+    "m": 1.03
    },
    "he_she": {
     "n": 8,
-    "mean": 10.26,
+    "mean": 10.27,
     "m": 1.01
    },
    "other": {
@@ -141,17 +141,17 @@
    },
    "false calm": {
     "n": 36,
-    "mean": 10.44,
+    "mean": 10.45,
     "m": 1.03
    },
    "holy or feared": {
     "n": 7,
-    "mean": 9.35,
+    "mean": 9.34,
     "m": 0.92
    },
    "innocence in danger": {
     "n": 12,
-    "mean": 8.03,
+    "mean": 8.04,
     "m": 0.79
    }
   },
@@ -163,7 +163,7 @@
    },
    "16th": {
     "n": 16,
-    "mean": 10.76,
+    "mean": 10.77,
     "m": 1.06
    },
    "13th": {
@@ -173,7 +173,7 @@
    },
    "17th": {
     "n": 14,
-    "mean": 10.44,
+    "mean": 10.45,
     "m": 1.03
    },
    "19th": {
@@ -188,14 +188,14 @@
    },
    "18th": {
     "n": 8,
-    "mean": 7.22,
+    "mean": 7.23,
     "m": 0.71
    }
   },
   "length": {
    "60-75 s": {
     "n": 15,
-    "mean": 10.15,
+    "mean": 10.14,
     "m": 1.0
    },
    "under 60 s": {
@@ -212,12 +212,12 @@
   "writer": {
    "gemini": {
     "n": 3,
-    "mean": 10.89,
-    "m": 1.08
+    "mean": 10.88,
+    "m": 1.07
    },
    "claude": {
     "n": 83,
-    "mean": 10.14,
+    "mean": 10.15,
     "m": 1.0
    },
    "hand": {
@@ -244,7 +244,7 @@
    },
    "other": {
     "n": 55,
-    "mean": 10.05,
+    "mean": 10.06,
     "m": 0.99
    }
   }
@@ -257,6 +257,6 @@
   "Y": 1.0,
   "S": 1.0
  },
- "judge_fit": 0.04,
- "mean_score": 10.12
+ "judge_fit": 0.03,
+ "mean_score": 10.13
 }
