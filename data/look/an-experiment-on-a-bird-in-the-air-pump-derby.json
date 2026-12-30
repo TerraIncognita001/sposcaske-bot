@@ -1,0 +1,85 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "man",
+   "box": [
+    0.29,
+    0.16,
+    0.56,
+    0.58
+   ],
+   "words": [
+    "man",
+    "showman",
+    "middle"
+   ]
+  },
+  {
+   "name": "bird",
+   "box": [
+    0.41,
+    0.12,
+    0.59,
+    0.36
+   ],
+   "words": [
+    "bird",
+    "globe",
+    "glass"
+   ]
+  },
+  {
+   "name": "girls",
+   "box": [
+    0.51,
+    0.4,
+    0.76,
+    0.76
+   ],
+   "words": [
+    "girls",
+    "grief"
+   ]
+  },
+  {
+   "name": "watchman",
+   "box": [
+    0.19,
+    0.41,
+    0.43,
+    0.79
+   ],
+   "words": [
+    "watch"
+   ]
+  },
+  {
+   "name": "group",
+   "box": [
+    0.05,
+    0.12,
+    0.95,
+    0.82
+   ],
+   "words": [
+    "lesson",
+    "act",
+    "show",
+    "curiosity",
+    "audience"
+   ]
+  }
+ ]
+}

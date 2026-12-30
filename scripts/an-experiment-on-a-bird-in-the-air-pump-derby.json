@@ -1,0 +1,342 @@
+{
+ "id": "an-experiment-on-a-bird-in-the-air-pump-derby",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "This man is a ___, and the dying bird is his ___.",
+ "closer": "either_or",
+ "detail": "girls",
+ "home": "man",
+ "subject": {
+  "title": "An Experiment on a Bird in the Air Pump",
+  "creator": "Joseph Wright of Derby",
+  "year": 1768,
+  "wikidata": "Q1167796"
+ },
+ "lead": {
+  "commons": "An_Experiment_on_a_Bird_in_an_Air_Pump_by_Joseph_Wright_of_Derby,_1768.jpg",
+  "width_px": 3840,
+  "aspect": 1.3344,
+  "px": 5639,
+  "license": "Public domain",
+  "credit": "An Experiment on a Bird in an Air Pump by Joseph Wright of Derby, 1768 — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Joseph Wright of Derby",
+  "credit": "Portrait of Joseph Wright of Derby — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "man",
+   "box": [
+    0.29,
+    0.16,
+    0.56,
+    0.58
+   ],
+   "words": [
+    "man",
+    "showman",
+    "middle"
+   ]
+  },
+  {
+   "name": "bird",
+   "box": [
+    0.41,
+    0.12,
+    0.59,
+    0.36
+   ],
+   "words": [
+    "bird",
+    "globe",
+    "glass"
+   ]
+  },
+  {
+   "name": "girls",
+   "box": [
+    0.51,
+    0.4,
+    0.76,
+    0.76
+   ],
+   "words": [
+    "girls",
+    "grief"
+   ]
+  },
+  {
+   "name": "watchman",
+   "box": [
+    0.19,
+    0.41,
+    0.43,
+    0.79
+   ],
+   "words": [
+    "watch"
+   ]
+  },
+  {
+   "name": "group",
+   "box": [
+    0.05,
+    0.12,
+    0.95,
+    0.82
+   ],
+   "words": [
+    "lesson",
+    "act",
+    "show",
+    "curiosity",
+    "audience"
+   ]
+  }
+ ],
+ "punch": "ACT",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "This man is a showman, and the dying bird is his act.",
+   "kind": "HOOK",
+   "source": 21,
+   "show": [
+    {
+     "on": "showman",
+     "to": "man"
+    },
+    {
+     "on": "bird",
+     "to": "bird"
+    },
+    {
+     "on": "act",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is An Experiment on a Bird in the Air Pump, painted by Joseph Wright of Derby in 1768.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see a science lesson by candlelight.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "lesson",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "A white bird flutters inside a glass globe.",
+   "kind": "LOOK",
+   "source": 6,
+   "show": [
+    {
+     "on": "globe",
+     "to": "bird"
+    }
+   ]
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "In front, a guest keeps time with a watch.",
+   "kind": "LOOK",
+   "source": 29,
+   "show": [
+    {
+     "on": "watch",
+     "to": "watchman"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at the girls.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "girls",
+     "to": "girls"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "Some show grief, but for most of the audience, curiosity beats concern for the bird.",
+   "kind": "FACT",
+   "source": 7,
+   "show": [
+    {
+     "on": "grief",
+     "to": "girls"
+    },
+    {
+     "on": "audience",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to the astronomer James Ferguson, a live animal was too shocking for anyone with humanity.",
+   "kind": "FACT",
+   "source": 24
+  },
+  {
+   "slot": "T7",
+   "text": "Travelling lecturers, more showmen than scientists, made this experiment the centre of their show.",
+   "kind": "FACT",
+   "source": 21,
+   "show": [
+    {
+     "on": "show",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "And the man in the middle looks out at you, as if you must decide.",
+   "kind": "FACT",
+   "source": 8,
+   "show": [
+    {
+     "on": "middle",
+     "to": "man"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "He isn't teaching a lesson.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "lesson",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "He's putting on a show, and the bird is the price.",
+   "kind": "READING",
+   "source": 21,
+   "show": [
+    {
+     "on": "bird",
+     "to": "bird"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So would you stop him, or stay to watch?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "watch",
+     "to": "watchman"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Derby": "dar-bee"
+ },
+ "meta": {
+  "title": "Why he lets the bird suffocate for the guests",
+  "description": "An Experiment on a Bird in the Air Pump, painted by Joseph Wright of Derby in 1768, National Gallery, London. Travelling lecturers made this experiment the centre of their show; James Ferguson called a live animal too shocking. #history #art",
+  "tags": [
+   "Joseph Wright of Derby",
+   "An Experiment on a Bird in the Air Pump",
+   "National Gallery",
+   "Enlightenment",
+   "air pump",
+   "art history",
+   "candlelight"
+  ],
+  "question": "Stop him, or stay to watch?"
+ },
+ "sources": [
+  {
+   "claim": "By the time Wright painted his picture in 1768, air pumps were a relatively commonplace scientific instrument, and itinerant \"lecturers in natural philosophy\"—usually more showmen than scientists—ofte",
+   "url": "https://en.wikipedia.org/wiki/An_Experiment_on_a_Bird_in_the_Air_Pump",
+   "note": "sentence T1"
+  },
+  {
+   "claim": "An Experiment on a Bird in the Air Pump is a 1768 oil-on-canvas painting by Joseph Wright of Derby, one of a number of candlelit scenes that Wright painted during the 1760s.",
+   "url": "https://en.wikipedia.org/wiki/An_Experiment_on_a_Bird_in_the_Air_Pump",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "The painting depicts a natural philosopher, a forerunner of the modern scientist, recreating one of Robert Boyle's air pump experiments, in which a bird is deprived of air before a group of onlookers.",
+   "url": "https://en.wikipedia.org/wiki/An_Experiment_on_a_Bird_in_the_Air_Pump",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "In the 1980s, Eric Evans (of the National Gallery) suggested that Darwin is the figure in the left foreground who holds a watch.",
+   "url": "https://en.wikipedia.org/wiki/An_Experiment_on_a_Bird_in_the_Air_Pump",
+   "note": "sentence T4"
+  },
+  {
+   "claim": "The group members exhibit a variety of reactions, such as grief, disbelief, and dismay, but for most of the audience, scientific curiosity overcomes concern for the bird.",
+   "url": "https://en.wikipedia.org/wiki/An_Experiment_on_a_Bird_in_the_Air_Pump",
+   "note": "sentence T6"
+  },
+  {
+   "claim": "Ferguson noted that a \"lungs-glass\" with a small air-filled bladder inside was often used in place of the animal, as using a living creature was \"too shocking to every spectator who has the least degr",
+   "url": "https://en.wikipedia.org/wiki/An_Experiment_on_a_Bird_in_the_Air_Pump",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "By the time Wright painted his picture in 1768, air pumps were a relatively commonplace scientific instrument, and itinerant \"lecturers in natural philosophy\"—usually more showmen than scientists—ofte",
+   "url": "https://en.wikipedia.org/wiki/An_Experiment_on_a_Bird_in_the_Air_Pump",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "The central figure looks out of the picture as if inviting the viewer's participation in the outcome.",
+   "url": "https://en.wikipedia.org/wiki/An_Experiment_on_a_Bird_in_the_Air_Pump",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "By the time Wright painted his picture in 1768, air pumps were a relatively commonplace scientific instrument, and itinerant \"lecturers in natural philosophy\"—usually more showmen than scientists—ofte",
+   "url": "https://en.wikipedia.org/wiki/An_Experiment_on_a_Bird_in_the_Air_Pump",
+   "note": "sentence T8"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-30"
+}
