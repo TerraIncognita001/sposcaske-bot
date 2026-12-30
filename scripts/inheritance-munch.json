@@ -1,0 +1,318 @@
+{
+ "id": "inheritance-munch",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "This child was born carrying its parents' ___.",
+ "closer": "either_or",
+ "detail": "baby",
+ "home": "babyface",
+ "subject": {
+  "title": "Inheritance",
+  "creator": "Edvard Munch",
+  "year": null,
+  "wikidata": "Q18890243"
+ },
+ "lead": {
+  "commons": "Edvard_Munch_-_Inheritance_-_Google_Art_Project.jpg",
+  "width_px": 3840,
+  "aspect": 0.8497,
+  "px": 3202,
+  "license": "Public domain",
+  "credit": "Edvard Munch - Inheritance - Google Art Project — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Edvard Munch",
+  "credit": "Portrait of Edvard Munch — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "baby",
+   "box": [
+    0.2,
+    0.41,
+    0.76,
+    0.61
+   ],
+   "words": [
+    "baby",
+    "child",
+    "spots",
+    "disease",
+    "infected"
+   ]
+  },
+  {
+   "name": "babyface",
+   "box": [
+    0.55,
+    0.4,
+    0.78,
+    0.56
+   ],
+   "words": [
+    "eyes",
+    "pale"
+   ]
+  },
+  {
+   "name": "mother",
+   "box": [
+    0.28,
+    0.05,
+    0.6,
+    0.33
+   ],
+   "words": [
+    "mother",
+    "crying",
+    "woman",
+    "grief"
+   ]
+  },
+  {
+   "name": "group",
+   "box": [
+    0.12,
+    0.03,
+    0.88,
+    0.8
+   ],
+   "words": [
+    "madonna",
+    "punished",
+    "warning"
+   ]
+  }
+ ],
+ "punch": "DISEASE",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "This child was born carrying its parents' disease.",
+   "kind": "HOOK",
+   "source": 2,
+   "show": [
+    {
+     "on": "child",
+     "to": "babyface"
+    },
+    {
+     "on": "disease",
+     "to": "baby"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "Everyone sees a grieving mother with her baby.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "mother",
+     "to": "mother"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "The baby is pale and spotted, its eyes wide open.",
+   "kind": "LOOK",
+   "source": 15,
+   "show": [
+    {
+     "on": "spotted",
+     "to": "baby"
+    },
+    {
+     "on": "eyes",
+     "to": "babyface"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "Edvard Munch painted it in the late 1890s.",
+   "kind": "FACT",
+   "source": 9
+  },
+  {
+   "slot": "H5",
+   "text": "Its first title was The Syphilitic Child.",
+   "kind": "FACT",
+   "source": 12,
+   "show": [
+    {
+     "on": "child",
+     "to": "baby"
+    }
+   ]
+  },
+  {
+   "slot": "H5",
+   "text": "So where did he see this?",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "H6",
+   "text": "The answer is a hospital in Paris.",
+   "kind": "READING",
+   "source": 3
+  },
+  {
+   "slot": "H7",
+   "text": "At Saint-Louis hospital, he saw a woman crying for her sick child.",
+   "kind": "FACT",
+   "source": 3,
+   "show": [
+    {
+     "on": "woman",
+     "to": "mother"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "Munch wrote that the child is infected by the sins of the fathers.",
+   "kind": "FACT",
+   "source": 21,
+   "show": [
+    {
+     "on": "infected",
+     "to": "baby"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "Such a disease was unspeakable in public then.",
+   "kind": "FACT",
+   "source": 30
+  },
+  {
+   "slot": "H8",
+   "text": "This isn't a Madonna and Child.",
+   "kind": "READING",
+   "source": 32,
+   "show": [
+    {
+     "on": "Madonna",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "It's a child paying for a sin it never made.",
+   "kind": "READING",
+   "source": 21,
+   "show": [
+    {
+     "on": "child",
+     "to": "babyface"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So is this a mother's grief, or a warning to the fathers?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "grief",
+     "to": "mother"
+    },
+    {
+     "on": "warning",
+     "to": "group"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Munch": "moonk"
+ },
+ "meta": {
+  "title": "This child was born with its parents' disease",
+  "description": "Inheritance, painted by Edvard Munch in the late 1890s, Munch Museum, Oslo. First titled The Syphilitic Child, it was painted after Munch saw a woman crying for her sick child at a Paris hospital. #history #art",
+  "tags": [
+   "Edvard Munch",
+   "Inheritance",
+   "Munch Museum",
+   "The Syphilitic Child",
+   "Expressionism",
+   "art history",
+   "Symbolism"
+  ],
+  "question": "A mother's grief, or a warning to the fathers?"
+ },
+ "sources": [
+  {
+   "claim": "It portrays a syphilitic mother holding her child, born with congenital syphilis.",
+   "url": "https://en.wikipedia.org/wiki/Inheritance_(Munch)",
+   "note": "sentence H1"
+  },
+  {
+   "claim": "The infant is portrayed as lifeless, pale, yellow, and covered in spots.",
+   "url": "https://en.wikipedia.org/wiki/Inheritance_(Munch)",
+   "note": "sentence H3"
+  },
+  {
+   "claim": "Munch completed an oil painting on canvas in the late 1890s based on what he witnessed during a visit to the Hôpital Saint-Louis in Paris, one of three hospitals in that city that took in people with ",
+   "url": "https://en.wikipedia.org/wiki/Inheritance_(Munch)",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "The resulting painting, now known as Inheritance, was originally titled The Syphilitic Child.",
+   "url": "https://en.wikipedia.org/wiki/Inheritance_(Munch)",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "Munch completed the work after visiting the Hôpital Saint-Louis in Paris, where he saw a woman crying for her child with the disease.",
+   "url": "https://en.wikipedia.org/wiki/Inheritance_(Munch)",
+   "note": "sentence H6"
+  },
+  {
+   "claim": "Munch completed the work after visiting the Hôpital Saint-Louis in Paris, where he saw a woman crying for her child with the disease.",
+   "url": "https://en.wikipedia.org/wiki/Inheritance_(Munch)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "Munch Munch's own description of the image was as follows: The woman bends over the child which is infected by the sins of the fathers.",
+   "url": "https://en.wikipedia.org/wiki/Inheritance_(Munch)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "Discussing sexually transmitted disease in public was unacceptable at the time on moral grounds.",
+   "url": "https://en.wikipedia.org/wiki/Inheritance_(Munch)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "In addition, the artist had portrayed an inversion of the traditional artistic subject of the Madonna and Child.",
+   "url": "https://en.wikipedia.org/wiki/Inheritance_(Munch)",
+   "note": "sentence H8"
+  },
+  {
+   "claim": "Munch Munch's own description of the image was as follows: The woman bends over the child which is infected by the sins of the fathers.",
+   "url": "https://en.wikipedia.org/wiki/Inheritance_(Munch)",
+   "note": "sentence H8"
+  }
+ ],
+ "written_by": "Claude (night writer), 2026-12-30"
+}

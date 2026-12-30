@@ -1,0 +1,74 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "baby",
+   "box": [
+    0.2,
+    0.41,
+    0.76,
+    0.61
+   ],
+   "words": [
+    "baby",
+    "child",
+    "spots",
+    "disease",
+    "infected"
+   ]
+  },
+  {
+   "name": "babyface",
+   "box": [
+    0.55,
+    0.4,
+    0.78,
+    0.56
+   ],
+   "words": [
+    "eyes",
+    "pale"
+   ]
+  },
+  {
+   "name": "mother",
+   "box": [
+    0.28,
+    0.05,
+    0.6,
+    0.33
+   ],
+   "words": [
+    "mother",
+    "crying",
+    "woman",
+    "grief"
+   ]
+  },
+  {
+   "name": "group",
+   "box": [
+    0.12,
+    0.03,
+    0.88,
+    0.8
+   ],
+   "words": [
+    "Madonna",
+    "punished",
+    "warning"
+   ]
+  }
+ ]
+}
