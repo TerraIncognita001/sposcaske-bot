@@ -1,0 +1,161 @@
+{
+ "total": 60.95954648526079,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.31,
+   "beat": "hook",
+   "say": "This man is a showman,"
+  },
+  {
+   "t0": 3.53,
+   "t1": 5.42,
+   "beat": "hook",
+   "say": "and the dying bird is his act."
+  },
+  {
+   "t0": 6.07,
+   "t1": 7.76,
+   "beat": "ident",
+   "say": "This is An Experiment on"
+  },
+  {
+   "t0": 7.76,
+   "t1": 8.78,
+   "beat": "ident",
+   "say": "a Bird in the Air Pump,"
+  },
+  {
+   "t0": 9.0,
+   "t1": 12.84,
+   "beat": "ident",
+   "say": "painted by Joseph Wright of Derby in 1768."
+  },
+  {
+   "t0": 13.44,
+   "t1": 16.29,
+   "beat": "usual",
+   "say": "Most people see a science lesson by candlelight."
+  },
+  {
+   "t0": 16.89,
+   "t1": 19.59,
+   "beat": "usual",
+   "say": "A white bird flutters inside a glass globe."
+  },
+  {
+   "t0": 20.19,
+   "t1": 21.93,
+   "beat": "seems",
+   "say": "And the picture seems to agree."
+  },
+  {
+   "t0": 22.53,
+   "t1": 24.94,
+   "beat": "seems",
+   "say": "In front, a guest keeps time with a watch."
+  },
+  {
+   "t0": 25.54,
+   "t1": 26.86,
+   "beat": "turn",
+   "say": "But look at the girls."
+  },
+  {
+   "t0": 27.46,
+   "t1": 28.8,
+   "beat": "detail",
+   "say": "The girls grieve,"
+  },
+  {
+   "t0": 29.02,
+   "t1": 30.62,
+   "beat": "detail",
+   "say": "but for most of the audience,"
+  },
+  {
+   "t0": 30.84,
+   "t1": 33.31,
+   "beat": "detail",
+   "say": "curiosity beats concern for the bird."
+  },
+  {
+   "t0": 33.91,
+   "t1": 36.5,
+   "beat": "fact",
+   "say": "According to the astronomer James Ferguson,"
+  },
+  {
+   "t0": 36.72,
+   "t1": 38.4,
+   "beat": "fact",
+   "say": "a live animal was too shocking"
+  },
+  {
+   "t0": 38.4,
+   "t1": 40.28,
+   "beat": "fact",
+   "say": "for anyone with humanity."
+  },
+  {
+   "t0": 40.88,
+   "t1": 43.83,
+   "beat": "fact",
+   "say": "Travelling lecturers, more showmen than scientists,"
+  },
+  {
+   "t0": 44.05,
+   "t1": 46.59,
+   "beat": "fact",
+   "say": "made this experiment the centre of their show."
+  },
+  {
+   "t0": 47.19,
+   "t1": 48.03,
+   "beat": "fact",
+   "say": "And the man"
+  },
+  {
+   "t0": 48.03,
+   "t1": 49.11,
+   "beat": "fact",
+   "say": "in the middle looks out at you,"
+  },
+  {
+   "t0": 49.33,
+   "t1": 50.96,
+   "beat": "fact",
+   "say": "as if you must decide."
+  },
+  {
+   "t0": 51.56,
+   "t1": 53.09,
+   "beat": "flip",
+   "say": "He isn't teaching a lesson."
+  },
+  {
+   "t0": 53.69,
+   "t1": 55.06,
+   "beat": "flip",
+   "say": "He's putting on a show,"
+  },
+  {
+   "t0": 55.28,
+   "t1": 56.94,
+   "beat": "flip",
+   "say": "and the bird is the price."
+  },
+  {
+   "t0": 57.74,
+   "t1": 59.1,
+   "beat": "question",
+   "say": "So would you stop him,"
+  },
+  {
+   "t0": 59.32,
+   "t1": 60.61,
+   "beat": "question",
+   "say": "or stay to watch?"
+  }
+ ]
+}
