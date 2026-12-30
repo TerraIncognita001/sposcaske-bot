@@ -1,6 +1,6 @@
 {
  "_about": "written by learn.py (v1.09) from data/stats.json. on = false: the bot ignores this file.",
- "updated": "2026-12-29T21:22Z",
+ "updated": "2026-12-30T01:17Z",
  "on": true,
  "videos_counted": 85,
  "rule": "on at 8 videos public for 3 days; a value needs 3 videos",
@@ -158,7 +158,7 @@
   "century": {
    "15th": {
     "n": 2,
-    "mean": 12.44,
+    "mean": 12.43,
     "m": 1.0
    },
    "16th": {

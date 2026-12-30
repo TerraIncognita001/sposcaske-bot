@@ -1,6 +1,6 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2026-12-29T21:22Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2026-12-30T01:17Z from `data/stats.json`. Do not edit by hand.
 
 Learning is **ON**: 85 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
@@ -37,16 +37,16 @@ Learning is **ON**: 85 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-23 02:00 | 82 | 0.415 | 39.96 | 9.51 | These men fly on homemade wings, and the print stayed hidden. | 7.6 s −14.3 % [loop: Everyone sees a dream of humans conquering the sky.]; 10.1 s −14.3 % [tour: One man grips two huge bat wings.]; 39.0 s −19.1 % [fact: It only appeared in 1864,] |
 | 2026-12-23 15:00 | 81 | 0.354 | 45.75 | 7.82 | Just look at his feet, this bullfighter has nowhere to run. | 4.2 s −14.2 % [hook: this bullfighter has nowhere to run.]; 9.6 s −10.7 % [ident: made by Francisco Goya in 1816.]; 19.2 s −10.7 % [usual: The crowd leans over the barrier to watch.] |
 | 2026-12-24 02:00 | 270 | 0.413 | 60.28 | 9.85 | The horse in this famous scene is not in the Bible. | 4.9 s −40.0 % [hook: is not in the Bible.]; 10.7 s −5.0 % [tour: An old groom holds the bridle.]; 13.1 s −10.0 % [tour: Saul lies still, arms raised, eyes shut.] |
-| 2026-12-24 15:00 | 209 | 0.392 | 78.98 | 9.5 | Something about her eyes says she is not resting, she is dying. | 4.6 s −11.0 % [hook: Something about her eyes says she is not resting,]; 6.9 s −7.3 % [ident: This is Phaedra,]; 10.4 s −3.7 % [ident: painted by Alexandre Cabanel in 1880.] |
-| 2026-12-25 02:00 | 1250 | 0.52 | 67.72 | 12.32 | The stone this doctor pulls from a man's head is a flower. | 5.1 s −2.8 % [hook: a man's head is a flower.]; 6.0 s −10.0 % [loop: Everyone sees a surgeon curing a madman.]; 8.8 s −5.4 % [loop: Everyone sees a surgeon curing a madman.] |
+| 2026-12-24 15:00 | 209 | 0.394 | 78.98 | 9.53 | Something about her eyes says she is not resting, she is dying. | 4.6 s −11.0 % [hook: Something about her eyes says she is not resting,]; 6.9 s −7.3 % [ident: This is Phaedra,]; 10.4 s −3.7 % [ident: painted by Alexandre Cabanel in 1880.] |
+| 2026-12-25 02:00 | 1250 | 0.52 | 67.72 | 12.31 | The stone this doctor pulls from a man's head is a flower. | 5.1 s −2.8 % [hook: a man's head is a flower.]; 6.0 s −10.0 % [loop: Everyone sees a surgeon curing a madman.]; 8.8 s −5.4 % [loop: Everyone sees a surgeon curing a madman.] |
 | 2026-12-25 15:00 | 254 | 0.506 | 58.02 | 11.06 | This man grinning at you from a brothel may be the painter. | 5.2 s −31.8 % [hook: a brothel may be the painter.]; 10.5 s −6.2 % [ident: painted by Johannes Vermeer in 1656.]; 41.3 s −2.3 % [fact: as a self-portrait of Vermeer.] |
 | 2026-12-26 02:00 | 79 | 0.388 | 83.34 | 9.03 | After eight days on the altar, this painting was rejected. | 4.4 s −10.8 % [hook: this painting was rejected.]; 5.9 s −7.1 % [hook: this painting was rejected.]; 8.3 s −10.7 % [loop: Everyone sees a holy family crushing evil.] |
-| 2026-12-26 15:00 | 340 | 0.391 | 53.900000000000006 | 9.25 | This woman looks at him like a lover, but holds him with claws. | 4.5 s −7.1 % [hook: but holds him with claws.]; 7.9 s −4.0 % [ident: This is Oedipus and the Sphinx,]; 9.0 s −23.0 % [ident: painted by Gustave Moreau in 1864.] |
+| 2026-12-26 15:00 | 341 | 0.391 | 53.900000000000006 | 9.25 | This woman looks at him like a lover, but holds him with claws. | 4.5 s −7.1 % [hook: but holds him with claws.]; 7.9 s −4.0 % [ident: This is Oedipus and the Sphinx,]; 9.0 s −23.0 % [ident: painted by Gustave Moreau in 1864.] |
 | 2026-12-27 02:00 | 207 | 0.391 | 63.36999999999999 | 9.16 | For over a century, you have watched her weave this spell. | 4.7 s −19.0 % [hook: you have watched her weave this spell.]; 7.6 s −11.9 % [loop: Most people see a peaceful scholar.]; 10.4 s −16.6 % [tour: Her eyes stare into the cup.] |
 | 2026-12-27 15:00 | 97 | 0.309 | 62.9 | 7.3 | This man walks away from that house, but he can't stop looking back. | 7.2 s −28.6 % [ident: This is The Wayfarer,]; 10.5 s −4.8 % [ident: painted by Hieronymus Bosch around 1500.]; 12.1 s −14.3 % [usual: Most people see a poor old pedlar] |
-| 2026-12-28 02:00 | 573 | 0.494 | 64.92 | 10.76 | The older prince in this painting may have been a girl. | — |
-| 2026-12-28 15:00 | 47 | — | — | 3.99 | This king wipes his tears on a curtain, and holds a spear. | — |
-| 2026-12-29 02:00 | 32 | — | — | 3.61 | This angel is just a boy in a sheet with stage-prop wings. | — |
+| 2026-12-28 02:00 | 590 | 0.494 | 64.92 | 10.76 | The older prince in this painting may have been a girl. | — |
+| 2026-12-28 15:00 | 51 | — | — | 4.07 | This king wipes his tears on a curtain, and holds a spear. | — |
+| 2026-12-29 02:00 | 34 | — | — | 3.67 | This angel is just a boy in a sheet with stage-prop wings. | — |
 | 2026-12-29 15:00 | 20 | — | — | 3.13 | This saint holds a sword, but she may never have existed. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
@@ -61,7 +61,7 @@ Learning is **ON**: 85 videos counted (on at 8 videos public for 3 days; a value
 
 **theme**: pact ×1.0 (n=1, mean 13.08);  holy or feared ×1.0 (n=1, mean 12.1);  false calm ×1.0 (n=1, mean 11.16); fallen ×1.07 (n=5, mean 10.84); last moment ×1.06 (n=6, mean 10.8); watcher ×1.05 (n=17, mean 10.69); false calm ×1.04 (n=34, mean 10.57); holy or feared ×0.92 (n=7, mean 9.35); innocence in danger ×0.79 (n=12, mean 8.03)
 
-**century**: 15th ×1.0 (n=2, mean 12.44); 16th ×1.08 (n=15, mean 11.01); 13th ×1.0 (n=1, mean 10.6); 17th ×1.03 (n=14, mean 10.44); 19th ×0.98 (n=29, mean 9.98); 20th ×0.98 (n=4, mean 9.96); 18th ×0.71 (n=8, mean 7.22)
+**century**: 15th ×1.0 (n=2, mean 12.43); 16th ×1.08 (n=15, mean 11.01); 13th ×1.0 (n=1, mean 10.6); 17th ×1.03 (n=14, mean 10.44); 19th ×0.98 (n=29, mean 9.98); 20th ×0.98 (n=4, mean 9.96); 18th ×0.71 (n=8, mean 7.22)
 
 **length**: under 60 s ×1.0 (n=65, mean 10.2); 60-75 s ×1.0 (n=15, mean 10.15); over 75 s ×0.97 (n=5, mean 9.91)
 

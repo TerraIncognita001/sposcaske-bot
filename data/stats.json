@@ -18059,7 +18059,7 @@
     }
    },
    "hook": "Why does only one face in this swarm of demons stay calm?",
-   "views": 1040,
+   "views": 1041,
    "likes": 25,
    "comments": 1,
    "score": 12.55,
@@ -35730,8 +35730,8 @@
    "views": 209,
    "likes": 8,
    "comments": 1,
-   "score": 9.5,
-   "a_views": 209,
+   "score": 9.53,
+   "a_views": 208,
    "a_engagedViews": 82,
    "a_averageViewPercentage": 78.98,
    "a_averageViewDuration": 45,
@@ -36139,7 +36139,7 @@
      0.476
     ]
    ],
-   "stay": 0.392,
+   "stay": 0.394,
    "drops": [
     {
      "t": 4.6,
@@ -36192,9 +36192,9 @@
    "views": 1250,
    "likes": 28,
    "comments": 1,
-   "score": 12.32,
-   "a_views": 1249,
-   "a_engagedViews": 650,
+   "score": 12.31,
+   "a_views": 1246,
+   "a_engagedViews": 648,
    "a_averageViewPercentage": 67.72,
    "a_averageViewDuration": 31,
    "a_shares": 0,
@@ -37574,7 +37574,7 @@
     }
    },
    "hook": "This woman looks at him like a lover, but holds him with claws.",
-   "views": 340,
+   "views": 341,
    "likes": 5,
    "comments": 1,
    "score": 9.25,
@@ -38960,7 +38960,7 @@
     }
    },
    "hook": "The older prince in this painting may have been a girl.",
-   "views": 573,
+   "views": 590,
    "likes": 17,
    "comments": 1,
    "score": 10.76,
@@ -38999,10 +38999,10 @@
     }
    },
    "hook": "This king wipes his tears on a curtain, and holds a spear.",
-   "views": 47,
+   "views": 51,
    "likes": 1,
    "comments": 1,
-   "score": 3.99
+   "score": 4.07
   },
   "aJNdQRURYrc": {
    "story": "saint-francis-in-ecstasy-caravaggio",
@@ -39032,10 +39032,10 @@
     }
    },
    "hook": "This angel is just a boy in a sheet with stage-prop wings.",
-   "views": 32,
+   "views": 34,
    "likes": 1,
    "comments": 1,
-   "score": 3.61
+   "score": 3.67
   },
   "2vvgb6pj2jM": {
    "story": "saint-catherine-of-alexandria-caravaggio",
@@ -39071,6 +39071,6 @@
    "score": 3.13
   }
  },
- "read_at": "2026-12-29T21:22:19Z",
+ "read_at": "2026-12-30T01:17:16Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }
