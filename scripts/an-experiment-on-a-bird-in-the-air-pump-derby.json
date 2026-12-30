@@ -23,7 +23,8 @@
  "portrait": {
   "of": "Joseph Wright of Derby",
   "credit": "Portrait of Joseph Wright of Derby — Wikimedia Commons",
-  "license": "Public domain"
+  "license": "Public domain",
+  "commons": "Joseph Wright of Derby - self-portrait 1765-1768 - Google Art Project.jpg"
  },
  "evidence": [],
  "look": [
@@ -193,12 +194,12 @@
   },
   {
    "slot": "T6",
-   "text": "Some show grief, but for most of the audience, curiosity beats concern for the bird.",
+   "text": "The girls grieve, but for most of the audience, curiosity beats concern for the bird.",
    "kind": "FACT",
    "source": 7,
    "show": [
     {
-     "on": "grief",
+     "on": "girls",
      "to": "girls"
     },
     {
