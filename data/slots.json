@@ -754,8 +754,7 @@
    "story": "the-martyrdom-of-saint-philip-ribera",
    "title": "This saint was long taken for another apostle",
    "publish_at": "2026-12-31T02:00:00Z",
-   "seconds": 50.3,
-   "comment_pending": "Watching a martyr, or standing in the crowd with her? 👇"
+   "seconds": 50.3
   },
   "E2026-12-31#1": {
    "tries": 1,
@@ -763,8 +762,7 @@
    "story": "an-experiment-on-a-bird-in-the-air-pump-derby",
    "title": "Why he lets the bird suffocate for the guests",
    "publish_at": "2026-12-31T15:00:00Z",
-   "seconds": 61.0,
-   "comment_pending": "Stop him, or stay to watch? 👇"
+   "seconds": 61.0
   },
   "E2027-01-01#2": {
    "tries": 1,
@@ -774,6 +772,15 @@
    "publish_at": "2027-01-01T02:00:00Z",
    "seconds": 47.7,
    "comment_pending": "The real Napoleon, or a legend deflated? 👇"
+  },
+  "E2027-01-01#1": {
+   "tries": 1,
+   "video": "C_WPBOnZs4I",
+   "story": "belshazzar-s-feast-rembrandt",
+   "title": "The king's feast stops when the wall writes",
+   "publish_at": "2027-01-01T15:00:00Z",
+   "seconds": 55.8,
+   "comment_pending": "Still a king, or a man reading his sentence? 👇"
   }
  }
 }

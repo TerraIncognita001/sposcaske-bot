@@ -1,0 +1,143 @@
+{
+ "total": 55.82936507936508,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.99,
+   "beat": "hook",
+   "say": "There's a reason this king drops his feast,"
+  },
+  {
+   "t0": 4.21,
+   "t1": 5.94,
+   "beat": "hook",
+   "say": "and it is written on the wall."
+  },
+  {
+   "t0": 6.59,
+   "t1": 8.43,
+   "beat": "ident",
+   "say": "This is Belshazzar's Feast,"
+  },
+  {
+   "t0": 8.65,
+   "t1": 11.33,
+   "beat": "ident",
+   "say": "painted by Rembrandt in the 1630s."
+  },
+  {
+   "t0": 11.93,
+   "t1": 14.63,
+   "beat": "usual",
+   "say": "Most people see a king enjoying a lavish,"
+  },
+  {
+   "t0": 14.85,
+   "t1": 16.15,
+   "beat": "usual",
+   "say": "drunken feast."
+  },
+  {
+   "t0": 16.75,
+   "t1": 19.06,
+   "beat": "usual",
+   "say": "Gold plates and grapes fill his table."
+  },
+  {
+   "t0": 19.66,
+   "t1": 21.41,
+   "beat": "seems",
+   "say": "And the picture seems to agree."
+  },
+  {
+   "t0": 22.01,
+   "t1": 24.4,
+   "beat": "seems",
+   "say": "A woman spills wine from a golden cup,"
+  },
+  {
+   "t0": 24.62,
+   "t1": 25.95,
+   "beat": "seems",
+   "say": "and the guests stare."
+  },
+  {
+   "t0": 26.55,
+   "t1": 27.74,
+   "beat": "turn",
+   "say": "But look at the wall."
+  },
+  {
+   "t0": 28.34,
+   "t1": 30.86,
+   "beat": "detail",
+   "say": "A hand writes glowing letters in the dark."
+  },
+  {
+   "t0": 31.46,
+   "t1": 33.29,
+   "beat": "fact",
+   "say": "According to the Book of Daniel,"
+  },
+  {
+   "t0": 33.51,
+   "t1": 36.57,
+   "beat": "fact",
+   "say": "the king was drinking from golden cups stolen"
+  },
+  {
+   "t0": 36.57,
+   "t1": 38.0,
+   "beat": "fact",
+   "say": "from the Temple in Jerusalem."
+  },
+  {
+   "t0": 38.6,
+   "t1": 40.74,
+   "beat": "fact",
+   "say": "The words mean his days are numbered,"
+  },
+  {
+   "t0": 40.96,
+   "t1": 42.56,
+   "beat": "fact",
+   "say": "and he is found wanting."
+  },
+  {
+   "t0": 43.16,
+   "t1": 44.59,
+   "beat": "fact",
+   "say": "His kingdom is to be given"
+  },
+  {
+   "t0": 44.59,
+   "t1": 46.16,
+   "beat": "fact",
+   "say": "to the Medes and Persians."
+  },
+  {
+   "t0": 46.76,
+   "t1": 48.3,
+   "beat": "flip",
+   "say": "This isn't a party."
+  },
+  {
+   "t0": 48.9,
+   "t1": 51.1,
+   "beat": "flip",
+   "say": "It's a king reading his own sentence."
+  },
+  {
+   "t0": 51.9,
+   "t1": 53.36,
+   "beat": "question",
+   "say": "So is he still a king,"
+  },
+  {
+   "t0": 53.58,
+   "t1": 55.48,
+   "beat": "question",
+   "say": "or a man reading his sentence?"
+  }
+ ]
+}
