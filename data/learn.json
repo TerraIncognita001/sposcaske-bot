@@ -1,6 +1,6 @@
 {
  "_about": "written by learn.py (v1.09) from data/stats.json. on = false: the bot ignores this file.",
- "updated": "2026-12-30T21:21Z",
+ "updated": "2026-12-31T00:59Z",
  "on": true,
  "videos_counted": 87,
  "rule": "on at 8 videos public for 3 days; a value needs 3 videos",
@@ -18,7 +18,7 @@
    },
    "hold": {
     "n": 34,
-    "mean": 10.1,
+    "mean": 10.12,
     "m": 1.0
    },
    "riddle": {
@@ -36,7 +36,7 @@
    "may_hide": {
     "n": 6,
     "mean": 11.4,
-    "m": 1.13
+    "m": 1.12
    },
    "detail_most_miss": {
     "n": 3,
@@ -55,7 +55,7 @@
    },
    "this_x": {
     "n": 12,
-    "mean": 10.38,
+    "mean": 10.39,
     "m": 1.03
    },
    "he_she": {
@@ -65,7 +65,7 @@
    },
    "other": {
     "n": 28,
-    "mean": 10.04,
+    "mean": 10.05,
     "m": 0.99
    },
    "reason": {
@@ -92,14 +92,14 @@
    },
    "either_or": {
     "n": 79,
-    "mean": 10.13,
+    "mean": 10.14,
     "m": 1.0
    }
   },
   "kind": {
    "artwork": {
     "n": 85,
-    "mean": 10.27,
+    "mean": 10.28,
     "m": 1.01
    },
    "story": {
@@ -137,7 +137,7 @@
    "watcher": {
     "n": 17,
     "mean": 10.69,
-    "m": 1.06
+    "m": 1.05
    },
    "false calm": {
     "n": 36,
@@ -146,8 +146,8 @@
    },
    "holy or feared": {
     "n": 7,
-    "mean": 9.34,
-    "m": 0.92
+    "mean": 9.39,
+    "m": 0.93
    },
    "innocence in danger": {
     "n": 12,
@@ -179,7 +179,7 @@
    "19th": {
     "n": 29,
     "mean": 9.98,
-    "m": 0.99
+    "m": 0.98
    },
    "20th": {
     "n": 5,
@@ -193,13 +193,13 @@
    }
   },
   "length": {
-   "60-75 s": {
-    "n": 15,
-    "mean": 10.14,
-    "m": 1.0
-   },
    "under 60 s": {
     "n": 67,
+    "mean": 10.15,
+    "m": 1.0
+   },
+   "60-75 s": {
+    "n": 15,
     "mean": 10.14,
     "m": 1.0
    },
@@ -212,7 +212,7 @@
   "writer": {
    "gemini": {
     "n": 3,
-    "mean": 10.88,
+    "mean": 10.89,
     "m": 1.07
    },
    "claude": {
@@ -244,19 +244,19 @@
    },
    "other": {
     "n": 55,
-    "mean": 10.06,
+    "mean": 10.07,
     "m": 0.99
    }
   }
  },
  "judge_weights": {
   "G": 1.19,
-  "D": 1.2,
+  "D": 1.21,
   "F": 0.88,
   "T": 0.71,
   "Y": 1.0,
   "S": 1.0
  },
- "judge_fit": 0.03,
+ "judge_fit": 0.04,
  "mean_score": 10.13
 }

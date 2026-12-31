@@ -36189,7 +36189,7 @@
     }
    },
    "hook": "The stone this doctor pulls from a man's head is a flower.",
-   "views": 1251,
+   "views": 1252,
    "likes": 28,
    "comments": 1,
    "score": 12.3,
@@ -36655,8 +36655,8 @@
    "likes": 9,
    "comments": 1,
    "score": 11.03,
-   "a_views": 256,
-   "a_engagedViews": 129,
+   "a_views": 254,
+   "a_engagedViews": 128,
    "a_averageViewPercentage": 58.02,
    "a_averageViewDuration": 34,
    "a_shares": 0,
@@ -37115,9 +37115,9 @@
    "views": 80,
    "likes": 4,
    "comments": 1,
-   "score": 8.96,
-   "a_views": 81,
-   "a_engagedViews": 31,
+   "score": 9.31,
+   "a_views": 79,
+   "a_engagedViews": 32,
    "a_averageViewPercentage": 83.34,
    "a_averageViewDuration": 41,
    "a_shares": 0,
@@ -37524,7 +37524,7 @@
      0.586
     ]
    ],
-   "stay": 0.383,
+   "stay": 0.405,
    "drops": [
     {
      "t": 4.4,
@@ -37577,8 +37577,8 @@
    "views": 341,
    "likes": 5,
    "comments": 1,
-   "score": 9.28,
-   "a_views": 344,
+   "score": 9.35,
+   "a_views": 340,
    "a_engagedViews": 135,
    "a_averageViewPercentage": 52.67000000000001,
    "a_averageViewDuration": 30,
@@ -37986,7 +37986,7 @@
      0.267
     ]
    ],
-   "stay": 0.392,
+   "stay": 0.397,
    "drops": [
     {
      "t": 4.5,
@@ -38036,17 +38036,17 @@
     }
    },
    "hook": "For over a century, you have watched her weave this spell.",
-   "views": 207,
+   "views": 206,
    "likes": 3,
    "comments": 1,
-   "score": 9.13,
-   "a_views": 214,
+   "score": 9.16,
+   "a_views": 213,
    "a_engagedViews": 82,
    "a_averageViewPercentage": 65.9,
    "a_averageViewDuration": 31,
    "a_shares": 0,
    "a_subscribersGained": 0,
-   "stay": 0.383,
+   "stay": 0.385,
    "curve": [
     [
      0.01,
@@ -39922,10 +39922,10 @@
     }
    },
    "hook": "This saint holds a sword, but she may never have existed.",
-   "views": 51,
+   "views": 56,
    "likes": 4,
    "comments": 1,
-   "score": 4.17
+   "score": 4.26
   },
   "ZuIC4GDGDOo": {
    "story": "majas-on-a-balcony-goya",
@@ -39954,10 +39954,10 @@
     }
    },
    "hook": "They are smiling at you, and two men hide in the shadows.",
-   "views": 69,
+   "views": 72,
    "likes": 2,
    "comments": 1,
-   "score": 4.4
+   "score": 4.44
   },
   "yKe19nxFHQ8": {
    "story": "the-scapegoat-hunt",
@@ -39986,12 +39986,12 @@
     }
    },
    "hook": "There's something on this goat's horns that marks it for death.",
-   "views": 14,
+   "views": 19,
    "likes": 1,
    "comments": 1,
-   "score": 2.82
+   "score": 3.11
   }
  },
- "read_at": "2026-12-30T21:21:48Z",
+ "read_at": "2026-12-31T00:59:46Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }
