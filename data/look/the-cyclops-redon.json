@@ -1,0 +1,87 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "eye",
+   "box": [
+    0.2,
+    0.11,
+    0.5,
+    0.37
+   ],
+   "words": [
+    "eye",
+    "Polyphemus"
+   ]
+  },
+  {
+   "name": "giant",
+   "box": [
+    0.16,
+    0.09,
+    0.74,
+    0.46
+   ],
+   "words": [
+    "giant",
+    "monster",
+    "predator",
+    "seen",
+    "shy"
+   ]
+  },
+  {
+   "name": "woman",
+   "box": [
+    0.44,
+    0.5,
+    0.86,
+    0.8
+   ],
+   "words": [
+    "woman",
+    "nymph",
+    "Galatea",
+    "sleeps"
+   ]
+  },
+  {
+   "name": "ridge",
+   "box": [
+    0.1,
+    0.3,
+    0.92,
+    0.64
+   ],
+   "words": [
+    "ridge",
+    "mountain",
+    "hill"
+   ]
+  },
+  {
+   "name": "slope",
+   "box": [
+    0.0,
+    0.56,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "slope",
+    "flowery"
+   ]
+  }
+ ]
+}

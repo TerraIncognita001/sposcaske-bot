@@ -1,0 +1,349 @@
+{
+ "id": "the-cyclops-redon",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "He is not hunting her, he is too shy to be ___.",
+ "closer": "either_or",
+ "detail": "eye",
+ "home": "eye",
+ "subject": {
+  "title": "The Cyclops",
+  "creator": "Odilon Redon",
+  "year": null,
+  "wikidata": "Q3793426"
+ },
+ "lead": {
+  "commons": "Odilon_Redon_-_The_Cyclops,_c._1914.jpg",
+  "width_px": 3840,
+  "aspect": 0.7948,
+  "px": 2846,
+  "license": "Public domain",
+  "credit": "Odilon Redon - The Cyclops, c. 1914 — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Odilon Redon",
+  "credit": "Portrait of Odilon Redon — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "eye",
+   "box": [
+    0.2,
+    0.11,
+    0.5,
+    0.37
+   ],
+   "words": [
+    "eye",
+    "polyphemus"
+   ]
+  },
+  {
+   "name": "giant",
+   "box": [
+    0.16,
+    0.09,
+    0.74,
+    0.46
+   ],
+   "words": [
+    "giant",
+    "monster",
+    "predator",
+    "seen",
+    "shy"
+   ]
+  },
+  {
+   "name": "woman",
+   "box": [
+    0.44,
+    0.5,
+    0.86,
+    0.8
+   ],
+   "words": [
+    "woman",
+    "nymph",
+    "galatea",
+    "sleeps"
+   ]
+  },
+  {
+   "name": "ridge",
+   "box": [
+    0.1,
+    0.3,
+    0.92,
+    0.64
+   ],
+   "words": [
+    "ridge",
+    "mountain",
+    "hill"
+   ]
+  },
+  {
+   "name": "slope",
+   "box": [
+    0.0,
+    0.56,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "slope",
+    "flowery"
+   ]
+  }
+ ],
+ "punch": "SEEN",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "He is not hunting her, he is too shy to be seen.",
+   "kind": "HOOK",
+   "source": 6,
+   "show": [
+    {
+     "on": "hunting",
+     "to": "eye"
+    },
+    {
+     "on": "seen",
+     "to": "giant"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is The Cyclops, painted by Odilon Redon.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see a monster stalking a helpless woman.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "monster",
+     "to": "giant"
+    },
+    {
+     "on": "woman",
+     "to": "woman"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "His head and shoulders tower over a mountain ridge.",
+   "kind": "LOOK",
+   "source": 5,
+   "show": [
+    {
+     "on": "head",
+     "to": "giant"
+    }
+   ]
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "Below him, a naked nymph sleeps on the flowery slope.",
+   "kind": "LOOK",
+   "source": 4,
+   "show": [
+    {
+     "on": "nymph",
+     "to": "woman"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at his eye.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "eye",
+     "to": "eye"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "He turns it toward her, hidden behind the rocks.",
+   "kind": "FACT",
+   "source": 6,
+   "show": [
+    {
+     "on": "rocks",
+     "to": "giant"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to the myth, the giant Polyphemus is in love with the nymph Galatea.",
+   "kind": "FACT",
+   "source": 1,
+   "show": [
+    {
+     "on": "Galatea",
+     "to": "woman"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "He seems too shy to face her sleeping form directly.",
+   "kind": "FACT",
+   "source": 6,
+   "show": [
+    {
+     "on": "shy",
+     "to": "giant"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "He may also echo the one-eyed giants of the folk tales where Redon grew up.",
+   "kind": "FACT",
+   "source": 7,
+   "show": [
+    {
+     "on": "giants",
+     "to": "giant"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "He isn't a predator.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "predator",
+     "to": "giant"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "He's a lonely giant in love, hiding behind a hill.",
+   "kind": "READING",
+   "source": 6,
+   "show": [
+    {
+     "on": "giant",
+     "to": "giant"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So would you run from his eye, or pity it?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "eye",
+     "to": "eye"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Odilon": "oh-dee-lon",
+  "Redon": "ruh-don",
+  "Polyphemus": "pol-ee-fee-mus",
+  "Galatea": "gal-a-tee-a"
+ },
+ "meta": {
+  "title": "Why this giant hides from the sleeping nymph",
+  "description": "The Cyclops, painted by Odilon Redon, Kroller-Muller Museum. The giant Polyphemus, in love with the nymph Galatea, hides behind the rocks, too shy to face her. #history #art",
+  "tags": [
+   "Odilon Redon",
+   "The Cyclops",
+   "Kroller-Muller Museum",
+   "Polyphemus",
+   "Galatea",
+   "art history",
+   "Symbolism"
+  ],
+  "question": "Run from his eye, or pity it?"
+ },
+ "sources": [
+  {
+   "claim": "It appears Polyphemus has hidden himself from the nymph behind the rocky terrain, too shy to directly confront her \"helpless\" form.",
+   "url": "https://en.wikipedia.org/wiki/The_Cyclops_(Redon)",
+   "note": "sentence T1"
+  },
+  {
+   "claim": "The Cyclops (French: Le Cyclope) is a symbolist painting by Odilon Redon that depicts the myth of the love of Polyphemus for the nymph Galatea.",
+   "url": "https://en.wikipedia.org/wiki/The_Cyclops_(Redon)",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "In the upper half of the painting, the head and shoulders of the cyclops Polyphemus tower above a mountain ridge as he turns his one eye in the naiad's direction.",
+   "url": "https://en.wikipedia.org/wiki/The_Cyclops_(Redon)",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "Description Galatea is shown asleep on the lower right, her naked body blending into the flowery hill slope.",
+   "url": "https://en.wikipedia.org/wiki/The_Cyclops_(Redon)",
+   "note": "sentence T4"
+  },
+  {
+   "claim": "It appears Polyphemus has hidden himself from the nymph behind the rocky terrain, too shy to directly confront her \"helpless\" form.",
+   "url": "https://en.wikipedia.org/wiki/The_Cyclops_(Redon)",
+   "note": "sentence T6"
+  },
+  {
+   "claim": "The Cyclops (French: Le Cyclope) is a symbolist painting by Odilon Redon that depicts the myth of the love of Polyphemus for the nymph Galatea.",
+   "url": "https://en.wikipedia.org/wiki/The_Cyclops_(Redon)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "It appears Polyphemus has hidden himself from the nymph behind the rocky terrain, too shy to directly confront her \"helpless\" form.",
+   "url": "https://en.wikipedia.org/wiki/The_Cyclops_(Redon)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "Although the name given to the painting refers to the figure of classical myth, the subject may also carry overtones of the one-eyed giants that populate the folklore of the Aquitaine region where Red",
+   "url": "https://en.wikipedia.org/wiki/The_Cyclops_(Redon)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "It appears Polyphemus has hidden himself from the nymph behind the rocky terrain, too shy to directly confront her \"helpless\" form.",
+   "url": "https://en.wikipedia.org/wiki/The_Cyclops_(Redon)",
+   "note": "sentence T8"
+  }
+ ],
+ "written_by": "Claude (night writer), 2027-01-01"
+}
