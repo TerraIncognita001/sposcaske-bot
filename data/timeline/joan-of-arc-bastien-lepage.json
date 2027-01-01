@@ -1,0 +1,143 @@
+{
+ "total": 57.872448979591844,
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.42,
+   "beat": "hook",
+   "say": "This woman hears voices,"
+  },
+  {
+   "t0": 3.64,
+   "t1": 5.75,
+   "beat": "hook",
+   "say": "and the ghosts behind her are saints."
+  },
+  {
+   "t0": 6.4,
+   "t1": 8.01,
+   "beat": "ident",
+   "say": "This is Joan of Arc,"
+  },
+  {
+   "t0": 8.23,
+   "t1": 12.13,
+   "beat": "ident",
+   "say": "painted by Jules Bastien-Lepage in 1879."
+  },
+  {
+   "t0": 12.73,
+   "t1": 13.36,
+   "beat": "usual",
+   "say": "Most people see"
+  },
+  {
+   "t0": 13.36,
+   "t1": 15.86,
+   "beat": "usual",
+   "say": "a peasant girl standing in her garden."
+  },
+  {
+   "t0": 16.46,
+   "t1": 17.93,
+   "beat": "usual",
+   "say": "Her eyes are wide,"
+  },
+  {
+   "t0": 18.15,
+   "t1": 20.37,
+   "beat": "usual",
+   "say": "her arm reaching into the branches."
+  },
+  {
+   "t0": 20.97,
+   "t1": 22.71,
+   "beat": "seems",
+   "say": "And the picture seems to agree."
+  },
+  {
+   "t0": 23.31,
+   "t1": 25.67,
+   "beat": "seems",
+   "say": "Behind her stands her parents' stone house."
+  },
+  {
+   "t0": 26.27,
+   "t1": 28.05,
+   "beat": "turn",
+   "say": "But look at the leaves behind her."
+  },
+  {
+   "t0": 28.65,
+   "t1": 31.09,
+   "beat": "detail",
+   "say": "Three figures float there: Saint Catherine,"
+  },
+  {
+   "t0": 31.31,
+   "t1": 33.71,
+   "beat": "detail",
+   "say": "Saint Margaret and the archangel Michael."
+  },
+  {
+   "t0": 34.31,
+   "t1": 35.88,
+   "beat": "fact",
+   "say": "According to her story,"
+  },
+  {
+   "t0": 36.1,
+   "t1": 37.99,
+   "beat": "fact",
+   "say": "they came to her in this garden,"
+  },
+  {
+   "t0": 38.21,
+   "t1": 40.07,
+   "beat": "fact",
+   "say": "urging her to fight the English."
+  },
+  {
+   "t0": 40.67,
+   "t1": 44.43,
+   "beat": "fact",
+   "say": "The critic Huysmans called the floating saints false naturalism."
+  },
+  {
+   "t0": 45.03,
+   "t1": 46.45,
+   "beat": "fact",
+   "say": "The response reportedly drove"
+  },
+  {
+   "t0": 46.45,
+   "t1": 48.68,
+   "beat": "fact",
+   "say": "the painter from Paris to London."
+  },
+  {
+   "t0": 49.28,
+   "t1": 50.74,
+   "beat": "flip",
+   "say": "She isn't daydreaming."
+  },
+  {
+   "t0": 51.34,
+   "t1": 53.39,
+   "beat": "flip",
+   "say": "She's taking her orders for a war."
+  },
+  {
+   "t0": 54.19,
+   "t1": 55.67,
+   "beat": "question",
+   "say": "So is she hearing saints,"
+  },
+  {
+   "t0": 55.89,
+   "t1": 57.52,
+   "beat": "question",
+   "say": "or the first call to war?"
+  }
+ ]
+}

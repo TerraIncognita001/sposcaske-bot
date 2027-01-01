@@ -1,15 +1,13 @@
 # Lessons from our own videos
 
-Written by `learn.py` on 2027-01-01T01:21Z from `data/stats.json`. Do not edit by hand.
+Written by `learn.py` on 2027-01-01T19:46Z from `data/stats.json`. Do not edit by hand.
 
-Learning is **ON**: 89 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
+Learning is **ON**: 91 videos counted (on at 8 videos public for 3 days; a value needs 3 videos).
 
 ## Videos
 
 | public (UTC) | views | stayed | avg % viewed | score | hook | where viewers left |
 |---|---|---|---|---|---|---|
-| 2026-12-12 02:00 | 144 | 0.306 | 46.53 | 7.32 | He looks up at her face, and walks straight into the trap. | 4.4 s −21.6 % [hook: and walks straight into the trap.]; 10.4 s −10.9 % [tour: Her hand on the reins.]; 14.4 s −8.2 % [tour: And his eyes locked on hers.] |
-| 2026-12-12 15:00 | 994 | 0.462 | 56.26 | 11.08 | Why does this boy carrying an angel look at you with such a stare? | 4.1 s −26.4 % [hook: Why does this boy carrying an angel look]; 9.3 s −11.8 % [ident: painted by Hugo Simberg in 1903.]; 56.9 s −9.6 % [question: or asking who hurt her?] |
 | 2026-12-13 02:00 | 0 | — | 0 | — | They are counting money, and one of them has just been chosen. | — |
 | 2026-12-13 15:00 | 1065 | 0.359 | 51.44 | 9.38 | There's a small detail on her hands that shows this woman is trapped. | 15.2 s −1.0 % [usual: and wife after a small quarrel.]; 36.3 s −1.1 % [fact: in this room fails to become tragic once]; 56.3 s −2.1 % [question: So is she only startled,] |
 | 2026-12-14 02:00 | 244 | 0.389 | 43.14 | 8.89 | While you watch her smile, his ring is being stolen. | 3.5 s −22.0 % [hook: While you watch her smile,]; 10.8 s −22.1 % [tour: He wears a feathered hat.]; 16.3 s −11.9 % [who: Caravaggio painted it in Rome around 1594,] |
@@ -31,45 +29,47 @@ Learning is **ON**: 89 videos counted (on at 8 videos public for 3 days; a value
 | 2026-12-22 02:00 | 364 | 0.409 | 105.93999999999998 | 10.54 | The angel saving this boy was painted from the boy himself. | 5.0 s −14.3 % [hook: was painted from the boy himself.]; 7.0 s −9.0 % [loop: Everyone sees a miracle at the last second.]; 18.0 s −5.4 % [who: Caravaggio painted it for Maffeo Barberini,] |
 | 2026-12-22 15:00 | 303 | 0.436 | 59.92000000000001 | 10.35 | He is offering you wine, and his hand points to a mirror. | 4.5 s −3.8 % [hook: and his hand points to a mirror.]; 5.6 s −14.4 % [hook: and his hand points to a mirror.]; 8.4 s −19.7 % [ident: painted by Caravaggio around 1596.] |
 | 2026-12-23 02:00 | 82 | 0.415 | 39.96 | 9.51 | These men fly on homemade wings, and the print stayed hidden. | 7.6 s −14.3 % [loop: Everyone sees a dream of humans conquering the sky.]; 10.1 s −14.3 % [tour: One man grips two huge bat wings.]; 39.0 s −19.1 % [fact: It only appeared in 1864,] |
-| 2026-12-23 15:00 | 81 | 0.346 | 45.75 | 7.69 | Just look at his feet, this bullfighter has nowhere to run. | 4.2 s −14.2 % [hook: this bullfighter has nowhere to run.]; 9.6 s −10.7 % [ident: made by Francisco Goya in 1816.]; 19.2 s −10.7 % [usual: The crowd leans over the barrier to watch.] |
+| 2026-12-23 15:00 | 84 | 0.346 | 45.75 | 7.69 | Just look at his feet, this bullfighter has nowhere to run. | 4.2 s −14.2 % [hook: this bullfighter has nowhere to run.]; 9.6 s −10.7 % [ident: made by Francisco Goya in 1816.]; 19.2 s −10.7 % [usual: The crowd leans over the barrier to watch.] |
 | 2026-12-24 02:00 | 270 | 0.415 | 60.14000000000001 | 9.88 | The horse in this famous scene is not in the Bible. | 4.9 s −39.5 % [hook: is not in the Bible.]; 10.7 s −5.0 % [tour: An old groom holds the bridle.]; 13.1 s −9.8 % [tour: Saul lies still, arms raised, eyes shut.] |
-| 2026-12-24 15:00 | 209 | 0.397 | 78.46 | 9.57 | Something about her eyes says she is not resting, she is dying. | 4.6 s −10.8 % [hook: Something about her eyes says she is not resting,]; 6.9 s −7.2 % [ident: This is Phaedra,]; 10.4 s −3.6 % [ident: painted by Alexandre Cabanel in 1880.] |
+| 2026-12-24 15:00 | 210 | 0.397 | 78.46 | 9.57 | Something about her eyes says she is not resting, she is dying. | 4.6 s −10.8 % [hook: Something about her eyes says she is not resting,]; 6.9 s −7.2 % [ident: This is Phaedra,]; 10.4 s −3.6 % [ident: painted by Alexandre Cabanel in 1880.] |
 | 2026-12-25 02:00 | 1252 | 0.519 | 67.74 | 12.3 | The stone this doctor pulls from a man's head is a flower. | 6.0 s −9.9 % [loop: Everyone sees a surgeon curing a madman.]; 8.8 s −5.4 % [loop: Everyone sees a surgeon curing a madman.]; 45.3 s −3.6 % [question: or selling it back to the fool?] |
-| 2026-12-25 15:00 | 254 | 0.504 | 58.02 | 11.03 | This man grinning at you from a brothel may be the painter. | 5.2 s −29.7 % [hook: a brothel may be the painter.]; 10.5 s −6.3 % [ident: painted by Johannes Vermeer in 1656.]; 41.3 s −2.3 % [fact: as a self-portrait of Vermeer.] |
-| 2026-12-26 02:00 | 80 | 0.405 | 83.34 | 9.31 | After eight days on the altar, this painting was rejected. | 4.4 s −10.3 % [hook: this painting was rejected.]; 5.9 s −6.9 % [hook: this painting was rejected.]; 8.3 s −13.8 % [loop: Everyone sees a holy family crushing evil.] |
+| 2026-12-25 15:00 | 254 | 0.504 | 58.35 | 11.03 | This man grinning at you from a brothel may be the painter. | 5.2 s −29.7 % [hook: a brothel may be the painter.]; 10.5 s −6.3 % [ident: painted by Johannes Vermeer in 1656.]; 41.3 s −2.3 % [fact: as a self-portrait of Vermeer.] |
+| 2026-12-26 02:00 | 80 | 0.405 | 81.31 | 9.28 | After eight days on the altar, this painting was rejected. | 4.4 s −10.3 % [hook: this painting was rejected.]; 5.9 s −6.9 % [hook: this painting was rejected.]; 8.3 s −13.8 % [loop: Everyone sees a holy family crushing evil.] |
 | 2026-12-26 15:00 | 342 | 0.396 | 52.67000000000001 | 9.34 | This woman looks at him like a lover, but holds him with claws. | 4.5 s −8.9 % [hook: but holds him with claws.]; 6.7 s −3.7 % [ident: This is Oedipus and the Sphinx,]; 7.9 s −31.1 % [ident: This is Oedipus and the Sphinx,] |
-| 2026-12-27 02:00 | 206 | 0.393 | 65.9 | 9.28 | For over a century, you have watched her weave this spell. | 4.7 s −35.5 % [hook: you have watched her weave this spell.]; 10.4 s −16.7 % [tour: Her eyes stare into the cup.]; 33.5 s −6.2 % [fact: Her gold gown proves complete mastery of forbidden art.] |
+| 2026-12-27 02:00 | 206 | 0.393 | 60.199999999999996 | 9.18 | For over a century, you have watched her weave this spell. | 4.7 s −35.5 % [hook: you have watched her weave this spell.]; 10.4 s −16.7 % [tour: Her eyes stare into the cup.]; 33.5 s −6.2 % [fact: Her gold gown proves complete mastery of forbidden art.] |
 | 2026-12-27 15:00 | 97 | 0.351 | 54.620000000000005 | 8.01 | This man walks away from that house, but he can't stop looking back. | 4.4 s −5.9 % [hook: but he can't stop looking back.]; 5.5 s −35.3 % [hook: but he can't stop looking back.]; 12.1 s −8.9 % [usual: Most people see a poor old pedlar] |
-| 2026-12-28 02:00 | 595 | 0.515 | 59.73 | 11.79 | The older prince in this painting may have been a girl. | 4.4 s −16.2 % [hook: have been a girl.]; 6.9 s −5.3 % [loop: Everyone sees two young princes,]; 10.9 s −13.6 % [tour: Stairs climb behind them into shadow.] |
-| 2026-12-28 15:00 | 66 | 0.526 | 54.89000000000001 | 11.39 | This king wipes his tears on a curtain, and holds a spear. | 4.5 s −26.7 % [hook: and holds a spear.]; 9.1 s −10.0 % [ident: painted by Rembrandt or his studio in the 1650s.]; 54.0 s −16.7 % [question: So is he crying from relief,] |
+| 2026-12-28 02:00 | 595 | 0.515 | 59.73 | 11.79 | The older prince in this painting may have been a girl. | 4.4 s −16.3 % [hook: have been a girl.]; 6.9 s −5.3 % [loop: Everyone sees two young princes,]; 10.9 s −13.3 % [tour: Stairs climb behind them into shadow.] |
+| 2026-12-28 15:00 | 67 | 0.526 | 54.89000000000001 | 11.39 | This king wipes his tears on a curtain, and holds a spear. | 4.5 s −27.6 % [hook: and holds a spear.]; 48.8 s −10.4 % [flip: He's a king fighting an evil spirit,]; 54.0 s −17.2 % [question: So is he crying from relief,] |
 | 2026-12-29 02:00 | 33 | 0.343 | 36.86 | 7.08 | This angel is just a boy in a sheet with stage-prop wings. | — |
 | 2026-12-29 15:00 | 65 | 0.472 | 59.35 | 9.59 | This saint holds a sword, but she may never have existed. | 6.2 s −11.8 % [ident: This is Saint Catherine of Alexandria,]; 11.2 s −11.7 % [ident: painted by Caravaggio around 1593.]; 51.1 s −11.8 % [flip: played by a Roman courtesan.] |
-| 2026-12-30 02:00 | 105 | — | 61.31999999999999 | 4.85 | They are smiling at you, and two men hide in the shadows. | — |
-| 2026-12-30 15:00 | 35 | — | — | 3.73 | There's something on this goat's horns that marks it for death. | — |
-| 2026-12-31 02:00 | 70 | — | — | 4.48 | This saint was long mistaken for a different apostle. | — |
-| 2026-12-31 15:00 | 7 | — | — | 2.16 | This man is a showman, and the dying bird is his act. | — |
+| 2026-12-30 02:00 | 106 | — | 61.31999999999999 | 4.86 | They are smiling at you, and two men hide in the shadows. | — |
+| 2026-12-30 15:00 | 41 | — | — | 3.92 | There's something on this goat's horns that marks it for death. | — |
+| 2026-12-31 02:00 | 107 | — | — | 4.93 | This saint was long mistaken for a different apostle. | — |
+| 2026-12-31 15:00 | 13 | — | — | 2.72 | This man is a showman, and the dying bird is his act. | — |
+| 2027-01-01 02:00 | 50 | — | — | 4.02 | This man is Napoleon, and he is riding a mule. | — |
+| 2027-01-01 15:00 | 38 | — | — | 3.85 | There's a reason this king drops his feast, and it is written on the wall. | — |
 
 ## What worked (mean score of the videos with this value; multiplier 1.0 = too few videos to say)
 
-**form**: emotion ×1.18 (n=4, mean 11.96); twist ×1.01 (n=40, mean 10.25); hold ×1.0 (n=35, mean 10.17); riddle ×0.98 (n=9, mean 9.96); legend ×1.0 (n=1, mean 1.69)
+**form**: emotion ×1.18 (n=4, mean 11.96); twist ×1.01 (n=41, mean 10.2); hold ×1.0 (n=36, mean 10.08); riddle ×0.99 (n=9, mean 9.96); legend ×1.0 (n=1, mean 1.69)
 
-**hook_frame**: may_hide ×1.12 (n=6, mean 11.4); detail_most_miss ×1.09 (n=3, mean 11.04); something_about ×1.05 (n=10, mean 10.67); this_x ×1.03 (n=13, mean 10.5); why ×1.03 (n=6, mean 10.49); he_she ×1.01 (n=8, mean 10.27); other ×0.99 (n=29, mean 10.11); reason ×1.0 (n=2, mean 9.93); about_to ×1.0 (n=2, mean 8.61); what_if ×0.83 (n=10, mean 8.48)
+**hook_frame**: may_hide ×1.13 (n=6, mean 11.4); detail_most_miss ×1.06 (n=3, mean 10.69); something_about ×1.06 (n=10, mean 10.67); why ×1.04 (n=6, mean 10.49); he_she ×1.01 (n=8, mean 10.27); this_x ×1.01 (n=15, mean 10.21); other ×1.0 (n=29, mean 10.1); reason ×1.0 (n=2, mean 9.93); about_to ×1.0 (n=2, mean 8.61); what_if ×0.84 (n=10, mean 8.48)
 
-**closer**: open ×1.04 (n=7, mean 10.62); either_or ×1.0 (n=81, mean 10.18)
+**closer**: open ×1.05 (n=7, mean 10.62); either_or ×1.0 (n=83, mean 10.12)
 
-**kind**: artwork ×1.01 (n=87, mean 10.31); story ×1.0 (n=1, mean 1.69)
+**kind**: artwork ×1.01 (n=89, mean 10.25); story ×1.0 (n=1, mean 1.69)
 
-**theme**: pact ×1.0 (n=1, mean 13.08);  holy or feared ×1.0 (n=1, mean 11.86);  false calm ×1.0 (n=1, mean 11.16); fallen ×1.07 (n=5, mean 10.84); last moment ×1.06 (n=6, mean 10.8); watcher ×1.05 (n=17, mean 10.69); false calm ×1.03 (n=37, mean 10.47); holy or feared ×0.92 (n=7, mean 9.39); innocence in danger ×0.82 (n=13, mean 8.37)
+**theme**: pact ×1.0 (n=1, mean 13.08);  holy or feared ×1.0 (n=1, mean 11.86);  false calm ×1.0 (n=1, mean 11.16); fallen ×1.07 (n=5, mean 10.84); last moment ×1.07 (n=6, mean 10.8); watcher ×1.06 (n=17, mean 10.69); false calm ×1.02 (n=39, mean 10.33); holy or feared ×0.93 (n=7, mean 9.39); innocence in danger ×0.83 (n=13, mean 8.37)
 
-**century**: 15th ×1.0 (n=2, mean 12.43); 16th ×1.06 (n=16, mean 10.75); 13th ×1.0 (n=1, mean 10.6); 17th ×1.03 (n=14, mean 10.45); 19th ×0.99 (n=30, mean 10.04); 20th ×0.97 (n=5, mean 9.83); 18th ×0.72 (n=8, mean 7.29)
+**century**: 15th ×1.0 (n=2, mean 12.43); 13th ×1.0 (n=1, mean 10.6); 16th ×1.04 (n=18, mean 10.48); 17th ×1.03 (n=14, mean 10.45); 19th ×0.99 (n=30, mean 10.04); 20th ×0.97 (n=5, mean 9.81); 18th ×0.72 (n=8, mean 7.29)
 
-**length**: under 60 s ×1.0 (n=69, mean 10.2); 60-75 s ×0.99 (n=15, mean 10.11); over 75 s ×0.97 (n=5, mean 9.91)
+**length**: under 60 s ×1.0 (n=71, mean 10.13); 60-75 s ×1.0 (n=15, mean 10.11); over 75 s ×0.98 (n=5, mean 9.91)
 
-**writer**: gemini ×1.08 (n=3, mean 10.93); claude ×1.0 (n=85, mean 10.19); hand ×1.0 (n=1, mean 6.33)
+**writer**: gemini ×1.08 (n=3, mean 10.9); claude ×1.0 (n=87, mean 10.13); hand ×1.0 (n=1, mean 6.33)
 
-**title_pattern**: why ×1.07 (n=6, mean 10.85); action ×1.06 (n=7, mean 10.76); other ×0.99 (n=56, mean 10.12); who ×0.99 (n=19, mean 10.09)
+**title_pattern**: why ×1.07 (n=6, mean 10.85); action ×1.05 (n=7, mean 10.61); who ×1.0 (n=19, mean 10.09); other ×0.99 (n=58, mean 10.05)
 
 ## The judge's scale on our numbers
 
-Weights of the six marks (1.0 = as the judge gives them): G 1.18, D 1.22, F 0.9, T 0.71, Y 1.0, S 1.0.
-Correlation of the judge's total with our score: 0.05.
+Weights of the six marks (1.0 = as the judge gives them): G 1.18, D 1.2, F 0.93, T 0.75, Y 1.0, S 1.0.
+Correlation of the judge's total with our score: 0.06.
