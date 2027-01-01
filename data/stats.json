@@ -37574,7 +37574,7 @@
     }
    },
    "hook": "This woman looks at him like a lover, but holds him with claws.",
-   "views": 341,
+   "views": 342,
    "likes": 5,
    "comments": 1,
    "score": 9.34,
@@ -38039,14 +38039,14 @@
    "views": 206,
    "likes": 3,
    "comments": 1,
-   "score": 9.16,
-   "a_views": 213,
-   "a_engagedViews": 82,
+   "score": 9.28,
+   "a_views": 206,
+   "a_engagedViews": 81,
    "a_averageViewPercentage": 65.9,
    "a_averageViewDuration": 31,
    "a_shares": 0,
    "a_subscribersGained": 0,
-   "stay": 0.385,
+   "stay": 0.393,
    "curve": [
     [
      0.01,
@@ -38501,8 +38501,8 @@
    "views": 97,
    "likes": 4,
    "comments": 1,
-   "score": 7.96,
-   "a_views": 98,
+   "score": 8.01,
+   "a_views": 97,
    "a_engagedViews": 34,
    "a_averageViewPercentage": 54.620000000000005,
    "a_averageViewDuration": 30,
@@ -38910,7 +38910,7 @@
      0.412
     ]
    ],
-   "stay": 0.347,
+   "stay": 0.351,
    "drops": [
     {
      "t": 4.4,
@@ -38963,14 +38963,14 @@
    "views": 595,
    "likes": 18,
    "comments": 1,
-   "score": 11.76,
-   "a_views": 598,
+   "score": 11.79,
+   "a_views": 596,
    "a_engagedViews": 307,
    "a_averageViewPercentage": 59.73,
    "a_averageViewDuration": 29,
    "a_shares": 0,
    "a_subscribersGained": 1,
-   "stay": 0.513,
+   "stay": 0.515,
    "curve": [
     [
      0.01,
@@ -39421,7 +39421,7 @@
     }
    },
    "hook": "This king wipes his tears on a curtain, and holds a spear.",
-   "views": 65,
+   "views": 66,
    "likes": 3,
    "comments": 1,
    "score": 11.39,
@@ -40384,10 +40384,10 @@
     }
    },
    "hook": "They are smiling at you, and two men hide in the shadows.",
-   "views": 103,
+   "views": 105,
    "likes": 3,
    "comments": 1,
-   "score": 4.83,
+   "score": 4.85,
    "a_views": 15,
    "a_engagedViews": 6,
    "a_averageViewPercentage": 61.31999999999999,
@@ -40422,10 +40422,10 @@
     }
    },
    "hook": "There's something on this goat's horns that marks it for death.",
-   "views": 31,
+   "views": 35,
    "likes": 2,
    "comments": 1,
-   "score": 3.62
+   "score": 3.73
   },
   "NTWoyUoK5CY": {
    "story": "the-martyrdom-of-saint-philip-ribera",
@@ -40455,10 +40455,10 @@
     }
    },
    "hook": "This saint was long mistaken for a different apostle.",
-   "views": 56,
+   "views": 70,
    "likes": 4,
    "comments": 1,
-   "score": 4.26
+   "score": 4.48
   },
   "oxezGjZYVE4": {
    "story": "an-experiment-on-a-bird-in-the-air-pump-derby",
@@ -40488,12 +40488,12 @@
     }
    },
    "hook": "This man is a showman, and the dying bird is his act.",
-   "views": 5,
+   "views": 7,
    "likes": 0,
    "comments": 1,
-   "score": 1.88
+   "score": 2.16
   }
  },
- "read_at": "2026-12-31T21:22:03Z",
+ "read_at": "2027-01-01T01:21:06Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }
