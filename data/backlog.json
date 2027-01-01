@@ -1221,6 +1221,104 @@
    "disqualified": null
   },
   {
+   "id": "joan-of-arc-bastien-lepage",
+   "kind": "artwork",
+   "wikipedia": "Joan of Arc (painting)",
+   "person": "Jules Bastien-Lepage",
+   "why": "Joan stares unblinkingly at the viewer while shadowy spiritual figures watch her from the dark foliage behind, signaling her impending tragic doom.",
+   "wikidata": "Q16651190",
+   "picture": "JoanOfArcLarge.jpeg",
+   "picture_px": 3612,
+   "score": 9,
+   "scores": {
+    "G": 2,
+    "D": 1,
+    "F": 2,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Spectral figures watch Joan from behind the foliage while her own unblinking eyes are fixed in a trance.",
+    "D": "A daylight garden scene centered on one main figure, surrounded by dense foliage and background ghosts.",
+    "F": "What looks like a simple girl in a garden reveals ghostly saints and a golden armored archangel hiding in the trees.",
+    "T": "The uncanny calm before war: divine apparitions silently call a teenager to her tragic fate.",
+    "Y": "Asks the viewer if they would obey a spectral voice whispering from the trees.",
+    "S": "The historic legend of Joan of Arc hearing visions at her home in Domrémy."
+   },
+   "character": {
+    "figure": "Joan of Arc in Domrémy",
+    "threat": "divine summons to bloody war",
+    "feeling": "uncanny trance",
+    "theme": "watcher"
+   },
+   "angle": {
+    "first_impression": "A peasant girl standing quietly in a sunny garden",
+    "detail": "the ghostly armored figure floating behind the leaves",
+    "readings": [
+     "a holy vision calling a nation's savior",
+     "the tragic beginning of a deadly delusion"
+    ],
+    "question": "So would you follow the ghost whispering behind the trees?",
+    "punch": [
+     "VOICES",
+     "VISIONS",
+     "CALLING"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "the-cyclops-redon",
+   "kind": "artwork",
+   "wikipedia": "The Cyclops (Redon)",
+   "person": "Odilon Redon",
+   "why": "A massive single eye peers over a dark ridge at a sleeping figure, readable as either a shy, gentle giant or a predatory monster stalking prey.",
+   "wikidata": "Q3793426",
+   "picture": "Odilon_Redon_-_The_Cyclops,_c._1914.jpg",
+   "picture_px": 2846,
+   "score": 9,
+   "scores": {
+    "G": 2,
+    "D": 1,
+    "F": 2,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The sleeping nymph is watched from above by the massive single eye of the giant.",
+    "D": "Two main figures are clearly readable at phone size, set against a colorful mountainous background.",
+    "F": "The giant monster looks menacing at first, but his single large eye holds a soft, shy, and gentle sorrow.",
+    "T": "A giant looms over a vulnerable sleeping woman, yet no violence occurs; he only silently gazes at her.",
+    "Y": "A direct question easily puts the viewer into the giant's place or the nymph's silent danger.",
+    "S": "The scene illustrates the ancient myth of Polyphemus and his tragic love for the nymph Galatea."
+   },
+   "character": {
+    "figure": "the Cyclops and Galatea",
+    "threat": "a giant watching a sleeping nymph",
+    "feeling": "tender dread",
+    "theme": "watcher"
+   },
+   "angle": {
+    "first_impression": "A hideous giant monster stalks a helpless sleeping woman from behind the rocks",
+    "detail": "the tender look in his single eye",
+    "readings": [
+     "a predatory monster hunting sleeping prey",
+     "a heartbroken giant too shy to reveal himself"
+    ],
+    "question": "So would you run from this giant, or pity his silence?",
+    "punch": [
+     "MONSTER",
+     "WATCHER",
+     "LONELY"
+    ],
+    "form": "emotion"
+   },
+   "disqualified": null
+  },
+  {
    "id": "lady-jane-grey-delaroche",
    "kind": "artwork",
    "wikipedia": "The Execution of Lady Jane Grey",
@@ -2839,6 +2937,55 @@
    "disqualified": null
   },
   {
+   "id": "hylas-and-the-nymphs-waterhouse",
+   "kind": "artwork",
+   "wikipedia": "Hylas and the Nymphs (painting)",
+   "person": "John William Waterhouse",
+   "why": "from Category:Paintings by John William Waterhouse",
+   "wikidata": "Q9295442",
+   "picture": "John_William_Waterhouse_-_Hylas_and_the_Nymphs_(1896,_Manchester_Art_Gallery).jpg",
+   "picture_px": 8261,
+   "score": 8,
+   "scores": {
+    "G": 2,
+    "D": 0,
+    "F": 2,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The nymphs' eyes are fixed directly on Hylas, creating a powerful, predatory gaze that anchors the scene.",
+    "D": "The composition is crowded with seven figures and lush, busy foliage, making it less readable at a quick glance on a phone.",
+    "F": "The seemingly romantic encounter is actually a trap; the pearls offered by the nymph contrast sharply with the fatal abduction occurring.",
+    "T": "The painting captures the quiet, seductive moment before Hylas is pulled into the water to his death.",
+    "Y": "Asking the viewer if they would reach for the pearls or pull away forces them into the victim's position.",
+    "S": "The story of Hylas is a classic Greek myth with a well-documented tragic ending."
+   },
+   "character": {
+    "figure": "A youth and seven nymphs",
+    "threat": "Luring to a watery grave",
+    "feeling": "Sinister temptation",
+    "theme": "innocence in danger"
+   },
+   "angle": {
+    "first_impression": "A beautiful youth reaches out to nymphs in a quiet pond.",
+    "detail": "the pearls held out by the nymph",
+    "readings": [
+     "a moment of romantic discovery",
+     "the precise second a trap is sprung"
+    ],
+    "question": "So, if those hands offered you pearls, would you pull away before it's too late?",
+    "punch": [
+     "TRAPPED",
+     "SURRENDER",
+     "DROWNED"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
    "id": "stanczyk-matejko",
    "kind": "artwork",
    "wikipedia": "Stańczyk (painting)",
@@ -4306,6 +4453,104 @@
    "disqualified": null
   },
   {
+   "id": "the-ancient-of-days-blake",
+   "kind": "artwork",
+   "wikipedia": "The Ancient of Days",
+   "person": "William Blake",
+   "why": "A solitary figure reaches down from a fiery orb into void blackness, yielding two readings: a divine architect creating light or a tyrant imposing dark bounds.",
+   "wikidata": "Q2324840",
+   "picture": "Europe_a_Prophecy_copy_K_plate_01.jpg",
+   "picture_px": 2217,
+   "score": 7,
+   "scores": {
+    "G": 1,
+    "D": 2,
+    "F": 1,
+    "T": 1,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Urizen looks intensely downward into the dark void rather than straight out at the viewer.",
+    "D": "A single central figure set against a glowing sun and dark clouds, instantly clear at phone scale.",
+    "F": "It appears to be a majestic act of divine creation, but Blake meant Urizen measuring out human limitation.",
+    "T": "An uncanny cosmic tension as divine authority reaches into the darkness, with no visual violence shown.",
+    "Y": "The compass points directly down into the viewer's space, placing you beneath the divine measurement.",
+    "S": "Backed by Blake's documented deathbed story, finishing this print in bed just days before dying."
+   },
+   "character": {
+    "figure": "Urizen, the cosmic architect",
+    "threat": "divine confinement of human consciousness",
+    "feeling": "awe and dread",
+    "theme": "holy or feared"
+   },
+   "angle": {
+    "first_impression": "A majestic God reaching down to create the universe",
+    "detail": "the golden compass piercing the dark void",
+    "readings": [
+     "a divine act of universe creation",
+     "a cosmic tyrant building a prison for human minds"
+    ],
+    "question": "So is he measuring out your creation, or setting the boundaries of your cell?",
+    "punch": [
+     "BOUNDS",
+     "PRISON",
+     "LIMIT"
+    ],
+    "form": "riddle"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "evening-on-karl-johan-munch",
+   "kind": "artwork",
+   "wikipedia": "Evening on Karl Johan",
+   "person": "Edvard Munch",
+   "why": "from Category:Paintings by Edvard Munch",
+   "wikidata": "Q3955717",
+   "picture": "Edvard_Munch_-_Evening_on_Karl_Johan_Street_(1892).jpg",
+   "picture_px": 8326,
+   "score": 7,
+   "scores": {
+    "G": 2,
+    "D": 0,
+    "F": 1,
+    "T": 2,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The wide-eyed crowd stares directly at the viewer, creating an intense, unsettling connection.",
+    "D": "It is a complex scene with many figures and architectural details, failing to pop at phone size.",
+    "F": "The flip is the realization that the crowd's 'faces' are actually blank, deathly white masks.",
+    "T": "The painting captures an overwhelming, silent sense of dread and psychological entrapment without any physical violence.",
+    "Y": "The direct confrontation with the crowd invites the viewer to step into their path.",
+    "S": "The work has a clear connection to Edvard Munch and serves as a direct, chilling precursor to 'The Scream'."
+   },
+   "character": {
+    "figure": "an expressionless, staring crowd",
+    "threat": "social or psychological annihilation",
+    "feeling": "dread, alienation",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "An evening stroll through a bustling, well-dressed city street.",
+    "detail": "the blank, mask-like faces",
+    "readings": [
+     "a society sleepwalking into its own decay",
+     "the horror of losing your soul to the crowd"
+    ],
+    "question": "So, when you see them staring at you, do you feel like a passerby or their next target?",
+    "punch": [
+     "VOID",
+     "MASKED",
+     "SILENT"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
    "id": "the-raising-of-lazarus-rembrandt",
    "kind": "artwork",
    "wikipedia": "The Raising of Lazarus (Rembrandt)",
@@ -5085,6 +5330,104 @@
      "Inherit"
     ],
     "form": "emotion"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "lot-and-his-daughters-gentileschi",
+   "kind": "artwork",
+   "wikipedia": "Lot and His Daughters (Orazio Gentileschi, Los Angeles)",
+   "person": "Orazio Gentileschi",
+   "why": "from Category:Paintings by Orazio Gentileschi",
+   "wikidata": "Q20178589",
+   "picture": "Orazio_Gentileschi_-_Lot_e_le_figlie_(Getty_Center).jpg",
+   "picture_px": 8664,
+   "score": 6,
+   "scores": {
+    "G": 0,
+    "D": 1,
+    "F": 2,
+    "T": 1,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "No figure looks at the viewer; they are all focused on the horizon.",
+    "D": "Three figures are depicted in a relatively simple, semi-bright landscape setting.",
+    "F": "The daughter points calmly at the fire of Sodom while her father is passed out drunk.",
+    "T": "The scene depicts the aftermath of a catastrophe and the moral decay of the biblical family.",
+    "Y": "A question about what they are pointing at creates immediate curiosity.",
+    "S": "The story of Lot and his daughters is a well-known biblical event with a clear source."
+   },
+   "character": {
+    "figure": "A drunk father, two daughters",
+    "threat": "impending doom and moral ruin",
+    "feeling": "eerie detachment",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "A father resting while his daughters admire the scenic landscape.",
+    "detail": "the casual pointing finger",
+    "readings": [
+     "the daughters showing off the destruction of their home",
+     "the chilling indifference of the survivors"
+    ],
+    "question": "So, would you be this calm if your entire world were burning?",
+    "punch": [
+     "Burning",
+     "Endings",
+     "Ash"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
+   "id": "allegory-of-fortune-rosa",
+   "kind": "artwork",
+   "wikipedia": "Allegory of Fortune",
+   "person": "Salvator Rosa",
+   "why": "from Category:Paintings by Salvator Rosa",
+   "wikidata": "Q20087469",
+   "picture": "Salvator_Rosa_(Italian)_-_Allegory_of_Fortune_-_Google_Art_Project.jpg",
+   "picture_px": 3031,
+   "score": 6,
+   "scores": {
+    "G": 1,
+    "D": 0,
+    "F": 2,
+    "T": 1,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Fortuna looks down at the animals, not the viewer.",
+    "D": "The scene is too crowded with multiple animals and symbolic objects.",
+    "F": "The cornucopia is upended over pigs and donkeys, directly insulting the viewer's expectations of a goddess.",
+    "T": "The painting depicts a calculated, malicious insult to power, creating an atmosphere of impending censorship.",
+    "Y": "The artist directly challenges the viewer to identify the 'donkeys' and 'pigs' in their own life.",
+    "S": "The story of Salvator Rosa almost getting jailed for this painting is well-documented."
+   },
+   "character": {
+    "figure": "Goddess with foolish animals",
+    "threat": "The artist's vengeful career sabotage",
+    "feeling": "Defiant and bitter",
+    "theme": "false calm"
+   },
+   "angle": {
+    "first_impression": "A goddess pours wealth down onto a group of livestock.",
+    "detail": "the donkey wearing a cardinal's red cloak",
+    "readings": [
+     "a goddess blessing the natural world",
+     "the artist weaponizing art to insult the pope"
+    ],
+    "question": "So, if the goddess is giving wealth to the pigs, who are the real animals here?",
+    "punch": [
+     "REVENGE",
+     "INSULT",
+     "SATIRE"
+    ],
+    "form": "scene"
    },
    "disqualified": null
   },
@@ -6167,6 +6510,55 @@
    "disqualified": null
   },
   {
+   "id": "the-incredulity-of-saint-thomas-caravaggio",
+   "kind": "artwork",
+   "wikipedia": "The Incredulity of Saint Thomas (Caravaggio)",
+   "person": "Caravaggio",
+   "why": "from List of works by Caravaggio",
+   "wikidata": "Q2419166",
+   "picture": "Caravaggio_incredulity.jpg",
+   "picture_px": 42558,
+   "score": 5,
+   "scores": {
+    "G": 0,
+    "D": 1,
+    "F": 2,
+    "T": 0,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "The figures are intensely focused on the wound, not the viewer.",
+    "D": "There are four figures, making the scene a bit crowded for an instant phone-screen read.",
+    "F": "The shocking detail is the finger literally sinking into a gaping, fleshy wound.",
+    "T": "The painting depicts the act of investigation/violence itself rather than a moment of quiet, unspoken tension.",
+    "Y": "The viewer is invited to inhabit Thomas's doubt: 'Would you need to touch it to believe?'",
+    "S": "The story of Doubting Thomas is a globally recognized biblical narrative with a clear source."
+   },
+   "character": {
+    "figure": "Thomas touching a wound",
+    "threat": "disbelief and sacred violation",
+    "feeling": "visceral, raw",
+    "theme": "holy or feared"
+   },
+   "angle": {
+    "first_impression": "Three men observe a miracle in the dark.",
+    "detail": "the finger penetrating the deep spear wound",
+    "readings": [
+     "a brutal, scientific confirmation of life after death",
+     "the ultimate violation of a sacred, resurrected body"
+    ],
+    "question": "So, if you stood before him, would you need to touch the wound to believe?",
+    "punch": [
+     "DOUBT",
+     "TOUCH",
+     "FLESH"
+    ],
+    "form": "scene"
+   },
+   "disqualified": null
+  },
+  {
    "id": "death-of-marat-david",
    "kind": "artwork",
    "wikipedia": "The Death of Marat",
@@ -6546,6 +6938,41 @@
     "threat": "A new, scientific unknown",
     "feeling": "Intellectual awe",
     "theme": "false calm"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
+   "id": "st-jerome-in-the-wilderness-drer",
+   "kind": "artwork",
+   "wikipedia": "St. Jerome in the Wilderness (Dürer)",
+   "person": "Albrecht Dürer",
+   "why": "from Category:Paintings by Albrecht Dürer",
+   "wikidata": "Q3947309",
+   "picture": "Albrecht_Dürer_012.jpg",
+   "picture_px": 6487,
+   "score": 4,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 1,
+    "T": 1,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "St. Jerome looks upward toward the heavens, not at the viewer.",
+    "D": "The painting features a complex landscape with many details; it does not read instantly at phone size.",
+    "F": "The flip (the hidden meteorite/comet on the reverse side) is a fascinating detail but is not visible in this image.",
+    "T": "The painting depicts a saint in meditative isolation, suggesting a spiritual struggle rather than a direct threat.",
+    "Y": "A direct question about what the saint is looking at could effectively draw the viewer in.",
+    "S": "The existence of a specific historical mystery regarding the reverse painting provides a strong, source-backed story."
+   },
+   "character": {
+    "figure": "St. Jerome and lion",
+    "threat": "spiritual isolation and unknown omens",
+    "feeling": "introspective mystery",
+    "theme": "other"
    },
    "angle": null,
    "disqualified": null
@@ -7916,6 +8343,41 @@
    "disqualified": null
   },
   {
+   "id": "the-last-judgement-martin",
+   "kind": "artwork",
+   "wikipedia": "The Last Judgement (Martin paintings)",
+   "person": "John Martin",
+   "why": "from Category:Paintings by John Martin",
+   "wikidata": "Q15994172",
+   "picture": "John_Martin_-_The_Plains_of_Heaven_-_Google_Art_Project.jpg",
+   "picture_px": 2248,
+   "score": 1,
+   "scores": {
+    "G": 0,
+    "D": 0,
+    "F": 0,
+    "T": 0,
+    "Y": 0,
+    "S": 1
+   },
+   "reasons": {
+    "G": "A panoramic landscape with tiny distant figures where no eyes or gazes are readable.",
+    "D": "A broad panoramic landscape with tiny figures scattered across the terrain.",
+    "F": "The composition lacks a single striking visual detail or hidden contradiction.",
+    "T": "The painting shows a peaceful, celestial landscape with nothing visually at stake.",
+    "Y": "The vast panoramic perspective keeps the viewer entirely detached from the scene.",
+    "S": "Based on John Martin's triptych representing the biblical Book of Revelation."
+   },
+   "character": {
+    "figure": "distant heavenly figures",
+    "threat": "no visible threat present",
+    "feeling": "serene distance",
+    "theme": "other"
+   },
+   "angle": null,
+   "disqualified": null
+  },
+  {
    "id": "ivan-the-terrible-repin",
    "kind": "artwork",
    "wikipedia": "Ivan the Terrible and His Son Ivan",
@@ -8593,6 +9055,41 @@
    },
    "angle": null,
    "disqualified": "The painting is a large, complex landscape scene with too many figures, rendering it impossible to read or hold attention on a small phone screen."
+  },
+  {
+   "id": "adam-and-eve-drer",
+   "kind": "artwork",
+   "wikipedia": "Adam and Eve (Dürer)",
+   "person": "Albrecht Dürer",
+   "why": "from Category:Paintings by Albrecht Dürer",
+   "wikidata": "Q351300",
+   "picture": "Albrecht_Dürer_-_Adam_and_Eve_(Prado)_2.jpg",
+   "picture_px": 2337,
+   "score": 0,
+   "scores": {
+    "G": 1,
+    "D": 2,
+    "F": 1,
+    "T": 1,
+    "Y": 1,
+    "S": 1
+   },
+   "reasons": {
+    "G": "Eve looks towards Adam while Adam looks upward; neither directly locks eyes with the viewer.",
+    "D": "Two pale figures set against pure black space, instantly readable on a mobile screen.",
+    "F": "Eve's calm expression subtly contrasts with the snake coiled next to her ear handing her forbidden fruit.",
+    "T": "The moment before original sin carries deep spiritual threat, though no physical violence is shown.",
+    "Y": "The viewer is placed directly in the room of decision before the fall.",
+    "S": "The story is rooted directly in Biblical scripture from the Book of Genesis."
+   },
+   "character": {
+    "figure": "Adam and Eve",
+    "threat": "temptation before the fall of man",
+    "feeling": "uncanny temptation",
+    "theme": "innocence in danger"
+   },
+   "angle": null,
+   "disqualified": "The artwork consists of two full-length nude figures filling the frame, which causes platform censorship and restriction on short video apps."
   }
  ],
  "rejected": [
@@ -9050,6 +9547,46 @@
    "wikipedia": "The Entombment (Giordano)",
    "why": "the picture is not free (CC BY-SA 4.0)",
    "on": "2026-12-27"
+  },
+  {
+   "wikipedia": "Saint Francis Borgia at the Deathbed of an Impenitent",
+   "why": "the picture is only 1556 px wide",
+   "on": "2027-01-01"
+  },
+  {
+   "wikipedia": "The Questioner of the Sphinx",
+   "why": "the picture is only 1440 px wide",
+   "on": "2027-01-01"
+  },
+  {
+   "wikipedia": "Jael and Sisera (Artemisia Gentileschi)",
+   "why": "the picture is only 1516 px wide",
+   "on": "2027-01-01"
+  },
+  {
+   "wikipedia": "The Light of the World (painting)",
+   "why": "Wikipedia: 1 fact sentences, picture None",
+   "on": "2027-01-01"
+  },
+  {
+   "wikipedia": "A Knight at the Crossroads",
+   "why": "the picture is only 1576 px wide",
+   "on": "2027-01-01"
+  },
+  {
+   "wikipedia": "Nicolas Flamel",
+   "why": "the picture is only 1241 px wide",
+   "on": "2027-01-01"
+  },
+  {
+   "wikipedia": "Melancholia (Cranach)",
+   "why": "Wikipedia: 7 fact sentences, picture Cranach,_Lucas_d._Ä._-_Die_Melancholie_-_1532.jpg",
+   "on": "2027-01-01"
+  },
+  {
+   "wikipedia": "The Lady of Shalott (Waterhouse)",
+   "why": "the picture is only 1712 px wide",
+   "on": "2027-01-01"
   }
  ]
 }
