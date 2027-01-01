@@ -1,0 +1,329 @@
+{
+ "id": "hylas-and-the-nymphs-waterhouse",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "They are not bathing girls, but nymphs pulling him ___.",
+ "closer": "either_or",
+ "detail": "pearls",
+ "home": "hylas",
+ "subject": {
+  "title": "Hylas and the Nymphs",
+  "creator": "John William Waterhouse",
+  "year": 1896,
+  "wikidata": "Q9295442"
+ },
+ "lead": {
+  "commons": "John_William_Waterhouse_-_Hylas_and_the_Nymphs_(1896,_Manchester_Art_Gallery).jpg",
+  "width_px": 3840,
+  "aspect": 1.6649,
+  "px": 8261,
+  "license": "Public domain",
+  "credit": "John William Waterhouse - Hylas and the Nymphs (1896, Manchester Art Gallery) — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "John William Waterhouse",
+  "credit": "Portrait of John William Waterhouse — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "hylas",
+   "box": [
+    0.12,
+    0.14,
+    0.48,
+    0.72
+   ],
+   "words": [
+    "hylas",
+    "man",
+    "face"
+   ]
+  },
+  {
+   "name": "pearls",
+   "box": [
+    0.36,
+    0.38,
+    0.58,
+    0.66
+   ],
+   "words": [
+    "pearls",
+    "palm",
+    "wrist"
+   ]
+  },
+  {
+   "name": "nymphs",
+   "box": [
+    0.4,
+    0.26,
+    0.98,
+    0.92
+   ],
+   "words": [
+    "nymphs",
+    "girls",
+    "them",
+    "nymph"
+   ]
+  },
+  {
+   "name": "tunic",
+   "box": [
+    0.22,
+    0.52,
+    0.5,
+    1.0
+   ],
+   "words": [
+    "tunic"
+   ]
+  },
+  {
+   "name": "group",
+   "box": [
+    0.08,
+    0.05,
+    0.78,
+    0.96
+   ],
+   "words": [
+    "trap",
+    "romance",
+    "water",
+    "pond",
+    "under"
+   ]
+  }
+ ],
+ "punch": "UNDER",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "They are not bathing girls, but nymphs pulling him under.",
+   "kind": "HOOK",
+   "source": 8,
+   "show": [
+    {
+     "on": "girls",
+     "to": "nymphs"
+    },
+    {
+     "on": "under",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "Everyone sees a young man meeting beautiful girls in a pond.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "man",
+     "to": "hylas"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "One offers him pearls in her open palm.",
+   "kind": "LOOK",
+   "source": 15,
+   "show": [
+    {
+     "on": "pearls",
+     "to": "pearls"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "John William Waterhouse painted it in 1896.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "H5",
+   "text": "Hylas, a companion of Hercules, was sent to find fresh water.",
+   "kind": "FACT",
+   "source": 7,
+   "show": [
+    {
+     "on": "Hylas",
+     "to": "hylas"
+    }
+   ]
+  },
+  {
+   "slot": "H5",
+   "text": "So why is his face hidden?",
+   "kind": "READING",
+   "source": 16,
+   "show": [
+    {
+     "on": "face",
+     "to": "hylas"
+    }
+   ]
+  },
+  {
+   "slot": "H6",
+   "text": "The answer is that this story is about them.",
+   "kind": "READING",
+   "source": 18,
+   "show": [
+    {
+     "on": "them",
+     "to": "nymphs"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "One nymph holds his wrist, and another plucks at his tunic.",
+   "kind": "FACT",
+   "source": 15,
+   "show": [
+    {
+     "on": "wrist",
+     "to": "pearls"
+    },
+    {
+     "on": "tunic",
+     "to": "tunic"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "He is being lured into the water, from which he will not return.",
+   "kind": "FACT",
+   "source": 14,
+   "show": [
+    {
+     "on": "water",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "This isn't a romance.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "romance",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "It's a trap, and he is already inside it.",
+   "kind": "READING",
+   "source": 14,
+   "show": [
+    {
+     "on": "trap",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So would you take the pearls, or pull away?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "pearls",
+     "to": "pearls"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Hylas": "hy-las",
+  "Waterhouse": "water-house"
+ },
+ "meta": {
+  "title": "Why he cannot see the trap in the pond",
+  "description": "Hylas and the Nymphs, painted by John William Waterhouse in 1896, Manchester Art Gallery. Sent to find water, Hylas is lured into the pond by naiads and never returns. #history #art",
+  "tags": [
+   "John William Waterhouse",
+   "Hylas and the Nymphs",
+   "Manchester Art Gallery",
+   "Hylas",
+   "Greek mythology",
+   "art history",
+   "Pre-Raphaelite"
+  ],
+  "question": "Take the pearls, or pull away?"
+ },
+ "sources": [
+  {
+   "claim": "He found a pond occupied by Naiads, and they lured Hylas into the water and he disappeared.",
+   "url": "https://en.wikipedia.org/wiki/Hylas_and_the_Nymphs_(painting)",
+   "note": "sentence H1"
+  },
+  {
+   "claim": "One of the nymphs holds his wrist and elbow, a second plucks at his tunic, and a third holds out some pearls in the palm of her hand.",
+   "url": "https://en.wikipedia.org/wiki/Hylas_and_the_Nymphs_(painting)",
+   "note": "sentence H3"
+  },
+  {
+   "claim": "Hylas and the Nymphs is an 1896 oil painting by John William Waterhouse.",
+   "url": "https://en.wikipedia.org/wiki/Hylas_and_the_Nymphs_(painting)",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "During the journey, Hylas was sent to find fresh water.",
+   "url": "https://en.wikipedia.org/wiki/Hylas_and_the_Nymphs_(painting)",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "The face of Hylas in profile is shadowed and barely visible, but the faces of the nymphs are clearly visible as they gaze upon him.",
+   "url": "https://en.wikipedia.org/wiki/Hylas_and_the_Nymphs_(painting)",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "Hylas's position forces the viewer's focus onto the nymphs in the water and the lack of reference to his relationship with Hercules emphasizes that the narrative of the painting is not about Hylas's e",
+   "url": "https://en.wikipedia.org/wiki/Hylas_and_the_Nymphs_(painting)",
+   "note": "sentence H6"
+  },
+  {
+   "claim": "One of the nymphs holds his wrist and elbow, a second plucks at his tunic, and a third holds out some pearls in the palm of her hand.",
+   "url": "https://en.wikipedia.org/wiki/Hylas_and_the_Nymphs_(painting)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "Hylas is being enticed to enter the water, from which he will not return.",
+   "url": "https://en.wikipedia.org/wiki/Hylas_and_the_Nymphs_(painting)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "Hylas is being enticed to enter the water, from which he will not return.",
+   "url": "https://en.wikipedia.org/wiki/Hylas_and_the_Nymphs_(painting)",
+   "note": "sentence H8"
+  }
+ ],
+ "written_by": "Claude (night writer), 2027-01-01"
+}
