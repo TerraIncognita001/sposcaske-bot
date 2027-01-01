@@ -1,0 +1,89 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "joan",
+   "box": [
+    0.52,
+    0.18,
+    0.95,
+    0.6
+   ],
+   "words": [
+    "woman",
+    "girl",
+    "peasant",
+    "Joan",
+    "daydreaming"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.58,
+    0.22,
+    0.76,
+    0.4
+   ],
+   "words": [
+    "eyes",
+    "face"
+   ]
+  },
+  {
+   "name": "saints",
+   "box": [
+    0.08,
+    0.06,
+    0.42,
+    0.52
+   ],
+   "words": [
+    "saints",
+    "ghosts",
+    "figures",
+    "leaves",
+    "Michael",
+    "naturalism"
+   ]
+  },
+  {
+   "name": "house",
+   "box": [
+    0.3,
+    0.18,
+    0.56,
+    0.48
+   ],
+   "words": [
+    "house",
+    "trees"
+   ]
+  },
+  {
+   "name": "group",
+   "box": [
+    0.04,
+    0.04,
+    0.96,
+    0.8
+   ],
+   "words": [
+    "garden",
+    "war",
+    "orders"
+   ]
+  }
+ ]
+}

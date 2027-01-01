@@ -1,0 +1,342 @@
+{
+ "id": "joan-of-arc-bastien-lepage",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "This woman hears voices, and the ghosts behind her are ___.",
+ "closer": "either_or",
+ "detail": "saints",
+ "home": "face",
+ "subject": {
+  "title": "Joan of Arc",
+  "creator": "Jules Bastien-Lepage",
+  "year": 1879,
+  "wikidata": "Q16651190"
+ },
+ "lead": {
+  "commons": "JoanOfArcLarge.jpeg",
+  "width_px": 3840,
+  "aspect": 1.1111,
+  "px": 3612,
+  "license": "Public domain",
+  "credit": "JoanOfArcLarge — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Jules Bastien-Lepage",
+  "credit": "Portrait of Jules Bastien-Lepage — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "joan",
+   "box": [
+    0.52,
+    0.18,
+    0.95,
+    0.6
+   ],
+   "words": [
+    "woman",
+    "girl",
+    "peasant",
+    "joan",
+    "daydreaming"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.58,
+    0.22,
+    0.76,
+    0.4
+   ],
+   "words": [
+    "eyes",
+    "face"
+   ]
+  },
+  {
+   "name": "saints",
+   "box": [
+    0.08,
+    0.06,
+    0.42,
+    0.52
+   ],
+   "words": [
+    "saints",
+    "ghosts",
+    "figures",
+    "leaves",
+    "michael",
+    "naturalism"
+   ]
+  },
+  {
+   "name": "house",
+   "box": [
+    0.3,
+    0.18,
+    0.56,
+    0.48
+   ],
+   "words": [
+    "house",
+    "trees"
+   ]
+  },
+  {
+   "name": "group",
+   "box": [
+    0.04,
+    0.04,
+    0.96,
+    0.8
+   ],
+   "words": [
+    "garden",
+    "war",
+    "orders"
+   ]
+  }
+ ],
+ "punch": "SAINTS",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "This woman hears voices, and the ghosts behind her are saints.",
+   "kind": "HOOK",
+   "source": 7,
+   "show": [
+    {
+     "on": "woman",
+     "to": "face"
+    },
+    {
+     "on": "ghosts",
+     "to": "saints"
+    },
+    {
+     "on": "saints",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is Joan of Arc, painted by Jules Bastien-Lepage in 1879.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see a peasant girl standing in her garden.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "peasant",
+     "to": "joan"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "Her eyes are wide, her arm reaching into the branches.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "eyes",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "Behind her stands her parents' stone house.",
+   "kind": "LOOK",
+   "source": 7,
+   "show": [
+    {
+     "on": "house",
+     "to": "house"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at the leaves behind her.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "leaves",
+     "to": "saints"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "Three figures float there: Saint Catherine, Saint Margaret and the archangel Michael.",
+   "kind": "FACT",
+   "source": 7,
+   "show": [
+    {
+     "on": "figures",
+     "to": "saints"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to her story, they came to her in this garden, urging her to fight the English.",
+   "kind": "FACT",
+   "source": 7,
+   "show": [
+    {
+     "on": "garden",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "The critic Huysmans called the floating saints false naturalism.",
+   "kind": "FACT",
+   "source": 10,
+   "show": [
+    {
+     "on": "naturalism",
+     "to": "saints"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "The response reportedly drove the painter from Paris to London.",
+   "kind": "FACT",
+   "source": 11
+  },
+  {
+   "slot": "T8",
+   "text": "She isn't daydreaming.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "daydreaming",
+     "to": "joan"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "She's taking her orders for a war.",
+   "kind": "READING",
+   "source": 7,
+   "show": [
+    {
+     "on": "orders",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So is she hearing saints, or the first call to war?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "saints",
+     "to": "saints"
+    },
+    {
+     "on": "war",
+     "to": "group"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Bastien-Lepage": "bas-tyan luh-pahzh",
+  "Huysmans": "weess-mahns"
+ },
+ "meta": {
+  "title": "Why ghosts stand behind her in the garden",
+  "description": "Joan of Arc, painted by Jules Bastien-Lepage in 1879, Metropolitan Museum of Art. Saint Catherine, Saint Margaret and the archangel Michael appear to Joan in her parents' garden, urging her to fight the English. #history #art",
+  "tags": [
+   "Jules Bastien-Lepage",
+   "Joan of Arc",
+   "Metropolitan Museum of Art",
+   "Domremy",
+   "archangel Michael",
+   "art history",
+   "Naturalism"
+  ],
+  "question": "Hearing saints, or the first call to war?"
+ },
+ "sources": [
+  {
+   "claim": "Description The painting depicts the moment the saints Catherine of Alexandria, Margaret the Virgin, and the archangel Michael appeared to Joan of Arc in her parents' garden in Domrémy, urging her to ",
+   "url": "https://en.wikipedia.org/wiki/Joan_of_Arc_(painting)",
+   "note": "sentence T1"
+  },
+  {
+   "claim": "Joan of Arc (French: Jeanne d'Arc) is an oil on canvas painting by Jules Bastien-Lepage, from 1879.",
+   "url": "https://en.wikipedia.org/wiki/Joan_of_Arc_(painting)",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "Description The painting depicts the moment the saints Catherine of Alexandria, Margaret the Virgin, and the archangel Michael appeared to Joan of Arc in her parents' garden in Domrémy, urging her to ",
+   "url": "https://en.wikipedia.org/wiki/Joan_of_Arc_(painting)",
+   "note": "sentence T4"
+  },
+  {
+   "claim": "Description The painting depicts the moment the saints Catherine of Alexandria, Margaret the Virgin, and the archangel Michael appeared to Joan of Arc in her parents' garden in Domrémy, urging her to ",
+   "url": "https://en.wikipedia.org/wiki/Joan_of_Arc_(painting)",
+   "note": "sentence T6"
+  },
+  {
+   "claim": "Description The painting depicts the moment the saints Catherine of Alexandria, Margaret the Virgin, and the archangel Michael appeared to Joan of Arc in her parents' garden in Domrémy, urging her to ",
+   "url": "https://en.wikipedia.org/wiki/Joan_of_Arc_(painting)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "Critics at the Salon of 1880 where the painting was first exhibited praise Bastien-Lepage's use of Joan's pose and facial expression to demonstrate her spiritual awakening, though found the inclusion ",
+   "url": "https://en.wikipedia.org/wiki/Joan_of_Arc_(painting)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "The response to the painting reportedly led to Bastien-Lepage fleeing Paris for London, abandoning a similarly styled painting of Ophelia.",
+   "url": "https://en.wikipedia.org/wiki/Joan_of_Arc_(painting)",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "Description The painting depicts the moment the saints Catherine of Alexandria, Margaret the Virgin, and the archangel Michael appeared to Joan of Arc in her parents' garden in Domrémy, urging her to ",
+   "url": "https://en.wikipedia.org/wiki/Joan_of_Arc_(painting)",
+   "note": "sentence T8"
+  }
+ ],
+ "written_by": "Claude (night writer), 2027-01-01"
+}
