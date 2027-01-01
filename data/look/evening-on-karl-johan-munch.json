@@ -1,0 +1,86 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "faces",
+   "box": [
+    0.22,
+    0.38,
+    0.66,
+    0.84
+   ],
+   "words": [
+    "faces",
+    "masks",
+    "grimaces",
+    "dead",
+    "hats"
+   ]
+  },
+  {
+   "name": "woman",
+   "box": [
+    0.48,
+    0.55,
+    0.72,
+    0.88
+   ],
+   "words": [
+    "woman",
+    "eyes"
+   ]
+  },
+  {
+   "name": "figure",
+   "box": [
+    0.62,
+    0.44,
+    0.84,
+    0.84
+   ],
+   "words": [
+    "figure",
+    "Munch",
+    "way",
+    "man"
+   ]
+  },
+  {
+   "name": "crowd",
+   "box": [
+    0.04,
+    0.34,
+    0.72,
+    0.96
+   ],
+   "words": [
+    "crowd",
+    "walk"
+   ]
+  },
+  {
+   "name": "street",
+   "box": [
+    0.2,
+    0.05,
+    0.92,
+    0.62
+   ],
+   "words": [
+    "street",
+    "evening"
+   ]
+  }
+ ]
+}
