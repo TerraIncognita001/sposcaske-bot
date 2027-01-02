@@ -1,0 +1,329 @@
+{
+ "total": 51.651020408163276,
+ "stage": [
+  1080,
+  864
+ ],
+ "y_off": 528,
+ "events": {
+  "voice_start": 1.65,
+  "hook_end": 5.09843537414966,
+  "ident_start": 5.69843537414966,
+  "title_on": 4.99843537414966,
+  "title_off": 5.89843537414966,
+  "burn": 5.88843537414966,
+  "image_shots": [
+   [
+    13.23528344671202,
+    15.43528344671202,
+    "portrait"
+   ]
+  ],
+  "white": [
+   15.43528344671202
+  ],
+  "fx": [
+   [
+    4.99843537414966,
+    "punch"
+   ],
+   [
+    24.57437641723356,
+    "glitch"
+   ],
+   [
+    41.59344671201814,
+    "glitch"
+   ],
+   [
+    48.13757369614513,
+    "glitch"
+   ]
+  ]
+ },
+ "focus_audit": [
+  {
+   "t": 2.07,
+   "word": "pointing",
+   "line": "She is pointing at a burning city,",
+   "ok": true,
+   "shown": "finger:100% in, 58% of frame"
+  },
+  {
+   "t": 3.33,
+   "word": "city",
+   "line": "She is pointing at a burning city,",
+   "ok": true,
+   "shown": "family:100% in, 60% of frame; main_action:99% in, 100% of frame"
+  },
+  {
+   "t": 4.73,
+   "word": "bored",
+   "line": "and she looks bored.",
+   "ok": true,
+   "shown": "face:100% in, 42% of frame"
+  },
+  {
+   "t": 6.77,
+   "word": "daughters",
+   "line": "Everyone sees two daughters comforting their tired father.",
+   "ok": true,
+   "shown": "family:100% in, 61% of frame"
+  },
+  {
+   "t": 8.59,
+   "word": "father",
+   "line": "Everyone sees two daughters comforting their tired father.",
+   "ok": true,
+   "shown": "lot:100% in, 13% of frame"
+  },
+  {
+   "t": 10.69,
+   "word": "lap",
+   "line": "He sleeps in her lap,",
+   "ok": true,
+   "shown": "daughter:76% in, 61% of frame; main_action:28% in, 100% of frame; family:47% in, 100% of frame"
+  },
+  {
+   "t": 11.46,
+   "word": "arm",
+   "line": "one arm hanging loose.",
+   "ok": true,
+   "shown": "lot:100% in, 36% of frame"
+  },
+  {
+   "t": 13.32,
+   "word": "orazio",
+   "line": "Orazio Gentileschi painted it in 1622.",
+   "ok": true,
+   "shown": "portrait"
+  },
+  {
+   "t": 14.01,
+   "word": "gentileschi",
+   "line": "Orazio Gentileschi painted it in 1622.",
+   "ok": true,
+   "shown": "portrait"
+  },
+  {
+   "t": 18.31,
+   "word": "lot",
+   "line": "It shows Lot and his daughters",
+   "ok": true,
+   "shown": "lot:100% in, 13% of frame"
+  },
+  {
+   "t": 19.13,
+   "word": "daughters",
+   "line": "It shows Lot and his daughters",
+   "ok": true,
+   "shown": "family:74% in, 96% of frame; main_action:46% in, 100% of frame"
+  },
+  {
+   "t": 20.93,
+   "word": "sodom",
+   "line": "after the destruction of Sodom.",
+   "ok": true,
+   "shown": "family:100% in, 61% of frame; main_action:97% in, 100% of frame"
+  },
+  {
+   "t": 25.77,
+   "word": "wine",
+   "line": "The answer may be the wine at his feet.",
+   "ok": true,
+   "shown": "wine:100% in, 65% of frame"
+  },
+  {
+   "t": 28.65,
+   "word": "lot",
+   "line": "It is uncertain whether Lot is sleeping, frightened,",
+   "ok": true,
+   "shown": "lot:100% in, 54% of frame"
+  },
+  {
+   "t": 32.63,
+   "word": "eyes",
+   "line": "His eyes are closed and his brows are furrowed.",
+   "ok": true,
+   "shown": "lot:100% in, 65% of frame"
+  },
+  {
+   "t": 34.07,
+   "word": "brows",
+   "line": "His eyes are closed and his brows are furrowed.",
+   "ok": true,
+   "shown": "lot:100% in, 68% of frame"
+  },
+  {
+   "t": 36.07,
+   "word": "pointing",
+   "line": "Her pointing hand is lazy,",
+   "ok": true,
+   "shown": "finger:100% in, 58% of frame"
+  },
+  {
+   "t": 36.71,
+   "word": "hand",
+   "line": "Her pointing hand is lazy,",
+   "ok": true,
+   "shown": "finger:100% in, 59% of frame"
+  },
+  {
+   "t": 38.69,
+   "word": "finger",
+   "line": "like Adam's finger in Michelangelo's Creation.",
+   "ok": true,
+   "shown": "finger:100% in, 65% of frame"
+  },
+  {
+   "t": 42.53,
+   "word": "rescue",
+   "line": "This isn't a rescue.",
+   "ok": true,
+   "shown": "family:100% in, 60% of frame"
+  },
+  {
+   "t": 44.09,
+   "word": "family",
+   "line": "It's a family watching a city burn,",
+   "ok": true,
+   "shown": "family:100% in, 63% of frame"
+  },
+  {
+   "t": 45.33,
+   "word": "city",
+   "line": "It's a family watching a city burn,",
+   "ok": true,
+   "shown": "family:100% in, 66% of frame; main_action:90% in, 100% of frame"
+  },
+  {
+   "t": 50.61,
+   "word": "watching",
+   "line": "or simply watching?",
+   "ok": true,
+   "shown": "face:100% in, 42% of frame"
+  }
+ ],
+ "lines": [
+  {
+   "t0": 1.65,
+   "t1": 3.62,
+   "beat": "hook",
+   "say": "She is pointing at a burning city,"
+  },
+  {
+   "t0": 3.84,
+   "t1": 5.1,
+   "beat": "hook",
+   "say": "and she looks bored."
+  },
+  {
+   "t0": 5.75,
+   "t1": 8.98,
+   "beat": "loop",
+   "say": "Everyone sees two daughters comforting their tired father."
+  },
+  {
+   "t0": 9.58,
+   "t1": 10.95,
+   "beat": "tour",
+   "say": "He sleeps in her lap,"
+  },
+  {
+   "t0": 11.17,
+   "t1": 12.72,
+   "beat": "tour",
+   "say": "one arm hanging loose."
+  },
+  {
+   "t0": 13.32,
+   "t1": 17.1,
+   "beat": "who",
+   "say": "Orazio Gentileschi painted it in 1622."
+  },
+  {
+   "t0": 17.7,
+   "t1": 19.77,
+   "beat": "stakes",
+   "say": "It shows Lot and his daughters"
+  },
+  {
+   "t0": 19.77,
+   "t1": 21.21,
+   "beat": "stakes",
+   "say": "after the destruction of Sodom."
+  },
+  {
+   "t0": 21.81,
+   "t1": 23.57,
+   "beat": "stakes",
+   "say": "So why is he lying there?"
+  },
+  {
+   "t0": 24.57,
+   "t1": 26.71,
+   "beat": "rehook",
+   "say": "The answer may be the wine at his feet."
+  },
+  {
+   "t0": 27.31,
+   "t1": 30.23,
+   "beat": "fact",
+   "say": "It is uncertain whether Lot is sleeping, frightened,"
+  },
+  {
+   "t0": 30.45,
+   "t1": 31.79,
+   "beat": "fact",
+   "say": "or simply drunk."
+  },
+  {
+   "t0": 32.39,
+   "t1": 35.17,
+   "beat": "fact",
+   "say": "His eyes are closed and his brows are furrowed."
+  },
+  {
+   "t0": 35.77,
+   "t1": 37.68,
+   "beat": "fact",
+   "say": "Her pointing hand is lazy,"
+  },
+  {
+   "t0": 37.9,
+   "t1": 40.99,
+   "beat": "fact",
+   "say": "like Adam's finger in Michelangelo's Creation."
+  },
+  {
+   "t0": 41.59,
+   "t1": 43.05,
+   "beat": "flip",
+   "say": "This isn't a rescue."
+  },
+  {
+   "t0": 43.65,
+   "t1": 46.03,
+   "beat": "flip",
+   "say": "It's a family watching a city burn,"
+  },
+  {
+   "t0": 46.25,
+   "t1": 47.34,
+   "beat": "flip",
+   "say": "without a care."
+  },
+  {
+   "t0": 48.14,
+   "t1": 49.59,
+   "beat": "question",
+   "say": "So is she grieving,"
+  },
+  {
+   "t0": 49.81,
+   "t1": 51.3,
+   "beat": "question",
+   "say": "or simply watching?"
+  }
+ ]
+}
