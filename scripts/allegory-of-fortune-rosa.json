@@ -1,0 +1,352 @@
+{
+ "id": "allegory-of-fortune-rosa",
+ "kind": "artwork",
+ "form": "twist",
+ "hook_frame": "There's a donkey in this painting, and it is the ___.",
+ "closer": "either_or",
+ "detail": "donkey",
+ "home": "donkey",
+ "subject": {
+  "title": "Allegory of Fortune",
+  "creator": "Salvator Rosa",
+  "year": 1658,
+  "wikidata": "Q20087469"
+ },
+ "lead": {
+  "commons": "Salvator_Rosa_(Italian)_-_Allegory_of_Fortune_-_Google_Art_Project.jpg",
+  "width_px": 3840,
+  "aspect": 0.6576,
+  "px": 3031,
+  "license": "Public domain",
+  "credit": "Salvator Rosa (Italian) - Allegory of Fortune - Google Art Project — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Salvator Rosa",
+  "credit": "Portrait of Salvator Rosa — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "donkey",
+   "box": [
+    0.14,
+    0.41,
+    0.52,
+    0.62
+   ],
+   "words": [
+    "donkey",
+    "cardinal",
+    "coat",
+    "pope"
+   ]
+  },
+  {
+   "name": "owl",
+   "box": [
+    0.06,
+    0.68,
+    0.32,
+    0.84
+   ],
+   "words": [
+    "owl",
+    "wisdom"
+   ]
+  },
+  {
+   "name": "goddess",
+   "box": [
+    0.2,
+    0.07,
+    0.72,
+    0.36
+   ],
+   "words": [
+    "goddess",
+    "fortuna"
+   ]
+  },
+  {
+   "name": "horn",
+   "box": [
+    0.34,
+    0.27,
+    0.68,
+    0.45
+   ],
+   "words": [
+    "coins",
+    "crown",
+    "horn",
+    "gifts"
+   ]
+  },
+  {
+   "name": "animals",
+   "box": [
+    0.1,
+    0.5,
+    0.95,
+    0.92
+   ],
+   "words": [
+    "ram",
+    "pig",
+    "animals",
+    "farmyard"
+   ]
+  },
+  {
+   "name": "group",
+   "box": [
+    0.05,
+    0.05,
+    0.95,
+    0.7
+   ],
+   "words": [
+    "satire",
+    "court",
+    "insult",
+    "blessing",
+    "attack"
+   ]
+  }
+ ],
+ "punch": "POPE",
+ "sentences": [
+  {
+   "slot": "T1",
+   "text": "There's a donkey in this painting, and it is the pope.",
+   "kind": "HOOK",
+   "source": 18,
+   "show": [
+    {
+     "on": "donkey",
+     "to": "donkey"
+    },
+    {
+     "on": "pope",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "T2",
+   "text": "This is Allegory of Fortune, painted by Salvator Rosa around 1658.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "T3",
+   "text": "Most people see a goddess pouring gifts on farm animals.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "goddess",
+     "to": "goddess"
+    }
+   ]
+  },
+  {
+   "slot": "T3",
+   "text": "Gold coins and a crown spill from her horn.",
+   "kind": "LOOK",
+   "source": 16,
+   "show": [
+    {
+     "on": "coins",
+     "to": "horn"
+    }
+   ]
+  },
+  {
+   "slot": "T4",
+   "text": "And the picture seems to agree.",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "T4",
+   "text": "A ram and a pig crowd in below.",
+   "kind": "LOOK",
+   "source": 16,
+   "show": [
+    {
+     "on": "ram",
+     "to": "animals"
+    }
+   ]
+  },
+  {
+   "slot": "T5",
+   "text": "But look at the donkey.",
+   "kind": "LOOK",
+   "source": null,
+   "show": [
+    {
+     "on": "donkey",
+     "to": "donkey"
+    }
+   ]
+  },
+  {
+   "slot": "T6",
+   "text": "It wears a cardinal's red coat, and casts its shadow on an owl, the symbol of wisdom.",
+   "kind": "FACT",
+   "source": 18,
+   "show": [
+    {
+     "on": "coat",
+     "to": "donkey"
+    },
+    {
+     "on": "owl",
+     "to": "owl"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "According to the critic Brian Sewell, the target of this satire could not be mistaken.",
+   "kind": "FACT",
+   "source": 8,
+   "show": [
+    {
+     "on": "satire",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "T7",
+   "text": "Shown in Rome, it almost got Rosa jailed and excommunicated.",
+   "kind": "FACT",
+   "source": 10
+  },
+  {
+   "slot": "T7",
+   "text": "Only the pope's own brother saved him.",
+   "kind": "FACT",
+   "source": 11
+  },
+  {
+   "slot": "T8",
+   "text": "This isn't a blessing.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "blessing",
+     "to": "group"
+    }
+   ]
+  },
+  {
+   "slot": "T8",
+   "text": "It's an attack on the pope, painted as a farmyard.",
+   "kind": "READING",
+   "source": 9,
+   "show": [
+    {
+     "on": "farmyard",
+     "to": "animals"
+    }
+   ]
+  },
+  {
+   "slot": "T9",
+   "text": "So is it a goddess giving gifts, or a painter's revenge?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "goddess",
+     "to": "goddess"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Salvator": "sal-va-tor",
+  "Rosa": "roh-za",
+  "Sewell": "sue-el"
+ },
+ "meta": {
+  "title": "Why the pope is a donkey in this painting",
+  "description": "Allegory of Fortune, painted by Salvator Rosa around 1658, J. Paul Getty Museum. Shown in Rome, its attack on the papal court almost got Rosa jailed and excommunicated. #history #art",
+  "tags": [
+   "Salvator Rosa",
+   "Allegory of Fortune",
+   "Getty Museum",
+   "Fortuna",
+   "satire",
+   "art history",
+   "Baroque"
+  ],
+  "question": "A goddess giving gifts, or a painter's revenge?"
+ },
+ "sources": [
+  {
+   "claim": "The donkey, the symbol of the pope, wearing a  cardinal's red and gold coat as a drapery, is suppressing and casting a shadow on an owl, used here as the symbol for wisdom.",
+   "url": "https://en.wikipedia.org/wiki/Allegory_of_Fortune",
+   "note": "sentence T1"
+  },
+  {
+   "claim": "Allegory of Fortune, sometimes also named La Fortuna, is an oil painting on canvas featuring the Roman goddess of fortune, Fortuna, that was created c. 1658 or 1659 by the Italian baroque painter Salv",
+   "url": "https://en.wikipedia.org/wiki/Allegory_of_Fortune",
+   "note": "sentence T2"
+  },
+  {
+   "claim": "Gemstones, coronets, a sceptre, gold coins, pearls, roses, together with grapes, cereal, and berries flow from the cornucopia onto the animals below.",
+   "url": "https://en.wikipedia.org/wiki/Allegory_of_Fortune",
+   "note": "sentence T3"
+  },
+  {
+   "claim": "Gemstones, coronets, a sceptre, gold coins, pearls, roses, together with grapes, cereal, and berries flow from the cornucopia onto the animals below.",
+   "url": "https://en.wikipedia.org/wiki/Allegory_of_Fortune",
+   "note": "sentence T4"
+  },
+  {
+   "claim": "The donkey, the symbol of the pope, wearing a  cardinal's red and gold coat as a drapery, is suppressing and casting a shadow on an owl, used here as the symbol for wisdom.",
+   "url": "https://en.wikipedia.org/wiki/Allegory_of_Fortune",
+   "note": "sentence T6"
+  },
+  {
+   "claim": "According to art critic Brian Sewell, the target of the satirical painting could not be misinterpreted.",
+   "url": "https://en.wikipedia.org/wiki/Allegory_of_Fortune",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "In 1659, the painting was exhibited at the Pantheon, Rome, which almost resulted in Rosa being jailed and excommunicated.",
+   "url": "https://en.wikipedia.org/wiki/Allegory_of_Fortune",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "Only the intervention of the pope's brother, Don Marco Chigi, saved him from this humiliation.",
+   "url": "https://en.wikipedia.org/wiki/Allegory_of_Fortune",
+   "note": "sentence T7"
+  },
+  {
+   "claim": "Rosa's friends warned him after viewing it privately, that the painting should not be displayed openly as it was a satirical attack on Pope Alexander VII's patronage.",
+   "url": "https://en.wikipedia.org/wiki/Allegory_of_Fortune",
+   "note": "sentence T8"
+  }
+ ],
+ "written_by": "Claude (night writer), 2027-01-02"
+}
