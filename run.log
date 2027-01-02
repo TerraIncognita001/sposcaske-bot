@@ -1,0 +1,23 @@
+== script by Claude (night writer), 2027-01-02
+== directed: 20 caption lines, 14 with camera cues
+== story lot-and-his-daughters-gentileschi: Lot and His Daughters (Orazio Gentileschi, 1622)
+== script gate: 112 words, 13 sentences, 0 hard failures
+found    portrait: portrait of Orazio Gentileschi -> Orazio Gentileschi by Anthony van Dyck ca. 1635.jpg (Q367360)
+picture main       download (200)         licence: Public domain
+picture portrait   download (200)         licence: Public domain
+[0;93m2027-01-02 07:52:35.102090841 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+true peak was -0.3 dBFS: 0.2 s around 15.43 s lowered by 0.7 dB, now -1.2 dBFS
+/home/runner/work/sposcaske-bot/sposcaske-bot/work/final.mp4: 51.7 s, 112 words, 135 wpm, stage 1080x864, voice from 1.65 s, title 5.00-5.90, ident 5.70, portrait [(13.24, 15.44)], focus audit 23/23 named things in frame
+OK   frame 1080x1920: 1080x1920
+OK   30 frames a second: 30/1
+OK   length 30-150 s: 51.6 s
+OK   loudness -16 LUFS +-1: -16.0 LUFS
+OK   true peak under 0 dBFS: -1.2 dBFS
+OK   stereo sound (the opening sound is wide): 2 ch
+OK   voice starts after the opening sound: 1.65 s
+OK   opens with the owner's sound, in stereo, untouched: correlation 0.998
+OK   the red punch word is on screen after the hook: BORED
+OK   the portrait card of the person named in the ident: 1 shot
+OK   every named thing is in the frame: 23 of 23
+OK   file under 95 MB (the preview branch takes 100): 37.6 MB
+== done in 129 s: work/final.mp4, {'seconds': 51.6, 'lufs': -16.0, 'peak_dbfs': -1.2, 'mb': 37.6}
