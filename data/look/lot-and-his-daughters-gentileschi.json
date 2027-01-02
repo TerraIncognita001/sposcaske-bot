@@ -1,0 +1,101 @@
+{
+ "things": [
+  {
+   "name": "main_action",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.4,
+    0.26,
+    0.58,
+    0.44
+   ],
+   "words": [
+    "bored",
+    "face"
+   ]
+  },
+  {
+   "name": "finger",
+   "box": [
+    0.52,
+    0.24,
+    0.74,
+    0.44
+   ],
+   "words": [
+    "finger",
+    "hand",
+    "pointing"
+   ]
+  },
+  {
+   "name": "daughter",
+   "box": [
+    0.1,
+    0.26,
+    0.52,
+    0.8
+   ],
+   "words": [
+    "daughter",
+    "lap"
+   ]
+  },
+  {
+   "name": "lot",
+   "box": [
+    0.3,
+    0.56,
+    0.64,
+    0.84
+   ],
+   "words": [
+    "Lot",
+    "father",
+    "eyes",
+    "brows",
+    "arm"
+   ]
+  },
+  {
+   "name": "wine",
+   "box": [
+    0.0,
+    0.72,
+    0.26,
+    0.98
+   ],
+   "words": [
+    "wine",
+    "flask"
+   ]
+  },
+  {
+   "name": "family",
+   "box": [
+    0.08,
+    0.24,
+    0.98,
+    0.9
+   ],
+   "words": [
+    "daughters",
+    "family",
+    "Sodom",
+    "city",
+    "rescue"
+   ]
+  }
+ ]
+}

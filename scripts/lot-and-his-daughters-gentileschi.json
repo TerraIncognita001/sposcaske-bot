@@ -1,0 +1,345 @@
+{
+ "id": "lot-and-his-daughters-gentileschi",
+ "kind": "artwork",
+ "form": "hold",
+ "hook_frame": "She is pointing at a burning city, and she looks ___.",
+ "closer": "either_or",
+ "detail": "finger",
+ "home": "face",
+ "subject": {
+  "title": "Lot and His Daughters",
+  "creator": "Orazio Gentileschi",
+  "year": 1622,
+  "wikidata": "Q20178589"
+ },
+ "lead": {
+  "commons": "Orazio_Gentileschi_-_Lot_e_le_figlie_(Getty_Center).jpg",
+  "width_px": 3840,
+  "aspect": 1.2422,
+  "px": 8664,
+  "license": "Public domain",
+  "credit": "Orazio Gentileschi - Lot e le figlie (Getty Center) — Wikimedia Commons"
+ },
+ "portrait": {
+  "of": "Orazio Gentileschi",
+  "credit": "Portrait of Orazio Gentileschi — Wikimedia Commons",
+  "license": "Public domain"
+ },
+ "evidence": [],
+ "look": [
+  {
+   "name": "main_action",
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "words": [
+    "canvas"
+   ]
+  },
+  {
+   "name": "face",
+   "box": [
+    0.4,
+    0.26,
+    0.58,
+    0.44
+   ],
+   "words": [
+    "bored",
+    "face"
+   ]
+  },
+  {
+   "name": "finger",
+   "box": [
+    0.52,
+    0.24,
+    0.74,
+    0.44
+   ],
+   "words": [
+    "finger",
+    "hand",
+    "pointing"
+   ]
+  },
+  {
+   "name": "daughter",
+   "box": [
+    0.1,
+    0.26,
+    0.52,
+    0.8
+   ],
+   "words": [
+    "daughter",
+    "lap"
+   ]
+  },
+  {
+   "name": "lot",
+   "box": [
+    0.3,
+    0.56,
+    0.64,
+    0.84
+   ],
+   "words": [
+    "lot",
+    "father",
+    "eyes",
+    "brows",
+    "arm"
+   ]
+  },
+  {
+   "name": "wine",
+   "box": [
+    0.0,
+    0.72,
+    0.26,
+    0.98
+   ],
+   "words": [
+    "wine",
+    "flask"
+   ]
+  },
+  {
+   "name": "family",
+   "box": [
+    0.08,
+    0.24,
+    0.98,
+    0.9
+   ],
+   "words": [
+    "daughters",
+    "family",
+    "sodom",
+    "city",
+    "rescue"
+   ]
+  }
+ ],
+ "punch": "BORED",
+ "sentences": [
+  {
+   "slot": "H1",
+   "text": "She is pointing at a burning city, and she looks bored.",
+   "kind": "HOOK",
+   "source": 39,
+   "show": [
+    {
+     "on": "pointing",
+     "to": "finger"
+    },
+    {
+     "on": "bored",
+     "to": "face"
+    }
+   ]
+  },
+  {
+   "slot": "H2",
+   "text": "Everyone sees two daughters comforting their tired father.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "daughters",
+     "to": "family"
+    }
+   ]
+  },
+  {
+   "slot": "H3",
+   "text": "He sleeps in her lap, one arm hanging loose.",
+   "kind": "LOOK",
+   "source": 29,
+   "show": [
+    {
+     "on": "arm",
+     "to": "lot"
+    }
+   ]
+  },
+  {
+   "slot": "H4",
+   "text": "Orazio Gentileschi painted it in 1622.",
+   "kind": "FACT",
+   "source": 1
+  },
+  {
+   "slot": "H5",
+   "text": "It shows Lot and his daughters after the destruction of Sodom.",
+   "kind": "FACT",
+   "source": 2,
+   "show": [
+    {
+     "on": "Lot",
+     "to": "lot"
+    }
+   ]
+  },
+  {
+   "slot": "H5",
+   "text": "So why is he lying there?",
+   "kind": "READING",
+   "source": null
+  },
+  {
+   "slot": "H6",
+   "text": "The answer may be the wine at his feet.",
+   "kind": "READING",
+   "source": 27,
+   "show": [
+    {
+     "on": "wine",
+     "to": "wine"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "It is uncertain whether Lot is sleeping, frightened, or simply drunk.",
+   "kind": "FACT",
+   "source": 27,
+   "show": [
+    {
+     "on": "Lot",
+     "to": "lot"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "His eyes are closed and his brows are furrowed.",
+   "kind": "FACT",
+   "source": 28,
+   "show": [
+    {
+     "on": "brows",
+     "to": "lot"
+    }
+   ]
+  },
+  {
+   "slot": "H7",
+   "text": "Her pointing hand is lazy, like Adam's finger in Michelangelo's Creation.",
+   "kind": "FACT",
+   "source": 38,
+   "show": [
+    {
+     "on": "finger",
+     "to": "finger"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "This isn't a rescue.",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "rescue",
+     "to": "family"
+    }
+   ]
+  },
+  {
+   "slot": "H8",
+   "text": "It's a family watching a city burn, without a care.",
+   "kind": "READING",
+   "source": 39,
+   "show": [
+    {
+     "on": "family",
+     "to": "family"
+    }
+   ]
+  },
+  {
+   "slot": "H9",
+   "text": "So is she grieving, or simply watching?",
+   "kind": "READING",
+   "source": null,
+   "show": [
+    {
+     "on": "watching",
+     "to": "face"
+    }
+   ]
+  }
+ ],
+ "pronounce": {
+  "Orazio": "oh-rah-tsee-oh",
+  "Gentileschi": "jen-tee-less-kee"
+ },
+ "meta": {
+  "title": "Why she points at the burning city so calmly",
+  "description": "Lot and His Daughters, painted by Orazio Gentileschi in 1622, Getty Museum. After the destruction of Sodom, one daughter points lazily at the city while Lot lies asleep, frightened or drunk. #history #art",
+  "tags": [
+   "Orazio Gentileschi",
+   "Lot and His Daughters",
+   "Getty Museum",
+   "Sodom",
+   "Baroque",
+   "art history",
+   "Caravaggisti"
+  ],
+  "question": "Grieving, or simply watching?"
+ },
+ "sources": [
+  {
+   "claim": "Not only is there lack of tension in her finger, but the daughter has a seemingly apathetic response on her face.",
+   "url": "https://en.wikipedia.org/wiki/Lot_and_His_Daughters_(Orazio_Gentileschi,_Los_Angeles)",
+   "note": "sentence H1"
+  },
+  {
+   "claim": "His right arm languidly falls over the leg of his daughter that he is laying on and is devoid of tension.",
+   "url": "https://en.wikipedia.org/wiki/Lot_and_His_Daughters_(Orazio_Gentileschi,_Los_Angeles)",
+   "note": "sentence H3"
+  },
+  {
+   "claim": "Lot and His Daughters is a 1622 painting by Orazio Gentileschi.",
+   "url": "https://en.wikipedia.org/wiki/Lot_and_His_Daughters_(Orazio_Gentileschi,_Los_Angeles)",
+   "note": "sentence H4"
+  },
+  {
+   "claim": "Executed in oil on canvas, the large painting depicts the Biblical tale of Lot and his two daughters after the destruction of Sodom.",
+   "url": "https://en.wikipedia.org/wiki/Lot_and_His_Daughters_(Orazio_Gentileschi,_Los_Angeles)",
+   "note": "sentence H5"
+  },
+  {
+   "claim": "As he is laying down it is uncertain whether Lot is sleeping, frightened by the terror going on in Sodom, or simply drunk.",
+   "url": "https://en.wikipedia.org/wiki/Lot_and_His_Daughters_(Orazio_Gentileschi,_Los_Angeles)",
+   "note": "sentence H6"
+  },
+  {
+   "claim": "As he is laying down it is uncertain whether Lot is sleeping, frightened by the terror going on in Sodom, or simply drunk.",
+   "url": "https://en.wikipedia.org/wiki/Lot_and_His_Daughters_(Orazio_Gentileschi,_Los_Angeles)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "His facial expression is not completely visible to the viewer, however, his eyes are closed and his brows are furrowed citing some form of discomfort that he is having, whether it is a result of his i",
+   "url": "https://en.wikipedia.org/wiki/Lot_and_His_Daughters_(Orazio_Gentileschi,_Los_Angeles)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "She seems to eagerly point off into the distance, engaging her sister to look at the destruction that is occurring in Sodom out of sight of the viewer; however, while her body is filled with dynamic m",
+   "url": "https://en.wikipedia.org/wiki/Lot_and_His_Daughters_(Orazio_Gentileschi,_Los_Angeles)",
+   "note": "sentence H7"
+  },
+  {
+   "claim": "Not only is there lack of tension in her finger, but the daughter has a seemingly apathetic response on her face.",
+   "url": "https://en.wikipedia.org/wiki/Lot_and_His_Daughters_(Orazio_Gentileschi,_Los_Angeles)",
+   "note": "sentence H8"
+  }
+ ],
+ "written_by": "Claude (night writer), 2027-01-02"
+}
