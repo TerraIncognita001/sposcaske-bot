@@ -23,7 +23,8 @@
  "portrait": {
   "of": "Salvator Rosa",
   "credit": "Portrait of Salvator Rosa — Wikimedia Commons",
-  "license": "Public domain"
+  "license": "Public domain",
+  "commons": "Self-portrait by Salvator Rosa.jpg"
  },
  "evidence": [],
  "look": [
@@ -277,7 +278,7 @@
    "show": [
     {
      "on": "goddess",
-     "to": "goddess"
+     "to": "group"
     }
    ]
   }
