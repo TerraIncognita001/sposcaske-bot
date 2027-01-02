@@ -17135,7 +17135,7 @@
     }
    },
    "hook": "What if this whole painting is one giant eye, and it's watching?",
-   "views": 260,
+   "views": 261,
    "likes": 13,
    "comments": 1,
    "score": 10.79,
@@ -38964,8 +38964,8 @@
    "likes": 18,
    "comments": 1,
    "score": 11.79,
-   "a_views": 596,
-   "a_engagedViews": 307,
+   "a_views": 594,
+   "a_engagedViews": 306,
    "a_averageViewPercentage": 59.73,
    "a_averageViewDuration": 29,
    "a_shares": 0,
@@ -39424,9 +39424,9 @@
    "views": 67,
    "likes": 3,
    "comments": 1,
-   "score": 10.96,
-   "a_views": 67,
-   "a_engagedViews": 33,
+   "score": 10.94,
+   "a_views": 65,
+   "a_engagedViews": 32,
    "a_averageViewPercentage": 56.32,
    "a_averageViewDuration": 32,
    "a_shares": 0,
@@ -39833,7 +39833,7 @@
      0.25
     ]
    ],
-   "stay": 0.493,
+   "stay": 0.492,
    "drops": [
     {
      "t": 4.5,
@@ -39886,14 +39886,14 @@
    "views": 33,
    "likes": 1,
    "comments": 1,
-   "score": 7.08,
-   "a_views": 35,
-   "a_engagedViews": 12,
+   "score": 6.75,
+   "a_views": 34,
+   "a_engagedViews": 11,
    "a_averageViewPercentage": 36.86,
    "a_averageViewDuration": 17,
    "a_shares": 0,
    "a_subscribersGained": 0,
-   "stay": 0.343
+   "stay": 0.324
   },
   "2vvgb6pj2jM": {
    "story": "saint-catherine-of-alexandria-caravaggio",
@@ -41306,7 +41306,7 @@
     }
    },
    "hook": "This saint was long mistaken for a different apostle.",
-   "views": 107,
+   "views": 122,
    "likes": 5,
    "comments": 1,
    "score": 7.69,
@@ -41346,10 +41346,10 @@
     }
    },
    "hook": "This man is a showman, and the dying bird is his act.",
-   "views": 13,
+   "views": 15,
    "likes": 0,
    "comments": 1,
-   "score": 2.72
+   "score": 2.86
   },
   "HqgdDaDmfK0": {
    "story": "bonaparte-crossing-the-alps-delaroche",
@@ -41379,10 +41379,10 @@
     }
    },
    "hook": "This man is Napoleon, and he is riding a mule.",
-   "views": 50,
+   "views": 60,
    "likes": 0,
    "comments": 1,
-   "score": 4.02
+   "score": 4.19
   },
   "C_WPBOnZs4I": {
    "story": "belshazzar-s-feast-rembrandt",
@@ -41411,12 +41411,12 @@
     }
    },
    "hook": "There's a reason this king drops his feast, and it is written on the wall.",
-   "views": 38,
-   "likes": 3,
+   "views": 53,
+   "likes": 4,
    "comments": 1,
-   "score": 3.85
+   "score": 4.21
   }
  },
- "read_at": "2027-01-01T21:21:15Z",
+ "read_at": "2027-01-02T01:10:12Z",
  "_about": "written by stats_now.py (v1.09): one entry per public video; learn.py reads it. Do not edit by hand."
 }

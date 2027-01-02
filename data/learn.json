@@ -1,6 +1,6 @@
 {
  "_about": "written by learn.py (v1.09) from data/stats.json. on = false: the bot ignores this file.",
- "updated": "2027-01-01T21:21Z",
+ "updated": "2027-01-02T01:10Z",
  "on": true,
  "videos_counted": 91,
  "rule": "on at 8 videos public for 3 days; a value needs 3 videos",
@@ -60,8 +60,8 @@
    },
    "this_x": {
     "n": 15,
-    "mean": 10.16,
-    "m": 1.01
+    "mean": 10.13,
+    "m": 1.0
    },
    "other": {
     "n": 29,
@@ -141,7 +141,7 @@
    },
    "false calm": {
     "n": 39,
-    "mean": 10.3,
+    "mean": 10.29,
     "m": 1.02
    },
    "holy or feared": {
@@ -166,14 +166,14 @@
     "mean": 10.6,
     "m": 1.0
    },
-   "16th": {
-    "n": 18,
-    "mean": 10.46,
-    "m": 1.03
-   },
    "17th": {
     "n": 14,
     "mean": 10.45,
+    "m": 1.03
+   },
+   "16th": {
+    "n": 18,
+    "mean": 10.44,
     "m": 1.03
    },
    "19th": {
@@ -193,13 +193,13 @@
    }
   },
   "length": {
-   "under 60 s": {
-    "n": 71,
-    "mean": 10.12,
-    "m": 1.0
-   },
    "60-75 s": {
     "n": 15,
+    "mean": 10.11,
+    "m": 1.0
+   },
+   "under 60 s": {
+    "n": 71,
     "mean": 10.11,
     "m": 1.0
    },
@@ -255,7 +255,7 @@
   "F": 0.92,
   "T": 0.75,
   "Y": 0.99,
-  "S": 1.0
+  "S": 0.99
  },
  "judge_fit": 0.05,
  "mean_score": 10.1
